@@ -15,6 +15,8 @@ updated: "2026-10-20"
 
 > **Quick Answer:** **Yes, most of it.** Tonight: cut hard cheese, fold meat, fill bowls, then cover and chill. Tomorrow: take cheese out 30–60 minutes early. **Crackers and cut fruit go on last.**
 
+**Prepping for Christmas Eve or a holiday party?** The same timeline works for the [Christmas charcuterie board](/blog/christmas-charcuterie-board/) and the [Christmas wreath board](/blog/christmas-wreath-charcuterie-board/). More ideas on the [Christmas hub](/holidays/christmas/).
+
 :::html
 <div class="sk-top"><p class="sk-top-label">The timeline</p>
 <div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Tonight</p><span class="sk-top-name">Cut, fold, fill, cover</span><p class="sk-top-line">Hard cheeses cut and wrapped, meats folded on a covered plate, bowls of olives, jam, honey and nuts.</p></div><div class="sk-top-buy"><span class="sk-price">Fridge, covered</span></div></div>

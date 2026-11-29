@@ -15,17 +15,21 @@ tags: "["types of cheese","different types of cheese","kinds of cheese","cheese 
 
 > **Quick Answer:** There are more than 1,800 cheeses, but almost all of them fit into **8 families**. Five sit on a line from **fresh** (wet, young, mild) through **soft-ripened**, **semi-soft** and **firm** to **hard** (dry, old, strong). The other three get an extra step: **blue** (mold grown inside), **washed-rind** (the stinky ones) and **flavored**. Know the family and you know roughly how a cheese will taste.
 
-:::html
-<div class="tc-spec" role="img" aria-label="Cheese families arranged from fresh, soft and mild to hard, aged and strong, with blue, washed-rind, flavored and plant-based cheeses made with an extra step">
-<p class="tc-spec-label">Every cheese in one picture</p>
-<div class="tc-spec-ends"><span>← Wetter · younger · milder</span><span>Drier · older · stronger →</span></div>
-<p class="tc-spec-m">Top to bottom: wetter and milder, down to drier and stronger</p>
-<div class="tc-spec-line"><a href="#fresh" style="--fc:#4b7a6b"><b>1</b><span>Fresh</span><small>Ricotta</small></a><a href="#bloomy" style="--fc:#85703e"><b>2</b><span>Soft-ripened</span><small>Brie</small></a><a href="#semisoft" style="--fc:#9c6b14"><b>3</b><span>Semi-soft</span><small>Havarti</small></a><a href="#firm" style="--fc:#975c20"><b>4</b><span>Firm</span><small>Cheddar (Aged)</small></a><a href="#hard" style="--fc:#7c4f26"><b>5</b><span>Hard</span><small>Parmigiano-Reggiano</small></a></div>
-<p class="tc-spec-sub">Plus three made with an extra step</p>
-<div class="tc-spec-extra"><a href="#blue" style="--fc:#4a6a8a"><b>6</b><span>Blue</span><small>Mold grown inside</small></a><a href="#washed" style="--fc:#b0532f"><b>7</b><span>Washed-rind</span><small>Rind washed in brine</small></a><a href="#flavored" style="--fc:#775a88"><b>8</b><span>Flavored & specialty</span><small>Something added</small></a></div>
-<p class="tc-spec-df">Dairy-free? Jump to <a href="#plant">plant-based cheese</a>.</p>
-</div>
-:::
+**The 8 cheese families at a glance** (tap a family to jump to its cheeses)
+
+| Family | Taste | Examples | Aged |
+|---|---|---|---|
+| 1. [Fresh](#fresh) | Milky, tangy, mild | Ricotta, mozzarella, burrata, feta, goat cheese | None to a few weeks |
+| 2. [Soft-ripened](#bloomy) | Buttery, mushroomy | Brie, Camembert, Humboldt Fog | 3 to 8 weeks |
+| 3. [Semi-soft](#semisoft) | Mild, buttery | Havarti, Monterey Jack, young Gouda, provolone | A few weeks to 4 months |
+| 4. [Firm & semi-hard](#firm) | Nutty, savory, sharper with age | Cheddar, Gruyère, Manchego, Comté | 3 months to 2+ years |
+| 5. [Hard & aged](#hard) | Salty, savory, intense | Parmigiano-Reggiano, Pecorino Romano, aged Gouda | 6 months to 3+ years |
+| 6. [Blue](#blue) | Sharp, salty, peppery | Gorgonzola, Stilton, Roquefort | 2 to 6 months |
+| 7. [Washed-rind](#washed) | Rich, meaty, strong smell | Taleggio, Époisses, Limburger | 1 to 3 months |
+| 8. [Flavored & specialty](#flavored) | Whatever's added | Smoked Gouda, truffle cheese, cranberry Wensleydale | Varies |
+
+Dairy-free? Jump to [plant-based cheese](#plant). Want all 100 in one place? Use the [searchable cheese chart](#chart).
+
 
 :::html
 <figure class="tc-lineup"><img src="/images/thumbs/types-of-cheese-families-jpg-m.webp" srcset="/images/thumbs/types-of-cheese-families-jpg-m.webp 640w, /images/types-of-cheese-families.jpg 1024w" sizes="(max-width: 792px) calc(100vw - 32px), 760px" alt="Eight cheeses in a row on a long marble slab, one from each family, left to right: fresh mozzarella, Brie, Havarti, aged cheddar, Parmigiano-Reggiano, blue Stilton, orange-rinded Taleggio and smoked Gouda" width="1024" height="687" loading="lazy" decoding="async">

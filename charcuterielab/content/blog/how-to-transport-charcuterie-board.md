@@ -4,7 +4,7 @@ seo_title: "How to Transport a Charcuterie Board: Pack, Drive, Build"
 date: "2026-10-23"
 image: "/images/how-to-transport-charcuterie-board.jpg"
 excerpt: "The easiest way to bring a charcuterie board to a party is to pack it in containers and build it when you get there. Here's how to pack it, how to travel with a board that's already built, and how to keep it cold on the way."
-description: "How to transport a charcuterie board to Thanksgiving, Friendsgiving or any party: pack it and build on arrival, or wrap a built board so nothing slides. Plus coolers, the 40°F rule and a packing checklist."
+description: "How to transport a charcuterie board to a Christmas party, Thanksgiving or any gathering: pack it and build on arrival, or wrap a built board so nothing slides. Plus coolers, the 40°F rule and a packing checklist."
 meta_description: "How to transport a charcuterie board: pack it and build on arrival, or wrap a built board so nothing slides. Coolers, the 40°F rule and a checklist."
 faq: "[{"question": "What is the best way to transport a charcuterie board?", "answer": "Pack the parts in separate containers in a cooler and build the board when you arrive. It takes about 15 minutes and nothing slides, gets crushed or goes soggy. If you have to travel with it built, use a board with a rim or a lidded tray, pack it tightly, press plastic wrap onto the food and set it flat on the floor of the air-conditioned car."}, {"question": "How do you keep a charcuterie board cold while traveling?", "answer": "Go straight from the fridge to a cooler with ice or gel packs, which keeps food at 40°F or below, and ride with it in the air-conditioned part of the car rather than a hot trunk. A built board can sit on a sheet pan on top of ice packs."}, {"question": "Can you make a charcuterie board ahead and take it somewhere?", "answer": "Yes. Cut the hard cheese, fold the meat and fill the bowls the night before, pack them in containers, and do the final build at the party. Crackers, cut fruit and herbs go on last."}, {"question": "How long can a charcuterie board be out of the fridge?", "answer": "No more than 2 hours at room temperature, or 1 hour above 90°F. Time in a cooler at 40°F or below doesn't count, so the clock starts when the board is set out."}, {"question": "How do you keep food from sliding on a charcuterie board in the car?", "answer": "Pack it tightly so there are no gaps, use bigger pieces like cheese wedges and folded meat as bumpers, put loose round foods like olives and nuts in lidded cups, wrap the board tightly with plastic wrap pressed onto the food, and set it on a non-slip mat or towel on the car floor."}]"
 slug: "how-to-transport-charcuterie-board"
@@ -14,6 +14,8 @@ tags: "["how to transport a charcuterie board", "bring charcuterie board to part
 # How to Transport a Charcuterie Board (Without It Sliding Apart)
 
 > **Quick Answer:** Best way: **don't**. Pack each part separately in a cooler and **build it when you arrive** (15 minutes). If it must travel built, use a lidded tray, **press plastic wrap onto the food**, and keep it flat and cold.
+
+**Bringing a board to a Christmas party?** Pack it the same way, then build one of our [Christmas board ideas](/holidays/christmas/) when you arrive. The [wreath board](/blog/christmas-wreath-charcuterie-board/) builds fast on a round tray.
 
 :::html
 <div class="sk-top"><p class="sk-top-label">Three ways to bring it</p>
@@ -92,6 +94,7 @@ Built at home and slid onto the back seat, a board arrives with grapes in the ho
 | Where you're going | Best method | Why |
 |---|---|---|
 | Thanksgiving or Friendsgiving | Pack and build on arrival | Long drives, full fridges, and the board comes out before dinner anyway |
+| Christmas or holiday party | Pack and build on arrival | Host fridges are full and you can add the festive touches (rosemary, cranberries) fresh |
 | Office party | Cups or a built board in a lidded tray | Little time to build, often no fridge |
 | A friend's house, under 30 minutes away | Travel built | Arrives looking finished |
 | Picnic, tailgate or beach | Cups or jars in a cooler | They stand upright and stay cold |

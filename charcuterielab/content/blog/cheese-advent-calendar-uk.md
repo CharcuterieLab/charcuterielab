@@ -15,6 +15,8 @@ faq: "[{"question": "Is there a cheese advent calendar in the UK for 2026?", "an
 
 > **Quick Answer:** **Under £15:** [The Crafty Herd](#crafty-herd), **£12** at Ocado, down from £14. **Best premium still in stock:** [The Courtyard Dairy](#courtyard-dairy), £135, with 119 on the shelf. **Order first:** [George & Joseph](#george-joseph), £150, about 30 made. **Gone:** [The Cheese Geek](#sold-out) and [Chuckling Cheese](#sold-out) are sold out, and the £224 GIANT Welsh calendar is no longer listed. **Aldi UK has no cheese calendar this year.**
 
+**It's December: sold out where you are?** [Make your own](#make-your-own) in one supermarket trip. A 12-day calendar can start as late as 13 December and still finish on Christmas Eve.
+
 :::html
 <div class="sk-top"><p class="sk-top-label">Sold out, or want it cheaper?</p><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Works anywhere</p><a class="sk-top-name" href="/printables/diy-cheese-advent-calendar-kit/">DIY Cheese Advent Calendar Kit</a><p class="sk-top-line">Shopping lists at 3 budgets, a 12 or 24-night plan and number tags. Instant download.</p></div><div class="sk-top-buy"><span class="sk-price">US$4 PDF</span><a class="button sk-buy-sm" href="/printables/diy-cheese-advent-calendar-kit/">See the kit</a></div></div></div>
 :::

@@ -16,6 +16,8 @@ faq: "[{"question": "How much meat per person for a charcuterie board?", "answer
 
 > **Quick Answer:** Plan **2 oz of meat and 2 oz of cheese per person** before a meal. **3 oz each** if it's the party food, **4 oz each** if it's dinner. Over 20 guests, add 10%.
 
+**Planning a Christmas or holiday party?** Use the same amounts, then pick a board from the [Christmas hub](/holidays/christmas/). The [Holiday Charcuterie Board](/boards/holiday-entertaining-board/) is planned for 12 to 16 guests.
+
 > **For your exact guest count**, the [Party Planner](/party-planner/) works out meat, cheese, crackers, cost and a timeline for 4 to 200 guests.
 
 That's the formula. Everything below explains why it works and how to apply it.

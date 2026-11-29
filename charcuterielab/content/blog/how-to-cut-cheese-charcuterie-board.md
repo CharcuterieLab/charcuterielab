@@ -15,6 +15,8 @@ tags: "["how to cut cheese", "cheese cutting", "charcuterie board cheese", "chee
 
 > **Quick Answer:** Cut by shape: **soft wheels** whole or in wedges, **semi-firm wedges** in thin triangles, **blocks** in planks then triangles, **hard cheese** in rough chunks, **logs and blue** with floss. Cut cold, serve warm.
 
+**Making a Christmas board?** These are the cuts behind the [Christmas tree board](/blog/christmas-tree-charcuterie-board/) and the [wreath board](/blog/christmas-wreath-charcuterie-board/): triangles for the tree, cubes and planks for the wreath.
+
 The cut changes how the cheese tastes and how fast it goes. Shape by shape, with the right knife.
 
 ![Seven cheeses cut seven different ways on a wooden charcuterie board: brie wedges, manchego triangles, cheddar triangles, parmesan chunks, goat cheese coins, blue cheese wedges and a whole small wheel](/images/how-to-cut-cheese-charcuterie-board-overview.jpg)

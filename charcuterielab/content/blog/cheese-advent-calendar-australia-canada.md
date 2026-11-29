@@ -15,6 +15,8 @@ faq: "[{"question": "Is there a cheese advent calendar in Australia in 2026?", "
 
 > **Quick Answer:** **Australia:** Hunter Valley Cheese Company's 12-day calendar (A$150) is confirmed; watch Woolworths for the Thomas Dux calendar. Aldi Australia has none this year. **Canada:** look for Ilchester at Metro, or Laliberté Cheese in BC. Otherwise, make your own.
 
+**It's December: nothing on the shelf?** [Make your own](#make-your-own-the-most-reliable-option) with cheese from Woolworths, Coles, Metro or Loblaws. A 12-day calendar can start as late as 13 December and still finish on Christmas Eve.
+
 :::html
 <div class="sk-top"><p class="sk-top-label">Can't find one near you?</p><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Works anywhere</p><a class="sk-top-name" href="/printables/diy-cheese-advent-calendar-kit/">DIY Cheese Advent Calendar Kit</a><p class="sk-top-line">Shopping lists at 3 budgets, a 12 or 24-night plan and number tags. Instant download.</p></div><div class="sk-top-buy"><span class="sk-price">US$4 PDF</span><a class="button sk-buy-sm" href="/printables/diy-cheese-advent-calendar-kit/">See the kit</a></div></div></div>
 :::

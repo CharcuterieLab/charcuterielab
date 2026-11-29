@@ -1,6 +1,6 @@
 ---
 title: "Salchichón"
-seo_title: "Salchichón: What It Is in English, Taste & How to Serve"
+seo_title: "Salchichón: Spain's Black Pepper Salami (vs Chorizo)"
 meta_description: "Salchichón is Spain's peppercorn salami: cured pork with whole black pepper instead of paprika. What it's called in English, vs chorizo, and how to serve it."
 slug: "salchichon"
 section: "ingredients"

@@ -1,11 +1,13 @@
 ---
 title: "Cabrales"
+meta_description: "Cabrales is a cave-aged Spanish blue from Asturias, made from cow's, sheep's and goat's milk and stronger than Roquefort. How it tastes and how to serve it."
+seo_title: "Cabrales Cheese: Spain's Cave-Aged Blue (vs Roquefort)"
 slug: "cabrales"
 section: "ingredients"
 category: "Cheese"
 board_role: "The strongest blue"
 role_group: "Blue"
-excerpt: "Spain's cave-aged blue, wrapped in maple leaves and stronger than Roquefort. For people who think they've already met the limit."
+excerpt: "Cabrales is a cave-aged blue cheese from Asturias, Spain, made from a blend of cow's, sheep's and goat's milk. It's stronger than Roquefort, so serve a small piece with honey and cider."
 date: 2026-09-07
 updated: 2026-09-07
 price_tier: "$$$"
