@@ -32,7 +32,7 @@ function guidePhoto(g) {
 }
 const PRICES_CHECKED = "October 2026";
 
-export const GIFT_PATHS = ["/gifts/", "/gifts/charcuterie-books/", "/gifts/under-25/", "/gifts/hostess-gifts/", "/gifts/cheese-lovers/", "/gifts/stocking-stuffers/", "/gifts/white-elephant/", "/gifts/wine-and-cheese-lovers/", "/gifts/keto-gifts/", "/gifts/vegan-foodie-gifts/", "/gifts/housewarming/", "/gifts/for-him/", "/gifts/client-gifts/", "/gifts/luxury/", "/gifts/for-her/", "/gifts/ship-well/", "/gifts/under-50/", "/gifts/teacher-coworker/", "/gifts/has-everything/", "/gifts/secret-santa/", "/gifts/hanukkah/", "/gifts/wine-advent-calendars/", "/gifts/personalized-boards/", "/gifts/last-minute/"];
+export const GIFT_PATHS = ["/gifts/", "/gifts/charcuterie-books/", "/gifts/under-25/", "/gifts/hostess-gifts/", "/gifts/cheese-lovers/", "/gifts/stocking-stuffers/", "/gifts/white-elephant/", "/gifts/wine-and-cheese-lovers/", "/gifts/keto-gifts/", "/gifts/vegan-foodie-gifts/", "/gifts/housewarming/", "/gifts/for-him/", "/gifts/client-gifts/", "/gifts/luxury/", "/gifts/for-her/", "/gifts/ship-well/", "/gifts/under-50/", "/gifts/teacher-coworker/", "/gifts/has-everything/", "/gifts/secret-santa/", "/gifts/hanukkah/", "/gifts/wine-advent-calendars/", "/gifts/personalized-boards/", "/gifts/last-minute/", "/gifts/under-100/", "/gifts/couples/", "/gifts/in-laws/", "/gifts/subscription-gifts/"];
 
 // Seasonal: "Gifts" sits in the top menu from Nov 1 to Dec 25 (build date).
 export function giftsInNav(d = new Date()) {
@@ -105,7 +105,22 @@ const ITEMS = {
   ugMap: { name: "Uncommon Goods custom map board", price: [55, 75], buy: ["See it at Uncommon Goods", "https://www.uncommongoods.com/sets/personalized-charcuterie-board"], note: "The street map around an address that matters (a first home, a wedding venue) engraved into the wood. Rated 4.9 from 107 reviews." },
   ugSwivel: { name: "Uncommon Goods personalized swivel cheese board", price: [55, 85], buy: ["See it at Uncommon Goods", "https://www.uncommongoods.com/sets/personalized-charcuterie-board"], note: "A compact board whose top swings aside to show a drawer of cheese knives underneath, engraved with a name or date." },
   ugMonogram: { name: "Uncommon Goods monogram cheese and crackers board", price: [43, 85], buy: ["See it at Uncommon Goods", "https://www.uncommongoods.com/sets/personalized-charcuterie-board"], note: "Their initial is carved into the board as a well, and the crackers nest inside it. On sale for $42.99 when we checked ($85 regular)." },
-  swissColony: { asin: "B0CT2FX47Z", name: "Farmers Market meat and cheese gift box", price: [20, 25], q: "Swiss Colony sausage and cheese gift", note: "Beef summer sausage, Vermont sharp cheddar, crackers and mustard in one shelf-stable box, about $22: under the $25 limit, so it works for a long client list.", guide: ["Best charcuterie gift boxes", "/blog/best-charcuterie-gift-boxes/"] }
+  swissColony: { asin: "B0CT2FX47Z", name: "Farmers Market meat and cheese gift box", price: [20, 25], q: "Swiss Colony sausage and cheese gift", note: "Beef summer sausage, Vermont sharp cheddar, crackers and mustard in one shelf-stable box, about $22: under the $25 limit, so it works for a long client list.", guide: ["Best charcuterie gift boxes", "/blog/best-charcuterie-gift-boxes/"] },
+  // Added 29 Nov 2026 for /gifts/under-100/, /gifts/couples/, /gifts/in-laws/ and
+  // /gifts/subscription-gifts/. Prices from each seller's own page or our ranked
+  // guides, checked 29 Nov 2026.
+  manCave: { asin: "B01KF7KFUW", name: "Wisconsin Cheese Company Ultimate Man Cave box", price: [80, 80], q: "Wisconsin Cheese Company Ultimate Man Cave", note: "A pound each of cheddar and pepper Jack, 3 lb of summer sausage and crackers, about $80. Real Wisconsin quantities for a big family or a hungry office.", guide: ["Best charcuterie gift boxes", "/blog/best-charcuterie-gift-boxes/"] },
+  diBrunoAbb: { name: "Di Bruno Bros. Abbondanza gift box", price: [100, 100], buy: ["See it at Di Bruno Bros.", "https://dibruno.com/"], note: "A Philadelphia institution's mix of aged cheddar, salami, prosciutto-stuffed peppers, crostini, jam, candied nuts and dark chocolate, about $100.", guide: ["Best charcuterie gift boxes", "/blog/best-charcuterie-gift-boxes/"] },
+  murraysClub: { name: "Murray's Cheese Explorer's Club", price: [70, 70], priceLabel: "About $70 a month", instant: 1, buy: ["See it at Murray's", "https://www.murrayscheese.com/cheese-clubs"], note: "Our top-ranked cheese club: cheeses picked by Murray's cheesemongers in New York, shipped free every month.", guide: ["Best cheese clubs, ranked", "/blog/best-cheese-of-the-month-clubs/"] },
+  gourmetClub: { name: "The Gourmet Cheese of the Month Club", price: [46, 46], priceLabel: "From $45.95 a month", instant: 1, href: "/blog/best-cheese-of-the-month-clubs/", hrefLabel: "See our club ranking", note: "Our best-value cheese club: three farmhouse cheeses, about 1½ lb, every month.", guide: ["Best cheese clubs, ranked", "/blog/best-cheese-of-the-month-clubs/"] },
+  zingCheese: { name: "Zingerman's Artisan Cheese Club (3 months)", price: [250, 250], priceLabel: "$250 for 3 months", instant: 1, buy: ["See it at Zingerman's", "https://zingermans.com/Product/artisan-cheese-club/G-CHE-3"], note: "A prepaid three-month cheese club from the Ann Arbor deli: one clear price, nothing to cancel later.", guide: ["Best cheese clubs, ranked", "/blog/best-cheese-of-the-month-clubs/"] },
+  opSalami: { name: "Olympia Provisions Salami of the Month Club (6-month gift)", price: [105, 185], priceLabel: "$105 for 6 months, $185 for 12", instant: 1, buy: ["See it at Olympia Provisions", "https://www.olympiaprovisions.com/collections/gift-subscriptions"], note: "One salami a month, rotating through Oregon's first USDA-approved salumeria's European-style flavors, with a club-only salami every quarter. Comes with a printable gift note." },
+  opCharcClub: { name: "Olympia Provisions Charcuterie Club (6-month gift)", price: [495, 495], priceLabel: "$495 for 6 months", instant: 1, buy: ["See it at Olympia Provisions", "https://www.olympiaprovisions.com/collections/gift-subscriptions"], note: "Every month: two salamis, a sausage and a jar of pickles, plus a curated cheese each quarter. The club for a household that entertains." },
+  formaggioClub: { name: "Formaggio Kitchen Charcuterie Club", price: [85, 85], priceLabel: "$85 a month", instant: 1, buy: ["See it at Formaggio Kitchen", "https://www.formaggiokitchen.com/charcuterie-clublanding/"], note: "A monthly box of cured meats from the Cambridge, Massachusetts cheese shop, with free shipping. Give it month to month or prepay 3, 6 or 12 months." },
+  igourmetClub: { name: "igourmet Butcher Block charcuterie subscription", price: [83, 89], priceLabel: "$83 to $89 a month", instant: 1, buy: ["See it at igourmet", "https://igourmet.com/pages/butcher-block-subscription"], note: "Regional cured meats with a tasting guide in every box and free shipping. Prepay 3, 6 or 12 months to give it as a gift; the longer plans cost less a month." },
+  zingBacon: { name: "Zingerman's Bacon Club (3 months)", price: [130, 250], priceLabel: "$130 for 3 months, $250 for 6", instant: 1, buy: ["See it at Zingerman's", "https://www.zingermans.com/Product/bacon-club/G-BAC-3"], note: "A different small-batch bacon every month, starting with Nueske's Applewood Smoked and a pocket book of bacon, with free 2-day shipping." },
+  zingExplorer: { name: "Zingerman's Food Explorer's Club", price: [140, 275], priceLabel: "$140 for 3 months, $275 for 6", instant: 1, buy: ["See it at Zingerman's", "https://zingermans.com/Product/the-food-explorers-club/G-EXP-6"], note: "A different pantry discovery every month from Zingerman's, for the food lover who'd rather taste something new than own another board." },
+  diBrunoBig: { name: "Di Bruno Bros. Big Board Club (gift)", price: [450, 450], priceLabel: "About $450 prepaid", instant: 1, buy: ["See it at Di Bruno Bros.", "https://dibruno.com/products/monthly-big-board-club-welcome-gift"], note: "A ready-to-assemble board spread shipped month after month: the gift for the host who has everything." }
 };
 
 // Other authors' books (no affiliation). Honest one-liners.
@@ -965,6 +980,152 @@ const GUIDES = [
       ["Is a gift subscription a good last-minute gift?", "Yes. A cheese club needs nothing to ship by the holiday: order it, print or forward the confirmation, and the first box arrives later."]
     ],
     related: [["DIY charcuterie gift basket ($25, $50, $100)", "/blog/charcuterie-gift-basket/"], ["Stocking stuffers", "/gifts/stocking-stuffers/"], ["Charcuterie gifts under $25", "/gifts/under-25/"]]
+  },
+  {
+    slug: "under-100",
+    card: "Charcuterie gifts under $100",
+    cardLine: "11 gifts between $50 and $100",
+    image: "/images/charcuterie-gift-basket.jpg",
+    seoTitle: "Charcuterie Gifts Under $100: 11 Ideas for 2026",
+    h1: "Charcuterie gifts under $100: 11 gifts that feel like a splurge",
+    kicker: "Gift guide · Under $100",
+    description: "11 charcuterie gifts from $50 to $100: a Laguiole cheese knife set, an engraved board, a custom map board, a Wisconsin meat and cheese box, a month of Murray's cheese club and our board books.",
+    quick: "Best under $100: the <strong>Laguiole cheese knife set</strong> ($55–70). Food they'll share: the <strong>Wisconsin Cheese Company Man Cave box</strong> (about $80). Most personal: a <strong>custom map board</strong> ($55–75).",
+    intro: "Between $50 and $100 is the sweet spot for a gift to a parent, a close friend or a host who has fed you all year. It buys a tool good enough to keep for decades, a personalized board, or a box of food big enough for the whole family.",
+    method: "Prices are typical ranges, checked November 2026. We have no paid relationship with any brand below. We wrote the Charcuterie Lab books. Links to Amazon are affiliate links.",
+    picks: [
+      { item: "laguiole", best: "Best overall" },
+      { item: "manCave", best: "Best meat and cheese box" },
+      { book: "main", best: "Best book", why: "Fifty complete boards with the shopping list, amounts and build order for each. Pair the $25.99 paperback with a board or knife set and you're still under $100." },
+      { item: "ugMap", best: "Best personalized board" },
+      { item: "murraysClub", best: "Best gift that keeps coming", why: "A month of Murray's Cheese Explorer's Club is about $70 with free shipping: cheeses picked by a Murray's cheesemonger, arriving after the holidays when everyone's tired of leftovers." },
+      { book: "guide", best: "Best for the cheese nerd", why: "76 cheeses and 249 other board ingredients in one book: how each tastes, what pairs with it and why. Give it with a cheese plane or a slate board." },
+      { item: "mgOak", best: "Best board and wine set" },
+      { item: "boska", best: "Best everyday knives" },
+      { item: "diBrunoAbb", best: "Best gourmet box" },
+      { item: "ugSwivel", best: "Best compact board" },
+      { item: "engraved", best: "Best engraved board" }
+    ],
+    set: "cheese",
+    faq: [
+      ["What is a good charcuterie gift under $100?", "A French cheese knife set like Laguiole's 3-piece set, a personalized board, or a box of meat and cheese like Wisconsin Cheese Company's Man Cave, which is about $80."],
+      ["Is a cheese club a good gift under $100?", "Yes. One month of Murray's Cheese Explorer's Club is about $70 with free shipping, and nothing has to arrive by the holiday: print the confirmation and give it."],
+      ["What meat and cheese gift box is under $100?", "Wisconsin Cheese Company's Ultimate Man Cave (about $80) and Di Bruno Bros.' Abbondanza (about $100). Harry & David's Ultimate box runs a little over, at about $110."],
+      ["How long does an engraved board take to arrive?", "Allow one to two weeks for engraving and shipping in December. If you're short on time, give a knife set or a box instead."]
+    ],
+    related: [["Charcuterie gifts under $50", "/gifts/under-50/"], ["Luxury charcuterie gifts", "/gifts/luxury/"], ["Personalized charcuterie boards", "/gifts/personalized-boards/"], ["Best charcuterie gift boxes", "/blog/best-charcuterie-gift-boxes/"]]
+  },
+  {
+    slug: "couples",
+    card: "Gifts for couples",
+    cardLine: "10 gifts for two people who love a board",
+    image: "/images/50-boards-18-date-night-board-for-two.webp",
+    seoTitle: "Gifts for Couples Who Love Food: 10 Charcuterie Ideas (2026)",
+    h1: "Gifts for couples: 10 charcuterie gifts for a night in",
+    kicker: "Gift guide · For couples",
+    description: "10 gifts for couples who love food: Boards for Two, a board and decanter set, a custom map board, a salami club, wine glasses, honeycomb and dark chocolate for a night in.",
+    quick: "Best for couples: <strong>Boards for Two</strong> with a pair of <strong>wine glasses</strong>. Most personal: a <strong>custom map board</strong> of their first home ($55–75). A gift for the whole year: the <strong>Olympia Provisions salami club</strong> ($105 for 6 months).",
+    intro: "A couple is easy to shop for if you give them a plan instead of a thing: one evening in, a board built for two, and something to pour. Every pick here is about sharing, and most of them come with the next date night already planned.",
+    method: "Prices are typical ranges, checked November 2026. We have no paid relationship with any brand below. We wrote the Charcuterie Lab books. Links to Amazon are affiliate links.",
+    picks: [
+      { book: "two", best: "Best overall", why: "Twenty-five boards sized for two people, each with a short shopping list, so nothing goes to waste. It turns a gift into a standing date night." },
+      { item: "glasses", best: "Best to pair with it" },
+      { item: "mgOak", best: "Best board and wine set" },
+      { item: "ugMap", best: "Best personalized gift" },
+      { item: "opSalami", best: "Best gift for the whole year" },
+      { item: "honeycomb", best: "Best edible add-on" },
+      { item: "chocolate", best: "Best sweet" },
+      { item: "aerator", best: "Best for red wine drinkers" },
+      { item: "cardDeck", best: "Best small add-on" },
+      { item: "knives3", best: "Best starter tools" }
+    ],
+    extra: {
+      title: "A board for two in 15 minutes",
+      body: "<p>For two people, think small and generous: 3 to 4 oz of cheese in two styles (one soft, one aged), 2 to 3 oz of one cured meat, a handful of crackers, one jar (honey or fig spread) and something fresh, like grapes or apple slices. Build it on a small board or a dinner plate so it looks full. Our <a href=\"/books/boards-for-two/\">Boards for Two</a> book has 25 of these with exact shopping lists.</p>"
+    },
+    set: "her",
+    faq: [
+      ["What is a good gift for a couple who loves food?", "A board book for two with a pair of wine glasses, a personalized board, or a food club like a salami of the month that arrives every month for both of them."],
+      ["What is a good Christmas gift for a couple?", "Something they share: Boards for Two with glasses and a honeycomb, or a board-and-decanter set. A 6-month salami club ($105) is easy to give on Christmas morning."],
+      ["How much charcuterie for two people?", "About 3 to 4 oz of cheese and 2 to 3 oz of meat for a board as a snack, or double that if it's dinner."],
+      ["Is a personalized board a good couples gift?", "Yes, especially a map of a place that matters to them. Order early: engraving adds one to two weeks in December."]
+    ],
+    related: [["Charcuterie gifts for her", "/gifts/for-her/"], ["Charcuterie gifts for men", "/gifts/for-him/"], ["Gifts for wine and cheese lovers", "/gifts/wine-and-cheese-lovers/"], ["Personalized charcuterie boards", "/gifts/personalized-boards/"]]
+  },
+  {
+    slug: "in-laws",
+    card: "Gifts for in-laws and parents",
+    cardLine: "10 safe, generous gifts for the family",
+    image: "/images/50-boards-06-holiday-entertaining.webp",
+    seoTitle: "Gifts for In-Laws and Parents: 10 Food Gifts (2026)",
+    h1: "Gifts for in-laws and parents: 10 food gifts the whole family shares",
+    kicker: "Gift guide · In-laws and parents",
+    description: "10 food gifts for in-laws and parents: a Harry & David meat and cheese box, an engraved family recipe board, a Laguiole knife set, a salami club, a cheese dome and our board book.",
+    quick: "Safest pick: the <strong>Harry & David Ultimate Meat and Cheese box</strong> (about $110). Most meaningful: a <strong>family recipe board</strong> engraved in a parent's handwriting (about $100). Under $50: a <strong>glass cheese dome</strong> with a <strong>honeycomb</strong>.",
+    intro: "In-laws and parents are hard to shop for because they already own what they need and you don't want to guess wrong. Food solves both problems: it gets used, it gets shared at the next family meal, and nobody has to find a shelf for it. These are the gifts that feel generous without being personal in a risky way.",
+    method: "Prices are typical ranges, checked November 2026. We have no paid relationship with any brand below. We wrote the Charcuterie Lab books. Links to Amazon are affiliate links.",
+    picks: [
+      { item: "harryDavid", best: "Best overall" },
+      { item: "ugRecipe", best: "Most meaningful" },
+      { book: "main", best: "Best for the family host", why: "Fifty complete boards, including holiday and family boards, each with a shopping list and amounts. For the parent who always hosts." },
+      { item: "laguiole", best: "Best keepsake" },
+      { item: "opSalami", best: "Best gift that keeps coming" },
+      { item: "diBrunoAbb", best: "Best gourmet box" },
+      { item: "mgOak", best: "Best for wine drinkers" },
+      { item: "dome", best: "Best under $50" },
+      { item: "honeycomb", best: "Best edible add-on" },
+      { item: "chocolate", best: "Best sweet" }
+    ],
+    extra: {
+      title: "How to pick a safe gift for in-laws",
+      body: "<ul><li><strong>Ask about diets first.</strong> Check with your partner for allergies, low-sodium or low-sugar diets before sending cured meat or sweets.</li><li><strong>Pick something to share.</strong> A box that feeds the whole family at the next gathering beats a personal item.</li><li><strong>Mind the fridge.</strong> If they travel over the holidays, choose shelf-stable food like summer sausage and hard cheese, or a club that starts in January.</li><li><strong>Keep it easy to use.</strong> A board that's ready to serve beats a kit that needs assembly.</li></ul>"
+    },
+    set: "host",
+    faq: [
+      ["What is a good food gift for in-laws?", "A meat and cheese box they can share at the next family meal, like Harry & David's Ultimate box, or a family recipe board engraved in a parent's handwriting."],
+      ["What should I get my parents for Christmas who have everything?", "Something they'll use up or that marks a memory: a food club that arrives monthly, a family recipe board, or a gourmet box for the holiday table."],
+      ["Is a charcuterie gift box a good gift for parents?", "Yes. It's easy to share, nothing needs a shelf, and the shelf-stable boxes keep for weeks if they're traveling."],
+      ["How much should I spend on a gift for in-laws?", "Most people spend between $50 and $100. Every pick here except the luxury box fits that range."]
+    ],
+    related: [["Gifts for someone who has everything", "/gifts/has-everything/"], ["Charcuterie gifts under $100", "/gifts/under-100/"], ["Best charcuterie gift boxes", "/blog/best-charcuterie-gift-boxes/"], ["Hostess gifts", "/gifts/hostess-gifts/"]]
+  },
+  {
+    slug: "subscription-gifts",
+    card: "Charcuterie and cheese club gifts",
+    cardLine: "10 food clubs to give, from $15 a month",
+    image: "/images/charcuterie-gift-basket-packing.jpg",
+    seoTitle: "Charcuterie and Cheese Club Gifts: 10 Subscriptions (2026)",
+    h1: "Charcuterie and cheese club gifts: 10 food subscriptions to give",
+    kicker: "Gift guide · Subscriptions",
+    description: "10 charcuterie, cheese and food subscription gifts: Olympia Provisions salami club, Formaggio Kitchen and igourmet charcuterie clubs, Murray's cheese club, Zingerman's bacon and food clubs, with prices.",
+    quick: "Best value: <strong>Olympia Provisions Salami of the Month</strong> ($105 for 6 months). Best charcuterie club: <strong>Formaggio Kitchen</strong> ($85 a month). Best cheese club: <strong>Murray's</strong> (about $70 a month). All of them can be given on Christmas morning.",
+    intro: "A food club is the one gift that's never late. You order it today, print or forward the gift note, and the first box arrives after the holidays, when everyone's done with leftovers. It's also the gift that keeps reminding them who sent it. These are the charcuterie, cheese and pantry clubs worth giving, with what's inside and what each costs.",
+    method: "Prices are from each club's own page, checked November 29, 2026; plans and prices change, so check at checkout. Cheese club details come from our ranked guide to cheese clubs. We have no paid relationship with any club below.",
+    shipNote: "Nothing has to arrive by Christmas: order the club, then print or forward the gift note. Most clubs let you pick the month the first box ships.",
+    picks: [
+      { item: "opSalami", best: "Best value" },
+      { item: "formaggioClub", best: "Best charcuterie club" },
+      { item: "murraysClub", best: "Best cheese club" },
+      { item: "igourmetClub", best: "Best with tasting notes" },
+      { item: "zingBacon", best: "Best for a bacon lover" },
+      { item: "gourmetClub", best: "Best cheese club on a budget" },
+      { item: "zingExplorer", best: "Best for the curious cook" },
+      { item: "zingCheese", best: "Best prepaid cheese club" },
+      { item: "opCharcClub", best: "Best splurge" },
+      { item: "diBrunoBig", best: "Best for the host who has everything" }
+    ],
+    extra: {
+      title: "How to give a food club on Christmas morning",
+      body: "<ol><li><strong>Pick a prepaid plan</strong> (3, 6 or 12 months) so they're never billed and nothing renews by surprise.</li><li><strong>Choose the first ship month.</strong> January is ideal: no holiday shipping delays and nobody's fridge is full.</li><li><strong>Print the gift note.</strong> Olympia Provisions and Zingerman's offer printable cards. Or use our <a href=\"/gifts/#gift-card\">free printable gift card</a>.</li><li><strong>Add something to unwrap,</strong> like a cheese knife or a jar of fig spread, so there's a box under the tree.</li></ol>"
+    },
+    faq: [
+      ["What is the best charcuterie subscription gift?", "Olympia Provisions' Salami of the Month Club is the best value at $105 for 6 months. Formaggio Kitchen's Charcuterie Club ($85 a month) is the best full charcuterie box."],
+      ["Can I give a food subscription for Christmas if it's too late to ship?", "Yes. That's the best thing about a club: buy it, print the gift note and choose a January start. Nothing has to arrive by Christmas."],
+      ["What is the best cheese of the month club to give?", "Murray's Cheese Explorer's Club, about $70 a month with free shipping. For a set price, Zingerman's sells a 3-month Artisan Cheese Club for $250. Our full ranking compares seven clubs."],
+      ["Do food subscriptions renew automatically?", "Monthly plans usually do until cancelled. Prepaid gift plans (3, 6 or 12 months) don't, which is why they're better as gifts."],
+      ["How much does a salami of the month club cost?", "Olympia Provisions charges $105 for a 6-month gift and $185 for 12 months. Charcuterie clubs with several items run about $85 to $89 a month."]
+    ],
+    related: [["Best cheese-of-the-month clubs, ranked", "/blog/best-cheese-of-the-month-clubs/"], ["Last-minute charcuterie gifts", "/gifts/last-minute/"], ["Gifts for someone who has everything", "/gifts/has-everything/"], ["Luxury charcuterie gifts", "/gifts/luxury/"]]
   }
 ];
 
@@ -1021,10 +1182,12 @@ const SETS = {
 // dateModified). Published = the day each guide first went live; UPDATED is
 // the last full pass over every guide. Bump it when the guides are rechecked.
 const GIFTS_UPDATED = "2026-11-10";
-const GIFT_PUBLISHED = { "charcuterie-books": "2026-10-11", "under-25": "2026-10-11", "hostess-gifts": "2026-10-11", "cheese-lovers": "2026-10-11", "stocking-stuffers": "2026-10-11", "white-elephant": "2026-10-11", "wine-and-cheese-lovers": "2026-10-11", "keto-gifts": "2026-10-11", "vegan-foodie-gifts": "2026-10-11", "housewarming": "2026-10-11", "for-him": "2026-10-19", "client-gifts": "2026-10-19", "luxury": "2026-11-08", "last-minute": "2026-11-08", "for-her": "2026-11-09", "ship-well": "2026-11-09", "under-50": "2026-11-09", "teacher-coworker": "2026-11-09", "has-everything": "2026-11-09", "secret-santa": "2026-11-09", "hanukkah": "2026-11-09", "wine-advent-calendars": "2026-11-09", "personalized-boards": "2026-11-09" };
+const GIFT_PUBLISHED = { "charcuterie-books": "2026-10-11", "under-25": "2026-10-11", "hostess-gifts": "2026-10-11", "cheese-lovers": "2026-10-11", "stocking-stuffers": "2026-10-11", "white-elephant": "2026-10-11", "wine-and-cheese-lovers": "2026-10-11", "keto-gifts": "2026-10-11", "vegan-foodie-gifts": "2026-10-11", "housewarming": "2026-10-11", "for-him": "2026-10-19", "client-gifts": "2026-10-19", "luxury": "2026-11-08", "last-minute": "2026-11-08", "for-her": "2026-11-09", "ship-well": "2026-11-09", "under-50": "2026-11-09", "teacher-coworker": "2026-11-09", "has-everything": "2026-11-09", "secret-santa": "2026-11-09", "hanukkah": "2026-11-09", "wine-advent-calendars": "2026-11-09", "personalized-boards": "2026-11-09", "under-100": "2026-11-29", "couples": "2026-11-29", "in-laws": "2026-11-29", "subscription-gifts": "2026-11-29" };
 const GIFT_AUTHOR = { "@type": "Person", "@id": "https://charcuterielab.com/about/#jimmy-wilson", name: "Jimmy Wilson", url: "https://charcuterielab.com/about/" };
 const giftLongDate = (d) => new Intl.DateTimeFormat("en", { month: "long", day: "numeric", year: "numeric", timeZone: "UTC" }).format(new Date(`${d}T00:00:00Z`));
-const giftByline = () => `<p class="gf-byline"><span class="byline">By <a href="/about/">Jimmy Wilson</a> · Updated ${giftLongDate(GIFTS_UPDATED)}</span></p>`;
+// A guide first published after the last full pass shows its own date (29 Nov 2026).
+const giftUpdated = (slug) => { const p = slug && GIFT_PUBLISHED[slug]; return p && p > GIFTS_UPDATED ? p : GIFTS_UPDATED; };
+const giftByline = (slug) => `<p class="gf-byline"><span class="byline">By <a href="/about/">Jimmy Wilson</a> · Updated ${giftLongDate(giftUpdated(slug))}</span></p>`;
 
 export function giftPages(h, books) {
   const esc = h.escapeHtml;
@@ -1100,7 +1263,7 @@ export function giftPages(h, books) {
     </article>`;
     }
     const it = p.item ? ITEMS[p.item] : OTHER_BOOKS[p.other];
-    const price = it.price ? `Typically ${range(it.price)}` : `${it.tier}: price varies by plan`;
+    const price = it.priceLabel ? it.priceLabel : it.price ? `Typically ${range(it.price)}` : `${it.tier}: price varies by plan`;
     return `<article class="gf-pick" id="pick-${n}">
       <div>
         <p class="gf-tag">${esc(p.best)}</p>
@@ -1150,7 +1313,7 @@ export function giftPages(h, books) {
   function pickPrice(p) {
     if (p.book) { const b = B[p.book]; return b.paperbackUrl ? b.paperbackPrice : `${b.ebookPrice} ebook`; }
     const it = p.item ? ITEMS[p.item] : OTHER_BOOKS[p.other];
-    return it.price ? range(it.price) : it.tier;
+    return it.priceLabel || (it.price ? range(it.price) : it.tier);
   }
 
   const giftCard = `<section class="gf-card" id="gift-card" aria-labelledby="gf-card-h">
@@ -1168,7 +1331,7 @@ export function giftPages(h, books) {
 
   function schema(list, crumbs, faq, art = null) {
     const s = [
-      ...(art ? [{ "@context": "https://schema.org", "@type": "Article", headline: art.headline, description: art.description, url: h.absoluteUrl(art.url), ...(art.image ? { image: h.absoluteUrl(art.image) } : {}), author: GIFT_AUTHOR, publisher: { "@type": "Organization", name: "Charcuterie Lab", url: "https://charcuterielab.com/" }, datePublished: art.published, dateModified: GIFTS_UPDATED }] : []),
+      ...(art ? [{ "@context": "https://schema.org", "@type": "Article", headline: art.headline, description: art.description, url: h.absoluteUrl(art.url), ...(art.image ? { image: h.absoluteUrl(art.image) } : {}), author: GIFT_AUTHOR, publisher: { "@type": "Organization", name: "Charcuterie Lab", url: "https://charcuterielab.com/" }, datePublished: art.published, dateModified: art.modified || GIFTS_UPDATED }] : []),
       { "@context": "https://schema.org", "@type": "ItemList", itemListOrder: "https://schema.org/ItemListOrderAscending", numberOfItems: list.length, itemListElement: list.map(([name, url], i) => ({ "@type": "ListItem", position: i + 1, name, url: url.startsWith("http") ? url : h.absoluteUrl(url) })) },
       { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: crumbs.map(([name, url], i) => ({ "@type": "ListItem", position: i + 1, name, item: h.absoluteUrl(url) })) }
     ];
@@ -1228,11 +1391,11 @@ export function giftPages(h, books) {
     const key = p.item || p.other;
     const it = p.item ? ITEMS[p.item] : OTHER_BOOKS[p.other];
     const lo = it.price ? it.price[0] : 40, hi = it.price ? it.price[1] : 400;
-    const instant = it.href && it.href.startsWith("/printables/") ? 1 : key === "club" ? 1 : 0;
+    const instant = it.href && it.href.startsWith("/printables/") ? 1 : key === "club" || it.instant ? 1 : 0;
     const buy = it.buy ? [it.buy[1], it.buy[0], 1] : it.href ? [it.href, it.hrefLabel || "See it", 0] : [buyUrl(it), "See it on Amazon", 1];
     return {
       key: `${p.item ? "item" : "other"}:${key}`, name: it.name + (it.by ? ` by ${it.by}` : ""), best: p.best, line: pickLine(p), href,
-      lo, hi, price: it.price ? range(it.price) : "Varies by plan", buy, instant, slow: SLOW.has(key) ? 1 : 0, where: pickWhere(p)
+      lo, hi, price: it.priceLabel || (it.price ? range(it.price) : "Varies by plan"), buy, instant, slow: SLOW.has(key) ? 1 : 0, where: pickWhere(p)
     };
   }
 
@@ -1329,7 +1492,7 @@ document.querySelectorAll(".gf-fd-opt").forEach(function(b){b.addEventListener("
     ["2026-12-11", "By Friday, Dec 11", "Perishable gift boxes and cheese clubs", "Perishable boxes often ship only Monday to Wednesday, so the last safe shipping week is Dec 14."],
     ["2026-12-17", "Thursday, Dec 17", "Last day for USPS Ground Advantage and First-Class Mail", "If you're mailing a gift yourself the cheap way, this is the cutoff."],
     ["2026-12-18", "Friday, Dec 18", "Last day for USPS Priority Mail", "Also the day our shipping note switches to the instant ebook."],
-    ["2026-12-19", "Saturday, Dec 19", "Last day for USPS Priority Mail Express", "The final USPS option. UPS and FedEx post their own dates; check before you buy."],
+    ["2026-12-19", "Saturday, Dec 19", "Last day for USPS Priority Mail Express", "The final USPS option. For delivery by Dec 24, UPS 3 Day Select ships until Mon, Dec 21 and UPS 2nd Day Air until Tue, Dec 22; FedEx Ground Economy closes Tue, Dec 15."],
     ["2026-12-25", "Dec 20 to Christmas morning", "Instant gifts only", "Ebooks, a club gift or a DIY board kit from the grocery store, plus our free printable gift card."]
   ];
   // "Order now" line under every gift page's quick answer (9 Nov 2026): the
@@ -1345,7 +1508,7 @@ document.querySelectorAll(".gf-fd-opt").forEach(function(b){b.addEventListener("
     ["2026-12-19", "Last day for USPS Priority Mail Express: Saturday, Dec 19."]
   ];
   const shipStrip = `<p class="gf-ship" data-gf-ship data-steps="${esc(JSON.stringify(SHIP_LINES))}"><strong>Christmas 2026:</strong> ${esc(SHIP_LINES[0][1])} <a href="/gifts/#order-by">Every deadline</a></p>
-  <script>(function(){try{var e=document.querySelector("[data-gf-ship]");if(!e)return;var S=JSON.parse(e.dataset.steps),t=new Date(),d=new Date(t.getFullYear(),t.getMonth(),t.getDate());if(t.getMonth()===11&&t.getDate()>=26||t.getMonth()===0){e.hidden=true;return}var a=' <a href="/gifts/#order-by">Every deadline</a>';for(var i=0;i<S.length;i++){var p=S[i][0].split("-"),b=new Date(+p[0],+p[1]-1,+p[2]);if(d<=b){e.innerHTML="<strong>Christmas 2026:</strong> "+S[i][1]+a;return}}e.classList.add("gf-ship-late");e.innerHTML='<strong>Too late to ship?</strong> Give something instant: an ebook or a club gift, with our <a href="/gifts/#gift-card">free printable gift card</a>.'+a}catch(x){}})();</script>`;
+  <script>(function(){try{var e=document.querySelector("[data-gf-ship]");if(!e)return;var S=JSON.parse(e.dataset.steps),t=new Date(),d=new Date(t.getFullYear(),t.getMonth(),t.getDate());if(t.getMonth()===11&&t.getDate()>=26||t.getMonth()===0){e.hidden=true;return}var a=' <a href="/gifts/#order-by">Every deadline</a>';for(var i=0;i<S.length;i++){var p=S[i][0].split("-"),b=new Date(+p[0],+p[1]-1,+p[2]);if(d<=b){e.innerHTML="<strong>Christmas 2026:</strong> "+S[i][1]+a;return}}e.classList.add("gf-ship-late");e.innerHTML='<strong>Too late to ship?</strong> Give something instant: an ebook or a <a href="/gifts/subscription-gifts/">cheese club gift</a>, with our <a href="/gifts/#gift-card">free printable gift card</a>. <a href="/gifts/last-minute/">10 last-minute gifts</a>'}catch(x){}})();</script>`;
 
   function calendarSection(id = "order-by") {
     return `<section class="gf-cal" id="${id}" aria-labelledby="${id}-h">
@@ -1413,22 +1576,22 @@ document.querySelectorAll(".gf-fd-opt").forEach(function(b){b.addEventListener("
         description: g.description,
         type: "article",
         published: GIFT_PUBLISHED[g.slug] || "2026-10-11",
-        modified: GIFTS_UPDATED,
-        head: schema(picks.map((p, i) => [pickName(p), `${path}#pick-${i + 1}`]), [["Home", "/"], ["Gift guide", "/gifts/"], [g.card, path]], g.faq, { headline: g.seoTitle, description: g.description, url: path, image: g.image, published: GIFT_PUBLISHED[g.slug] || "2026-10-11" }),
+        modified: giftUpdated(g.slug),
+        head: schema(picks.map((p, i) => [pickName(p), `${path}#pick-${i + 1}`]), [["Home", "/"], ["Gift guide", "/gifts/"], [g.card, path]], g.faq, { headline: g.seoTitle, description: g.description, url: path, image: g.image, published: GIFT_PUBLISHED[g.slug] || "2026-10-11", modified: giftUpdated(g.slug) }),
         body: `<main class="gf-page gf-spoke">
   <section class="gf-hero">
     <div class="gf-inner">
       <p class="ing-crumb"><a href="/gifts/">Gift guide</a> <span aria-hidden="true">/</span> ${esc(g.card)}</p>
       <p class="section-kicker">${esc(g.kicker)}</p>
       <h1>${esc(g.h1)}</h1>
-      ${giftByline()}
+      ${giftByline(g.slug)}
       ${g.shipNote ? `<p class="gf-ship"><strong>Order by:</strong> ${esc(g.shipNote)}</p>` : ""}${g.slug === "hanukkah" ? "" : shipStrip}
       <figure class="gf-spoke-fig"><img class="gf-hero-img" src="${esc(h.thumb ? h.thumb(guidePhoto(g), "m") : guidePhoto(g))}" alt="${esc(g.card)}" width="1024" height="683" fetchpriority="high" decoding="async"><figcaption>${esc(g.cardLine)}</figcaption></figure>
     </div>
   </section>
   <div class="gf-inner gf-body gf-skim">
     ${topCard(picks, campaign)}
-    <nav class="sk-jump" aria-label="On this page"><a href="#gifts">All ${picks.length} gifts</a>${g.extra ? `<a href="#gift-extra">${esc(g.extra.title)}</a>` : ""}<a href="#gf-set-h">Gift set</a><a href="#gift-faq">FAQ</a></nav>
+    <nav class="sk-jump" aria-label="On this page"><a href="#gifts">All ${picks.length} gifts</a>${g.extra ? `<a href="#gift-extra">${esc(g.extra.title)}</a>` : ""}${g.set ? `<a href="#gf-set-h">Gift set</a>` : ""}<a href="#gift-faq">FAQ</a></nav>
     <p class="gf-intro">${esc(g.intro)}</p>
     <h2 id="gifts">All ${picks.length} gifts</h2>
     <p class="sk-lede">${esc(g.method)}</p>
@@ -1439,10 +1602,10 @@ document.querySelectorAll(".gf-fd-opt").forEach(function(b){b.addEventListener("
     ${g.extra ? `<section class="gf-extra" id="gift-extra"><h2>${esc(g.extra.title)}</h2>${g.extra.body}</section>` : ""}
     ${g.calendar ? calendarSection("order-by") : ""}
     ${matcher(campaign, true)}
-    <section class="gf-sets gf-sets-one" aria-labelledby="gf-set-h">
+    ${g.set ? `<section class="gf-sets gf-sets-one" aria-labelledby="gf-set-h">
       <h2 id="gf-set-h">Or give it as a set</h2>
       <div class="gf-set-grid">${setCard(g.set, campaign)}</div>
-    </section>
+    </section>` : ""}
   </div>
   ${faqBlock(g.faq, `${g.card}: questions`)}
   <div class="gf-inner gf-body">

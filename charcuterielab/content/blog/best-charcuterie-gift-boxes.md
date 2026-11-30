@@ -2,7 +2,7 @@
 title: "The Best Charcuterie and Meat and Cheese Gift Boxes, Ranked"
 seo_title: "Best Charcuterie Gift Boxes + Christmas Order-By Dates"
 date: "2026-10-16"
-updated: "2026-11-24"
+updated: "2026-11-29"
 image: "/images/charcuterie-gift-basket.jpg"
 excerpt: "The best charcuterie gift boxes, ranked: Harry & David's meat and cheese box is our top pick, Boarderie is the best ready-to-serve board, and Swiss Colony is the budget pick. Prices, what's inside and what to skip."
 description: "The best charcuterie gift boxes, ranked: Harry & David's meat and cheese box is our top pick, Boarderie is the best ready-to-serve board, and Swiss Colony is the budget pick. Prices, what's inside and what to skip."
@@ -31,16 +31,16 @@ tags: "["best charcuterie gift box", "meat and cheese gift basket", "charcuterie
 <tbody>
 <tr><td data-label="Box"><a href="#pick-1">Harry &amp; David Ultimate Meat and Cheese</a></td><td data-label="Price">About $110</td><td data-label="Send it to">A boss, client or in-laws</td><td data-label="Order by for Christmas"><strong>Fri Dec 18</strong> standard, Mon Dec 21 3-day, Tue Dec 22 2-day, <strong>Wed Dec 23</strong> overnight</td></tr>
 <tr><td data-label="Box"><a href="#pick-2">Boarderie Classic Board</a></td><td data-label="Price">From about $139</td><td data-label="Send it to">A busy host: it arrives arranged</td><td data-label="Order by for Christmas">Made the day before and shipped overnight. Holiday dates are limited, so book the delivery date now</td></tr>
-<tr><td data-label="Box"><a href="#pick-3">Olympia Provisions European Box</a></td><td data-label="Price">About $165</td><td data-label="Send it to">A cured-meat lover</td><td data-label="Order by for Christmas">No 2026 date posted yet. Pick the delivery date at checkout</td></tr>
+<tr><td data-label="Box"><a href="#pick-3">Olympia Provisions European Box</a></td><td data-label="Price">About $165</td><td data-label="Send it to">A cured-meat lover</td><td data-label="Order by for Christmas">No 2026 date posted (rechecked Nov 29). Pick the delivery date at checkout</td></tr>
 <tr><td data-label="Box"><a href="#pick-4">Murray&#x27;s MVP Platter</a></td><td data-label="Price">About $165</td><td data-label="Send it to">A cheese lover</td><td data-label="Order by for Christmas">Murray&#x27;s advises arriving a week before the holiday, so aim for it to arrive by <strong>Dec 18</strong></td></tr>
 <tr><td data-label="Box"><a href="#pick-5">Zingerman&#x27;s Charcuterie and Cheese</a></td><td data-label="Price">About $190</td><td data-label="Send it to">An office or a food lover</td><td data-label="Order by for Christmas">Pick the arrival date at checkout. Perishable boxes mostly ship Monday to Wednesday</td></tr>
-<tr><td data-label="Box"><a href="#pick-6">Di Bruno Bros. Abbondanza</a></td><td data-label="Price">About $100</td><td data-label="Send it to">Someone who misses Philly</td><td data-label="Order by for Christmas">No 2026 date posted yet. Pick the delivery date at checkout</td></tr>
+<tr><td data-label="Box"><a href="#pick-6">Di Bruno Bros. Abbondanza</a></td><td data-label="Price">About $100</td><td data-label="Send it to">Someone who misses Philly</td><td data-label="Order by for Christmas">No 2026 date posted (rechecked Nov 29). Last year's cutoff for Christmas Eve delivery was Mon Dec 22, 11 am ET. Pick the delivery date at checkout</td></tr>
 <tr><td data-label="Box"><a href="#pick-7">Tapas the José Andrés Way</a></td><td data-label="Price">Just under $200</td><td data-label="Send it to">A Spain lover</td><td data-label="Order by for Christmas">Pick the delivery date on Goldbelly, which suggests 2 to 5 days early in busy seasons</td></tr>
-<tr><td data-label="Box"><a href="#pick-8">Wisconsin Cheese Co. Man Cave</a></td><td data-label="Price">About $80</td><td data-label="Send it to">A big family or hungry office</td><td data-label="Order by for Christmas">No 2026 date posted yet</td></tr>
+<tr><td data-label="Box"><a href="#pick-8">Wisconsin Cheese Co. Man Cave</a></td><td data-label="Price">About $80</td><td data-label="Send it to">A big family or hungry office</td><td data-label="Order by for Christmas">No 2026 date posted (rechecked Nov 29)</td></tr>
 <tr><td data-label="Box"><a href="#pick-9">Swiss Colony Sausage and Cheese</a></td><td data-label="Price">About $25–45</td><td data-label="Send it to">A small, easy-to-mail gift</td><td data-label="Order by for Christmas"><strong>Wed Dec 16</strong> standard, Mon Dec 21 expedited, <strong>Tue Dec 22</strong> express</td></tr>
-<tr><td data-label="Box"><a href="#pick-10">Hickory Farms Farmhouse</a></td><td data-label="Price">About $30</td><td data-label="Send it to">A last-minute gift</td><td data-label="Order by for Christmas">No 2026 online date posted yet. Also sold in stores and holiday kiosks</td></tr>
+<tr><td data-label="Box"><a href="#pick-10">Hickory Farms Farmhouse</a></td><td data-label="Price">About $30</td><td data-label="Send it to">A last-minute gift</td><td data-label="Order by for Christmas">No 2026 online date posted (rechecked Nov 29); it suggests choosing an earlier ship date. Also sold in stores and holiday kiosks</td></tr>
 </tbody></table></div>
-<p class="sk-note"><strong>No date posted?</strong> Order perishable boxes by <strong>Friday, Dec 11</strong>. They often ship only Monday to Wednesday, so the week of Dec 14 is the last safe shipping week, and a box ordered on a Friday may not leave until Monday.</p>
+<p class="sk-note"><strong>No date posted?</strong> (Four brands still had none on Nov 29.) Order perishable boxes by <strong>Friday, Dec 11</strong>. They often ship only Monday to Wednesday, so the week of Dec 14 is the last safe shipping week, and a box ordered on a Friday may not leave until Monday.</p>
 :::
 
 Dozens of companies sell these, from $25 to $300. These came out best in editors' picks and buyer reviews.

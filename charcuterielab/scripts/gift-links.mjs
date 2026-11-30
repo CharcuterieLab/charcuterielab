@@ -32,12 +32,16 @@ const G = {
   hanukkah: ["hanukkah", "Hanukkah gifts for foodies"],
   wineadvent: ["wine-advent-calendars", "wine advent calendars"],
   engraved: ["personalized-boards", "personalized charcuterie boards"],
-  lastmin: ["last-minute", "last-minute charcuterie gifts"]
+  lastmin: ["last-minute", "last-minute charcuterie gifts"],
+  u100: ["under-100", "gifts under $100"],
+  couples: ["couples", "gifts for couples"],
+  inlaws: ["in-laws", "gifts for in-laws and parents"],
+  clubs: ["subscription-gifts", "charcuterie and cheese club gifts"]
 };
 
 // source page -> [lead-in, gift keys]
 const MAP = {
-  "/holidays/christmas/": ["Christmas shopping too? See our", ["stocking", "santa", "elephant", "lastmin"]],
+  "/holidays/christmas/": ["Christmas shopping too? See our", ["cheese", "inlaws", "couples", "u25", "u50", "u100", "stocking", "santa", "elephant", "lastmin"]],
   "/holidays/thanksgiving/": ["Going as a guest? Bring one of our", ["hostess", "u25"]],
   "/holidays/hanukkah/": ["Shopping for the holiday? See our", ["hanukkah"]],
   "/holidays/valentines-day/": ["Giving a gift too? See our", ["her", "him"]],
@@ -62,7 +66,7 @@ const MAP = {
   "/boards/luxury-charcuterie-board/": ["Giving it as a gift? See our", ["luxury"]],
   "/blog/best-meat-sticks/": ["Giving them as a gift? See our", ["him"]],
   "/blog/best-beef-jerky/": ["Giving it as a gift? See our", ["him"]],
-  "/blog/best-summer-sausage/": ["Mailing it as a gift? See our", ["ship", "him"]],
+  "/blog/best-summer-sausage/": ["Mailing it as a gift? See our", ["ship", "him", "inlaws"]],
   "/blog/whiskey-and-cheese-pairing/": ["Giving it as a gift? See our", ["him"]],
   "/boards/meat-lovers-charcuterie-board/": ["Shopping for a meat lover? See our", ["him"]],
   "/blog/best-meat-slicer/": ["Giving a slicer? See our", ["him", "u50"]],
@@ -89,12 +93,30 @@ const MAP = {
   // 10 books including three by other authors, against the post's 7, all ours --
   // but it had 3 links in from outside /gifts/ against the post's 9. These four
   // book pages are where a reader is already holding a book, so they point at it.
-  "/books/boards-for-two/": ["Giving it as a gift? See", ["books"]],
+  "/books/boards-for-two/": ["Giving it as a gift? See", ["books", "couples"]],
   "/books/keto-charcuterie-boards/": ["Giving it as a gift? See", ["books", "keto"]],
   "/books/plant-based-charcuterie-boards/": ["Giving it as a gift? See", ["books", "vegan"]],
   "/blog/how-to-make-charcuterie-board/": ["Giving a book of boards? See", ["books"]],
   "/blog/charcuterie-board-ideas/": ["Giving a book of boards? See", ["books"]],
-  "/blog/best-cheese-of-the-month-clubs/": ["Giving a club? See our", ["luxury", "her"]]
+  "/blog/best-cheese-of-the-month-clubs/": ["Giving a club? See our", ["clubs", "luxury", "her"]],
+  // 29 Nov 2026: the Christmas push. The pages with the most clicks in the
+  // Nov 21-27 rankings check, where a reader could be shopping for someone.
+  "/blog/best-brie-brands/": ["Giving cheese this Christmas? See our", ["cheese", "u25", "inlaws"]],
+  "/blog/best-fig-jam/": ["Giving a jar? See our", ["stocking", "teacher", "u25"]],
+  "/blog/best-salami-brands/": ["Giving salami? See our", ["clubs", "him", "ship"]],
+  "/blog/best-prosciutto-brands/": ["Shopping for a food lover? See our", ["cheese", "u50", "couples"]],
+  "/blog/best-mulled-wine/": ["Bringing a bottle? See our", ["hostess", "wine", "inlaws"]],
+  "/blog/cheese-advent-calendars-2026/": ["Calendar sold out? See our", ["clubs", "cheese", "lastmin"]],
+  "/blog/cheese-advent-calendar-uk/": ["More cheese gift ideas:", ["cheese", "clubs"]],
+  "/blog/baked-brie-recipe/": ["Bringing it as a host gift? See our", ["hostess", "u25"]],
+  "/blog/how-much-charcuterie-per-person/": ["Giving a board this Christmas? See our", ["u50", "u100", "couples"]],
+  "/blog/make-charcuterie-board-night-before/": ["Hosting the family? See our", ["inlaws", "hostess"]],
+  "/blog/how-to-cut-cheese-charcuterie-board/": ["Giving cheese tools? See our", ["u50", "cheese"]],
+  "/blog/best-honey-for-cheese/": ["Giving honey? See our", ["stocking", "teacher", "couples"]],
+  "/blog/best-marcona-almonds/": ["Giving a small gift? See our", ["stocking", "teacher"]],
+  "/blog/best-olives-for-charcuterie/": ["Giving a small gift? See our", ["stocking", "u25"]],
+  "/blog/best-dark-chocolate/": ["Giving chocolate? See our", ["couples", "her", "stocking"]],
+  "/boards/date-night-board-for-two/": ["Giving a night in? See our", ["couples"]]
 };
 
 export async function injectGiftLinks(dist) {
