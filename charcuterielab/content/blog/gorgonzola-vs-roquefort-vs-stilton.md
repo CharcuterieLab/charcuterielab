@@ -82,6 +82,15 @@ Plan on about half an ounce to an ounce of blue cheese per guest alongside other
 - **Blue cheese dressing:** Roquefort is the classic; Gorgonzola is milder.
 - **Swapping:** any of the three can replace another on a board. In recipes, swap Roquefort for Stilton freely, but use Gorgonzola Dolce only where a creamy texture is welcome.
 
+## How much to buy
+
+Blue cheese is rich and strong, so you need less of it than you think. On a mixed board with two or three other cheeses, plan about half an ounce of blue per guest:
+- **8 guests:** a 4 to 5 oz wedge or tub.
+- **12 guests:** 6 to 7 oz.
+- **20 guests:** about 10 oz, or two small wedges.
+
+Buy Gorgonzola Dolce no more than a few days ahead, because it keeps ripening and softening. Stilton and Roquefort keep 1 to 2 weeks in the fridge, wrapped in foil or cheese paper. Take any blue out 30 to 45 minutes before serving so the flavor opens up.
+
 ## Which should you buy?
 
 - **First board, big party or kids:** Gorgonzola Dolce.

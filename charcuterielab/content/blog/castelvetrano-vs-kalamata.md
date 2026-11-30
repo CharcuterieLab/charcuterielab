@@ -85,6 +85,14 @@ Keep opened jars in the fridge, with the olives covered by their brine. They'll 
 
 A mix of three colors, one green, one purple and one black, makes the olive bowl look abundant.
 
+## How much to buy
+
+- **8 guests:** one 8 oz jar of Castelvetrano and one small jar of Kalamata.
+- **12 guests:** about 12 oz of olives in total, split between the two.
+- **20 guests:** about 1.25 lb in total, or a trip to the olive bar.
+
+Pitted olives weigh a little less per olive, so weigh by the jar's drained weight ("Dr. Wt." on the label), not the total. Drain them well and pat dry before they go on the board so the brine doesn't soak into crackers and cheese.
+
 ## Which should you buy?
 
 - **For a board for olive skeptics or kids:** Castelvetrano.

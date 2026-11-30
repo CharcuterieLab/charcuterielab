@@ -86,6 +86,15 @@ If you like one, you'll probably like these relatives:
 
 Wrap Gruyère in cheese paper or parchment and keep it in the vegetable drawer for 3 to 4 weeks. Deli-sliced Swiss dries out quickly: keep it in its deli paper inside a zip bag and use it within about 5 days. Both freeze, but frozen cheese turns crumbly and is best used for cooking.
 
+## How much to buy
+
+- **On a board with two or three other cheeses:** about 1 to 1.5 oz of Gruyère per guest. A 5 to 6 oz wedge covers 4 to 6 people.
+- **For sandwiches:** about 1 oz of sliced Swiss per sandwich, or 2 to 3 thin deli slices.
+- **For French onion soup:** about 1.5 oz of grated Gruyère per bowl for a thick, browned top.
+- **For fondue:** about 7 to 8 oz of cheese per person as a main course, usually half Gruyère and half Emmentaler.
+
+Gruyère keeps for weeks, so you can buy it a week or more ahead. Buy deli-sliced Swiss within 2 or 3 days of using it.
+
 ## Which should you buy?
 
 - **For a cheese board:** Gruyère.

@@ -86,6 +86,15 @@ Italian prosciutto di Parma is closest to Serrano: both come from white pigs and
 
 Unopened pre-sliced packs keep until the date on the label, in the fridge. Once opened, eat the slices within 2 to 3 days, covered with their plastic sheet so they don't dry out. Don't freeze Ibérico: freezing damages the texture of the fat, which is the whole point.
 
+## How much to buy
+
+Thin-sliced Spanish ham goes further than you'd think, because each slice is nearly see-through:
+- **Serrano on a mixed board:** about 1 to 1.5 oz per guest, so three or four 2 oz packs for 8 guests.
+- **Ibérico as a tasting plate:** about 1 oz per guest. One 2 oz pack serves two people as a special course.
+- **A Spanish tapas night:** combine both: Serrano for the board, plus a single pack of Ibérico de Bellota passed around as the highlight.
+
+Open each pack only when you're ready to plate it so the slices don't dry out.
+
 ## Which should you buy?
 
 - **For a Spanish-themed board for 10 or more:** Serrano, 1.5 to 2 oz per person.

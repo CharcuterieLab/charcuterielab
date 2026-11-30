@@ -400,6 +400,22 @@ function ingredientArticleSchema(item) {
   return `  <script type="application/ld+json">${jsonForScript(schema)}</script>`;
 }
 
+// Blog posts keep their FAQs in frontmatter. Until Nov 29 they only went into
+// the FAQPage schema, so on 28 posts readers never saw them (and Google wants
+// schema content visible). Show any question the body doesn't already ask.
+function visibleFaqHtml(post) {
+  if (!post.faq?.length) return "";
+  const norm = (s) => String(s).toLowerCase().replace(/<[^>]+>/g, " ").replace(/&[a-z#0-9]+;/g, " ").replace(/[^a-z0-9]+/g, " ").trim();
+  const body = norm(post.html || "");
+  const missing = post.faq.filter((q) => q.question && q.answer && !body.includes(norm(q.question).slice(0, 60)));
+  if (!missing.length) return "";
+  const inline = (s) => escapeHtml(s)
+    .replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (m, txt, url) => `<a href="${url}">${txt}</a>`)
+    .replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>");
+  const head = missing.length === post.faq.length ? "Common questions" : "More questions";
+  return `\n<h2>${head}</h2>\n<div class="post-faq">\n${missing.map((q) => `<h3>${inline(q.question)}</h3>\n<p>${inline(q.answer)}</p>`).join("\n")}\n</div>\n`;
+}
+
 function faqSchema(post) {
   if (!post.faq?.length) return "";
 
@@ -3078,7 +3094,7 @@ function postPage(post, relatedPosts = [], autolinkIndex = [], board = null, hol
   // any others (50-charcuterie-board-ideas used H1 for all eleven sections).
   const bookBoard = bookBoardFor(post, BOOK_BOARDS, board);
   const postHtml = addTableOfContents(demoteBodyHeadings(
-    funnelPostBody(autolinkIngredients(post.html, autolinkIndex, post.slug), post, bookBoard),
+    funnelPostBody(autolinkIngredients(post.html + visibleFaqHtml(post), autolinkIndex, post.slug), post, bookBoard),
     post.title
   ), String(post.body || "").split(/\s+/).length);
 

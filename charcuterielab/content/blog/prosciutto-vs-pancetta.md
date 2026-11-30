@@ -90,6 +90,13 @@ Ounce for ounce they cost about the same at the supermarket. The real difference
 - **Prosciutto in place of pancetta in a recipe:** yes, in a pinch. Dice it, crisp it briefly and add it near the end. It's leaner and saltier, so cut back on salt elsewhere.
 - **Bacon in place of pancetta:** yes, but American bacon is smoked, so the dish will taste smoky. Unsmoked bacon is the closer match.
 
+## How much to buy
+
+- **Prosciutto on a board:** about 1 oz per guest as one of several meats, so a 3 oz pack covers about 3 people and a 6 oz pack about 6.
+- **Prosciutto-wrapped melon or figs:** one slice wraps 2 pieces of fruit.
+- **Pancetta for pasta:** about 4 oz for a pound of pasta, which serves 4 to 6.
+- **Pancetta for soup or beans:** 2 to 4 oz seasons a whole pot.
+
 ## Which should you buy?
 
 - **For a board:** prosciutto, sliced to order. See [the best prosciutto brands](/blog/best-prosciutto-brands/).

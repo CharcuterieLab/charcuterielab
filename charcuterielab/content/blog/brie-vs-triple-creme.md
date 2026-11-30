@@ -80,6 +80,15 @@ You can, but you probably shouldn't. Triple crème melts so readily that it can 
 - **Eat the rind.** It's edible on both.
 - **Store them wrapped in paper,** not plastic, in the warmest part of the fridge, and eat cut cheese within about a week.
 
+## How much to buy
+
+Soft cheeses go fast because they're easy to spread. As one of three cheeses on a board, plan about 1 ounce of Brie or triple crème per guest:
+- **6 to 8 guests:** one 7 to 8 oz wheel, Brie or Saint André.
+- **12 guests:** a 12 to 16 oz Brie wheel, or two small triple crèmes.
+- **20 guests:** a 1 to 1.5 lb Brie wheel, plus one small triple crème as the splurge.
+
+Triple crème is richer, so guests take smaller pieces; you can buy a little less of it than you would Brie. Buy both no more than 3 to 4 days ahead and keep them in their wrapping until party day.
+
 ## Which should you buy?
 
 - **For a party of 12 or more:** Brie.
