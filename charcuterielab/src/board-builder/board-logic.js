@@ -35,7 +35,7 @@ const MEATY = /bacon|lardo|anchov|prawn|caviar|bottarga|shrimp/;
 
 const isSweet = (i) => i.c === 3 || /Sweet preserves|Honey|Chocolate/.test(i.r) || /honey|jam|chocolate|caramel|curd|marmalade/.test(i.s);
 const isAcid = (i) => i.c === 6 || /Fresh fruit|Citrus/.test(i.r) || /mustard|balsamic/.test(i.s);
-const isCrunch = (i) => i.c === 2 || i.c === 5;
+const isCrunch = (i) => i.c === 2 || i.c === 5 || i.c === 8;
 
 export function list(arr) {
   if (arr.length <= 1) return arr.join("");

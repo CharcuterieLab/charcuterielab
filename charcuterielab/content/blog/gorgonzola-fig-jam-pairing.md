@@ -59,6 +59,7 @@ Fig jam does two jobs with Gorgonzola: it softens the sharpness and smooths the 
 
 ## Related Reading
 
+- [Gorgonzola vs. Roquefort vs. Stilton: What's the Difference?](/blog/gorgonzola-vs-roquefort-vs-stilton/)
 - [Blue cheese on a charcuterie board](/blog/blue-cheese-charcuterie-board/)
 - [The best blue cheese brands](/blog/best-blue-cheese-brands/)
 - [What goes with Gorgonzola](/pairings/food/gorgonzola/)

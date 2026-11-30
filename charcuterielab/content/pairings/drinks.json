@@ -2400,6 +2400,339 @@
     }
    ],
    "updated": "2026-11-23"
+  },
+  {
+   "slug": "sherry",
+   "family": "wine",
+   "name": "Sherry",
+   "color": "#b8860b",
+   "seo_title": "Sherry and Cheese Pairing: Fino, Amontillado & Oloroso",
+   "seo_description": "Sherry goes best with Manchego, jamón, Marcona almonds, olives and blue cheese. Which style to pour, Fino to Pedro Ximénez, with the best match for each.",
+   "h1": "Sherry and cheese pairing: Fino to Pedro Ximénez",
+   "profile": {
+    "body": 3,
+    "tannin": 1,
+    "acid": 3,
+    "sweet": 2
+   },
+   "serve": "Fino and Manzanilla well chilled (45°F); Amontillado and Oloroso cool (55–60°F); PX slightly chilled",
+   "answer": "Sherry goes best with Manchego, jamón, Marcona almonds, olives and blue cheese. Dry Fino suits salty tapas; nutty Amontillado and Oloroso suit aged cheese; sweet Pedro Ximénez suits blue cheese and dessert.",
+   "intro": "Sherry is fortified wine from Jerez in southern Spain, and it comes in a whole range of styles. The dry ones (Fino, Manzanilla) are bone-dry, salty and almond-like; Amontillado and Oloroso are nutty and rich; Pedro Ximénez is sticky and sweet. That range makes sherry one of the most food-friendly wines there is. Pour small glasses and chill the dry styles well.",
+   "matches": [
+    {
+     "s": "manchego",
+     "why": "Spain's sheep's cheese with Spain's fortified wine, any style.",
+     "rule": "place"
+    },
+    {
+     "s": "jamon-serrano",
+     "why": "Fino and jamón: the classic tapas bar pairing.",
+     "rule": "place"
+    },
+    {
+     "s": "jamon-iberico",
+     "why": "Nutty, rich ham with nutty Amontillado.",
+     "rule": "place"
+    },
+    {
+     "s": "marcona-almonds",
+     "why": "Almond flavors in the wine, almonds on the board.",
+     "rule": "place"
+    },
+    {
+     "s": "manzanilla-olives",
+     "why": "Briny olives with salty Manzanilla sherry.",
+     "rule": "acid"
+    },
+    {
+     "s": "boquerones",
+     "why": "Vinegary anchovies and bone-dry Fino.",
+     "rule": "acid"
+    },
+    {
+     "s": "chorizo",
+     "why": "Paprika-rich sausage with nutty Amontillado.",
+     "rule": "weight"
+    },
+    {
+     "s": "aged-gouda",
+     "why": "Caramel cheese with Oloroso's dried fruit.",
+     "rule": "weight"
+    },
+    {
+     "s": "idiazabal",
+     "why": "Smoky Basque sheep's cheese with Oloroso.",
+     "rule": "place"
+    },
+    {
+     "s": "blue-cheese",
+     "why": "Sweet Pedro Ximénez against salty blue.",
+     "rule": "salt-sweet"
+    },
+    {
+     "s": "cabrales",
+     "why": "Spain's fiercest blue needs sweet PX.",
+     "rule": "salt-sweet"
+    },
+    {
+     "s": "dark-chocolate",
+     "why": "PX tastes of raisins and molasses: a dessert in a glass.",
+     "rule": "salt-sweet"
+    }
+   ],
+   "avoid": [
+    {
+     "s": "brie",
+     "why": "Dry, salty Fino makes a mild, creamy cheese taste flat."
+    },
+    {
+     "s": "fresh-mozzarella",
+     "why": "Too delicate for any sherry."
+    },
+    {
+     "s": "pepper-jelly",
+     "why": "Sweet heat clashes with dry, nutty sherry."
+    }
+   ],
+   "swap": "No sherry? A dry vermouth covers Fino's job with olives and almonds; a tawny port covers Oloroso and PX with cheese and chocolate.",
+   "holidays": [
+    "christmas",
+    "thanksgiving"
+   ],
+   "faq": [
+    {
+     "q": "What cheese goes with sherry?",
+     "a": "Manchego with any style; aged Gouda and Idiazábal with Amontillado or Oloroso; blue cheese with sweet Pedro Ximénez."
+    },
+    {
+     "q": "Is sherry sweet?",
+     "a": "Most sherry is dry. Fino, Manzanilla, Amontillado and Oloroso are dry; cream sherry and Pedro Ximénez are sweet."
+    },
+    {
+     "q": "Should sherry be chilled?",
+     "a": "Fino and Manzanilla should be cold, like white wine. Amontillado and Oloroso are best cool, and PX slightly chilled."
+    },
+    {
+     "q": "How long does sherry last once opened?",
+     "a": "Fino and Manzanilla only a few days in the fridge, like white wine. Amontillado and Oloroso last a few weeks; PX lasts longer."
+    }
+   ],
+   "sections": [
+    {
+     "id": "styles",
+     "h": "Which sherry? Five styles and their best match",
+     "p": "Sherry runs from bone-dry to syrupy. Match the style to the food, not the other way round.",
+     "table": {
+      "head": [
+       "Style",
+       "What it tastes like",
+       "Best on the board",
+       "Serve"
+      ],
+      "rows": [
+       [
+        "Fino and Manzanilla",
+        "Bone-dry, salty, almond, bread",
+        "Olives, [jamón](/pairings/food/jamon-serrano/), Marcona almonds, boquerones",
+        "45°F"
+       ],
+       [
+        "Amontillado",
+        "Dry, nutty, savory",
+        "[Manchego](/pairings/food/manchego/), Iberico ham, chorizo",
+        "55°F"
+       ],
+       [
+        "Oloroso",
+        "Dry but rich: walnut, dried fruit",
+        "[Aged Gouda](/pairings/food/aged-gouda/), Idiazábal, pâté",
+        "55–60°F"
+       ],
+       [
+        "Cream sherry",
+        "Sweet blend, raisins, caramel",
+        "Aged cheddar, fruitcake, nuts",
+        "55°F"
+       ],
+       [
+        "Pedro Ximénez (PX)",
+        "Very sweet: raisins, molasses, fig",
+        "[Blue cheese](/pairings/food/blue-cheese/), dark chocolate",
+        "50–55°F"
+       ]
+      ]
+     },
+     "after": "For a Spanish board, pour a chilled Fino with the jamón and olives and a small glass of PX with the blue cheese at the end."
+    }
+   ],
+   "updated": "2026-11-29"
+  },
+  {
+   "slug": "mulled-wine",
+   "family": "wine",
+   "name": "Mulled Wine",
+   "color": "#7b1e2b",
+   "seo_title": "What Goes With Mulled Wine? Best Cheese & Board Pairings",
+   "seo_description": "Mulled wine goes best with aged cheddar, Brie, gingerbread, ham, candied pecans and oranges. The best cheese and snacks for a hot, spiced holiday drink.",
+   "h1": "What goes with mulled wine: cheese and board pairings",
+   "profile": {
+    "body": 3,
+    "tannin": 2,
+    "acid": 2,
+    "sweet": 4
+   },
+   "serve": "Warm, not boiling (about 140–160°F); small mugs",
+   "answer": "Mulled wine goes best with aged cheddar, Brie, ham, candied pecans, gingerbread and oranges. Its warm spice and sweetness suit salty, nutty cheese and the same spices on the board.",
+   "intro": "Mulled wine is red wine warmed with sugar, orange and spices such as cinnamon, cloves and star anise. Germany calls it Glühwein, France vin chaud, Sweden glögg. It's sweet, spicy and lower in perceived tannin than the wine it started as, so it pairs like a dessert wine: salty, rich cheese, cured ham and holiday sweets.",
+   "matches": [
+    {
+     "s": "aged-cheddar",
+     "why": "Sharp, salty cheese against sweet spice.",
+     "rule": "salt-sweet"
+    },
+    {
+     "s": "brie",
+     "why": "Warm wine, cool creamy cheese: a winter-market classic.",
+     "rule": "texture"
+    },
+    {
+     "s": "aged-gouda",
+     "why": "Caramel cheese with cinnamon and clove.",
+     "rule": "weight"
+    },
+    {
+     "s": "stilton",
+     "why": "Salty blue with sweet, spiced wine, like port.",
+     "rule": "salt-sweet"
+    },
+    {
+     "s": "honey-ham",
+     "why": "Glazed, salty ham with spiced fruit.",
+     "rule": "salt-sweet"
+    },
+    {
+     "s": "gingersnaps",
+     "why": "The same spices in the cookie and the cup.",
+     "rule": "place"
+    },
+    {
+     "s": "speculoos",
+     "why": "Spiced biscuits from Germany and Belgium, where Glühwein is king.",
+     "rule": "place"
+    },
+    {
+     "s": "candied-pecans",
+     "why": "Sweet, toasty and warm.",
+     "rule": "weight"
+    },
+    {
+     "s": "mandarins",
+     "why": "Fresh orange echoes the orange in the wine.",
+     "rule": "acid"
+    },
+    {
+     "s": "roasted-chestnuts",
+     "why": "Christmas-market partners.",
+     "rule": "place"
+    },
+    {
+     "s": "dried-figs",
+     "why": "Dense, sweet fruit for a spiced drink.",
+     "rule": "salt-sweet"
+    },
+    {
+     "s": "dark-chocolate",
+     "why": "Cinnamon and chocolate.",
+     "rule": "weight"
+    }
+   ],
+   "avoid": [
+    {
+     "s": "smoked-salmon",
+     "why": "Spiced, sweet wine makes oily fish taste metallic."
+    },
+    {
+     "s": "fresh-chevre",
+     "why": "Tangy fresh goat cheese turns sour with sweet wine."
+    },
+    {
+     "s": "dill-pickles",
+     "why": "Vinegar fights sweet spice."
+    }
+   ],
+   "swap": "Want it alcohol-free? Warm apple cider or cranberry juice with the same spices pairs the same way. For a lighter drink, try white mulled wine with Riesling.",
+   "holidays": [
+    "christmas",
+    "thanksgiving",
+    "new-years-eve"
+   ],
+   "faq": [
+    {
+     "q": "What cheese goes with mulled wine?",
+     "a": "Aged cheddar, Brie, aged Gouda and Stilton. Salty, rich cheeses balance the sugar and spice."
+    },
+    {
+     "q": "What snacks go with mulled wine?",
+     "a": "Gingerbread and speculoos, roasted chestnuts, candied nuts, orange slices, ham and dark chocolate."
+    },
+    {
+     "q": "What wine is best for mulled wine?",
+     "a": "A fruity, inexpensive, medium-bodied red such as Merlot, Zinfandel or Garnacha. Save expensive wine; heat and spices hide the difference."
+    },
+    {
+     "q": "Can you keep mulled wine warm for a party?",
+     "a": "Yes. Keep it in a slow cooker on low or warm. Don't let it boil, or the alcohol cooks off and it turns bitter."
+    }
+   ],
+   "sections": [
+    {
+     "id": "styles",
+     "h": "Mulled wine around the world",
+     "p": "Every wine country has its own warm, spiced wine. Each points to a slightly different board.",
+     "table": {
+      "head": [
+       "Drink",
+       "Where",
+       "What's in it",
+       "Board idea"
+      ],
+      "rows": [
+       [
+        "Glühwein",
+        "Germany and Austria",
+        "Red wine, orange, cinnamon, clove, star anise",
+        "Speculoos, pretzels, smoked ham"
+       ],
+       [
+        "Vin chaud",
+        "France",
+        "Red wine, orange, cinnamon, honey",
+        "[Brie](/pairings/food/brie/), Comté, gingerbread"
+       ],
+       [
+        "Glögg",
+        "Sweden and Scandinavia",
+        "Red wine, spirits, raisins, almonds, cardamom",
+        "Pepparkakor, almonds, pickled herring on the side"
+       ],
+       [
+        "Vin brulé",
+        "Northern Italy",
+        "Red wine, orange, clove, cinnamon",
+        "Panettone, Parmigiano, roasted chestnuts"
+       ],
+       [
+        "Wassail",
+        "England",
+        "Ale or cider, apples, spices",
+        "[Aged cheddar](/pairings/food/aged-cheddar/), Stilton, oatcakes"
+       ]
+      ]
+     },
+     "after": "Our picks for store-bought bottles are in the [best mulled wine](/blog/best-mulled-wine/)."
+    }
+   ],
+   "updated": "2026-11-29"
   }
  ],
  "beers": [
@@ -3465,6 +3798,28 @@
      "candied-pecans"
     ],
     "why": "Roasty and bitter like a stout, for dessert boards."
+   },
+   {
+    "name": "Hot chocolate",
+    "pairs": [
+     "mascarpone",
+     "aged-gouda",
+     "brie",
+     "candied-pecans",
+     "peppermint-bark"
+    ],
+    "why": "Rich cocoa loves creamy and caramel cheese. Keep it less sweet than cocoa mix and add peppermint bark for Christmas."
+   },
+   {
+    "name": "Hot mulled apple cider",
+    "pairs": [
+     "aged-cheddar",
+     "smoked-cheddar",
+     "honey-ham",
+     "gingersnaps",
+     "candied-pecans"
+    ],
+    "why": "Apple, cinnamon and clove do what mulled wine does, without the alcohol. Cheddar and apple is the classic."
    }
   ],
   "faq": [
@@ -3830,6 +4185,334 @@
     }
    ],
    "updated": "2026-11-23"
+  },
+  {
+   "slug": "scotch",
+   "family": "spirits",
+   "name": "Scotch Whisky",
+   "color": "#8b5a2b",
+   "seo_title": "Scotch and Cheese Pairing: Best Matches by Style",
+   "seo_description": "Scotch goes best with aged cheddar, aged Gouda, Stilton, smoked salmon and dark chocolate. The best cheese for smoky Islay vs sweet Speyside, and what to skip.",
+   "h1": "Scotch and cheese pairing: the best matches by style",
+   "profile": {
+    "body": 5,
+    "tannin": 2,
+    "acid": 1,
+    "sweet": 2
+   },
+   "serve": "Neat or with a few drops of water; ½–1 oz pours",
+   "answer": "Scotch goes best with aged cheddar, aged Gouda, Stilton, smoked salmon and dark chocolate. Match the style: sweet Speyside with nutty cheese, smoky Islay with blue cheese and smoked fish.",
+   "intro": "Scotch whisky is made in Scotland and aged at least three years in oak. Single malts come from one distillery and run from honeyed and fruity (Speyside) to peaty and smoky (Islay). Pour small, about an ounce, add a few drops of water to open the aroma, and pair by weight: the bigger the whisky, the bolder the cheese.",
+   "matches": [
+    {
+     "s": "aged-cheddar",
+     "why": "Sharp, crumbly cheddar is the most reliable Scotch match, Speyside or Highland.",
+     "rule": "weight"
+    },
+    {
+     "s": "aged-gouda",
+     "why": "Butterscotch cheese and honeyed, sherry-cask malt.",
+     "rule": "weight"
+    },
+    {
+     "s": "stilton",
+     "why": "Salty blue against smoky or sherried whisky, like port with Stilton.",
+     "rule": "salt-sweet"
+    },
+    {
+     "s": "roquefort",
+     "why": "Peaty Islay malt with a bold blue: strong with strong.",
+     "rule": "weight"
+    },
+    {
+     "s": "smoked-salmon",
+     "why": "Scotland's two classics: smoky fish and smoky whisky.",
+     "rule": "place"
+    },
+    {
+     "s": "dark-chocolate",
+     "why": "Bitter cocoa with sweet, oaky malt.",
+     "rule": "weight"
+    },
+    {
+     "s": "oatcakes",
+     "why": "The plain Scottish base for cheese and a dram.",
+     "rule": "place"
+    },
+    {
+     "s": "dried-figs",
+     "why": "Dried fruit echoes sherry-cask whisky.",
+     "rule": "salt-sweet"
+    },
+    {
+     "s": "candied-pecans",
+     "why": "Sweet, toasty nuts match oak and vanilla.",
+     "rule": "weight"
+    },
+    {
+     "s": "smoked-almonds",
+     "why": "Smoke on smoke for peated malts.",
+     "rule": "weight"
+    },
+    {
+     "s": "comte",
+     "why": "Nutty Alpine cheese with a lighter, fruity malt.",
+     "rule": "fat-tannin"
+    },
+    {
+     "s": "honey",
+     "why": "A drizzle on cheese bridges to honeyed Speyside notes.",
+     "rule": "salt-sweet"
+    }
+   ],
+   "avoid": [
+    {
+     "s": "fresh-mozzarella",
+     "why": "Delicate, milky cheese vanishes under 40% alcohol."
+    },
+    {
+     "s": "brie",
+     "why": "A soft, mild rind tastes of nothing next to Scotch."
+    },
+    {
+     "s": "fresh-chevre",
+     "why": "Tangy fresh goat cheese turns sour and harsh with whisky."
+    }
+   ],
+   "swap": "No Scotch? Irish whiskey is lighter and smoother, good with Dubliner and mild cheddar. For the smoky style, a mezcal plays a similar role.",
+   "holidays": [
+    "christmas",
+    "new-years-eve",
+    "st-patricks-day"
+   ],
+   "faq": [
+    {
+     "q": "What cheese goes with Scotch?",
+     "a": "Aged cheddar, aged Gouda and Stilton are the safest. Match smoky Islay malts with blue cheese and smoked fish, and sweet Speyside malts with nutty, caramel-like cheese."
+    },
+    {
+     "q": "What food goes with peaty Scotch?",
+     "a": "Smoked salmon, blue cheese, smoked almonds and dark chocolate. Strong flavors that don't get lost in the smoke."
+    },
+    {
+     "q": "Should you add water to Scotch for a pairing?",
+     "a": "A few drops open up the aroma and soften the alcohol, which makes it easier to taste with cheese."
+    },
+    {
+     "q": "How much Scotch per person for a tasting?",
+     "a": "About half an ounce to an ounce of each whisky, with 3 or 4 whiskies at most."
+    }
+   ],
+   "sections": [
+    {
+     "id": "styles",
+     "h": "Which Scotch? Match the style to the cheese",
+     "p": "Scotch regions are a rough guide to flavor. Pair by the glass in front of you.",
+     "table": {
+      "head": [
+       "Style",
+       "What it tastes like",
+       "Best on the board",
+       "Example"
+      ],
+      "rows": [
+       [
+        "Speyside",
+        "Honey, orchard fruit, vanilla",
+        "[Aged Gouda](/pairings/food/aged-gouda/), [Comté](/pairings/food/comte/), apples",
+        "Glenlivet, Glenfiddich"
+       ],
+       [
+        "Highland",
+        "Rich, malty, sometimes a little smoke",
+        "[Aged cheddar](/pairings/food/aged-cheddar/), [Manchego](/pairings/food/manchego/)",
+        "Glenmorangie, Dalmore"
+       ],
+       [
+        "Sherry cask",
+        "Dried fruit, spice, chocolate",
+        "[Stilton](/pairings/food/stilton/), dried figs, dark chocolate",
+        "Macallan Sherry Oak, Aberlour A'bunadh"
+       ],
+       [
+        "Islay (peated)",
+        "Smoke, iodine, brine",
+        "[Roquefort](/pairings/food/roquefort/), [smoked salmon](/pairings/food/smoked-salmon/), smoked almonds",
+        "Laphroaig, Lagavulin, Ardbeg"
+       ],
+       [
+        "Blended Scotch",
+        "Smooth, light, grassy",
+        "Mild cheddar, ham, oatcakes",
+        "Johnnie Walker, Monkey Shoulder"
+       ]
+      ]
+     },
+     "after": "For a mixed board, a Highland or sherry-cask malt is the safest single bottle. Save peated Islay for the blue cheese and smoked fish."
+    }
+   ],
+   "updated": "2026-11-29"
+  },
+  {
+   "slug": "cognac-brandy",
+   "family": "spirits",
+   "name": "Cognac & Brandy",
+   "color": "#9c4a1a",
+   "seo_title": "Cognac and Cheese Pairing: Brandy With Comté, Gouda & More",
+   "seo_description": "Cognac and brandy go best with Comté, aged Gouda, Roquefort, dried apricots, walnuts and dark chocolate. The best matches, what to skip, and how to pour.",
+   "h1": "Cognac and brandy pairing: the best cheese and board matches",
+   "profile": {
+    "body": 5,
+    "tannin": 2,
+    "acid": 1,
+    "sweet": 3
+   },
+   "serve": "Room temperature in a tulip glass; ½–1 oz pours",
+   "answer": "Cognac and brandy go best with Comté, aged Gouda, Roquefort, dried apricots, walnuts and dark chocolate. Their dried-fruit, vanilla and oak flavors suit nutty, aged cheese and sweet, rich partners.",
+   "intro": "Brandy is distilled wine; Cognac and Armagnac are France's protected brandies, aged in oak. Cognac grades run VS (at least 2 years), VSOP (at least 4) and XO (at least 10). The older the brandy, the more it tastes of dried fruit, nuts and spice, which is why it loves aged cheese and a holiday dessert board. Pour about an ounce at room temperature.",
+   "matches": [
+    {
+     "s": "comte",
+     "why": "Brown-butter, nutty Comté with a French brandy.",
+     "rule": "place"
+    },
+    {
+     "s": "aged-gouda",
+     "why": "Caramel cheese and caramel-oak brandy.",
+     "rule": "weight"
+    },
+    {
+     "s": "roquefort",
+     "why": "Salty French blue with sweet, warming Cognac.",
+     "rule": "salt-sweet"
+    },
+    {
+     "s": "aged-cheddar",
+     "why": "Sharp cheese stands up to 40% alcohol.",
+     "rule": "weight"
+    },
+    {
+     "s": "dried-apricots",
+     "why": "Dried fruit echoes the aged brandy.",
+     "rule": "salt-sweet"
+    },
+    {
+     "s": "walnuts",
+     "why": "Tannic nuts and oak: a French after-dinner classic.",
+     "rule": "fat-tannin"
+    },
+    {
+     "s": "dark-chocolate",
+     "why": "Cognac and dark chocolate is a holiday staple.",
+     "rule": "weight"
+    },
+    {
+     "s": "marrons-glaces",
+     "why": "Candied chestnuts and brandy, a French Christmas pair.",
+     "rule": "place"
+    },
+    {
+     "s": "pate-de-campagne",
+     "why": "Rich country pâté with a splash of Armagnac.",
+     "rule": "acid"
+    },
+    {
+     "s": "medjool-dates",
+     "why": "Caramel-sweet fruit for a VSOP or XO.",
+     "rule": "salt-sweet"
+    },
+    {
+     "s": "mimolette",
+     "why": "Fruity, nutty, aged French cheese.",
+     "rule": "place"
+    },
+    {
+     "s": "candied-pecans",
+     "why": "Toasty sugar and vanilla oak.",
+     "rule": "weight"
+    }
+   ],
+   "avoid": [
+    {
+     "s": "fresh-mozzarella",
+     "why": "Too mild and milky for a 40% spirit."
+    },
+    {
+     "s": "fresh-chevre",
+     "why": "Tangy fresh goat cheese tastes sour against brandy."
+    },
+    {
+     "s": "dill-pickles",
+     "why": "Vinegar and spirit clash."
+    }
+   ],
+   "swap": "No Cognac? Armagnac is more rustic and often cheaper; Spanish brandy de Jerez is sweeter. For lower alcohol, a tawny port covers the same dried-fruit flavors.",
+   "holidays": [
+    "christmas",
+    "new-years-eve",
+    "thanksgiving"
+   ],
+   "faq": [
+    {
+     "q": "What cheese goes with Cognac?",
+     "a": "Comté, aged Gouda, Mimolette and Roquefort. Aged, nutty or salty cheese matches its dried fruit and oak."
+    },
+    {
+     "q": "Cognac vs brandy: what's the difference?",
+     "a": "All Cognac is brandy, but Cognac must be made from grapes grown in the Cognac region of France, double-distilled and aged in French oak."
+    },
+    {
+     "q": "VS, VSOP or XO for a cheese board?",
+     "a": "VSOP is the sweet spot: aged long enough for dried-fruit and nut flavors, but not as expensive as XO."
+    },
+    {
+     "q": "What dessert goes with Cognac?",
+     "a": "Dark chocolate, marrons glacés, dates, walnuts and fruitcake."
+    }
+   ],
+   "sections": [
+    {
+     "id": "grades",
+     "h": "VS, VSOP or XO? What each pairs with",
+     "p": "Cognac's age grades change the flavor, and the pairing.",
+     "table": {
+      "head": [
+       "Grade",
+       "Minimum age",
+       "Tastes like",
+       "Best on the board"
+      ],
+      "rows": [
+       [
+        "VS",
+        "2 years",
+        "Fresh fruit, vanilla, a little sharp",
+        "Mild cheddar, apples, cocktails"
+       ],
+       [
+        "VSOP",
+        "4 years",
+        "Dried apricot, vanilla, toasted oak",
+        "[Comté](/pairings/food/comte/), [aged Gouda](/pairings/food/aged-gouda/), walnuts"
+       ],
+       [
+        "XO",
+        "10 years",
+        "Dried figs, leather, spice, nuts",
+        "[Roquefort](/pairings/food/roquefort/), dark chocolate, marrons glacés"
+       ],
+       [
+        "Armagnac",
+        "Varies",
+        "More rustic, prune and spice",
+        "Country pâté, aged sheep's cheese, prunes"
+       ]
+      ]
+     },
+     "after": "For a holiday board, one VSOP covers both the cheese and the chocolate."
+    }
+   ],
+   "updated": "2026-11-29"
   }
  ]
 }

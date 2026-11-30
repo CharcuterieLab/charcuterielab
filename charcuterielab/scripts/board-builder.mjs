@@ -31,7 +31,9 @@ export const BOARD_CATEGORIES = [
   { key: "spreads", category: "Spreads, Jams & Honey", label: "Spreads & honey", add: "Add a spread", tip: "Something sweet next to the salty cheeses.", target: [1, 2], section: "Condiments & jams" },
   { key: "nuts", category: "Nuts & Seeds", label: "Nuts & seeds", add: "Add nuts", tip: "Nuts fill the gaps and add crunch.", target: [1, 1], section: "Snack aisle" },
   { key: "briny", category: "Pickles, Olives & Briny", label: "Pickles & olives", add: "Add pickles or olives", tip: "Vinegar and brine cut through the fat.", target: [1, 2], section: "Pickles & olives" },
-  { key: "finish", category: "Finishing Touches", label: "Finishing touches", add: "Add a finishing touch", tip: "Optional: a garnish, a drizzle or a sweet bite.", target: [0, 1], section: "Spices & extras" }
+  { key: "finish", category: "Finishing Touches", label: "Finishing touches", add: "Add a finishing touch", tip: "Optional: a garnish, a drizzle or a sweet bite.", target: [0, 1], section: "Spices & extras" },
+  // Added last on 29 Nov 2026 so the numeric indexes 0-7 used in board-logic.js stay the same.
+  { key: "veg", category: "Vegetables", label: "Vegetables", add: "Add vegetables", tip: "Cold, crunchy vegetables give dips a job and lighten a heavy board.", target: [0, 2], section: "Produce" }
 ];
 
 // Suggested first picks when the board is still empty.

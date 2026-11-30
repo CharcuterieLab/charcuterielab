@@ -56,6 +56,7 @@ Each guide gives you a top pick, a budget pick and a splurge.
 | [Best Port Wine Cheese Spreads for a Holiday Board](/blog/best-port-wine-cheese/) | Merkt's Port Wine Cheese Spread | Buyer's guide (unscored) |
 | [Best Store-Bought Beer Cheese for a Game-Day Board](/blog/best-beer-cheese/) | Hall's Original Snappy Beer Cheese | Buyer's guide (unscored) |
 | [Best Triple Crème Cheese for a Charcuterie Board](/blog/best-triple-creme-cheese/) | Trader Joe's Triple Creme Brie | Buyer's guide (unscored) |
+| [Best Mascarpone for a Dessert Board](/blog/best-mascarpone/) | Polenghi Mascarpone | Buyer's guide (ATK test) |
 | [Best Comté Cheese to Buy](/blog/best-comte/) | Marcel Petite Comté (Essex) | Buyer's guide (unscored) |
 
 ## Cured meat and smoked fish
@@ -83,6 +84,7 @@ Each guide gives you a top pick, a budget pick and a splurge.
 | [Best Capicola (Coppa) to Buy](/blog/best-capicola-coppa/) | Volpi Sliced Coppa | Buyer's guide (unscored) |
 | [Best Pâté to Buy](/blog/best-pate/) | Les Trois Petits Cochons | Buyer's guide (unscored) |
 | [Best Bresaola to Buy](/blog/best-bresaola/) | Citterio Bresaola | Buyer's guide (unscored) |
+| [Best Speck to Buy for a Charcuterie Board](/blog/best-speck/) | Recla Speck Alto Adige IGP | Buyer's guide (unscored) |
 
 ## Crackers, chips and pretzels
 
@@ -90,6 +92,7 @@ Each guide gives you a top pick, a budget pick and a splurge.
 |---|---|---|
 | [Best Water Crackers for a Charcuterie Board](/blog/best-water-crackers/) | Carr's Table Water Crackers, Original | 4.5/5 |
 | [Best Crackers for a Charcuterie Board by Brand](/blog/best-crackers-for-charcuterie/) | Carr's Table Water Crackers | 4.5/5 |
+| [Best Store-Bought Crostini and Party Toasts](/blog/best-crostini-toasts/) | DeLallo Crostini Toasts | Buyer's guide (unscored) |
 | [Best Gluten-Free Crackers for a Charcuterie Board](/blog/best-gluten-free-crackers/) | Crunchmaster Multi-Seed Crackers | 4.7/5 |
 | [Best Cheese Crisps for a Keto or Gluten-Free Board](/blog/best-cheese-crisps/) | Whisps Parmesan Cheese Crisps | Buyer's guide (unscored) |
 | [Best Pretzels for a Charcuterie Board](/blog/best-pretzels-for-charcuterie/) | Snack Factory Pretzel Crisps Original | 4.7/5 |
@@ -142,6 +145,7 @@ Each guide gives you a top pick, a budget pick and a splurge.
 | [Best Marcona Almonds for a Charcuterie Board](/blog/best-marcona-almonds/) | Trader Joe's Roasted & Salted Rosemary Marcona Almonds | 4.5/5 |
 | [Best Pickles for a Charcuterie Board (Plus Cornichons)](/blog/best-pickles-for-charcuterie/) | Mt. Olive Kosher Baby Dills | 4.5/5 |
 | [Best Nuts for a Charcuterie Board (Mixed Nuts)](/blog/best-mixed-nuts/) | Kirkland Signature Extra Fancy Salted Mixed Nuts | 4.5/5 |
+| [Best Pistachios for a Charcuterie Board](/blog/best-pistachios/) | Wonderful Pistachios, Roasted & Salted | Buyer's guide (unscored) |
 | [Best Candied Pecans and Spiced Nuts](/blog/best-candied-pecans/) | Kirkland Signature Praline Pecans | Buyer's guide (unscored) |
 | [Best Cornichons for a Charcuterie Board](/blog/best-cornichons/) | Maille Original Cornichons | Buyer's guide (unscored) |
 | [Best Jarred Marinated Artichoke Hearts](/blog/best-marinated-artichoke-hearts/) | Napoleon Marinated Grilled Artichokes | Buyer's guide (Sporked test) |
@@ -172,6 +176,7 @@ Each guide gives you a top pick, a budget pick and a splurge.
 |---|---|---|
 | [Best Frozen Appetizers for a Holiday Party](/blog/best-frozen-appetizers/) | Trader Joe's Pastry Bites with Feta & Caramelized Onions | Buyer's guide (unscored) |
 | [Best Store-Bought Shrimp Cocktail for a Party](/blog/best-shrimp-cocktail/) | Kirkland Signature Shrimp Cocktail | Buyer's guide (unscored) |
+| [Best Store-Bought Blini for Caviar and Smoked Salmon](/blog/best-blini/) | Tsar Nicoulai Pre-Made Blini | Buyer's guide (unscored) |
 | [Best Store-Bought Charcuterie Trays](/blog/best-charcuterie-trays/) | Columbus Charcuterie Tasting Board | Buyer's guide (unscored) |
 | [Best Frozen Meatballs for a Party](/blog/best-frozen-meatballs/) | Kirkland Signature Meatballs | Buyer's guide (unscored) |
 | [Best Frozen Chicken Wings for Game Day](/blog/best-frozen-chicken-wings/) | Foster Farms Take Out Crispy Classic Buffalo | Buyer's guide (unscored) |
@@ -188,6 +193,7 @@ Each guide gives you a top pick, a budget pick and a splurge.
 | [Best Store-Bought Eggnog for the Holidays](/blog/best-eggnog/) | Trader Joe's Egg Nog | Buyer's guide (unscored) |
 | [Best Mulled Wine to Buy for the Holidays](/blog/best-mulled-wine/) | Gerstacker Nürnberger Glühwein | Buyer's guide (unscored) |
 | [Best Non-Alcoholic Wine for a Cheese Board](/blog/best-non-alcoholic-wine/) | Giesen 0% Sauvignon Blanc | Buyer's guide (unscored) |
+| [Best Non-Alcoholic Beer for a Charcuterie Board](/blog/best-non-alcoholic-beer/) | Athletic Brewing Run Wild IPA | Buyer's guide (unscored) |
 
 ## Gifts
 
@@ -216,6 +222,7 @@ Shopping at one store? These rank the best charcuterie picks at each, and the ra
 | [Best Costco Charcuterie Board Items](/blog/best-costco-charcuterie-items/) | Kirkland Signature Manchego DOP (best cheese) | 4.5/5 |
 | [Best Aldi Charcuterie Board Items](/blog/best-aldi-charcuterie-items/) | Emporium Selection Not Your Average Cheddar | 4.7/5 |
 | [Best Whole Foods Cheeses for a Charcuterie Board](/blog/best-whole-foods-cheeses/) | Isigny Sainte-Mère Double Cream Brie | 4.3/5 |
+| [Best Whole Foods Charcuterie Items (Meat, Crackers and Extras)](/blog/best-whole-foods-charcuterie-items/) | Applegate salami, prosciutto and sopressata | Buyer's guide (unscored) |
 | [Best Walmart Charcuterie Board Items](/blog/best-walmart-charcuterie-items/) | Marketside Parmigiano Reggiano, 24 months | 4.8/5 |
 | [Best Sam's Club Charcuterie Board Items](/blog/best-sams-club-charcuterie-items/) | Member's Mark Manchego Wedge | 4.8/5 |
 | [Best Target Charcuterie Board Items](/blog/best-target-charcuterie-items/) | Good & Gather Classic Onion Dip | 4.5/5 |

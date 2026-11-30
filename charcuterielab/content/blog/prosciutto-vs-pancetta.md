@@ -2,13 +2,13 @@
 title: "Prosciutto vs. Pancetta: What's the Difference?"
 seo_title: "Pancetta vs Prosciutto: Same Thing? The Real Differences"
 date: "2026-10-12"
-updated: "2026-11-23"
+updated: "2026-11-29"
 image: "/images/vs/prosciutto-vs-pancetta.jpg"
 excerpt: "Prosciutto is the cured leg, aged for over a year and eaten as is. Pancetta is cured pork belly, usually cooked. Here's how they differ and which belongs on a board."
 description: "Prosciutto vs pancetta: different cuts, different cures and different jobs. A chart of the differences, which one you can eat uncooked, and which to buy."
 slug: "prosciutto-vs-pancetta"
 tags: "["prosciutto", "pancetta", "prosciutto vs pancetta", "italian cured meats", "bacon", "charcuterie meats"]"
-faq: "[{"question":"Is pancetta the same as prosciutto?","answer":"No. Prosciutto is the cured hind leg, aged for more than a year and eaten thinly sliced without cooking. Pancetta is cured pork belly, the same cut as bacon, and is usually cooked."},{"question":"Can you eat pancetta raw?","answer":"Aged, rolled pancetta (pancetta arrotolata) is sometimes served thinly sliced in Italy. Most pancetta sold in US stores, especially diced or flat, is meant to be cooked. Check the package."},{"question":"Is pancetta just Italian bacon?","answer":"Close. It's the same cut as bacon, cured with salt and spices, but it isn't smoked. American bacon is usually smoked."},{"question":"Can I substitute prosciutto for pancetta?","answer":"In cooking, yes, though prosciutto crisps faster and is leaner. For a board, use prosciutto; pancetta is too fatty to eat uncooked in quantity."},{"question":"Which is more expensive?","answer":"Prosciutto, because it's aged much longer. Pancetta is usually cheaper per pound."}]"
+faq: "[{"question":"Is pancetta the same as prosciutto?","answer":"No. Prosciutto is the cured hind leg, aged for more than a year and eaten thinly sliced without cooking. Pancetta is cured pork belly, the same cut as bacon, and is usually cooked."},{"question":"Can you eat pancetta raw?","answer":"Aged, rolled pancetta (pancetta arrotolata) is sometimes served thinly sliced in Italy. Most pancetta sold in US stores, especially diced or flat, is meant to be cooked. Check the package."},{"question":"Is pancetta just Italian bacon?","answer":"Close. It's the same cut as bacon, cured with salt and spices, but it isn't smoked. American bacon is usually smoked."},{"question":"Can I substitute prosciutto for pancetta?","answer":"In cooking, yes, though prosciutto crisps faster and is leaner. For a board, use prosciutto; pancetta is too fatty to eat uncooked in quantity."},{"question":"Which is more expensive?","answer":"Prosciutto, because it's aged much longer. Pancetta is usually cheaper per pound."},{"question":"How long does prosciutto last once opened?","answer":"About 2 to 3 days in the fridge, tightly wrapped. Unopened packs keep until the date on the label."},{"question":"Can you freeze pancetta?","answer":"Yes. Diced pancetta freezes well for about 3 months and can be cooked straight from frozen."},{"question":"Is pancetta smoked?","answer":"Traditional Italian pancetta is not smoked. Some American brands sell a smoked version, so check the label."}]"
 ---
 
 # Prosciutto vs. Pancetta: What's the Difference?
@@ -57,6 +57,38 @@ No. Both are Italian cured pork, but almost everything else is different:
 
 - **Pancetta:** the base of carbonara and amatriciana, and great in soups, beans and roasted vegetables. Start it in a cold pan so the fat renders slowly.
 - **Prosciutto:** add it at the end, or crisp it quickly in the oven. Cooking it for long makes it tough and salty.
+
+## How to tell them apart at the store
+
+They sit side by side in the deli case, so it's easy to grab the wrong one. Check three things:
+
+- **The shape.** Prosciutto is sold in wide, paper-thin slices laid flat on plastic sheets. Pancetta comes rolled into a spiral (*arrotolata*), as a flat slab (*tesa*) or already diced into small cubes.
+- **The color.** Prosciutto is rosy pink with a clean white rim of fat. Pancetta is pink-and-white striped like bacon, often flecked with black pepper.
+- **The label.** "Prosciutto di Parma" and "Prosciutto di San Daniele" are the protected Italian hams. Pancetta labels usually say "cubed", "diced" or "sliced" and often add "for cooking".
+
+## Price per ounce
+
+| Item | Size | Price | Per ounce | Store |
+|---|---|---|---|---|
+| Marketside Sliced Prosciutto | 3 oz | $4.24 | $1.41 | Walmart |
+| Del Duca Prosciutto | 6 oz | $7.94 | $1.31 | Walmart (Nov 23) |
+| Columbus Sliced Prosciutto | 3 oz | $5.72 | $1.91 | Walmart |
+| Del Duca Diced Pancetta | 4 oz | $4.98 | $1.25 | Walmart (Nov 23) |
+
+*Store listing prices checked Nov 29, 2026. Prices change week to week and vary by store and region; per-ounce figures are the store's own or worked out from the listed price and size.*
+
+Ounce for ounce they cost about the same at the supermarket. The real difference is how far an ounce goes: 3 oz of prosciutto covers a small board for four, while 4 oz of diced pancetta seasons a whole pot of pasta for six.
+
+## How to store each
+
+- **Prosciutto:** keep it sealed in the fridge and eat it within 2 to 3 days of opening. Separate slices with the plastic interleaf so they don't tear. Bring it out 15 minutes before serving so the fat softens.
+- **Pancetta:** unopened, follow the date on the pack. Once opened, use it within about a week, or freeze diced pancetta in a flat bag and cook it straight from frozen.
+
+## Can you swap one for the other?
+
+- **Pancetta in place of prosciutto on a board:** no. It's raw and meant to be cooked.
+- **Prosciutto in place of pancetta in a recipe:** yes, in a pinch. Dice it, crisp it briefly and add it near the end. It's leaner and saltier, so cut back on salt elsewhere.
+- **Bacon in place of pancetta:** yes, but American bacon is smoked, so the dish will taste smoky. Unsmoked bacon is the closer match.
 
 ## Which should you buy?
 

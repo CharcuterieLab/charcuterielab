@@ -203,7 +203,7 @@ function boardSvg(picks) {
     crackers: [4, 11, 3, 8, 9],
     fruit: [3, 8, 6, 2]
   };
-  const groups = { cheese: [], meat: [], crackers: [], fruit: [], spreads: [], nuts: [], briny: [], finish: [] };
+  const groups = { cheese: [], meat: [], crackers: [], fruit: [], spreads: [], nuts: [], briny: [], finish: [], veg: [] };
   picks.forEach((p) => groups[catOf(p).key].push(p));
 
   const placed = [];
@@ -222,7 +222,7 @@ function boardSvg(picks) {
       else fillers.push(item);
     });
   });
-  groups.nuts.concat(groups.finish).forEach((item) => fillers.push(item));
+  groups.veg.concat(groups.nuts, groups.finish).forEach((item) => fillers.push(item));
 
   let hidden = 0;
   fillers.forEach((item) => {
@@ -245,7 +245,7 @@ function boardSvg(picks) {
     if (key === "cheese") body = shapeCheese(p.item);
     else if (key === "meat") body = shapeMeat(p.item);
     else if (key === "crackers") body = shapeCracker(p.item);
-    else if (key === "fruit") body = shapeFruit(p.item, p.small);
+    else if (key === "fruit" || key === "veg") body = shapeFruit(p.item, p.small);
     else if (key === "spreads") body = shapeSpread(p.item);
     else if (key === "briny") body = shapeBriny(p.item);
     else if (key === "nuts") body = shapeNuts(p.item);

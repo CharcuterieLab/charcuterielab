@@ -5,10 +5,10 @@ date: "2026-09-04"
 image: "/images/castelvetrano.png"
 excerpt: "Castelvetrano Olives: The Board Olive That Converts NonOlive People"
 description: "Castelvetrano olives are the most board-friendly olive — buttery, mild, and visually distinct. Here's why they work, how to serve them, and what they pair."
-faq: "[{"question":"Why are Castelvetrano olives green when most table olives are black or dark?","answer":"Castelvetrano olives are harvested young, before they fully ripen and oxidize to dark colors. They're cured in brine (not lye, as many commercial olives are), which preserves their vibrant green color and natural mild flavor. The lack of full ripening and the gentler curing process are what give them their distinctive mellow sweetness rather than the stronger bitterness of most olive varieties."},{"question":"How do Castelvetrano olives pair with wine?","answer":"Their mildness makes them unusually wine-friendly. They work with both whites and reds where many olive varieties would clash. Light to medium whites (Vermentino, Pinot Grigio) pair beautifully with their fresh, grassy note. Light reds (Barbera, light Chianti) work better than tannic heavyweights, which can amplify the olive's bitterness."},{"question":"Do Castelvetrano olives have pits?","answer":"Most Castelvetrano olives sold for charcuterie boards are pitted for convenience. Pit-in olives have slightly more flavor (the pit prevents oxidation at the center) but require a discard bowl on the board. For board use, pitted versions are more practical and still excellent quality."},{"question":"How long do Castelvetrano olives last in the fridge?","answer":"Once opened, keep them submerged in their brine and refrigerated. They stay at good quality for 2–3 weeks. The brine helps prevent oxidation and maintains their texture. Do not freeze — the texture becomes mealy after thawing."}]"
+faq: "[{"question":"Why are Castelvetrano olives green when most table olives are black or dark?","answer":"Castelvetrano olives are harvested young, before they fully ripen and oxidize to dark colors. They're cured by the Castelvetrano method: a short lye (caustic soda) bath that removes the bitterness, followed by a salt brine. The quick cure keeps their vibrant green color and natural mild flavor. The lack of full ripening and the gentler curing process are what give them their distinctive mellow sweetness rather than the stronger bitterness of most olive varieties."},{"question":"How do Castelvetrano olives pair with wine?","answer":"Their mildness makes them unusually wine-friendly. They work with both whites and reds where many olive varieties would clash. Light to medium whites (Vermentino, Pinot Grigio) pair beautifully with their fresh, grassy note. Light reds (Barbera, light Chianti) work better than tannic heavyweights, which can amplify the olive's bitterness."},{"question":"Do Castelvetrano olives have pits?","answer":"Most Castelvetrano olives sold for charcuterie boards are pitted for convenience. Pit-in olives have slightly more flavor (the pit prevents oxidation at the center) but require a discard bowl on the board. For board use, pitted versions are more practical and still excellent quality."},{"question":"How long do Castelvetrano olives last in the fridge?","answer":"Once opened, keep them submerged in their brine and refrigerated. They stay at good quality for 2–3 weeks. The brine helps prevent oxidation and maintains their texture. Do not freeze — the texture becomes mealy after thawing."}]"
 slug: "castelvetrano"
 tags: "["castelvetrano", "charcuterie board", "charcuterie pairings", "ingredient deep dive"]"
-updated: "2026-10-05"
+updated: "2026-11-29"
 ---
 
 # Castelvetrano Olives: The Board Olive That Converts Non-Olive People
@@ -22,7 +22,7 @@ Castelvetrano olives come from the Belice Valley in western Sicily, from the Noc
 Two things make them different:
 
 - **They're picked young**, before they ripen, which keeps them bright green.
-- **They're cured in brine**, not lye. Lye curing is fast but flattens flavor; brine keeps their gentle sweetness and buttery texture.
+- **They're cured fast.** A short lye bath removes the bitterness in about two weeks, then they go into a light brine. They never get the long, salty soak that makes other olives sharp, so they keep their gentle sweetness and buttery texture.
 
 The flavor profile is mild and clean — a gentle brininess, a hint of grassiness from the chlorophyll, and a meaty, yielding flesh that gives way easily. There's very little of the sharp, bitter punch you get from Kalamata or Nicoise varieties. That mildness is precisely what makes Castelvetrano the correct choice for a charcuterie board — they complement rather than compete.
 
@@ -50,9 +50,9 @@ What to avoid: blue cheese. Castelvetrano is too mild to hold its own against go
 
 Castelvetrano's chemistry starts with its high oleic acid content — the same monounsaturated fat that defines olive oil. This creates a smooth, coating mouthfeel that carries flavor compounds across the palate without releasing them sharply. The result is a lingering, pleasant finish rather than an abrupt one.
 
-The brine-curing process preserves glutamate-producing compounds in the olive flesh. Glutamate is the amino acid responsible for umami — savory depth. When Castelvetrano sits adjacent to prosciutto or manchego (both glutamate-rich through aging or curing), the umami compounds in each reinforce the other. This is umami synergy: two moderate umami sources producing a combined savory intensity greater than either alone.
+The short curing process preserves glutamate-producing compounds in the olive flesh. Glutamate is the amino acid responsible for umami — savory depth. When Castelvetrano sits adjacent to prosciutto or manchego (both glutamate-rich through aging or curing), the umami compounds in each reinforce the other. This is umami synergy: two moderate umami sources producing a combined savory intensity greater than either alone.
 
-The mild bitterness from the olive's natural oleuropein (significantly reduced through brine curing but not eliminated entirely) triggers a brief palate-cleansing effect between bites of fat-heavy cheese or meat. It's the same mechanism that makes wine's tannins work — a momentary astringency that resets the palate for the next bite.
+The mild bitterness from the olive's natural oleuropein (largely removed by the lye cure but not eliminated entirely) triggers a brief palate-cleansing effect between bites of fat-heavy cheese or meat. It's the same mechanism that makes wine's tannins work — a momentary astringency that resets the palate for the next bite.
 
 ## Common Mistakes
 
@@ -105,6 +105,7 @@ Castelvetrano is the one olive that reliably converts guests who claim they don'
 
 ## Related Reading
 
+- [Castelvetrano vs. Kalamata Olives: What's the Difference?](/blog/castelvetrano-vs-kalamata/)
 - [The Acid Rule: Why Acidic Foods Reset Your Palate Between Bites](https://charcuterielab.com/blog/acid-rule/)
 - [Salt + Sweet: Why It's the Most Powerful Pairing Principle on Any Board](https://charcuterielab.com/salt-sweet-principle/)
 - [The Right Order to Build a Charcuterie Board (And Why It Matters)](https://charcuterielab.com/blog/build-sequence/)
@@ -113,7 +114,7 @@ Castelvetrano is the one olive that reliably converts guests who claim they don'
 
 **Why are Castelvetrano olives green when most table olives are black or dark?**
 
-Castelvetrano olives are harvested young, before they fully ripen and oxidize to dark colors. They're cured in brine (not lye, as many commercial olives are), which preserves their vibrant green color and natural mild flavor. The lack of full ripening and the gentler curing process are what give them their distinctive mellow sweetness rather than the stronger bitterness of most olive varieties.
+Castelvetrano olives are harvested young, before they fully ripen and oxidize to dark colors. They're cured by the Castelvetrano method: a short lye (caustic soda) bath that removes the bitterness, followed by a salt brine. The quick cure keeps their vibrant green color and natural mild flavor. The lack of full ripening and the gentler curing process are what give them their distinctive mellow sweetness rather than the stronger bitterness of most olive varieties.
 
 **How do Castelvetrano olives pair with wine?**
 

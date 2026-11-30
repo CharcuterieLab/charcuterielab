@@ -2,14 +2,14 @@
 title: "Mortadella vs. Bologna: What's the Difference?"
 seo_title: "Mortadella vs Bologna: Is Bologna the Same Thing?"
 date: "2026-10-12"
-updated: "2026-11-23"
+updated: "2026-11-29"
 image: "/images/vs/mortadella-vs-bologna.jpg"
 excerpt: "American bologna is descended from mortadella, but they aren't the same. Mortadella is pork with visible cubes of fat and often pistachios; bologna is finely blended with no fat pieces."
 description: "Mortadella vs bologna: same family, different sausage. What each is made from, how they taste, the rules behind them, and which one belongs on a charcuterie board."
 meta_description: "Mortadella vs bologna: same family, different sausage. What each is made from, how they taste, the rules behind them."
 slug: "mortadella-vs-bologna"
 tags: "["mortadella", "bologna", "mortadella vs bologna", "deli meat", "italian cured meats", "charcuterie meats"]"
-faq: "[{"question":"Is bologna the same as mortadella?","answer":"No. Bologna is the American descendant of mortadella. Mortadella is made from pork with visible cubes of fat and often pistachios; bologna is blended smooth, can include beef or poultry, and has no visible fat."},{"question":"Is mortadella just fancy bologna?","answer":"It's the original. Mortadella Bologna IGP has strict rules: pork only, at least 15 percent cubes of fat and slow cooking. US bologna follows a looser federal standard."},{"question":"Is mortadella raw?","answer":"No. Unlike salami, mortadella is fully cooked. For pregnant guests, the CDC still advises heating deli meats until steaming hot."},{"question":"What does mortadella taste like?","answer":"Delicate, savory and faintly sweet, with black pepper, warm spice and, if it has them, the buttery crunch of pistachios. It's silkier and more aromatic than bologna."},{"question":"How do you serve mortadella on a charcuterie board?","answer":"Have it sliced very thin and fold it into quarters or ruffles, or cut a thick slice into cubes and serve with toothpicks."}]"
+faq: "[{"question":"Is bologna the same as mortadella?","answer":"No. Bologna is the American descendant of mortadella. Mortadella is made from pork with visible cubes of fat and often pistachios; bologna is blended smooth, can include beef or poultry, and has no visible fat."},{"question":"Is mortadella just fancy bologna?","answer":"It's the original. Mortadella Bologna IGP has strict rules: pork only, at least 15 percent cubes of fat and slow cooking. US bologna follows a looser federal standard."},{"question":"Is mortadella raw?","answer":"No. Unlike salami, mortadella is fully cooked. For pregnant guests, the CDC still advises heating deli meats until steaming hot."},{"question":"What does mortadella taste like?","answer":"Delicate, savory and faintly sweet, with black pepper, warm spice and, if it has them, the buttery crunch of pistachios. It's silkier and more aromatic than bologna."},{"question":"How do you serve mortadella on a charcuterie board?","answer":"Have it sliced very thin and fold it into quarters or ruffles, or cut a thick slice into cubes and serve with toothpicks."},{"question":"Is mortadella more expensive than bologna?","answer":"Yes. Deli mortadella costs around $9 to $10 a pound, roughly three times the price of supermarket bologna."},{"question":"Does all mortadella have pistachios?","answer":"No. Pistachios are traditional in many versions, but plain mortadella is just as common. Boar's Head sells both."},{"question":"How long does sliced mortadella last?","answer":"About 3 to 5 days in the fridge once sliced at the deli."}]"
 ---
 
 # Mortadella vs. Bologna: What's the Difference?
@@ -62,6 +62,37 @@ Over time the two drifted far apart. Mortadella stayed a carefully made specialt
 Pair it with Parmigiano-Reggiano, fresh mozzarella or burrata, pistachios, olives, focaccia and a glass of Lambrusco or Prosecco. Take it out of the fridge about 20 minutes before serving.
 
 **Bologna** has a place on a casual or kids' board, rolled up or cut into shapes, but it reads as lunch meat next to real cured meats.
+
+## How to tell them apart at the deli counter
+
+- **Look for the fat.** Mortadella has visible cubes of white pork fat (and often green pistachios) scattered through a pale pink slice. Bologna is a smooth, even pink all the way through.
+- **Check the size.** Mortadella comes from a very wide sausage, so slices are often bigger than a dinner plate. Bologna is usually sold in neat, round sandwich slices.
+- **Read the label.** "Mortadella Bologna IGP" is the protected Italian version. Boar's Head sells mortadella both plain and with pistachios; Oscar Mayer and most supermarket bologna are pork, chicken or beef blends.
+
+## Price per ounce
+
+| Item | Size | Price | Per ounce | Store |
+|---|---|---|---|---|
+| Boar's Head Mortadella, deli sliced | per lb | $9.99/lb | $0.62 | Kroger |
+| Boar's Head Mortadella, pre-packed | 4 oz | $6.99 | $1.75 | QFC (Kroger) |
+| Boar's Head Pistachio Mortadella, deli sliced | per lb | $9.34/lb | $0.58 | H-E-B |
+| Oscar Mayer Bologna | 16 oz | $2.97 | $0.19 | Walmart (Nov 23) |
+
+*Store listing prices checked Nov 29, 2026. Prices change week to week and vary by store and region; per-ounce figures are the store's own or worked out from the listed price and size.*
+
+Buying mortadella sliced to order at the deli costs about a third of the pre-packed price per ounce. For a board, ask for a quarter pound sliced thin: that's enough for 6 to 8 guests.
+
+## How to serve mortadella on a board
+
+Thin slices tear, so fold them loosely into ribbons or roses rather than laying them flat. Mortadella also cubes beautifully: cut a thick ¼-inch slice into bite-size squares and spear them with a toothpick, olive and a cube of provolone. It's mild, so put it next to stronger partners:
+
+- **Cheese:** provolone, Parmigiano-Reggiano, fresh mozzarella or burrata.
+- **Extras:** pistachios, green olives, pickled peppers and focaccia.
+- **Drinks:** Lambrusco is the classic Bologna match; a dry sparkling wine also works.
+
+## How to store each
+
+Both are cooked, so they keep better than raw cured meats, but sliced deli meat still goes off quickly. Eat deli-sliced mortadella or bologna within 3 to 5 days, and an opened pre-packed pack within the time on the label. Freeze extra in flat, well-wrapped stacks for up to 2 months; it's best used in cooking after thawing.
 
 ## Which should you buy?
 

@@ -1,4 +1,4 @@
-import { existsSync, readFileSync } from "node:fs";
+import { existsSync, readFileSync, readdirSync as require_readdir } from "node:fs";
 import { injectAffiliate, DISCLOSURE } from "./affiliate.mjs";
 import { outboundLinks } from "./outbound.mjs";
 import { injectBookLines } from "./book-lines.mjs";
@@ -78,6 +78,8 @@ const paths = {
   public: join(root, "public"),
   styles: join(root, "src", "styles", "site.css")
 };
+// Number of ingredient pages, for copy that used to say "375" (29 Nov 2026: 450).
+const INGREDIENT_COUNT = new Set(paths.ingredients.flatMap((d) => { try { return require_readdir(d).filter((f) => f.endsWith(".md")); } catch { return []; } })).size;
 
 // Small copies of every image, made by scripts/make-thumbs.py. Cards and
 // related-post tiles show images at 60-400 px, so they get the 640 px (or
@@ -830,6 +832,7 @@ const CATEGORY_ORDER = [
   "Cured Meat & Seafood",
   "Crackers & Breads",
   "Fruit",
+  "Vegetables",
   "Nuts & Seeds",
   "Spreads, Jams & Honey",
   "Pickles, Olives & Briny",
@@ -855,6 +858,10 @@ const CATEGORY_ART = {
   "Fruit": {
     tint: "#9b3f5c",
     glyph: `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.6c-3.3 0-5.9-2.7-5.9-6.3 0-3.7 2.6-6.5 5.9-6.5s5.9 2.8 5.9 6.5c0 3.6-2.6 6.3-5.9 6.3Z"/><path d="M12 7.8V4.4"/><path d="M12.3 6.4c.2-1.8 1.7-3 3.4-2.9.1 1.8-1.2 3.2-3 3.3"/></svg>`
+  },
+  "Vegetables": {
+    tint: "#5f7f3a",
+    glyph: `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.6 9.4 5.2 20.1c-.5.5-1.3-.2-.9-.8L13 8"/><path d="M13 8c1.2-1.3 3-1.5 4.2-.4 1.1 1.1.9 3-.4 4.2"/><path d="M15.8 6.7c.3-1.6 1.4-2.8 3-3.1"/><path d="M17.3 8.1c1.4-.6 2.8-.4 3.7.4"/></svg>`
   },
   "Nuts & Seeds": {
     tint: "#7b5233",
@@ -1205,6 +1212,7 @@ const CATEGORY_GUIDE = {
   "Cured Meat & Seafood": ["/blog/best-meats-charcuterie-board/", "which meats to buy"],
   "Crackers & Breads": ["/blog/best-crackers-for-charcuterie/", "which crackers to buy"],
   "Fruit": ["/blog/charcuterie-board-fruit/", "which fruit to use"],
+  "Vegetables": ["/blog/veggie-tray-ideas/", "how to build a veggie tray"],
   "Nuts & Seeds": ["/blog/charcuterie-board-nuts/", "which nuts to use"],
   "Spreads, Jams & Honey": ["/blog/charcuterie-board-condiments/", "which spreads to choose"],
   "Pickles, Olives & Briny": ["/blog/best-olives-for-charcuterie/", "which olives to buy"],
@@ -1392,6 +1400,7 @@ const CATEGORY_GUIDES = {
   "Cured Meat & Seafood": ["best-meats-charcuterie-board", "what-goes-on-charcuterie-board"],
   "Crackers & Breads": ["what-bread-for-charcuterie-board", "charcuterie-board-crackers"],
   "Fruit": ["charcuterie-board-fruit", "acid-contrast"],
+  "Vegetables": ["veggie-tray-ideas", "vegetarian-charcuterie-board"],
   "Nuts & Seeds": ["charcuterie-board-nuts", "what-goes-on-charcuterie-board"],
   "Pickles, Olives & Briny": ["charcuterie-board-olives", "acid-contrast"],
   "Spreads, Jams & Honey": ["charcuterie-board-condiments", "charcuterie-board-dips"],
@@ -2516,7 +2525,7 @@ function shopPage(products) {
     <div class="shop-free-links">
       <a href="/board-builder/"><strong>Board Builder</strong><span>Shopping list for your guest count</span></a>
       <a href="/boards/"><strong>Board Library</strong><span>Plans for every occasion</span></a>
-      <a href="/ingredients/"><strong>Ingredients</strong><span>375 pairing guides</span></a>
+      <a href="/ingredients/"><strong>Ingredients</strong><span>${INGREDIENT_COUNT} pairing guides</span></a>
     </div>
   </section>
 </main>`
@@ -3947,7 +3956,7 @@ function searchPage(count) {
   const popular = [...seasonal, ["/blog/how-much-charcuterie-per-person/", "How much per person"], ["/pairings/food/brie/", "What goes with brie"], ["/gifts/under-25/", "Gifts under $25"], ["/boards/for-two/", "Boards for two"], ["/boards/keto-low-carb/", "Keto boards"], ["/blog/best-costco-charcuterie-items/", "Costco picks"]];
   const sections = [
     ["/boards/", "Board Library", "151 boards with shopping lists", "/images/50-boards-01-classic-american-starter.webp"],
-    ["/ingredients/", "Ingredients", "350 cheeses, meats and extras", "/images/ingredients/brie.jpg"],
+    ["/ingredients/", "Ingredients", `${INGREDIENT_COUNT} cheeses, meats and extras`, "/images/ingredients/brie.jpg"],
     ["/pairings/", "Pairings", "What goes with what, and why", "/images/wine-and-charcuterie-board.png"],
     ["/party-planner/", "Party Planner", "How much to buy for any crowd", "/images/how-much-charcuterie-per-person.webp"],
     ["/holidays/", "Holidays", "Every holiday, planned", "/images/50-boards-20-thanksgiving.webp"],

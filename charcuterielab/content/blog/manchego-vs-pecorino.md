@@ -2,14 +2,14 @@
 title: "Manchego vs. Pecorino: What's the Difference?"
 seo_title: "Manchego vs Pecorino: Differences, Taste & Uses"
 date: "2026-10-13"
-updated: "2026-11-23"
+updated: "2026-11-29"
 image: "/images/vs/manchego-vs-pecorino.jpg"
 excerpt: "Manchego and pecorino are both sheep's-milk cheeses, but Manchego is Spanish, nutty and mellow, and Pecorino Romano is Italian and very salty. Here's how they compare and which goes on a board."
 description: "Manchego vs pecorino: both sheep's milk, but Manchego is Spanish, nutty and mild while Pecorino Romano is Italian and much saltier. Chart, Pecorino Toscano, pairings and swaps."
 meta_description: "Manchego vs pecorino: both sheep's milk, but Manchego is Spanish, nutty and mild while Pecorino Romano is Italian and much saltier."
 slug: "manchego-vs-pecorino"
 tags: "["manchego", "pecorino", "pecorino romano", "pecorino toscano", "manchego vs pecorino", "sheep's milk cheese", "cheese comparison"]"
-faq: "[{"question":"Is Manchego the same as pecorino?","answer":"No. Both are sheep's-milk cheeses, but Manchego comes from La Mancha in Spain and pecorino from Italy. Manchego is nutty and mellow; Pecorino Romano is much saltier and sharper."},{"question":"Can I substitute Manchego for Pecorino Romano?","answer":"In cooking, aged Manchego can replace Pecorino Romano, but use more of it and add salt, because Romano is far saltier. On a board, Pecorino Toscano is the closer match to Manchego."},{"question":"Which is saltier, Manchego or pecorino?","answer":"Pecorino Romano is much saltier. It is dry-salted repeatedly over weeks. Manchego and Pecorino Toscano are both far milder."},{"question":"Is Manchego always sheep's milk?","answer":"Yes, if it's labeled Queso Manchego DOP. The protected name requires milk from Manchega sheep raised in La Mancha."},{"question":"Can you eat the rind on Manchego?","answer":"It's not toxic, but it's waxy and tough and often coated. Trim it off before serving."}]"
+faq: "[{"question":"Is Manchego the same as pecorino?","answer":"No. Both are sheep's-milk cheeses, but Manchego comes from La Mancha in Spain and pecorino from Italy. Manchego is nutty and mellow; Pecorino Romano is much saltier and sharper."},{"question":"Can I substitute Manchego for Pecorino Romano?","answer":"In cooking, aged Manchego can replace Pecorino Romano, but use more of it and add salt, because Romano is far saltier. On a board, Pecorino Toscano is the closer match to Manchego."},{"question":"Which is saltier, Manchego or pecorino?","answer":"Pecorino Romano is much saltier. It is dry-salted repeatedly over weeks. Manchego and Pecorino Toscano are both far milder."},{"question":"Is Manchego always sheep's milk?","answer":"Yes, if it's labeled Queso Manchego DOP. The protected name requires milk from Manchega sheep raised in La Mancha."},{"question":"Can you eat the rind on Manchego?","answer":"It's not toxic, but it's waxy and tough and often coated. Trim it off before serving."},{"question":"Which costs more, Manchego or Pecorino Romano?","answer":"It depends on the store. Per ounce they are similar; buying by the pound at a cheese counter is cheaper for both than small pre-cut wedges."},{"question":"What does the pattern on Manchego's rind mean?","answer":"The zigzag basket weave comes from the traditional esparto-grass molds. Today it's pressed into the rind and is a sign of authentic Manchego."},{"question":"Is Pecorino Romano good on a cheese board?","answer":"Only in small amounts, because it's very salty. Pecorino Toscano is a milder pecorino that works in slices."}]"
 ---
 
 # Manchego vs. Pecorino: What's the Difference?
@@ -80,6 +80,31 @@ Take Manchego and Toscano out of the fridge 30 to 45 minutes before serving; Rom
 ## How much to buy
 
 Plan on 2 oz of cheese per guest before a meal, 3 oz when the board is the party food and 4 oz when it's dinner, split across two or three cheeses. If Romano is on the board, count it as a garnish, about half an ounce per guest.
+
+## Price per ounce
+
+| Item | Size | Price | Per ounce | Store |
+|---|---|---|---|---|
+| Good & Gather Manchego (6 months) | 5.3 oz | $8.99 | $1.70 | Target |
+| Trader Joe's Manchego Añejo (12 months) | per lb | $14.99/lb | about $0.94 | Trader Joe's (FinanceBuzz, 2025 price) |
+| Boar's Head Pecorino Romano | 6 oz | $6.99 | $1.17 | Kroger |
+| Locatelli Pecorino Romano wedge | 7 oz | $14.49 | $2.07 | Lowes Foods |
+
+*Store listing prices checked Nov 29, 2026. Prices change week to week and vary by store and region; per-ounce figures are the store's own or worked out from the listed price and size.*
+
+Per ounce, buying by the pound at the cheese counter beats small pre-cut wedges for both cheeses. Trader Joe's older Añejo Manchego costs far less per ounce than Target's younger pre-packed wedge, and Boar's Head Romano undercuts Locatelli.
+
+## How to tell them apart at the store
+
+- **The rind:** Manchego has a zigzag basket-weave pattern pressed into its rind, from the traditional grass molds. Pecorino Romano's rind is plain, often black or pale straw, and stamped with a sheep's-head logo.
+- **The color:** Manchego is ivory with small, uneven holes. Pecorino Romano is bright white and dense.
+- **The label:** "Queso Manchego DOP" must be from La Mancha and 100% Manchega sheep's milk. "Pecorino Romano DOP" comes from Lazio, Tuscany or, mostly, Sardinia.
+- **The age:** Manchego labels give months: *semicurado* (up to about 3 months), *curado* (about 3 to 6 months), *viejo* or *añejo* (a year or more).
+
+## How to serve each
+
+- **Manchego:** cut it into thin triangles with the rind on (it's inedible, so guests eat up to it). Serve with membrillo (quince paste), Marcona almonds, chorizo and a Rioja or dry sherry.
+- **Pecorino Romano:** too salty for big pieces. Shave a few curls, or crumble small chips next to honey, pears and fava beans, Roman style. Pecorino Toscano is the gentler pecorino to put on a board in slices.
 
 ## Which should you buy?
 

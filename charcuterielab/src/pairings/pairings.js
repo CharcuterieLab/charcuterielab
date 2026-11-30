@@ -250,7 +250,7 @@ async function finder() {
   // "Check or complete a bite" (15 Nov 2026): verdict, named-combination match,
   // one step to a named combination, fixes for weak pairs, fill-the-gap picks
   // by role (sweet, crunch, briny, cheese, meat) that go with every food, and drinks.
-  const ROLE = { "Cheese": "cheese", "Cured Meat & Seafood": "meat", "Fruit": "sweet", "Spreads, Jams & Honey": "sweet", "Crackers & Breads": "crunch", "Nuts & Seeds": "crunch", "Pickles, Olives & Briny": "briny", "Finishing Touches": "finish" };
+  const ROLE = { "Cheese": "cheese", "Cured Meat & Seafood": "meat", "Fruit": "sweet", "Vegetables": "crunch", "Spreads, Jams & Honey": "sweet", "Crackers & Breads": "crunch", "Nuts & Seeds": "crunch", "Pickles, Olives & Briny": "briny", "Finishing Touches": "finish" };
   const SLOTS = [
     ["sweet", "Something sweet", "Fruit, jam or honey rounds off salt."],
     ["crunch", "Something crunchy", "A cracker or nut adds the texture soft foods lack."],

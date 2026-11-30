@@ -1889,5 +1889,287 @@
    }
   ],
   "updated": "2026-11-23"
+ },
+ {
+  "slug": "swiss-cheese",
+  "display_name": "Swiss Cheese",
+  "top": [
+   "honey-ham",
+   "whole-grain-mustard",
+   "cocktail-rye"
+  ],
+  "seo_title": "What Goes With Swiss Cheese? Meats, Fruit, Wine & Beer",
+  "seo_description": "Swiss cheese goes best with ham, mustard, rye crackers, pickles and apples. The best meats, fruit, wine and beer for mild, nutty Swiss, and what to skip.",
+  "answer": "Swiss cheese goes best with ham, whole-grain mustard, rye crackers, pickles and apples. Mild, sweet and nutty, it needs sharp, sour and salty partners to give it a lift.",
+  "qa": [
+   {
+    "k": "wine",
+    "a": [
+     "Best match: dry [Riesling](/pairings/wine/riesling/) or an unoaked [Chardonnay](/pairings/wine/chardonnay/); crisp acid lifts a mild cheese",
+     "Light reds: [Beaujolais](/pairings/wine/beaujolais/) or [Pinot Noir](/pairings/wine/pinot-noir/)",
+     "Beer: a German-style [lager](/pairings/beer/lager-pilsner/) or [wheat beer](/pairings/beer/wheat-beer/)",
+     "Skip: big, tannic reds like [Cabernet Sauvignon](/pairings/wine/cabernet-sauvignon/), which flatten a sweet, mild cheese"
+    ]
+   },
+   {
+    "q": "How do you serve Swiss cheese on a charcuterie board?",
+    "a": [
+     "Fold deli slices into quarters and fan them, or cut a block into sticks to show the holes",
+     "Roll slices around ham with a smear of mustard for deli roll-ups",
+     "Set whole-grain mustard, cornichons and rye crackers right beside it",
+     "More: the [Swiss cheese ingredient guide](/ingredients/swiss-cheese/) and the [best Swiss cheese](/blog/best-swiss-cheese/)"
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "What meat goes with Swiss cheese?",
+    "a": "Ham above all, especially Black Forest and honey ham, then smoked turkey, pastrami and corned beef."
+   },
+   {
+    "q": "What fruit goes with Swiss cheese?",
+    "a": "Apples, pears and grapes. Their crisp sweetness matches Swiss cheese's mild, nutty flavor."
+   },
+   {
+    "q": "Is Swiss cheese good on a charcuterie board?",
+    "a": "Yes, especially for kids and picky eaters. It's mild, slices neatly and pairs with deli meats, mustard and pickles."
+   }
+  ],
+  "updated": "2026-11-29"
+ },
+ {
+  "slug": "roquefort",
+  "top": [
+   "honey",
+   "pears",
+   "walnuts"
+  ],
+  "seo_title": "What Goes With Roquefort? Honey, Pears, Sauternes & More",
+  "seo_description": "Roquefort goes best with honey, pears, walnuts, figs, dates and Sauternes. Why sweet partners tame the king of blue cheese, what to drink, and what to skip.",
+  "answer": "Roquefort goes best with honey, pears, walnuts, figs and dates, with a glass of Sauternes or port. It's the saltiest, sharpest classic blue, so every partner should bring sweetness.",
+  "qa": [
+   {
+    "k": "wine",
+    "a": [
+     "Best match: Sauternes, the sweet white from Bordeaux. Roquefort and Sauternes is France's most famous cheese-wine pairing",
+     "Also good: [port](/pairings/wine/port/), late-harvest [Riesling](/pairings/wine/riesling/) or sweet [sherry](/pairings/wine/sherry/)",
+     "Dry wine: a ripe red with soft tannin, such as Grenache; avoid lean, tannic reds",
+     "Skip: dry, crisp whites like [Sauvignon Blanc](/pairings/wine/sauvignon-blanc/), which turn sour next to it"
+    ]
+   },
+   {
+    "q": "How do you serve Roquefort on a board?",
+    "a": [
+     "Take it out 45 minutes early; cold Roquefort tastes mostly of salt",
+     "Serve a small wedge: half an ounce to an ounce per person is plenty",
+     "Put honey and sliced pears right beside it, with walnuts and a plain baguette",
+     "Give it its own knife so the blue doesn't reach the other cheeses",
+     "More: the [Roquefort guide](/ingredients/roquefort/) and the [blue cheese guide](/pairings/food/blue-cheese/)"
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "What is Roquefort cheese?",
+    "a": "A French blue cheese made from raw sheep's milk and aged in the natural caves of Roquefort-sur-Soulzon. It was the first French cheese given a protected name, in 1925."
+   },
+   {
+    "q": "Is Roquefort stronger than Gorgonzola?",
+    "a": "Yes. Roquefort is saltier and sharper; Gorgonzola dolce is creamy and mild, and Stilton sits in between."
+   },
+   {
+    "q": "What wine goes with Roquefort?",
+    "a": "Sauternes is the classic. Port and other sweet wines work too. Sweetness balances the salt."
+   }
+  ],
+  "updated": "2026-11-29"
+ },
+ {
+  "slug": "fontina",
+  "top": [
+   "prosciutto-di-parma",
+   "pears",
+   "truffle-honey"
+  ],
+  "seo_title": "What Goes With Fontina? Best Pairings, Wine & How to Serve",
+  "seo_description": "Fontina goes best with prosciutto, speck, pears, walnuts and truffle honey. The best partners for this nutty Alpine cheese, plus the wines that match.",
+  "answer": "Fontina goes best with prosciutto, speck, pears, walnuts and truffle honey. Italian Fontina is nutty, earthy and buttery, so it suits cured ham, fresh fruit and earthy drizzles.",
+  "qa": [
+   {
+    "k": "wine",
+    "a": [
+     "Best match: Nebbiolo or Barbera from Piedmont, next door to Fontina's home in the Aosta Valley",
+     "Lighter: [Pinot Noir](/pairings/wine/pinot-noir/) or [Beaujolais](/pairings/wine/beaujolais/)",
+     "White: an oaked [Chardonnay](/pairings/wine/chardonnay/) or a dry [Riesling](/pairings/wine/riesling/)",
+     "Beer: a [Belgian ale](/pairings/beer/belgian-ale/) or a malty amber"
+    ]
+   },
+   {
+    "q": "Which Fontina is best for a board?",
+    "a": [
+     "Fontina Val d'Aosta DOP: the Italian original, raw cow's milk, earthy, nutty and a little funky",
+     "Danish and Swedish fontina: milder, softer, with a red wax rind; better for melting",
+     "American fontina: mild and creamy, good for kids and fondue",
+     "For a board, buy the Italian DOP if you can find it. See the [Fontina guide](/ingredients/fontina/)"
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "What does Fontina taste like?",
+    "a": "Italian Fontina is nutty, earthy and buttery with a little mushroom funk. Danish and American versions are milder and sweeter."
+   },
+   {
+    "q": "Is Fontina good on a charcuterie board?",
+    "a": "Yes. It's semi-soft, slices well and pairs with ham, fruit and honey. Serve it at room temperature so it's supple."
+   },
+   {
+    "q": "What meat goes with Fontina?",
+    "a": "Prosciutto, speck and cooked ham. Its mild nuttiness lets delicate cured pork shine."
+   }
+  ],
+  "updated": "2026-11-29"
+ },
+ {
+  "slug": "nduja",
+  "display_name": "Nduja",
+  "top": [
+   "burrata",
+   "hot-honey",
+   "crostini"
+  ],
+  "seo_title": "What Goes With Nduja? Burrata, Honey & How to Serve It",
+  "seo_description": "Nduja goes best with burrata, ricotta, honey, crostini and fresh mozzarella. How to serve the spicy spreadable salami, what cools the heat, and what to drink.",
+  "answer": "Nduja goes best with burrata, ricotta, honey and crusty bread. It's a spicy, spreadable Calabrian salami, so cool cheese and sweetness tame the heat and bread carries it.",
+  "qa": [
+   {
+    "k": "wine",
+    "a": [
+     "Best match: a fruity, low-tannin red such as Primitivo ([Zinfandel](/pairings/wine/zinfandel/)), Nero d'Avola or Gaglioppo from Calabria",
+     "Rosé: a dry, fruity [rosé](/pairings/wine/rose/) is great with the heat",
+     "Beer: a crisp [lager](/pairings/beer/lager-pilsner/) cools the chili",
+     "Skip: high-alcohol, very tannic reds and very hoppy IPAs, which make the burn worse"
+    ]
+   },
+   {
+    "q": "How do you serve nduja on a charcuterie board?",
+    "a": [
+     "Let it soften to room temperature so it spreads",
+     "Spoon it into a small bowl, or spread a little on warm crostini",
+     "Put burrata or ricotta beside it, with a drizzle of honey",
+     "Serve half an ounce per person; a little goes a long way",
+     "More: the [nduja ingredient guide](/ingredients/nduja/) and the [best nduja](/blog/best-nduja/)"
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "What is nduja?",
+    "a": "A soft, spreadable pork salami from Calabria, Italy, made with lots of Calabrian chili. You spread it on bread or melt it into sauces."
+   },
+   {
+    "q": "How spicy is nduja?",
+    "a": "Fairly spicy, with a fruity chili heat that builds. Cheese, honey and bread soften it."
+   },
+   {
+    "q": "Do you cook nduja?",
+    "a": "You don't have to. It's cured and safe to eat as is, though warming it on toast brings out the flavor."
+   }
+  ],
+  "updated": "2026-11-29"
+ },
+ {
+  "slug": "bresaola",
+  "top": [
+   "parmigiano-reggiano",
+   "olive-oil",
+   "fresh-mozzarella"
+  ],
+  "seo_title": "What Goes With Bresaola? Parmigiano, Lemon & Olive Oil",
+  "seo_description": "Bresaola goes best with Parmigiano, olive oil, lemon, arugula and fresh mozzarella. How to serve lean cured beef, what to drink, and what to skip.",
+  "answer": "Bresaola goes best with shaved Parmigiano, olive oil, lemon and fresh mozzarella. It's lean, air-dried beef, so fat from cheese and oil, plus a squeeze of acid, bring it to life.",
+  "qa": [
+   {
+    "k": "wine",
+    "a": [
+     "Best match: a light, fresh Italian red such as Valtellina Nebbiolo (from bresaola's home valley) or [Chianti](/pairings/wine/chianti-sangiovese/)",
+     "White: a crisp [Pinot Grigio](/pairings/wine/pinot-grigio/) or [Sauvignon Blanc](/pairings/wine/sauvignon-blanc/) with the lemon and arugula",
+     "Bubbles: [Prosecco](/pairings/wine/champagne-prosecco/) for an aperitivo board",
+     "Skip: heavy, oaky reds, which bury a lean, delicate meat"
+    ]
+   },
+   {
+    "q": "How do you serve bresaola?",
+    "a": [
+     "Buy it sliced paper-thin and separate the slices just before serving",
+     "The Italian way: lay slices flat, drizzle with olive oil and lemon, top with arugula and Parmigiano shavings",
+     "On a board, roll slices around fresh mozzarella or a breadstick",
+     "Plan about 1 oz per person",
+     "More: the [bresaola guide](/ingredients/bresaola/) and the [best bresaola](/blog/best-bresaola/)"
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "What is bresaola?",
+    "a": "Air-dried, salted beef from the Valtellina valley in Lombardy, Italy. It's aged for 1 to 3 months and is very lean, deep red and tender."
+   },
+   {
+    "q": "Is bresaola healthy?",
+    "a": "It's one of the leanest cured meats: high in protein and low in fat. Like all cured meats it is salty."
+   },
+   {
+    "q": "Bresaola vs prosciutto?",
+    "a": "Bresaola is lean cured beef; prosciutto is cured pork leg with a band of fat. Bresaola is milder and needs olive oil or cheese to bring richness."
+   }
+  ],
+  "updated": "2026-11-29"
+ },
+ {
+  "slug": "mascarpone",
+  "top": [
+   "berries",
+   "honey",
+   "biscotti"
+  ],
+  "seo_title": "What Goes With Mascarpone? Dessert Board Pairings",
+  "seo_description": "Mascarpone goes best with berries, honey, figs, biscotti, dark chocolate and panettone. How to serve it on a dessert board, sweet or savory, and what to drink.",
+  "answer": "Mascarpone goes best with berries, honey, figs, biscotti and dark chocolate. It's sweet, rich Italian cream cheese, so tart fruit and crisp cookies make it a dessert board.",
+  "qa": [
+   {
+    "k": "wine",
+    "a": [
+     "Best match: Moscato d'Asti or another lightly sweet sparkler. See [Moscato](/pairings/wine/moscato/)",
+     "Also good: Vin Santo with biscotti, or [Champagne](/pairings/wine/champagne-prosecco/) with berries",
+     "Coffee: espresso, the tiramisu pairing",
+     "Skip: dry, tannic reds, which taste bitter next to sweet cream"
+    ]
+   },
+   {
+    "q": "How do you serve mascarpone on a dessert board?",
+    "a": [
+     "Whip it with a spoon of honey or powdered sugar and a little vanilla",
+     "Spoon it into a bowl in the center of the board",
+     "Surround it with berries, figs, biscotti, toasted panettone and dark chocolate",
+     "Drizzle honey or swirl in fig jam just before serving",
+     "More: the [mascarpone guide](/ingredients/mascarpone/) and [dessert boards](/blog/dessert-board/)"
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "What is mascarpone?",
+    "a": "A soft, rich Italian cream cheese from Lombardy, made by thickening cream with acid. It's the cheese in tiramisu."
+   },
+   {
+    "q": "Is mascarpone sweet?",
+    "a": "Mildly. It's naturally sweet and milky, with less tang than cream cheese. Most people sweeten it a little for dessert boards."
+   },
+   {
+    "q": "Can mascarpone be savory?",
+    "a": "Yes. Mix it with herbs, lemon zest and salt, or swirl in pesto, and serve it with crackers and cured ham."
+   }
+  ],
+  "updated": "2026-11-29"
  }
 ]

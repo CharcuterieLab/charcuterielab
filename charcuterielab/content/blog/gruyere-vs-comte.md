@@ -2,13 +2,13 @@
 title: "Gruyère vs. Comté: What's the Difference?"
 seo_title: "Comté vs Gruyère: Taste Differences and Which to Buy"
 date: "2026-10-13"
-updated: "2026-11-23"
+updated: "2026-11-29"
 image: "/images/vs/gruyere-vs-comte.jpg"
 excerpt: "Gruyère and Comté are neighboring alpine cheeses made from raw cow's milk in huge wheels. Gruyère is Swiss, saltier and more savory; Comté is French, fruitier and changes with the season. Here's how to choose."
 description: "Comté vs Gruyère: French Comté is fruitier and changes by season; Swiss Gruyère is saltier and more savory. Chart, aging, pairings and which to buy."
 slug: "gruyere-vs-comte"
 tags: "["gruyere", "comte", "gruyere vs comte", "alpine cheese", "swiss cheese", "french cheese", "cheese comparison"]"
-faq: "[{"question":"What is the difference between Gruyère and Comté?","answer":"Both are firm alpine cheeses made from raw cow's milk in large wheels. Gruyère is Swiss and tends to be saltier, more savory and brothy. Comté is French, from the Jura, and tends to be fruitier and sweeter, with flavor that varies by season."},{"question":"Can I substitute Comté for Gruyère?","answer":"Yes. They melt the same way and work interchangeably in fondue, gratins, French onion soup and croque monsieur. Comté is a little sweeter; Gruyère a little saltier."},{"question":"Is Gruyère Swiss or French?","answer":"Le Gruyère AOP is Swiss. France also makes cheeses called Gruyère, which often have small holes. In the US, courts have ruled that gruyere is a generic name, so American-made versions can use it too."},{"question":"Which is more expensive, Gruyère or Comté?","answer":"Prices are close and vary by age and store. Comté is often the better value at warehouse clubs and supermarkets."},{"question":"How long are Gruyère and Comté aged?","answer":"Le Gruyère AOP must be aged at least 5 months, and Comté AOP at least 4 months. Many of the best wheels for a board are 12 to 24 months old."}]"
+faq: "[{"question":"What is the difference between Gruyère and Comté?","answer":"Both are firm alpine cheeses made from raw cow's milk in large wheels. Gruyère is Swiss and tends to be saltier, more savory and brothy. Comté is French, from the Jura, and tends to be fruitier and sweeter, with flavor that varies by season."},{"question":"Can I substitute Comté for Gruyère?","answer":"Yes. They melt the same way and work interchangeably in fondue, gratins, French onion soup and croque monsieur. Comté is a little sweeter; Gruyère a little saltier."},{"question":"Is Gruyère Swiss or French?","answer":"Le Gruyère AOP is Swiss. France also makes cheeses called Gruyère, which often have small holes. In the US, courts have ruled that gruyere is a generic name, so American-made versions can use it too."},{"question":"Which is more expensive, Gruyère or Comté?","answer":"Prices are close and vary by age and store. Comté is often the better value at warehouse clubs and supermarkets."},{"question":"How long are Gruyère and Comté aged?","answer":"Le Gruyère AOP must be aged at least 5 months, and Comté AOP at least 4 months. Many of the best wheels for a board are 12 to 24 months old."},{"question":"Where can I buy Comté cheese?","answer":"Trader Joe's stocks it year-round, Costco sells 12 oz Rivoire Jacquemin Comté cuts, and most cheese counters at Whole Foods and Kroger carry it."},{"question":"Is Gruyère or Comté better for fondue?","answer":"Both are excellent. Many classic recipes combine them, or Gruyère with Emmentaler."},{"question":"Is Gruyère cheaper than Comté?","answer":"Not always. Costco's Comté can cost less per ounce than supermarket Gruyère; at specialty counters, aged Comté is usually pricier."}]"
 ---
 
 # Gruyère vs. Comté: What's the Difference?
@@ -63,6 +63,38 @@ Cut them into thin slices or long batons, and take them out of the fridge 45 to 
 
 Plan on 2 oz of cheese per guest before a meal, 3 oz when the board is the party food and 4 oz when it's dinner. Either cheese is usually one of two or three in that total.
 
+## Price per ounce
+
+| Item | Size | Price | Per ounce | Store |
+|---|---|---|---|---|
+| Emmi Le Gruyère AOP | 5.3 oz | $7.99 | about $1.51 | Target |
+| Emmi Le Gruyère AOP | 6 oz | $7.97 | $1.33 | Walmart (Nov 23) |
+| Rivoire Jacquemin Comté cuts | 12 oz | about $12.53 average | about $1.04 | Costco (in-store snapshot) |
+
+*Store listing prices checked Nov 29, 2026. Prices change week to week and vary by store and region; per-ounce figures are the store's own or worked out from the listed price and size.*
+
+The cheapest Comté we found was Costco's 12 oz pack, sold at a lower price per ounce than supermarket Gruyère. The Costco figure is an average of in-store price reports, so your warehouse may differ. Trader Joe's also carries Comté year-round.
+
+## How to tell them apart by look
+
+- **Rind:** Gruyère has a dark brown, slightly gritty, brushed rind. Comté's rind is a lighter golden-brown, sometimes with a printed green or brown band around the wheel.
+- **Paste:** both are pale gold. Comté can look a little more yellow in summer, when the cows eat fresh grass; winter Comté is paler.
+- **Holes:** Gruyère should have few or none. Comté may show a few small holes.
+- **Label:** look for "AOP" on both. Gruyère AOP is from western Switzerland; Comté AOP is from the Jura in France.
+
+## Which melts better?
+
+Both are among the best melting cheeses in the world, which is why they're the standard cheeses for fondue, French onion soup and croque monsieur.
+
+- **Gruyère** melts a touch silkier and browns beautifully under the broiler, so it's the classic for onion soup gratinée.
+- **Comté** melts smoothly with a slightly sweeter, fruitier flavor. Many fondue recipes use the two together.
+
+Grate either from cold, but let it come to room temperature before melting to avoid a greasy, stringy sauce.
+
+## How to store them
+
+Wrap cut wedges in cheese paper or parchment, then loosely in a zip bag, and keep them in the vegetable drawer. They keep for 3 to 4 weeks. If a little surface mold appears on these hard cheeses, cut away about an inch around it and use the rest.
+
 ## Which should you buy?
 
 - **For a cheese lover's board:** Comté aged 18 to 24 months.
@@ -74,6 +106,7 @@ Our ranking of [the best Gruyère brands](/blog/best-gruyere-brands/) covers the
 
 ## Related Reading
 
+- [Gruyère vs. Swiss Cheese: What's the Difference?](/blog/gruyere-vs-swiss/)
 - [The Best Comté Cheese to Buy](/blog/best-comte/)
 - [Comté on a Charcuterie Board: Copper Vats, Alpine Milk, and the Most Complex Cheese in France](/blog/comte/)
 - [The Best Gruyère Brands for a Charcuterie Board, Ranked](/blog/best-gruyere-brands/)

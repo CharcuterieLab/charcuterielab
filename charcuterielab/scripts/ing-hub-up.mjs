@@ -1,3 +1,6 @@
+import { readdirSync } from "node:fs";
+import { dirname, join } from "node:path";
+import { fileURLToPath } from "node:url";
 // Ingredients hub upgrade (23 Nov 2026), a post-build pass on /ingredients/.
 // 1. Search and filters stay together: the hub photo moves from between the search
 //    box and the filters to below "Start here".
@@ -12,6 +15,8 @@ const CATS = [
   ["cured-meat-and-seafood", "Cured meat & seafood", "genoa-salami"],
   ["crackers-and-breads", "Crackers & breads", "water-crackers"],
   ["fruit", "Fruit", "grapes"],
+  // Added 29 Nov 2026. Swap "vegetable-bases" for "cherry-tomatoes" once that photo exists.
+  ["vegetables", "Vegetables", "vegetable-bases"],
   ["spreads-jams-and-honey", "Spreads, jams & honey", "fig-jam"],
   ["pickles-olives-and-briny", "Pickles, olives & briny", "castelvetrano-olives"],
   ["nuts-and-seeds", "Nuts & seeds", "marcona-almonds"],
@@ -44,8 +49,10 @@ const FAQ = [
   ["What are the cheapest charcuterie ingredients?", "Genoa salami, summer sausage, Gouda, grapes, apples, almonds, cornichons, water crackers and a baguette are all budget picks. Filter the list by $ to see every one."]
 ];
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
-const TITLE = "Charcuterie Board Ingredients: List of 375, With Amounts";
-const DESC = "Charcuterie board ingredients, all 375: cheeses, cured meats, crackers, fruit, nuts, jams and olives, each with pairings and how much to buy per person.";
+// Count of ingredient pages, read from the content folders (was a fixed 375).
+const N = (() => { const root = join(dirname(fileURLToPath(import.meta.url)), ".."); const seen = new Set(); for (const d of [join(root, "content", "ingredients"), join(dirname(root), "content", "ingredients")]) { try { for (const f of readdirSync(d)) if (f.endsWith(".md")) seen.add(f); } catch {} } return seen.size || 450; })();
+const TITLE = `Charcuterie Board Ingredients: List of ${N}, With Amounts`;
+const DESC = `Charcuterie board ingredients, all ${N}: cheeses, cured meats, crackers, fruit, vegetables, dips, nuts and olives, each with pairings and amounts per person.`;
 
 export function ingHubTiles(html, path) {
   if (path !== "/ingredients/" || !html.includes('class="ing-finder"') || html.includes("ing-cats-up")) return { html, n: 0 };
@@ -56,7 +63,7 @@ export function ingHubTiles(html, path) {
   swap(/(<meta (?:property="og:title"|name="twitter:title") content=")[^"]*/g, (m, a) => a + esc(TITLE));
   swap(/(<meta (?:name="description"|property="og:description"|name="twitter:description") content=")[^"]*/g, (m, a) => a + esc(DESC));
   swap(/(<section class="ing-finder">[\s\S]*?<h1[^>]*>)Charcuterie ingredients, explained(<\/h1>)/, (m, a, b) => `${a}Charcuterie board ingredients, explained${b}`);
-  swap(/<p class="ing-intro">[\s\S]*?<\/p>/, () => `<p class="ing-intro">A classic charcuterie board needs 2 or 3 cheeses, 2 or 3 cured meats, something sweet, fresh fruit, something briny, nuts and crackers. Here are all 375 ingredients, one page each: what it is, what it pairs with and why, how much to buy per person, and which one to buy.</p>`);
+  swap(/<p class="ing-intro">[\s\S]*?<\/p>/, () => `<p class="ing-intro">A classic charcuterie board needs 2 or 3 cheeses, 2 or 3 cured meats, something sweet, fresh fruit, something briny, nuts and crackers. Here are all ${N} ingredients, one page each: what it is, what it pairs with and why, how much to buy per person, and which one to buy.</p>`);
   // 1. Move the photo below "Start here"
   const fig = (/<figure class="hub-photo">[\s\S]*?<\/figure>/.exec(html) || [])[0];
   if (fig) {

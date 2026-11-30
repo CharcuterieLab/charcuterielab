@@ -79,6 +79,7 @@ For pairings and serving, see the [Prosciutto di Parma](/ingredients/prosciutto-
 
 ## Related Reading
 
+- [Jamón Ibérico vs. Jamón Serrano: What's the Difference?](/blog/jamon-iberico-vs-serrano/)
 - [Bresaola vs. Prosciutto: Beef vs. Pork](/blog/bresaola-vs-prosciutto/)
 - [The Best Prosciutto Brands for a Charcuterie Board, Ranked](/blog/best-prosciutto-brands/)
 - [How to Make a Prosciutto Rose](/blog/prosciutto-rose/)

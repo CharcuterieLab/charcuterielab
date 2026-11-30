@@ -85,6 +85,10 @@ const DRINK_WORDS = [
   [/pinot grigio|pinot gris/i, "pinot-grigio"],
   [/moscato|muscat/i, "moscato"],
   [/bourbon/i, "bourbon"],
+  [/scotch|single malt|islay/i, "scotch"],
+  [/cognac|armagnac|brandy/i, "cognac-brandy"],
+  [/sherry|amontillado|oloroso|pedro xim[eé]nez/i, "sherry"],
+  [/mulled wine|gl[uü]hwein|vin chaud/i, "mulled-wine"],
   [/\bipa\b|pale ale/i, "ipa"],
   [/lager|pilsner/i, "lager-pilsner"],
   [/stout|porter/i, "stout-porter"],
@@ -343,9 +347,16 @@ function comboCard(h, idx, art, c) {
   </li>`;
 }
 
+// FAQ answers in foods.json and drinks.json may hold [text](/path) links. They
+// used to print as raw markdown (29 Nov 2026). On the page they become real
+// links; in FAQ schema they become plain text.
+const MD_LINK = /\[\s*([^\]]+?)\s*\]\((\/[^)\s]*)\)/g;
+const faqLinks = (h, t = "") => h.escapeHtml(t).replace(MD_LINK, (_, a, u) => `<a href="${u}">${a}</a>`);
+const faqPlain = (t = "") => String(t).replace(MD_LINK, "$1");
+
 function faqHtml(h, faq, id = "faq") {
   return `<div class="ebook-faq-list" id="${id}-list">
-        ${faq.map((f, i) => `<details${i === 0 ? " open" : ""}><summary>${h.escapeHtml(f.q)}</summary><p>${h.escapeHtml(f.a)}</p></details>`).join("\n        ")}
+        ${faq.map((f, i) => `<details${i === 0 ? " open" : ""}><summary>${h.escapeHtml(f.q)}</summary><p>${faqLinks(h, f.a)}</p></details>`).join("\n        ")}
       </div>`;
 }
 
@@ -354,7 +365,7 @@ function schema(h, { name, url, description, crumbs, faq, list, updated = "" }) 
     { "@context": "https://schema.org", "@type": "Article", headline: name, description, url: h.absoluteUrl(url), dateModified: updated || UPDATED, datePublished: UPDATED, author: h.authorRef || { "@type": "Organization", name: "Charcuterie Lab" }, publisher: { "@type": "Organization", name: "Charcuterie Lab" } },
     { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: crumbs.map(([n, u], i) => ({ "@type": "ListItem", position: i + 1, name: n, item: h.absoluteUrl(u) })) }
   ];
-  if (faq?.length) out.push({ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) });
+  if (faq?.length) out.push({ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: faqPlain(f.a) } })) });
   if (list?.length) out.push({ "@context": "https://schema.org", "@type": "ItemList", itemListElement: list.map(([n, u], i) => ({ "@type": "ListItem", position: i + 1, name: n, ...(u ? { url: h.absoluteUrl(u) } : {}) })) });
   return out.map((s) => `  <script type="application/ld+json">${h.jsonForScript(s)}</script>`).join("\n");
 }
@@ -438,7 +449,7 @@ export function pairingPages(h, idx, { categoryArt, categories, boardsUsing, boa
     url: "/pairings/",
     title: "Charcuterie Pairing Guide: Wine, Beer & Food Pairings",
     name: "Charcuterie Pairings: Find What Goes With Anything",
-    description: "Find what goes with any cheese, meat, wine or beer. An interactive pairing finder for 375 ingredients and 20 drinks, plus the six rules that explain why pairings work.",
+    description: `Find what goes with any cheese, meat, wine or beer. An interactive pairing finder for ${idx.bySlug.size} ingredients and ${idx.drinks.length} drinks, plus the six rules that explain why pairings work.`,
     crumbs: [["Pairings", "/pairings/"]],
     image: "/images/pairings-hub.webp",
     faq: hubFaq,
@@ -1434,8 +1445,8 @@ function labCard(h, idx, art, c) {
 // page, filled in by its own script from the data embedded below, so every one
 // of the 150 Lab cards (and any bite) gets a printable checklist without 150
 // thin pages. The Lab and the checker unlock it with an email (pairings.js).
-const LIST_AISLE = { "Cheese": "Cheese counter", "Cured Meat & Seafood": "Deli & meat", "Fruit": "Produce", "Crackers & Breads": "Bakery & crackers", "Spreads, Jams & Honey": "Pantry", "Nuts & Seeds": "Pantry", "Pickles, Olives & Briny": "Pickles & olives", "Finishing Touches": "Extras" };
-const LIST_AMOUNT = { "Cheese": "8 oz", "Cured Meat & Seafood": "6 oz", "Fruit": "2 cups", "Crackers & Breads": "1 box (about 40)", "Spreads, Jams & Honey": "1/2 cup", "Nuts & Seeds": "1 cup", "Pickles, Olives & Briny": "1 cup", "Finishing Touches": "a small handful" };
+const LIST_AISLE = { "Cheese": "Cheese counter", "Cured Meat & Seafood": "Deli & meat", "Fruit": "Produce", "Vegetables": "Produce", "Crackers & Breads": "Bakery & crackers", "Spreads, Jams & Honey": "Pantry", "Nuts & Seeds": "Pantry", "Pickles, Olives & Briny": "Pickles & olives", "Finishing Touches": "Extras" };
+const LIST_AMOUNT = { "Cheese": "8 oz", "Cured Meat & Seafood": "6 oz", "Fruit": "2 cups", "Vegetables": "3 cups", "Crackers & Breads": "1 box (about 40)", "Spreads, Jams & Honey": "1/2 cup", "Nuts & Seeds": "1 cup", "Pickles, Olives & Briny": "1 cup", "Finishing Touches": "a small handful" };
 function listPage(h, idx) {
   const all = [...idx.drinks, ...idx.extras];
   const dn = new Map(all.map((d, i) => [d.slug, i]));

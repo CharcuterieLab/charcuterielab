@@ -2,13 +2,13 @@
 title: "Parmesan vs. Parmigiano-Reggiano vs. Grana Padano: What's the Difference?"
 seo_title: "Parmesan vs Parmigiano-Reggiano vs Grana Padano"
 date: "2026-10-12"
-updated: "2026-11-23"
+updated: "2026-11-29"
 image: "/images/vs/parmesan-vs-parmigiano-reggiano.jpg"
 excerpt: "Parmigiano-Reggiano is the protected Italian original. Grana Padano is its milder, cheaper neighbor. Parmesan in the US can be made anywhere. Here's how to tell them apart and which to buy."
 description: "Parmesan vs Parmigiano-Reggiano vs Grana Padano: the rules, the aging, the taste and the price, plus which to put on a board and which to grate."
 slug: "parmesan-vs-parmigiano-reggiano"
 tags: "["parmesan", "parmigiano reggiano", "grana padano", "parmesan vs parmigiano", "hard cheese", "italian cheese", "cheese board"]"
-faq: "[{"question":"Is Parmesan the same as Parmigiano-Reggiano?","answer":"Not in the US. Parmigiano-Reggiano is the protected Italian cheese with strict rules on where and how it's made. In the US, Parmesan is a generic name, and Parmesan-style cheese can be made anywhere. In the EU, Parmesan is treated as Parmigiano-Reggiano."},{"question":"Is Grana Padano a good substitute for Parmigiano-Reggiano?","answer":"Yes, especially for grating and on a large board. It's milder, softer and usually cheaper, with fewer crystals."},{"question":"How can I tell real Parmigiano-Reggiano?","answer":"The rind is stamped with dotted letters spelling Parmigiano-Reggiano, and the label carries the DOP seal. Pre-grated cheese in a shaker can rarely be the real thing."},{"question":"Is Parmigiano-Reggiano pasteurized?","answer":"No. It's made from raw cow's milk and aged at least 12 months. Many people consider long-aged hard cheeses lower risk, but if a guest needs pasteurized cheese, check the label of a domestic Parmesan."},{"question":"Why is Parmigiano-Reggiano so expensive?","answer":"Strict rules: raw milk from a defined area, no additives, at least 12 months of aging and an inspection of every wheel. Grana Padano has a bigger zone, a shorter minimum age and looser rules, so it costs less."}]"
+faq: "[{"question":"Is Parmesan the same as Parmigiano-Reggiano?","answer":"Not in the US. Parmigiano-Reggiano is the protected Italian cheese with strict rules on where and how it's made. In the US, Parmesan is a generic name, and Parmesan-style cheese can be made anywhere. In the EU, Parmesan is treated as Parmigiano-Reggiano."},{"question":"Is Grana Padano a good substitute for Parmigiano-Reggiano?","answer":"Yes, especially for grating and on a large board. It's milder, softer and usually cheaper, with fewer crystals."},{"question":"How can I tell real Parmigiano-Reggiano?","answer":"The rind is stamped with dotted letters spelling Parmigiano-Reggiano, and the label carries the DOP seal. Pre-grated cheese in a shaker can rarely be the real thing."},{"question":"Is Parmigiano-Reggiano pasteurized?","answer":"No. It's made from raw cow's milk and aged at least 12 months. Many people consider long-aged hard cheeses lower risk, but if a guest needs pasteurized cheese, check the label of a domestic Parmesan."},{"question":"Why is Parmigiano-Reggiano so expensive?","answer":"Strict rules: raw milk from a defined area, no additives, at least 12 months of aging and an inspection of every wheel. Grana Padano has a bigger zone, a shorter minimum age and looser rules, so it costs less."},{"question":"How much more does Parmigiano-Reggiano cost than parmesan?","answer":"At Target, real 24-month Parmigiano-Reggiano runs about $1.28 to $1.67 an ounce, versus about $0.72 an ounce for a US-made parmesan wedge."},{"question":"How do you cut Parmigiano-Reggiano for a cheese board?","answer":"Break it into rough chunks with a short almond-shaped knife instead of slicing it."},{"question":"Can you eat the rind of Parmigiano-Reggiano?","answer":"It's edible but very hard. Most people save it to simmer in soups and sauces, then remove it."}]"
 ---
 
 # Parmesan vs. Parmigiano-Reggiano vs. Grana Padano: What's the Difference?
@@ -62,6 +62,36 @@ It pairs with:
 - **Parmigiano-Reggiano:** dotted letters spelling *Parmigiano-Reggiano* pressed all over the rind, plus the DOP seal.
 - **Grana Padano:** a diamond-pattern rind marking and the words *Grana Padano*.
 - **Pre-grated cheese:** check the ingredient list. Real grated Parmigiano-Reggiano lists only milk, salt and rennet. Cellulose is added to many shaker cheeses to stop clumping.
+
+## Price per ounce
+
+| Item | Size | Price | Per ounce | Store |
+|---|---|---|---|---|
+| BelGioioso Parmesan wedge (US-made) | 8 oz | $5.79 | $0.72 | Target |
+| Good & Gather Parmigiano Reggiano (24+ months) | 7 oz | $8.99 | $1.28 | Target |
+| Boar's Head Parmigiano Reggiano (24+ months) | 7 oz | $11.69 | $1.67 | Target |
+
+*Store listing prices checked Nov 29, 2026. Prices change week to week and vary by store and region; per-ounce figures are the store's own or worked out from the listed price and size.*
+
+Real Parmigiano-Reggiano costs roughly 75% to 130% more per ounce than domestic parmesan at the same store, and store brands close much of the gap: Target's own 24-month Parmigiano-Reggiano costs a dollar less per ounce than Boar's Head's.
+
+## Is real Parmigiano-Reggiano worth it?
+
+- **On a board: yes.** It's served in chunks and eaten on its own, so the nutty, crystal-studded flavor of a 24-month wheel is the whole point. A 7 oz wedge serves 8 to 10 guests alongside other cheeses.
+- **Grated into a sauce: often no.** Once it's melted into pasta or a cream sauce, a good domestic parmesan or Grana Padano is hard to tell apart and costs much less.
+- **Shaved over a salad or carpaccio: yes.** Raw shavings show off the difference.
+
+## How to serve Parmigiano-Reggiano on a board
+
+Don't slice it. Use a short, stubby almond-shaped knife (or the tip of any sturdy knife) to pry the wedge into rough, bite-size chunks; the craggy surface is how it's served in Emilia-Romagna. Drizzle it with a few drops of aged balsamic or honey, and add:
+
+- **Meats:** prosciutto di Parma and mortadella, both from the same region.
+- **Fruit:** pears, figs and grapes.
+- **Drinks:** Lambrusco, a dry sparkling wine or a nutty amontillado sherry.
+
+## How to store it
+
+Wrap a cut wedge in wax or parchment paper, then loosely in foil, and keep it in the cheese drawer. It lasts for weeks. If a white bloom of dryness appears on the cut face, just scrape it off. Save the rind: it adds deep flavor to soups, beans and risotto.
 
 ## Which should you buy?
 
