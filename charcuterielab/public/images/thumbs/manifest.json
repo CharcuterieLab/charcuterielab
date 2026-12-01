@@ -133,8 +133,8 @@
 503
 ],
 "/images/50-boards-31-baby-shower.webp": [
-900,
-491
+1024,
+559
 ],
 "/images/50-boards-32-graduation-celebration.webp": [
 900,
@@ -3321,8 +3321,8 @@
 1325
 ],
 "/images/how-long-charcuterie-board-last.webp": [
-1600,
-847
+1024,
+572
 ],
 "/images/how-many-cheeses.png": [
 2503,
@@ -13506,11 +13506,11 @@
 ],
 "/images/thumbs/how-long-charcuterie-board-last-webp-m.webp": [
 640,
-339
+358
 ],
 "/images/thumbs/how-long-charcuterie-board-last-webp-s.webp": [
 240,
-127
+134
 ],
 "/images/thumbs/how-many-cheeses-png-l.webp": [
 1100,
@@ -21311,6 +21311,18 @@
 "/images/winter-charcuterie-board.png": [
 1024,
 687
+],
+"/images/best-aldi-charcuterie-items.webp": [
+1024,
+687
+],
+"/images/best-non-alcoholic-beer.webp": [
+1024,
+687
+],
+"/images/vs/charcuterie-vs-cheese-board.jpg": [
+1200,
+630
 ]
 },
 "thumbs": {
@@ -24615,7 +24627,6 @@
 "s": "/images/thumbs/how-long-charcuterie-board-last-png-s.webp"
 },
 "/images/how-long-charcuterie-board-last.webp": {
-"l": "/images/thumbs/how-long-charcuterie-board-last-webp-l.webp",
 "m": "/images/thumbs/how-long-charcuterie-board-last-webp-m.webp",
 "s": "/images/thumbs/how-long-charcuterie-board-last-webp-s.webp"
 },
@@ -28416,6 +28427,18 @@
 "/images/winter-charcuterie-board.png": {
 "m": "/images/thumbs/winter-charcuterie-board-png-m.webp",
 "s": "/images/thumbs/winter-charcuterie-board-png-s.webp"
+},
+"/images/best-aldi-charcuterie-items.webp": {
+"m": "/images/thumbs/best-aldi-charcuterie-items-webp-m.webp",
+"s": "/images/thumbs/best-aldi-charcuterie-items-webp-s.webp"
+},
+"/images/best-non-alcoholic-beer.webp": {
+"m": "/images/thumbs/best-non-alcoholic-beer-webp-m.webp",
+"s": "/images/thumbs/best-non-alcoholic-beer-webp-s.webp"
+},
+"/images/vs/charcuterie-vs-cheese-board.jpg": {
+"m": "/images/thumbs/vs__charcuterie-vs-cheese-board-jpg-m.webp",
+"s": "/images/thumbs/vs__charcuterie-vs-cheese-board-jpg-s.webp"
 }
 }
 }

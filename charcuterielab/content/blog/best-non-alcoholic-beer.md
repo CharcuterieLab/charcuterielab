@@ -2,7 +2,7 @@
 title: "The Best Non-Alcoholic Beer for a Charcuterie Board"
 seo_title: "Best Non-Alcoholic Beer (2026): 7 Picks for a Cheese Board"
 date: "2026-11-29"
-image: "/images/beer-pairing.webp"
+image: "/images/best-non-alcoholic-beer.webp"
 excerpt: "The best non-alcoholic beers from 2026 tastings: Athletic Run Wild IPA, Heineken 0.0, Bitburger 0.0% Drive, Best Day Kölsch, Guinness 0, Black Butte NA and WellBeing Heavenly Body, plus the cheese and meat each one suits."
 description: "The best non-alcoholic beers from 2026 tastings: Athletic Run Wild IPA, Heineken 0.0, Bitburger 0.0% Drive, Best Day Kölsch, Guinness 0, Black Butte NA and WellBeing Heavenly Body, plus the cheese and meat each one suits."
 meta_description: "Best non-alcoholic beer from 2026 tastings: Athletic Run Wild, Heineken 0.0, Bitburger Drive, Guinness 0, and what to put on the board with each."

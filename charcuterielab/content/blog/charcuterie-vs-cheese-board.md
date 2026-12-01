@@ -2,7 +2,7 @@
 title: "Charcuterie vs. Cheese Board: What's the Actual Difference?"
 date: "2026-05-11"
 updated: "2026-11-23"
-image: "/images/charcuterie-vs-cheese-board.webp"
+image: "/images/vs/charcuterie-vs-cheese-board.jpg"
 excerpt: "Charcuterie vs. Cheese Board: What's the Actual Difference?"
 description: "Charcuterie and cheese boards aren't the same — but the line is blurrier than most think. Here's the clear, science-backed distinction between the two."
 slug: "charcuterie-vs-cheese-board"
