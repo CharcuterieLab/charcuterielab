@@ -162,6 +162,40 @@ for (const [src, [lead, keys]] of Object.entries(EXTRA)) {
   else MAP[src] = ["Shopping for a gift? See our", keys];
 }
 
+// 1 Dec 2026 (gift hub audit v2, step 4): the four blog gift posts own the
+// broad gift searches (gift basket, gift boxes, Amazon baskets, cheese clubs).
+// Each gets a "Gift guides for this" box pointing down to the narrower guides,
+// and each guide points back up to its post (gifts.mjs GIFT_OWNER).
+const POST_BOX = {
+  "/blog/charcuterie-gift-basket/": [["hostess", "a basket to bring to a party"], ["inlaws", "a safe, classic basket"], ["keto", "a low-carb basket"], ["vegan", "a plant-based basket"], ["wine", "a wine-night basket"], ["u50", "basket fillers under $50"], ["u100", "a $50 to $100 basket"], ["ship", "what survives the mail"]],
+  "/blog/best-charcuterie-gift-boxes/": [["luxury", "boxes over $100"], ["client", "boxes for clients and teams"], ["inlaws", "a box for the in-laws"], ["him", "a meat lover's box"], ["u100", "boxes from $50 to $100"], ["ship", "boxes that ship without ice"], ["lastmin", "if it's too late to ship"], ["clubs", "a box every month"]],
+  "/blog/best-charcuterie-gift-baskets-amazon/": [["u25", "under $25"], ["u50", "under $50"], ["u100", "$50 to $100"], ["him", "for him"], ["her", "for her"], ["keto", "for a keto friend"], ["ship", "baskets that ship well"], ["lastmin", "last-minute options"]],
+  "/blog/best-cheese-of-the-month-clubs/": [["clubs", "every meat, cheese and food club"], ["cheese", "one-time gifts for cheese lovers"], ["her", "for her"], ["everything", "for someone who has everything"], ["luxury", "a bigger splurge"], ["wine", "for a wine and cheese lover"], ["lastmin", "how to give a club on Christmas morning"]]
+};
+
+async function injectPostBoxes(dist) {
+  let n = 0;
+  for (const [src, rows] of Object.entries(POST_BOX)) {
+    const file = join(dist, src, "index.html");
+    if (!existsSync(file)) continue;
+    let html = await readFile(file, "utf8");
+    if (html.includes('class="gift-box"')) continue;
+    const start = html.indexOf("<main"), end = html.lastIndexOf("</main>");
+    if (start < 0 || end < 0) continue;
+    const main = html.slice(start, end);
+    const items = rows.filter(([k]) => G[k] && existsSync(join(dist, "gifts", G[k][0], "index.html")))
+      .map(([k, why]) => `<li><a href="/gifts/${G[k][0]}/">${G[k][1].charAt(0).toUpperCase() + G[k][1].slice(1)}</a>: ${why}</li>`);
+    if (!items.length) continue;
+    const block = `<aside class="gift-box" aria-label="Gift guides for this"><h2>Gift guides for this</h2><p>Narrower guides with ranked picks, prices and order-by dates:</p><ul>${items.join("")}</ul><p><a href="/gifts/">All 27 gift guides</a></p></aside>\n`;
+    const faq = main.search(/<h2[^>]*(id="[^"]*(faq|questions)[^"]*"|>[^<]*(FAQ|[Qq]uestions))/);
+    const at = faq >= 0 ? start + faq : end;
+    html = html.slice(0, at) + block + html.slice(at);
+    await writeFile(file, html);
+    n++;
+  }
+  return n;
+}
+
 export async function injectGiftLinks(dist) {
   let lines = 0;
   const missing = [];
@@ -184,5 +218,6 @@ export async function injectGiftLinks(dist) {
     await writeFile(file, html);
     lines++;
   }
-  return { lines, missing };
+  const boxes = await injectPostBoxes(dist);
+  return { lines, missing, boxes };
 }

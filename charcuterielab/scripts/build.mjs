@@ -4160,7 +4160,7 @@ await injectDietaryBooks(dist);
   const b = await injectBands(dist, { thumb });
   console.log(`Hub photo bands: ${b.join(", ")}`);
 }
-{ const g = await injectGiftLinks(dist); console.log(`Gift links: ${g.lines} pages point at their matching gift guides${g.missing.length ? `; missing: ${g.missing.join(", ")}` : ""}`); }
+{ const g = await injectGiftLinks(dist); console.log(`Gift links: ${g.lines} pages point at their matching gift guides, ${g.boxes} gift posts carry a guide box${g.missing.length ? `; missing: ${g.missing.join(", ")}` : ""}`); }
 { const p = await pushLinks(dist); console.log(`Page-two pushes: ${p.links} body links on ${p.pages} pages (${p.report.filter(([, n]) => n < 3).map(([t, n]) => `${t} ${n}`).join(", ") || "every target 3+"})`); }
 // The board ideas page (23 Nov 2026): fill the finder, stats and holiday
 // mounts last, after every pass that rewrites body text.
