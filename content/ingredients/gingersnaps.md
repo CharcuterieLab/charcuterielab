@@ -15,7 +15,7 @@ allergens: ["gluten"]
 tags: ["crackers", "dessert", "holiday", "budget", "seasonal"]
 pairs_with: ["gorgonzola", "aged-gouda", "apple-butter", "fresh-chevre", "cranberry-sauce", "candied-ginger"]
 avoid_with: []
-faq: "[{"question": "Do gingersnaps go with cheese?", "answer": "Yes, and better than most sweet biscuits. Blue cheese and aged gouda especially — the spice stands up where plain sweetness wouldn't."}, {"question": "Hard or chewy gingersnaps?", "answer": "Hard. The snap is what lets them carry a wedge of cheese."}, {"question": "What's the difference between gingersnaps and speculoos?", "answer": "Gingersnaps lead with ginger and molasses; speculoos leads with cinnamon and caramelised sugar."}, {"question": "Are they only for holiday boards?", "answer": "They fit best there, but blue cheese and gingersnaps work any time of year."}, {"question": "How many per person?", "answer": "Two or three, about three-quarters of an ounce."}]"
+faq: "[{"question": "Do gingersnaps go with cheese?", "answer": "Yes, and better than most sweet biscuits. Blue cheese and aged gouda especially — the spice stands up where plain sweetness wouldn't."}, {"question": "Hard or chewy gingersnaps?", "answer": "Hard. The snap is what lets them carry a wedge of cheese."}, {"question": "What's the difference between gingersnaps and speculoos?", "answer": "Gingersnaps lead with ginger and molasses; speculoos leads with cinnamon and caramelized sugar."}, {"question": "Are they only for holiday boards?", "answer": "They fit best there, but blue cheese and gingersnaps work any time of year."}, {"question": "How many per person?", "answer": "Two or three, about three-quarters of an ounce."}]"
 ---
 
 ## The short version
@@ -29,7 +29,7 @@ base on a winter board.
 
 A stiff dough of flour, molasses or dark syrup, ginger, cinnamon and clove, baked
 hard. Scandinavian *pepparkakor* are thinner and crisper; Dutch *speculoos* uses a
-different spice mix; American gingersnaps are thicker and chewier at the centre.
+different spice mix; American gingersnaps are thicker and chewier at the center.
 
 **Taste:** sweet, dark, gingery, warmly spiced with a peppery heat
 **Texture:** hard, snapping, sometimes chewy in the middle
@@ -45,7 +45,7 @@ carry a strong gorgonzola where a plain sweet biscuit would be flattened.
 | Pair it with | Why it works |
 |---|---|
 | **Gorgonzola and blue cheese** | The pairing worth building a board around. Spice heat and molasses depth against salt and funk. |
-| **Aged gouda** | Caramel and butterscotch in the cheese, molasses and spice in the biscuit. They read as one flavour. |
+| **Aged gouda** | Caramel and butterscotch in the cheese, molasses and spice in the biscuit. They read as one flavor. |
 | **Apple butter** | Spiced apple on spiced biscuit. An autumn board in two ingredients. |
 | **Fresh goat cheese** | Tang against warm spice, and the dark biscuit against white cheese looks good. |
 | **Cranberry sauce** | The holiday combination. Sharp red fruit on dark spiced biscuit. |
@@ -71,11 +71,11 @@ carry a strong gorgonzola where a plain sweet biscuit would be flattened.
 | **Traditional gingersnaps** | Any grocery | Hard, snapping, cheap. Nabisco and store brands both work. |
 | **Anna's ginger thins** | Grocery, Scandinavian section | Very thin and crisp. Excellent under cheese. |
 | **Pepparkakor** | IKEA, Scandinavian delis | Thin, crisp, heavily spiced. The best value in the category. |
-| **Speculoos / Biscoff** | Grocery | Caramelised and cinnamon-forward rather than gingery. Its own page. |
+| **Speculoos / Biscoff** | Grocery | Caramelized and cinnamon-forward rather than gingery. Its own page. |
 | **Artisan ginger biscuits** | Farmers markets, specialty | Often chewier and more intensely spiced. |
 
 **Label check:** ginger should be prominent and molasses or treacle should appear.
-Anything that's mostly sugar with "ginger flavour" won't have the bite.
+Anything that's mostly sugar with "ginger flavor" won't have the bite.
 
 **Skip:** soft chewy ginger cookies — they collapse under cheese.
 
@@ -90,7 +90,7 @@ Hard. The snap is what lets them carry a wedge of cheese.
 
 **What's the difference between gingersnaps and speculoos?**
 Gingersnaps lead with ginger and molasses; speculoos leads with cinnamon and
-caramelised sugar.
+caramelized sugar.
 
 **Are they only for holiday boards?**
 They fit best there, but blue cheese and gingersnaps work any time of year.

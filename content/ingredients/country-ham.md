@@ -33,7 +33,7 @@ refrigeration and was built for keeping through hot Southern summers, which is
 why the salt level is high. Benton's, Edwards and Col. Bill Newsom's are the
 names that matter.
 
-**Taste:** intensely salty, deeply savoury, smoky, funky and complex when aged
+**Taste:** intensely salty, deeply savory, smoky, funky and complex when aged
 long
 **Texture:** firm and dry, chewier than prosciutto
 **Look:** dark mahogany-red, sometimes with a white surface bloom

@@ -4,7 +4,7 @@ slug: "harissa"
 section: "ingredients"
 category: "Spreads, Jams & Honey"
 board_role: "North African chili paste"
-role_group: "Savoury condiments"
+role_group: "Savory condiments"
 excerpt: "Roasted chili, garlic and caraway ground into a paste. The most interesting heat you can put on a board, and nothing like a hot sauce."
 date: 2026-09-08
 updated: 2026-09-08
@@ -15,20 +15,20 @@ allergens: []
 tags: ["north-african", "tunisian", "spicy", "vegan", "condiment"]
 pairs_with: ["labneh", "hummus", "preserved-lemons", "halloumi", "feta", "pita-chips"]
 avoid_with: []
-faq: "[{"question": "How hot is harissa?", "answer": "Moderate, and more aromatic than fiery. The heat arrives after the flavour rather than instead of it, which is what separates it from a hot sauce."}, {"question": "What is rose harissa?", "answer": "Harissa with dried rose petals added. Softer, more floral and slightly less hot. Many people prefer it on a board."}, {"question": "Tube or jar?", "answer": "Tubes are concentrated and keep for months. Jars are looser and better for spooning straight onto a board."}, {"question": "What do I serve it with?", "answer": "Labneh, hummus, halloumi and feta. It wants something cool and dairy beside it."}, {"question": "How much per person?", "answer": "A quarter ounce. It is there to be dabbed, not scooped."}]"
+faq: "[{"question": "How hot is harissa?", "answer": "Moderate, and more aromatic than fiery. The heat arrives after the flavor rather than instead of it, which is what separates it from a hot sauce."}, {"question": "What is rose harissa?", "answer": "Harissa with dried rose petals added. Softer, more floral and slightly less hot. Many people prefer it on a board."}, {"question": "Tube or jar?", "answer": "Tubes are concentrated and keep for months. Jars are looser and better for spooning straight onto a board."}, {"question": "What do I serve it with?", "answer": "Labneh, hummus, halloumi and feta. It wants something cool and dairy beside it."}, {"question": "How much per person?", "answer": "A quarter ounce. It is there to be dabbed, not scooped."}]"
 ---
 
 ## The short version
 
 Tunisia's chili paste: dried red chilies rehydrated and ground with garlic,
 caraway, coriander and olive oil. It is hot, but the point is the spice underneath
-the heat — caraway in particular gives it a flavour no American hot sauce has. On
+the heat — caraway in particular gives it a flavor no American hot sauce has. On
 a board it is the item that makes people ask what something is.
 
 ## What it is
 
 A cooked paste rather than a fermented sauce. The chilies are dried, soaked and
-milled, which gives harissa its brick colour and thick, spoonable body. Recipes
+milled, which gives harissa its brick color and thick, spoonable body. Recipes
 vary by region and household; some are close to pure chili, others carry a lot of
 caraway and coriander.
 
@@ -38,7 +38,7 @@ caraway and coriander.
 
 The mechanism is dried chili rather than fresh. Drying concentrates sugars and
 removes the green vegetal edge that fresh chilies carry, so harissa reads as deep
-and savoury where a fresh chili sauce reads as sharp. That depth is why it can sit
+and savory where a fresh chili sauce reads as sharp. That depth is why it can sit
 next to cheese without simply burning through everything else.
 
 ## What it pairs with — and why
@@ -65,7 +65,7 @@ flattens both.
    harissa.
 5. **Set it beside something cool** — labneh, yogurt, fresh cheese — so guests can
    temper it themselves.
-6. **Warn people once.** Its colour does not communicate how hot it is.
+6. **Warn people once.** Its color does not communicate how hot it is.
 7. **Fix:** too hot for the room? Fold it into labneh or yogurt at three parts
    dairy to one part harissa. It becomes a pink dip everyone will eat.
 
@@ -82,13 +82,13 @@ flattens both.
 **Label check:** chili should be first and oil second. Tomato paste high in the
 list means a milder, sweeter product.
 
-**Skip:** anything labelled harissa that is bright orange and pourable. That is a
+**Skip:** anything labeled harissa that is bright orange and pourable. That is a
 hot sauce wearing the name.
 
 ## Quick FAQ
 
 **How hot is harissa?**
-Moderate, and more aromatic than fiery. The heat arrives after the flavour rather
+Moderate, and more aromatic than fiery. The heat arrives after the flavor rather
 than instead of it, which is what separates it from a hot sauce.
 
 **What is rose harissa?**

@@ -5,7 +5,7 @@ section: "ingredients"
 category: "Finishing Touches"
 board_role: "Bitter crunch"
 role_group: "Chocolate & sweets"
-excerpt: "Roasted cacao beans, cracked. All the flavour of dark chocolate with none of the sugar, and a crunch like a very small coffee bean."
+excerpt: "Roasted cacao beans, cracked. All the flavor of dark chocolate with none of the sugar, and a crunch like a very small coffee bean."
 date: 2026-09-08
 updated: 2026-09-08
 price_tier: "$$"
@@ -15,7 +15,7 @@ allergens: []
 tags: ["dessert", "chocolate", "bitter", "vegan", "crunch"]
 pairs_with: ["dark-chocolate", "mascarpone", "medjool-dates", "honey", "chocolate-hazelnut-spread", "dried-cherries"]
 avoid_with: []
-faq: "[{"question": "What do cocoa nibs taste like?", "answer": "Intensely bitter, roasted and nutty. Like unsweetened dark chocolate with a crunch. Not sweet at all."}, {"question": "Can you eat cocoa nibs on their own?", "answer": "You can, but most people find them too bitter. On a board they belong scattered over something sweet or creamy."}, {"question": "Are cocoa nibs the same as cacao nibs?", "answer": "Same thing. Cacao usually implies less roasting and a fruitier, more acidic flavour."}, {"question": "Do they contain caffeine?", "answer": "A little, plus theobromine. Roughly comparable to dark chocolate by weight."}, {"question": "How much per person?", "answer": "A quarter ounce. They are a scatter, not a serving."}]"
+faq: "[{"question": "What do cocoa nibs taste like?", "answer": "Intensely bitter, roasted and nutty. Like unsweetened dark chocolate with a crunch. Not sweet at all."}, {"question": "Can you eat cocoa nibs on their own?", "answer": "You can, but most people find them too bitter. On a board they belong scattered over something sweet or creamy."}, {"question": "Are cocoa nibs the same as cacao nibs?", "answer": "Same thing. Cacao usually implies less roasting and a fruitier, more acidic flavor."}, {"question": "Do they contain caffeine?", "answer": "A little, plus theobromine. Roughly comparable to dark chocolate by weight."}, {"question": "How much per person?", "answer": "A quarter ounce. They are a scatter, not a serving."}]"
 ---
 
 ## The short version
@@ -28,7 +28,7 @@ small bag lasts through a dozen boards.
 ## What it is
 
 The raw material of all chocolate. After harvest the beans ferment in their pulp,
-which develops the flavour precursors; roasting develops them further; cracking and
+which develops the flavor precursors; roasting develops them further; cracking and
 winnowing removes the husk. What remains is roughly half cocoa butter by weight,
 which is why nibs feel rich despite being dry.
 
@@ -94,7 +94,7 @@ over something sweet or creamy.
 
 **Are cocoa nibs the same as cacao nibs?**
 Same thing. Cacao usually implies less roasting and a fruitier, more acidic
-flavour.
+flavor.
 
 **Do they contain caffeine?**
 A little, plus theobromine. Roughly comparable to dark chocolate by weight.

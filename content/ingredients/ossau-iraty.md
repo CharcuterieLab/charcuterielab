@@ -34,7 +34,7 @@ valleys were making sheep cheese long before anyone wrote it down.
 
 **Taste:** buttery, nutty, faintly sweet, gently savory
 **Texture:** firm and dense, smooth, supple rather than crumbly
-**Look:** ivory to pale gold paste, natural grey-brown rind
+**Look:** ivory to pale gold paste, natural gray-brown rind
 
 Sheep's-milk fat is the mechanism, as it is with Manchego, but Ossau-Iraty is
 aged in a damper climate and comes out softer and rounder. Where Manchego goes

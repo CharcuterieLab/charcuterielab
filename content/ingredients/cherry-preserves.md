@@ -48,7 +48,7 @@ to flatten almost any other sweet element.
 | **Pecorino romano and hard sheep cheese** | The Italian cheese-plate standard. Very salty, very mineral cheese needs a jam with acid, not just sugar. |
 | **Manchego** | Same logic in Spanish. Sheep milk and sour cherry are a fixed combination. |
 | **Duck prosciutto and game charcuterie** | Cherry with duck is classical; the preserve is the board-friendly form. |
-| **Brie** | Tart fruit slicing soft fat, with the dark colour making the plate. |
+| **Brie** | Tart fruit slicing soft fat, with the dark color making the plate. |
 | **Gorgonzola** | Sweetness for the salt, acid to stop it cloying. |
 | **Chocolate, in a dessert corner** | Cherry and dark chocolate is obvious and correct. |
 
@@ -79,7 +79,7 @@ and dominant.
 **Label check:** the variety matters more than the brand. If the label doesn't say
 sour, amarena, Morello or Montmorency, assume it's sweet cherry.
 
-**Skip:** anything with artificial colour or "cherry flavour".
+**Skip:** anything with artificial color or "cherry flavor".
 
 ## Quick FAQ
 

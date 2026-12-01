@@ -15,7 +15,7 @@ allergens: ["sesame"]
 tags: ["dip", "middle-eastern", "vegan", "smoked", "vegetarian"]
 pairs_with: ["pita-chips", "feta", "mixed-marinated-olives", "lavash", "pomegranate", "whipped-feta"]
 avoid_with: []
-faq: "[{"question": "What is baba ganoush?", "answer": "Charred aubergine blended with tahini, lemon and garlic. Smokier and lighter than hummus."}, {"question": "Is baba ganoush vegan?", "answer": "Traditionally yes. The Levantine variant *mutabbal* often includes yoghurt, so check if it matters."}, {"question": "Why does mine taste bland?", "answer": "Not charred enough. The aubergine skin should be completely blackened and the flesh fully collapsed before you scoop it."}, {"question": "Why is it watery?", "answer": "Aubergine holds a lot of liquid. Drain the scooped flesh in a sieve for ten minutes before blending."}, {"question": "What do you serve it with?", "answer": "Pita chips, warm flatbread, feta, olives, and raw vegetables."}]"
+faq: "[{"question": "What is baba ganoush?", "answer": "Charred aubergine blended with tahini, lemon and garlic. Smokier and lighter than hummus."}, {"question": "Is baba ganoush vegan?", "answer": "Traditionally yes. The Levantine variant *mutabbal* often includes yogurt, so check if it matters."}, {"question": "Why does mine taste bland?", "answer": "Not charred enough. The aubergine skin should be completely blackened and the flesh fully collapsed before you scoop it."}, {"question": "Why is it watery?", "answer": "Aubergine holds a lot of liquid. Drain the scooped flesh in a sieve for ten minutes before blending."}, {"question": "What do you serve it with?", "answer": "Pita chips, warm flatbread, feta, olives, and raw vegetables."}]"
 ---
 
 ## The short version
@@ -29,15 +29,15 @@ depth rather than just bulk.
 
 Whole aubergines charred until the skin blackens and the flesh collapses, then
 mashed or blended with tahini, lemon juice, garlic and olive oil. The Levantine
-*mutabbal* is the same dish with more tahini and yoghurt.
+*mutabbal* is the same dish with more tahini and yogurt.
 
 **Taste:** smoky, nutty, lemony, faintly bitter
 **Texture:** looser and stringier than hummus, sometimes chunky
-**Look:** pale grey-beige, glossy with oil, swirled
+**Look:** pale gray-beige, glossy with oil, swirled
 
 The mechanism is char. Burning the skin drives smoke compounds into the flesh —
 the same phenolic compounds that make smoked meat taste smoked. On a vegetarian
-board that's the missing element: not just savoury, but the specific smoky depth
+board that's the missing element: not just savory, but the specific smoky depth
 that otherwise only comes from cured meat.
 
 ## What it pairs with — and why
@@ -47,12 +47,12 @@ that otherwise only comes from cured meat.
 | **Pita chips and lavash** | Warm flatbread is the intended base. It's looser than hummus, so it needs something with a rim. |
 | **Feta** | Salt and brine against smoke and tahini — the mezze pairing. |
 | **Olives** | Same table, and the brine cuts the tahini's fat. |
-| **Pomegranate seeds** | Scattered on top. Acid and crunch against something soft and smoky, plus the only colour it has. |
-| **Whipped feta** | Two dips that go together: one salty and white, one smoky and grey. |
+| **Pomegranate seeds** | Scattered on top. Acid and crunch against something soft and smoky, plus the only color it has. |
+| **Whipped feta** | Two dips that go together: one salty and white, one smoky and gray. |
 | **Grilled lamb and kofta** | Its native meal. Relevant if the board is a mezze board. |
 
 **Skip it with:** delicate cheeses and sweet jams. Smoke and garlic dominate
-their neighbours.
+their neighbors.
 
 ## How to prep it for the board
 
@@ -65,7 +65,7 @@ their neighbours.
    until the skin is black and the flesh is collapsed — 15 minutes, turning.
    Scoop out the flesh, drain it, then blend with tahini, lemon and garlic.
 6. **Drain the flesh properly.** Watery baba ganoush is the most common failure.
-7. **Fix:** bland? Not charred enough. The blackened skin is where the flavour
+7. **Fix:** bland? Not charred enough. The blackened skin is where the flavor
    comes from, so take it further than feels right.
 
 ## What to buy
@@ -78,10 +78,10 @@ their neighbours.
 | **Homemade** | Make it | Two aubergines, tahini, lemon, garlic. The char is the only step that matters. |
 
 **Label check:** aubergine should be first, tahini second. Anything led by oil or
-yoghurt will taste flat.
+yogurt will taste flat.
 
 **Skip:** versions with mayonnaise, and anything that looks pale and pasty rather
-than grey and loose.
+than gray and loose.
 
 ## Quick FAQ
 
@@ -90,7 +90,7 @@ Charred aubergine blended with tahini, lemon and garlic. Smokier and lighter tha
 hummus.
 
 **Is baba ganoush vegan?**
-Traditionally yes. The Levantine variant *mutabbal* often includes yoghurt, so
+Traditionally yes. The Levantine variant *mutabbal* often includes yogurt, so
 check if it matters.
 
 **Why does mine taste bland?**

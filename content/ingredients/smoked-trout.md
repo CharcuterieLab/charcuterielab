@@ -36,7 +36,7 @@ shops carry.
 **Look:** pale pink-bronze fillet with golden smoked skin
 
 Lower fat is the mechanism, and it's why trout tastes cleaner than salmon.
-Trout carries noticeably less oil, so the smoke sits lighter and the flavour is
+Trout carries noticeably less oil, so the smoke sits lighter and the flavor is
 gentler — which makes it the better choice when there's already a lot going on
 elsewhere on the board.
 
@@ -49,7 +49,7 @@ elsewhere on the board.
 | **Horseradish and crème fraîche** | Heat and cool fat. The classic British service. |
 | **Lemon and capers** | Acid and brine, as with any smoked fish. |
 | **Cucumber and dill** | Cool, clean and herbal. |
-| **Pickled onion** | Sharp and colourful. |
+| **Pickled onion** | Sharp and colorful. |
 | **Dry Riesling, Sancerre, cold cider** | High-acid and cold, which is what lifts gentle smoke. |
 
 **Skip it with:** strong cured meats and blue cheese. Trout is the mildest fish

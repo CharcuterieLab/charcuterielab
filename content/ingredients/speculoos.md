@@ -3,7 +3,7 @@ title: "Speculoos"
 slug: "speculoos"
 section: "ingredients"
 category: "Crackers & Breads"
-board_role: "Caramelised spiced base"
+board_role: "Caramelized spiced base"
 role_group: "Dessert base"
 excerpt: "Thin, crisp, caramel-brown Belgian biscuits — the ones that come with coffee on a plane. Better with cheese than anyone expects."
 date: 2026-09-07
@@ -15,30 +15,30 @@ allergens: ["gluten"]
 tags: ["crackers", "dessert", "belgian", "budget", "crowd-pleaser"]
 pairs_with: ["mascarpone", "aged-gouda", "gorgonzola", "brie", "apple-butter"]
 avoid_with: []
-faq: "[{"question": "What is speculoos?", "answer": "A thin, crisp Belgian biscuit made with caramelised sugar and warm spice. Biscoff is the best-known brand."}, {"question": "Is Biscoff the same as speculoos?", "answer": "Biscoff is a brand of speculoos. Traditional Belgian and Dutch versions are often thicker and more heavily spiced."}, {"question": "What's the difference from gingersnaps?", "answer": "Speculoos leads with cinnamon and caramelised sugar; gingersnaps lead with ginger and molasses and have more bite."}, {"question": "What cheese goes with speculoos?", "answer": "Aged gouda above all — they share butterscotch notes — plus mascarpone, brie and blue cheese."}, {"question": "How many per person?", "answer": "Two or three, about three-quarters of an ounce."}]"
+faq: "[{"question": "What is speculoos?", "answer": "A thin, crisp Belgian biscuit made with caramelized sugar and warm spice. Biscoff is the best-known brand."}, {"question": "Is Biscoff the same as speculoos?", "answer": "Biscoff is a brand of speculoos. Traditional Belgian and Dutch versions are often thicker and more heavily spiced."}, {"question": "What's the difference from gingersnaps?", "answer": "Speculoos leads with cinnamon and caramelized sugar; gingersnaps lead with ginger and molasses and have more bite."}, {"question": "What cheese goes with speculoos?", "answer": "Aged gouda above all — they share butterscotch notes — plus mascarpone, brie and blue cheese."}, {"question": "How many per person?", "answer": "Two or three, about three-quarters of an ounce."}]"
 ---
 
 ## The short version
 
-Belgian caramelised biscuits — Biscoff is the brand everyone knows. Thin, very
-crisp, and flavoured with caramelised sugar and cinnamon rather than ginger.
+Belgian caramelized biscuits — Biscoff is the brand everyone knows. Thin, very
+crisp, and flavored with caramelized sugar and cinnamon rather than ginger.
 They're the friendliest sweet base on a board: everybody has had one, everybody
 likes them, and they cost almost nothing.
 
 ## What it is
 
-A thin spiced shortcrust biscuit made with brown or caramelised sugar and a warm
+A thin spiced shortcrust biscuit made with brown or caramelized sugar and a warm
 spice blend — cinnamon dominant, with nutmeg, clove and cardamom. Traditionally
 Belgian and Dutch, baked for St Nicholas. Also sold as a spread, which is a
 different ingredient.
 
-**Taste:** caramelised sugar, cinnamon, warm spice, faintly toffee
+**Taste:** caramelized sugar, cinnamon, warm spice, faintly toffee
 **Texture:** thin and very crisp, snaps sharply
 **Look:** deep caramel brown, often stamped with a pattern
 
-The mechanism is caramelisation rather than added flavour. The sugar is cooked to
+The mechanism is caramelization rather than added flavor. The sugar is cooked to
 a caramel stage in the dough, which produces the toffee note that makes speculoos
-recognisable. Because that's a browning flavour rather than a sweet one, it sits
+recognizable. Because that's a browning flavor rather than a sweet one, it sits
 next to aged cheese — which develops the same kind of compounds — more naturally
 than a plain sugary biscuit does.
 
@@ -46,14 +46,14 @@ than a plain sugary biscuit does.
 
 | Pair it with | Why it works |
 |---|---|
-| **Aged gouda** | The standout. Both taste of butterscotch and caramel — they're the same flavour in two textures. |
+| **Aged gouda** | The standout. Both taste of butterscotch and caramel — they're the same flavor in two textures. |
 | **Mascarpone** | Crisp caramel biscuit under soft sweet cream. Effectively tiramisu components. |
 | **Gorgonzola** | Sweet spice against salt and funk, with a snap that blue cheese lacks. |
 | **Brie** | Soft fat with a thin crisp sweet base, where the spice does what a jam would. |
 | **Apple butter** | Cinnamon on cinnamon, and the caramel deepens it. |
 | **Coffee** | Its actual purpose. Useful if the board runs late. |
 
-**Skip it with:** cured meat and sharp savoury spreads.
+**Skip it with:** cured meat and sharp savory spreads.
 
 ## How to prep it for the board
 
@@ -77,7 +77,7 @@ than a plain sugary biscuit does.
 | **Speculoos spread (cookie butter)** | Grocery, Trader Joe's | The spreadable version. A dessert-corner ingredient in its own right. |
 | **Pepparkakor** | IKEA, Scandinavian delis | Thinner and ginger-forward. See gingersnaps. |
 
-**Label check:** caramelised sugar should be in the ingredients — that's what
+**Label check:** caramelized sugar should be in the ingredients — that's what
 makes it speculoos rather than a plain spiced biscuit.
 
 **Skip:** chocolate-coated versions for use as a base.
@@ -85,7 +85,7 @@ makes it speculoos rather than a plain spiced biscuit.
 ## Quick FAQ
 
 **What is speculoos?**
-A thin, crisp Belgian biscuit made with caramelised sugar and warm spice. Biscoff
+A thin, crisp Belgian biscuit made with caramelized sugar and warm spice. Biscoff
 is the best-known brand.
 
 **Is Biscoff the same as speculoos?**
@@ -93,7 +93,7 @@ Biscoff is a brand of speculoos. Traditional Belgian and Dutch versions are ofte
 thicker and more heavily spiced.
 
 **What's the difference from gingersnaps?**
-Speculoos leads with cinnamon and caramelised sugar; gingersnaps lead with ginger
+Speculoos leads with cinnamon and caramelized sugar; gingersnaps lead with ginger
 and molasses and have more bite.
 
 **What cheese goes with speculoos?**

@@ -39,7 +39,7 @@ cheese.
 
 Onion in the curd is the mechanism, and it's the reason this works where many
 flavored cheeses don't. Dried onion is savory rather than sweet or perfumed, so
-it deepens the cheese's own dairy savouriness instead of covering it. The base
+it deepens the cheese's own dairy savoriness instead of covering it. The base
 is also deliberately mild — a flavored aged cheddar would be two strong things
 fighting.
 
@@ -64,7 +64,7 @@ or any other allium-heavy item — one oniony cheese per board.
    the green flecks show best in a thick piece.
 2. **Temper 30 minutes.**
 3. **Serve 1–2 oz per person.** It's mild and people eat plenty.
-4. **Use it as the colour anchor** on an English board — the orange is stronger
+4. **Use it as the color anchor** on an English board — the orange is stronger
    than anything else in the case except Mimolette.
 5. **Put it beside the chutney and the pickled onions.**
 6. **Give it its own knife.** Onion transfers.

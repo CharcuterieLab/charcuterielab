@@ -49,7 +49,7 @@ why they appear in curries, in Sichuan cooking, and beside chilli-cured meats.
 | **Aged gouda** | Caramel and butterscotch in the cheese; sweet milky nut alongside. |
 | **Brie** | Soft against soft — unusual, and it works if the rest of the board has crunch. |
 | **Fresh goat cheese** | The tang supplies the edge the cashew doesn't have. |
-| **Curry-spiced or honey-roasted** | Cashews take flavour coatings better than any other nut. |
+| **Curry-spiced or honey-roasted** | Cashews take flavor coatings better than any other nut. |
 
 **Skip it with:** boards built on contrast. If everything else is soft, cashews
 add nothing.

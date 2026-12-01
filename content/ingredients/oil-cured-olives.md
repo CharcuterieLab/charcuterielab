@@ -15,14 +15,14 @@ allergens: []
 tags: ["olives", "moroccan", "italian", "intense", "unique"]
 pairs_with: ["pecorino-romano", "manchego", "aged-provolone", "baguette", "fresh-chevre", "olive-oil"]
 avoid_with: []
-faq: "[{"question": "What are oil-cured olives?", "answer": "Ripe olives cured in dry salt to draw out their water, then coated in oil. Very wrinkled, chewy, and intensely salty."}, {"question": "Why are they so wrinkled?", "answer": "The salt cure removes most of the water, which shrinks the fruit and concentrates the flavour."}, {"question": "Are they too salty?", "answer": "They're the saltiest olive sold. Soak briefly in warm water and dress with olive oil if it's too much."}, {"question": "What cheese goes with oil-cured olives?", "answer": "Hard salty cheeses — pecorino romano, manchego, aged provolone — and fresh goat cheese."}, {"question": "How much per person?", "answer": "About half an ounce. Far less than a brined olive."}]"
+faq: "[{"question": "What are oil-cured olives?", "answer": "Ripe olives cured in dry salt to draw out their water, then coated in oil. Very wrinkled, chewy, and intensely salty."}, {"question": "Why are they so wrinkled?", "answer": "The salt cure removes most of the water, which shrinks the fruit and concentrates the flavor."}, {"question": "Are they too salty?", "answer": "They're the saltiest olive sold. Soak briefly in warm water and dress with olive oil if it's too much."}, {"question": "What cheese goes with oil-cured olives?", "answer": "Hard salty cheeses — pecorino romano, manchego, aged provolone — and fresh goat cheese."}, {"question": "How much per person?", "answer": "About half an ounce. Far less than a brined olive."}]"
 ---
 
 ## The short version
 
 Ripe black olives cured in dry salt and then rubbed with oil, which draws out the
 water and leaves them wrinkled, chewy and intensely concentrated. They're the
-saltiest olive on the shelf and the most flavourful. Half an ounce a head is
+saltiest olive on the shelf and the most flavorful. Half an ounce a head is
 plenty.
 
 ## What it is
@@ -37,7 +37,7 @@ Moroccan and Greek Thassos olives are the same idea.
 **Look:** matte black, deeply wrinkled, oil-slicked
 
 The mechanism is dehydration. Removing water concentrates everything — salt,
-bitterness, and the olive's own compounds — so the flavour per gram is several
+bitterness, and the olive's own compounds — so the flavor per gram is several
 times that of a brined olive. That intensity is why they work against very hard,
 very salty cheese, where a milder olive would disappear.
 
@@ -90,7 +90,7 @@ wrinkled, chewy, and intensely salty.
 
 **Why are they so wrinkled?**
 The salt cure removes most of the water, which shrinks the fruit and concentrates
-the flavour.
+the flavor.
 
 **Are they too salty?**
 They're the saltiest olive sold. Soak briefly in warm water and dress with olive

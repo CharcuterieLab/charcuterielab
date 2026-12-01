@@ -37,16 +37,16 @@ nuts are what make it thick — it's an emulsion, closer to a pesto than to a pu
 
 The mechanism is nuts doing the work of fat. Most dips get their body from oil or
 dairy; romesco gets it from ground almonds and bread, which gives a heavier, more
-savoury mouthfeel and a slight grit. On a board that means it behaves like a
+savory mouthfeel and a slight grit. On a board that means it behaves like a
 condiment for cheese and meat rather than a scoop-and-eat dip.
 
 ## What it pairs with — and why
 
 | Pair it with | Why it works |
 |---|---|
-| **Manchego** | Sheep-milk salt and almond in the sauce come from the same region and the same flavour family. |
+| **Manchego** | Sheep-milk salt and almond in the sauce come from the same region and the same flavor family. |
 | **Jamón serrano** | Sweet smoky pepper against salty dry-cured ham. The Catalan bar plate. |
-| **Marcona almonds** | Almond doubled — in the sauce and beside it. Different textures, one flavour. |
+| **Marcona almonds** | Almond doubled — in the sauce and beside it. Different textures, one flavor. |
 | **Grilled vegetables and asparagus** | Its original use. *Calçots* dipped in romesco is the whole point of the sauce. |
 | **Baguette and crusty bread** | The base. Bread is already in the sauce, so it's a natural fit. |
 | **Grilled shrimp and white fish** | If the board leans seafood, this is its condiment. |

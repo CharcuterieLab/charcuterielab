@@ -21,7 +21,7 @@ faq: "[{"question": "What is giardiniera?", "answer": "Mixed pickled vegetables 
 ## The short version
 
 One jar, half a dozen pickled vegetables — cauliflower, carrot, celery, pepper,
-onion. It covers the acid, the crunch and the colour in a single move, which
+onion. It covers the acid, the crunch and the color in a single move, which
 makes it the most efficient thing in this category. Two versions exist and
 they're genuinely different products.
 

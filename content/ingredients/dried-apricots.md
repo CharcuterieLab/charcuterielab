@@ -15,7 +15,7 @@ allergens: ["sulphites"]
 tags: ["fruit", "dried", "budget", "beginner", "year-round"]
 pairs_with: ["manchego", "fresh-chevre", "stilton", "aged-gouda", "almonds"]
 avoid_with: []
-faq: "[{"question": "Turkish or Californian dried apricots?", "answer": "Turkish are sweeter, plumper, and brighter orange. Californian are tarter and more concentrated. Both work."}, {"question": "Why are some dried apricots brown?", "answer": "They're unsulphured. Sulphur dioxide preserves the orange colour; without it the fruit oxidises. Brown ones often taste better."}, {"question": "Do dried apricots need any prep?", "answer": "No — straight from the bag. Steam them briefly only if they've gone hard."}, {"question": "What cheese goes with dried apricots?", "answer": "Manchego, fresh goat cheese, stilton, and aged gouda."}, {"question": "Are they a good substitute for fresh apricots?", "answer": "Yes, and for ten months of the year they're the better option."}]"
+faq: "[{"question": "Turkish or Californian dried apricots?", "answer": "Turkish are sweeter, plumper, and brighter orange. Californian are tarter and more concentrated. Both work."}, {"question": "Why are some dried apricots brown?", "answer": "They're unsulphured. Sulphur dioxide preserves the orange color; without it the fruit oxidizes. Brown ones often taste better."}, {"question": "Do dried apricots need any prep?", "answer": "No — straight from the bag. Steam them briefly only if they've gone hard."}, {"question": "What cheese goes with dried apricots?", "answer": "Manchego, fresh goat cheese, stilton, and aged gouda."}, {"question": "Are they a good substitute for fresh apricots?", "answer": "Yes, and for ten months of the year they're the better option."}]"
 ---
 
 ## The short version
@@ -28,7 +28,7 @@ are sold: bright orange **Turkish** (sulphured, sweeter, plumper) and brown
 ## What it is
 
 Apricot halves, dried to leathery-soft. Sulphur dioxide is what keeps the orange
-colour; without it the fruit oxidises to deep brown, which is a cosmetic change,
+color; without it the fruit oxidizes to deep brown, which is a cosmetic change,
 not a quality one. Turkish apricots are usually whole and pitted; Californian are
 halves.
 
@@ -74,14 +74,14 @@ fruit. Just don't crowd the board with three other sweet dried things.
 |---|---|---|
 | **Turkish dried apricots** | Any grocery, Trader Joe's, Costco | Plump, orange, sweet, cheap. The default. |
 | **Californian dried apricots** | Grocery, Whole Foods | Tarter and more intense. Halves rather than whole. |
-| **Unsulphured (brown) apricots** | Whole Foods, health stores | Deep brown, no sulphites, strongest flavour. |
+| **Unsulphured (brown) apricots** | Whole Foods, health stores | Deep brown, no sulphites, strongest flavor. |
 | **Blenheim dried apricots** | California specialty, online | The best there is. Expensive. Worth trying once. |
 
-**Label check:** sulphur dioxide keeps the colour bright and is a real allergen
+**Label check:** sulphur dioxide keeps the color bright and is a real allergen
 for a small number of people — worth knowing if you're feeding a crowd. Skip any
 with added sugar; apricots don't need it.
 
-**Skip:** hard, dark, brittle apricots, and "apricot flavoured" fruit pieces.
+**Skip:** hard, dark, brittle apricots, and "apricot flavored" fruit pieces.
 
 **Our buyer's guide:** Mariani Turkish apricots for juicy, Blenheim for a splurge. See [the best dried fruit](/blog/best-dried-fruit-for-charcuterie/).
 
@@ -92,8 +92,8 @@ Turkish are sweeter, plumper, and brighter orange. Californian are tarter and
 more concentrated. Both work.
 
 **Why are some dried apricots brown?**
-They're unsulphured. Sulphur dioxide preserves the orange colour; without it the
-fruit oxidises. Brown ones often taste better.
+They're unsulphured. Sulphur dioxide preserves the orange color; without it the
+fruit oxidizes. Brown ones often taste better.
 
 **Do dried apricots need any prep?**
 No — straight from the bag. Steam them briefly only if they've gone hard.

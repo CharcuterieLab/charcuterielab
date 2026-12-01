@@ -3,7 +3,7 @@ title: "Roasted Chestnuts"
 slug: "roasted-chestnuts"
 section: "ingredients"
 category: "Nuts & Seeds"
-board_role: "Winter centrepiece"
+board_role: "Winter centerpiece"
 role_group: "Candied & spiced nuts"
 excerpt: "Soft, starchy and faintly sweet — more like a potato than a nut. The only board ingredient that's genuinely seasonal, and vacuum-packed ones are fine."
 date: 2026-09-07
@@ -20,7 +20,7 @@ faq: "[{"question": "Do I have to score chestnuts before roasting?", "answer": "
 
 ## The short version
 
-Not really a nut in behaviour — low in fat, high in starch, soft and crumbly like
+Not really a nut in behavior — low in fat, high in starch, soft and crumbly like
 a cooked potato. That makes them a genuine oddity on a board and a very good one
 in December. Vacuum-packed pre-cooked chestnuts are widely available and, warmed
 in a pan with butter, close enough to the roasted version.

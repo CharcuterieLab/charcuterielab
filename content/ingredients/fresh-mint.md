@@ -20,7 +20,7 @@ faq: "[{"question": "Does mint belong on a charcuterie board?", "answer": "On th
 
 ## The short version
 
-You already have rosemary and thyme on the savoury half of the board. Mint is the
+You already have rosemary and thyme on the savory half of the board. Mint is the
 one for the other half. It goes with melon, berries, feta and yogurt, it costs
 about a dollar, and it is the only garnish that people actually eat rather than
 push aside.
@@ -70,9 +70,9 @@ all three.
 | Product | Where | Notes |
 |---|---|---|
 | **Spearmint bunch** | Any grocery, produce section | The default. Sweet and mild. Buy the brightest bunch. |
-| **Living mint plant** | Supermarkets, garden centres | Costs the same as two bunches and lasts months on a windowsill. |
+| **Living mint plant** | Supermarkets, garden centers | Costs the same as two bunches and lasts months on a windowsill. |
 | **Moroccan mint** | Middle Eastern grocers | Sweeter and more aromatic. The best version for fruit and mezze. |
-| **Chocolate mint** | Farmers markets, garden centres | Genuinely tastes faintly of chocolate. Excellent on a dessert board. |
+| **Chocolate mint** | Farmers markets, garden centers | Genuinely tastes faintly of chocolate. Excellent on a dessert board. |
 | **Peppermint** | Grocery, herb section | Sharper and cooler. Better in drinks than beside cheese. |
 
 **Label check:** buy by eye. Leaves should be firm and unbruised, stems should not

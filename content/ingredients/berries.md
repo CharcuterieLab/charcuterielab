@@ -3,25 +3,25 @@ title: "Berries"
 slug: "berries"
 section: "ingredients"
 category: "Fruit"
-board_role: "Colour and acid"
+board_role: "Color and acid"
 role_group: "Fresh fruit"
-excerpt: "Strawberries, raspberries, blackberries and blueberries. The fastest way to put real colour on a board — and the fastest way to make it wet if you rinse them early."
+excerpt: "Strawberries, raspberries, blackberries and blueberries. The fastest way to put real color on a board — and the fastest way to make it wet if you rinse them early."
 date: 2026-09-07
 updated: 2026-09-07
 price_tier: "$$"
 serving_per_person: "2–3 oz"
 prep_time: "10 minutes"
 allergens: []
-tags: ["fruit", "fresh", "colour", "summer"]
+tags: ["fruit", "fresh", "color", "summer"]
 pairs_with: ["grapes", "cherries", "figs", "triple-creme", "mascarpone", "edible-flowers", "shortbread", "pizzelle", "chocolate-wafers", "fresh-mint", "physalis", "chocolate-covered-strawberries", "brie", "ricotta", "fresh-chevre", "dark-chocolate", "honey"]
 avoid_with: []
-faq: "[{"question": "When should I wash berries?", "answer": "Right before serving, then dry them thoroughly on a towel. Washing early makes them mould."}, {"question": "Which berries are best for a cheese board?", "answer": "Blackberries and raspberries for tartness and colour, strawberries for size, blueberries for durability. A mix of two looks better than all four."}, {"question": "Do I halve strawberries?", "answer": "Yes — lengthwise, with the green top left on."}, {"question": "How much per person?", "answer": "2–3 oz across all types."}, {"question": "How do I stop them bleeding onto the cheese?", "answer": "Dry them properly, and give them their own small dish or a clear space rather than nestling them against soft cheese."}]"
+faq: "[{"question": "When should I wash berries?", "answer": "Right before serving, then dry them thoroughly on a towel. Washing early makes them mold."}, {"question": "Which berries are best for a cheese board?", "answer": "Blackberries and raspberries for tartness and color, strawberries for size, blueberries for durability. A mix of two looks better than all four."}, {"question": "Do I halve strawberries?", "answer": "Yes — lengthwise, with the green top left on."}, {"question": "How much per person?", "answer": "2–3 oz across all types."}, {"question": "How do I stop them bleeding onto the cheese?", "answer": "Dry them properly, and give them their own small dish or a clear space rather than nestling them against soft cheese."}]"
 ---
 
 ## The short version
 
 The four board berries — strawberry, raspberry, blackberry, blueberry — do the
-same job: sharp acid and strong colour against pale fat. Rinse them at the last
+same job: sharp acid and strong color against pale fat. Rinse them at the last
 possible moment and dry them properly, or they'll leak onto everything.
 
 ## What it is
@@ -36,7 +36,7 @@ stacked. **Blackberries** are the most tannic, with a faint winey depth.
 **Look:** the strongest reds, purples and blacks available on any board
 
 Anthocyanins are the mechanism, and they do two jobs. They're the pigments that
-give berries their intensity — the deepest colours you can put next to cream and
+give berries their intensity — the deepest colors you can put next to cream and
 tan cheese — and they carry a mild astringency that, with the acid, cuts fat
 more sharply than a grape does.
 
@@ -52,7 +52,7 @@ more sharply than a grape does.
 | **Prosciutto** | Strawberries and prosciutto is less obvious than melon and just as good. |
 | **Champagne, prosecco, rosé** | Bubbles and berries. |
 
-**Skip it with:** strongly savoury or smoked items — berries are a sweet-corner
+**Skip it with:** strongly savory or smoked items — berries are a sweet-corner
 fruit and they clash with smoked fish or spiced sausage.
 
 ## How to prep it for the board
@@ -60,15 +60,15 @@ fruit and they clash with smoked fish or spiced sausage.
 1. **Rinse at the last minute and dry thoroughly.** This is the whole page. Wet
    berries bleed onto cheese and turn crackers soggy. Lay them on a towel and
    pat.
-2. **Never rinse in advance and store wet** — they go mouldy within hours.
+2. **Never rinse in advance and store wet** — they go moldy within hours.
 3. **Halve strawberries lengthwise**, leaving the green top on. Leave the other
    three whole.
 4. **Group by type in small clusters** rather than mixing them into a scatter.
-   Four separate colour blocks read as composed; a mixed pile reads as trail
+   Four separate color blocks read as composed; a mixed pile reads as trail
    mix.
 5. **Serve 2–3 oz per person.**
 6. **Put them at the sweet end**, near the soft cheeses and the honey.
-7. **Fix:** one mouldy berry contaminates the punnet fast — sort them before
+7. **Fix:** one moldy berry contaminates the punnet fast — sort them before
    they go anywhere near the board.
 
 ## What to buy
@@ -92,10 +92,10 @@ berries.
 
 **When should I wash berries?**
 Right before serving, then dry them thoroughly on a towel. Washing early makes
-them mould.
+them mold.
 
 **Which berries are best for a cheese board?**
-Blackberries and raspberries for tartness and colour, strawberries for size,
+Blackberries and raspberries for tartness and color, strawberries for size,
 blueberries for durability. A mix of two looks better than all four.
 
 **Do I halve strawberries?**

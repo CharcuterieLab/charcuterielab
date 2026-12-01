@@ -67,7 +67,7 @@ cheese against salami is a bad bite. Keep it on the sweet half of the board.
    dessert crackers — not beside the meat.
 5. **Buy plain Wensleydale too if you're curious** — the unfruited version is a
    good, honest cheese that almost nobody outside Yorkshire buys.
-6. **Use it for holiday colour.** White with red flecks is the most seasonal
+6. **Use it for holiday color.** White with red flecks is the most seasonal
    thing in the cheese case.
 7. **Fix:** drying and crumbling apart? That's normal. Serve it as a rough pile
    rather than trying to keep it in a wedge.

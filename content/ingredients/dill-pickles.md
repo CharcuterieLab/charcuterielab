@@ -82,7 +82,7 @@ Dill and garlic travel across a board.
 **Label check:** refrigerated over shelf-stable, every time. Naturally fermented
 versions will say so and taste more complex.
 
-**Skip:** shelf-stable jars in the condiment aisle, and anything labelled "sweet"
+**Skip:** shelf-stable jars in the condiment aisle, and anything labeled "sweet"
 if you want acid.
 
 **Ranked picks:** our top-rated pickles for a board are **Mt. Olive Kosher Baby Dills** (4.5 out of 5), and the best refrigerated pick is **Claussen Kosher Dill Spears**. See [the full ranking of the best pickles](/blog/best-pickles-for-charcuterie/).

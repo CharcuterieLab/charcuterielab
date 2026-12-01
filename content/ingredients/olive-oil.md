@@ -45,7 +45,7 @@ oils are used cold.
 
 | Pair it with | Why it works |
 |---|---|
-| **Burrata** | The pairing that justifies the bottle. Cream with no seasoning meets fat with flavour, plus flaky salt. |
+| **Burrata** | The pairing that justifies the bottle. Cream with no seasoning meets fat with flavor, plus flaky salt. |
 | **Fresh mozzarella and ricotta** | Same logic. Very mild cheeses are a canvas for oil. |
 | **Baguette and crusty bread** | Oil, salt, bread. The Mediterranean's whole argument. |
 | **Flaky sea salt** | They're used together every time. Neither works as well alone. |
@@ -81,8 +81,8 @@ tomatoes, oil-cured olives. They bring their own.
 **Label check:** look for a **harvest date**, not just a best-before. Extra virgin
 in a dark glass bottle or tin, single-origin if possible.
 
-**Skip:** anything in a clear plastic bottle, and anything labelled "light" or
-"pure" olive oil — those are refined and have no flavour.
+**Skip:** anything in a clear plastic bottle, and anything labeled "light" or
+"pure" olive oil — those are refined and have no flavor.
 
 ## Quick FAQ
 

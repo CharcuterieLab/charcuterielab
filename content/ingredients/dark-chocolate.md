@@ -66,7 +66,7 @@ own corner.
 4. **Serve at room temperature.** Cold chocolate tastes of almost nothing.
 5. **Serve 0.5 oz per person.**
 6. **Finish with flaky salt** on a few shards.
-7. **Fix:** whitish bloom on the surface? That's cocoa butter, not mould. Harmless,
+7. **Fix:** whitish bloom on the surface? That's cocoa butter, not mold. Harmless,
    and it still tastes fine.
 
 ## What to buy

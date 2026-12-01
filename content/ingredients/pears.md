@@ -16,7 +16,7 @@ allergens: []
 tags: ["fruit", "fresh", "autumn", "blue cheese"]
 pairs_with: ["apples", "figs", "grapes", "gorgonzola", "parmigiano-reggiano", "candied-ginger", "nut-brittle", "comte", "brie", "honey", "rogue-river-blue", "roquefort", "stilton", "aged-gouda"]
 avoid_with: []
-faq: "[{"question": "How do I tell when a pear is ripe?", "answer": "Press the neck just below the stem. It should give slightly. Don't press the belly — by the time that's soft, the core is mush."}, {"question": "Which pear is best for a board?", "answer": "Bosc. It's firm enough to slice cleanly and holds its shape."}, {"question": "Pear or apple with blue cheese?", "answer": "Pear. It's softer and more floral, and it suits blue better than apple's sharpness."}, {"question": "Do I peel them?", "answer": "No — the skin adds colour and it's thin enough to eat."}, {"question": "How much per person?", "answer": "3–4 thin slices."}]"
+faq: "[{"question": "How do I tell when a pear is ripe?", "answer": "Press the neck just below the stem. It should give slightly. Don't press the belly — by the time that's soft, the core is mush."}, {"question": "Which pear is best for a board?", "answer": "Bosc. It's firm enough to slice cleanly and holds its shape."}, {"question": "Pear or apple with blue cheese?", "answer": "Pear. It's softer and more floral, and it suits blue better than apple's sharpness."}, {"question": "Do I peel them?", "answer": "No — the skin adds color and it's thin enough to eat."}, {"question": "How much per person?", "answer": "3–4 thin slices."}]"
 ---
 
 ## The short version
@@ -103,7 +103,7 @@ Pear. It's softer and more floral, and it suits blue better than apple's
 sharpness.
 
 **Do I peel them?**
-No — the skin adds colour and it's thin enough to eat.
+No — the skin adds color and it's thin enough to eat.
 
 **How much per person?**
 3–4 thin slices.

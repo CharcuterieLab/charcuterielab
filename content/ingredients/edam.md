@@ -27,7 +27,7 @@ sells the young one, which is why the cheese has the reputation it has.
 ## What it is
 
 Edam is made from partly skimmed milk, which is why it's lower in fat than
-gouda and firmer at the same age. It travelled well — the wax coating and low
+gouda and firmer at the same age. It traveled well — the wax coating and low
 moisture made it a staple of ships and colonial trade for centuries. Young Edam
 is sold at four to six weeks; aged Edam runs a year or more.
 

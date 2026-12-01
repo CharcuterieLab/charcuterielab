@@ -21,7 +21,7 @@ faq: "[{"question": "Why are Cantabrian anchovies so expensive?", "answer": "Lar
 ## The short version
 
 Two very different products. **Brown salt-cured anchovies** — the Cantabrian
-fillets in oil — are dense, savoury and expensive, and nothing like the harsh
+fillets in oil — are dense, savory and expensive, and nothing like the harsh
 strips on a cheap pizza. **White *boquerones*** are vinegar-cured, mild and
 bright. Both belong on boards; they do opposite jobs.
 
@@ -29,17 +29,17 @@ bright. Both belong on boards; they do opposite jobs.
 
 Salt-cured anchovies are packed in salt for six months to two years, then
 filleted and packed in oil. The long cure ferments the flesh, breaking proteins
-into free amino acids and producing enormous savoury depth. *Boquerones en
+into free amino acids and producing enormous savory depth. *Boquerones en
 vinagre* skip all of that — fresh anchovies marinated in vinegar and oil for a
 day or two, served white and firm.
 
-**Salt-cured:** deep reddish-brown, dense, intensely savoury and salty
-**Boquerones:** pale white-grey, firm, bright, sharply acidic
+**Salt-cured:** deep reddish-brown, dense, intensely savory and salty
+**Boquerones:** pale white-gray, firm, bright, sharply acidic
 **Look:** brown fillets glossy with oil; or white fillets in oil and parsley
 
 Fermentation is the mechanism behind the brown ones. Months in salt converts
 muscle protein into free glutamates — the same compounds that make aged
-parmesan and soy sauce taste savoury. That's why a good anchovy tastes of depth
+parmesan and soy sauce taste savory. That's why a good anchovy tastes of depth
 rather than just fish, and why it functions as a seasoning.
 
 ## What it pairs with — and why
@@ -55,7 +55,7 @@ rather than just fish, and why it functions as a seasoning.
 | **Fino sherry, Txakoli, cold beer** | Dry, saline and cold — the only register that survives this much salt. |
 
 **Skip it with:** delicate fresh cheeses and blue cheese. Anchovies are the most
-concentrated savoury item in this section and they flatten everything mild.
+concentrated savory item in this section and they flatten everything mild.
 
 ## How to prep it for the board
 

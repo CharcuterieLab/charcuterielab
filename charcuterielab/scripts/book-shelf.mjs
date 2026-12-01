@@ -99,7 +99,7 @@ export function shelfHtml(first, campaign, thumb = (x) => x, opts = {}) {
   return `<aside class="book-shelf" aria-label="Charcuterie Lab books" data-campaign="${esc(campaign)}">
     <p class="bs-eyebrow">${esc(opts.eyebrow || "The Charcuterie Lab books")}</p>
     <p class="bs-title">${esc(opts.head || lead.head)}</p>
-    <p class="bs-sub">${esc(opts.sub || lead.sub)}${opts.gift ? "" : " Full-colour paperback on Amazon."}</p>
+    <p class="bs-sub">${esc(opts.sub || lead.sub)}${opts.gift ? "" : " Full-color paperback on Amazon."}</p>
     ${opts.extra || ""}
     <ul class="bs-row">
       ${items}
@@ -320,7 +320,7 @@ async function planFor(path, html, found, root, boardBooks) {
   if (sec === "ingredients" || sec === "pairings") return { first: "guide", camp };
   if (sec === "gifts") {
     const key = slug ? matchBook(`${slug} ${title(html)}`) : "main";
-    return { first: ["plant", "keto", "two"].includes(key) ? key : "main", camp, opts: { gift: true, eyebrow: "Give a Charcuterie Lab book", head: "A gift for anyone who hosts", sub: "Full-colour paperbacks on Amazon, ready to wrap. Every board in them comes with its shopping list.", tag: ["plant", "keto", "two"].includes(key) ? "Fits this gift" : "" } };
+    return { first: ["plant", "keto", "two"].includes(key) ? key : "main", camp, opts: { gift: true, eyebrow: "Give a Charcuterie Lab book", head: "A gift for anyone who hosts", sub: "Full-color paperbacks on Amazon, ready to wrap. Every board in them comes with its shopping list.", tag: ["plant", "keto", "two"].includes(key) ? "Fits this gift" : "" } };
   }
   if (sec === "dietary") {
     const key = slug ? matchBook(slug) : "plant";

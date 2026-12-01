@@ -36,7 +36,7 @@ fennel, black pepper, mint or chickpeas.
 **Look:** sandy brown rubble flecked with sesame
 
 The mechanism is aroma in a dry form. Wet condiments — jam, honey, mustard —
-add flavour but also moisture, which is why they need their own dish and a knife.
+add flavor but also moisture, which is why they need their own dish and a knife.
 Dukkah delivers as much aroma with no moisture at all, so it can be sprinkled
 directly over cheese without softening anything it touches.
 
@@ -45,7 +45,7 @@ directly over cheese without softening anything it touches.
 | Pair it with | Why it works |
 |---|---|
 | **Burrata** | Sprinkle it over the top with olive oil. Cream, spice, crunch — the best three-ingredient plate on any board. |
-| **Labneh and thick yoghurt** | The traditional partner. Spice and grit against thick tang. |
+| **Labneh and thick yogurt** | The traditional partner. Spice and grit against thick tang. |
 | **Fresh goat cheese** | Roll a log in dukkah. Herbaceous, crunchy, and it looks deliberate. |
 | **Olive oil and bread** | The original service. A bowl of each, and good bread. |
 | **Pita chips and flatbread** | Dip in oil, then dukkah. The whole point. |

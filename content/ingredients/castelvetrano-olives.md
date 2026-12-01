@@ -15,7 +15,7 @@ allergens: []
 tags: ["olives", "italian", "sicilian", "beginner", "crowd-pleaser"]
 pairs_with: ["manchego", "burrata", "prosciutto-di-parma", "marcona-almonds", "fresh-mozzarella", "preserved-lemons", "boquerones", "lupini-beans"]
 avoid_with: []
-faq: "[{"question": "Why are Castelvetrano olives so green?", "answer": "They're cured briefly in mild brine rather than aged, which preserves the natural green colour and the firm texture."}, {"question": "Are Castelvetrano olives salty?", "answer": "Much less than most. They're buttery and mild, which is why they suit people who usually avoid olives."}, {"question": "Should I buy them pitted?", "answer": "No, if you can avoid it. Pitted versions are softer and less flavourful. Put out a bowl for pits instead."}, {"question": "What cheese goes with Castelvetrano olives?", "answer": "Burrata and fresh mozzarella, manchego, and aged pecorino."}, {"question": "How much per person?", "answer": "About an ounce — four or five olives."}]"
+faq: "[{"question": "Why are Castelvetrano olives so green?", "answer": "They're cured briefly in mild brine rather than aged, which preserves the natural green color and the firm texture."}, {"question": "Are Castelvetrano olives salty?", "answer": "Much less than most. They're buttery and mild, which is why they suit people who usually avoid olives."}, {"question": "Should I buy them pitted?", "answer": "No, if you can avoid it. Pitted versions are softer and less flavorful. Put out a bowl for pits instead."}, {"question": "What cheese goes with Castelvetrano olives?", "answer": "Burrata and fresh mozzarella, manchego, and aged pecorino."}, {"question": "How much per person?", "answer": "About an ounce — four or five olives."}]"
 ---
 
 ## The short version
@@ -29,7 +29,7 @@ noticing.
 
 The Nocellara del Belice variety from Castelvetrano in western Sicily, cured
 briefly in a mild brine rather than aged in salt or oil. The short cure is why
-they keep their colour and their crunch. Sold with pits in, usually in brine.
+they keep their color and their crunch. Sold with pits in, usually in brine.
 
 **Taste:** buttery, mildly salty, faintly sweet, almost no bitterness
 **Texture:** firm and meaty, snaps rather than yields
@@ -64,7 +64,7 @@ sold.
 4. **Serve them cold or at room temperature** — both work, room temperature is
    better.
 5. **Serve 1 oz per person.**
-6. **Leave the pits in.** Pitted Castelvetranos are softer and less flavourful.
+6. **Leave the pits in.** Pitted Castelvetranos are softer and less flavorful.
 7. **Fix:** too mild? Warm them with olive oil, garlic and lemon zest for five
    minutes. It wakes them up.
 
@@ -78,10 +78,10 @@ sold.
 | **Pitted Castelvetrano** | Grocery | Convenient but softer and blander. Buy with pits if you can. |
 | **Castelvetrano with citrus and herbs** | Olive bars | Marinated versions. Good, and they look better in a bowl. |
 
-**Label check:** they should be bright green, not olive-drab. Dull colour means
+**Label check:** they should be bright green, not olive-drab. Dull color means
 they've been sitting or are a different variety sold under the name.
 
-**Skip:** anything labelled "green olives" generically — a Castelvetrano is worth
+**Skip:** anything labeled "green olives" generically — a Castelvetrano is worth
 paying for by name.
 
 **Ranked picks:** our top-rated olives is **Mezzetta Castelvetrano Olives** (4.7 out of 5), and the best value is **Trader Joe's Organic Conversation Olive Trio**. See [the full ranking of the best olives](/blog/best-olives-for-charcuterie/).
@@ -90,14 +90,14 @@ paying for by name.
 
 **Why are Castelvetrano olives so green?**
 They're cured briefly in mild brine rather than aged, which preserves the natural
-green colour and the firm texture.
+green color and the firm texture.
 
 **Are Castelvetrano olives salty?**
 Much less than most. They're buttery and mild, which is why they suit people who
 usually avoid olives.
 
 **Should I buy them pitted?**
-No, if you can avoid it. Pitted versions are softer and less flavourful. Put out
+No, if you can avoid it. Pitted versions are softer and less flavorful. Put out
 a bowl for pits instead.
 
 **What cheese goes with Castelvetrano olives?**

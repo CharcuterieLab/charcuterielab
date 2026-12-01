@@ -5,7 +5,7 @@ section: "ingredients"
 category: "Pickles, Olives & Briny"
 board_role: "Bright pink acid"
 role_group: "Pickles"
-excerpt: "Fifteen minutes of work, one dollar, and the most striking colour on the board. Sharp enough to cut anything and pretty enough to lead with."
+excerpt: "Fifteen minutes of work, one dollar, and the most striking color on the board. Sharp enough to cut anything and pretty enough to lead with."
 date: 2026-09-07
 updated: 2026-09-07
 price_tier: "$"
@@ -15,7 +15,7 @@ allergens: []
 tags: ["pickles", "budget", "make-ahead", "mexican", "vegetarian"]
 pairs_with: ["fresh-chevre", "burrata", "prosciutto-di-parma", "hummus", "aged-cheddar", "tinned-mackerel", "capers", "cream-cheese"]
 avoid_with: []
-faq: "[{"question": "How do you make pickled red onions?", "answer": "Slice one red onion thin, cover with 1/2 cup vinegar, 1/2 cup hot water, 1 tbsp sugar and 1.5 tsp salt. Ready in 20 minutes."}, {"question": "Why do they turn pink?", "answer": "The vinegar's acid reacts with anthocyanin pigments in the onion skin, shifting the colour from purple to bright magenta."}, {"question": "How long do they keep?", "answer": "Two to three weeks in the fridge, best in the first few days."}, {"question": "What do they go with?", "answer": "Fresh goat cheese, burrata, cured meat, hummus and smoked salmon."}, {"question": "Do I need a mandoline?", "answer": "It helps. Thin slices pickle faster, taste milder and turn a better colour."}]"
+faq: "[{"question": "How do you make pickled red onions?", "answer": "Slice one red onion thin, cover with 1/2 cup vinegar, 1/2 cup hot water, 1 tbsp sugar and 1.5 tsp salt. Ready in 20 minutes."}, {"question": "Why do they turn pink?", "answer": "The vinegar's acid reacts with anthocyanin pigments in the onion skin, shifting the color from purple to bright magenta."}, {"question": "How long do they keep?", "answer": "Two to three weeks in the fridge, best in the first few days."}, {"question": "What do they go with?", "answer": "Fresh goat cheese, burrata, cured meat, hummus and smoked salmon."}, {"question": "Do I need a mandoline?", "answer": "It helps. Thin slices pickle faster, taste milder and turn a better color."}]"
 ---
 
 ## The short version
@@ -35,11 +35,11 @@ it keeps two or three weeks and is at its best in the first few days.
 **Texture:** tender-crisp ribbons
 **Look:** vivid magenta-pink strands
 
-The mechanism is acid changing both flavour and colour. The vinegar tames the
+The mechanism is acid changing both flavor and color. The vinegar tames the
 onion's harsh sulphur compounds — raw onion is aggressive, pickled onion is
 bright — and it also reacts with the anthocyanins in the skin, which is why the
-colour shifts from purple to hot pink. You get a functional acid and a visual
-centrepiece from one jar.
+color shifts from purple to hot pink. You get a functional acid and a visual
+centerpiece from one jar.
 
 ## What it pairs with — and why
 
@@ -48,7 +48,7 @@ centrepiece from one jar.
 | **Fresh goat cheese** | Pink against white, sharp against tangy. The prettiest and easiest pairing on this list. |
 | **Burrata** | Cream with no acid meeting acid with no fat. Scatter them over the top. |
 | **Prosciutto and cured meat** | Salt and fat cut cleanly, without the sweetness a chutney would bring. |
-| **Hummus and dips** | Scattered on top for colour and sharpness — the standard mezze finish. |
+| **Hummus and dips** | Scattered on top for color and sharpness — the standard mezze finish. |
 | **Aged cheddar** | Sharp on sharp, with the onion's residual sweetness bridging. |
 | **Smoked salmon and cream cheese** | The bagel board. Onion is already part of it. |
 
@@ -91,7 +91,7 @@ sugar and 1.5 tsp salt. Ready in 20 minutes.
 
 **Why do they turn pink?**
 The vinegar's acid reacts with anthocyanin pigments in the onion skin, shifting
-the colour from purple to bright magenta.
+the color from purple to bright magenta.
 
 **How long do they keep?**
 Two to three weeks in the fridge, best in the first few days.
@@ -100,4 +100,4 @@ Two to three weeks in the fridge, best in the first few days.
 Fresh goat cheese, burrata, cured meat, hummus and smoked salmon.
 
 **Do I need a mandoline?**
-It helps. Thin slices pickle faster, taste milder and turn a better colour.
+It helps. Thin slices pickle faster, taste milder and turn a better color.

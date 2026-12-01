@@ -36,7 +36,7 @@ outer paste, but doesn't penetrate far.
 **Texture:** semi-soft, smooth, springy, easy to slice
 **Look:** stark white paste with a vivid purple-violet rind
 
-Colour is the mechanism, and it's honest about being mostly visual. The wine
+Color is the mechanism, and it's honest about being mostly visual. The wine
 bath contributes a light fruity note at the very edge and dyes the rind
 dramatically — but the cheese underneath is a mild pressed goat cheese. That's
 not a criticism: a board needs one item that stops the eye, and white paste

@@ -16,7 +16,7 @@ allergens: ["dairy", "tree nuts"]
 tags: ["italian", "herb", "green", "vegetarian", "dips"]
 pairs_with: ["fresh-mozzarella", "burrata", "sun-dried-tomatoes", "focaccia", "prosciutto-di-parma", "pecorino-toscano", "ciabatta"]
 avoid_with: []
-faq: "[{"question": "Is jarred pesto any good?", "answer": "Shelf-stable jarred pesto is dull and often brown. Refrigerated tub pesto from the deli case is much closer to fresh and is what to buy."}, {"question": "Why does my pesto turn brown on the board?", "answer": "Basil oxidises. Spoon it out just before serving and film the top with olive oil, and it holds its colour for a couple of hours."}, {"question": "What cheese goes with pesto?", "answer": "Fresh mozzarella and burrata above all, then hard sheep cheeses like pecorino. Not blue cheese."}, {"question": "Is pesto vegetarian?", "answer": "Usually not strictly — traditional pesto uses Parmigiano-Reggiano, which is made with animal rennet. Vegetarian versions exist and say so on the label."}, {"question": "How much per person?", "answer": "About half an ounce. It is a condiment, not a dip."}]"
+faq: "[{"question": "Is jarred pesto any good?", "answer": "Shelf-stable jarred pesto is dull and often brown. Refrigerated tub pesto from the deli case is much closer to fresh and is what to buy."}, {"question": "Why does my pesto turn brown on the board?", "answer": "Basil oxidizes. Spoon it out just before serving and film the top with olive oil, and it holds its color for a couple of hours."}, {"question": "What cheese goes with pesto?", "answer": "Fresh mozzarella and burrata above all, then hard sheep cheeses like pecorino. Not blue cheese."}, {"question": "Is pesto vegetarian?", "answer": "Usually not strictly — traditional pesto uses Parmigiano-Reggiano, which is made with animal rennet. Vegetarian versions exist and say so on the label."}, {"question": "How much per person?", "answer": "About half an ounce. It is a condiment, not a dip."}]"
 ---
 
 ## The short version
@@ -47,9 +47,9 @@ one item that smells like something, and it lifts a table of salt and fat.
 
 | Pair it with | Why it works |
 |---|---|
-| **Fresh mozzarella** | Milk with no flavour of its own against the loudest herb on the board. The caprese logic without the tomato. |
+| **Fresh mozzarella** | Milk with no flavor of its own against the loudest herb on the board. The caprese logic without the tomato. |
 | **Burrata** | Cream pooling into green oil. Visually the best thing you can do with a spoonful of pesto. |
-| **Sun-dried tomatoes** | Concentrated sweet-savoury against fresh and grassy. Both are intense; neither cancels the other. |
+| **Sun-dried tomatoes** | Concentrated sweet-savory against fresh and grassy. Both are intense; neither cancels the other. |
 | **Focaccia and ciabatta** | Oily bread for an oily sauce. Bread is the delivery system pesto was built for. |
 | **Prosciutto** | Salt and fat cut by garlic and acid. Wrap a strip around a torn piece of bread with pesto underneath. |
 | **Pecorino toscano** | Sheep cheese is already in the sauce, so more of it beside is a deepening rather than a clash. |
@@ -94,8 +94,8 @@ Shelf-stable jarred pesto is dull and often brown. Refrigerated tub pesto from t
 deli case is much closer to fresh and is what to buy.
 
 **Why does my pesto turn brown on the board?**
-Basil oxidises. Spoon it out just before serving and film the top with olive oil,
-and it holds its colour for a couple of hours.
+Basil oxidizes. Spoon it out just before serving and film the top with olive oil,
+and it holds its color for a couple of hours.
 
 **What cheese goes with pesto?**
 Fresh mozzarella and burrata above all, then hard sheep cheeses like pecorino. Not

@@ -32,7 +32,7 @@ Sold whole and deseeded in jars, in mild and hot versions. Similar peppers are
 sold as "sweet piquanté", "goldew", or generically as sweet cherry peppers.
 
 **Taste:** sweet, tangy, with warm chilli heat behind
-**Texture:** firm and crisp, with a hollow centre
+**Texture:** firm and crisp, with a hollow center
 **Look:** small bright red globes, glossy
 
 The mechanism is sweetness carrying heat. Sugar in the brine blunts the capsaicin

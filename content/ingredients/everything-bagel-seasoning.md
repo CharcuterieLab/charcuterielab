@@ -3,7 +3,7 @@ title: "Everything Bagel Seasoning"
 slug: "everything-bagel-seasoning"
 section: "ingredients"
 category: "Finishing Touches"
-board_role: "Savoury seed finish"
+board_role: "Savory seed finish"
 role_group: "Salt & spice"
 excerpt: "Sesame, poppy, garlic, onion and salt. Three dollars, no prep, and it makes plain cream cheese and smoked salmon look like someone planned them."
 date: 2026-09-08
@@ -28,7 +28,7 @@ about three dollars and requires no skill at all.
 ## What it is
 
 A dry blend, sold everywhere now. The two seeds provide texture and toasted oil
-flavour, the dried alliums provide savouriness, and the flaked salt does what salt
+flavor, the dried alliums provide savoriness, and the flaked salt does what salt
 does. Good versions use larger salt flakes and whole seeds rather than dust.
 
 **Taste:** toasted sesame, sharp dried garlic and onion, and a lot of salt
@@ -37,8 +37,8 @@ does. Good versions use larger salt flakes and whole seeds rather than dust.
 
 The mechanism is contrast on a flat surface. Soft spreads have no texture and no
 visual interest, and the tongue reads them as one continuous thing. Scattering
-something crunchy and savoury across the top gives every bite two textures and a
-sharp savoury edge, which is why a spoonful of seasoned cream cheese tastes like
+something crunchy and savory across the top gives every bite two textures and a
+sharp savory edge, which is why a spoonful of seasoned cream cheese tastes like
 more work than it was.
 
 ## What it pairs with — and why
@@ -47,12 +47,12 @@ more work than it was.
 |---|---|
 | **Cream cheese** | The obvious one, and it is obvious because it works. Neutral fat carrying salt and toasted seed. |
 | **Smoked salmon** | The bagel board without the bagel. Salt, smoke, allium and seed is a complete idea. |
-| **Labneh** | Cool sour dairy under a savoury crust. Better than the cream cheese version, honestly. |
+| **Labneh** | Cool sour dairy under a savory crust. Better than the cream cheese version, honestly. |
 | **Whipped feta** | Already salty, so use a lighter hand. The seeds are what it is missing. |
-| **Bagel chips** | Circular, and it works. Doubles the seasoning without adding a new flavour. |
+| **Bagel chips** | Circular, and it works. Doubles the seasoning without adding a new flavor. |
 | **Cucumber and vegetable bases** | Water and crunch under salt and oil. The lightest thing on the board. |
 
-**Skip it with:** anything sweet, and any cheese with its own strong flavour. Blue
+**Skip it with:** anything sweet, and any cheese with its own strong flavor. Blue
 cheese with everything seasoning is just noise.
 
 ## How to prep it for the board

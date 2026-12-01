@@ -394,7 +394,7 @@ ${FILTER_JS}`
 // Alt text for the board photo (10 Nov 2026). "<name>: the finished board"
 // said nothing about the picture, and board searches are image-led, so the
 // alt now names the board and the first few things actually on it. Item names
-// keep their own capitalisation (Parmigiano-Reggiano, Époisses) and lose any
+// keep their own capitalization (Parmigiano-Reggiano, Époisses) and lose any
 // "or ..." alternative, bracket or pairing note, which belong on the page and
 // not in alt text.
 function boardAlt(b) {
@@ -975,7 +975,12 @@ ${lines.map((l, i) => `<text x="600" y="${y0 + i * 68}" text-anchor="middle" fon
 export function worldBookPage(h, boards) {
   const W = WORLD_BOOK;
   const world = boards.filter((b) => b.book === "world");
-  const regions = [["Europe", ["01", "02", "03", "04", "05"]], ["The Mediterranean & North Africa", ["06", "07"]], ["Asia", ["08", "09", "10", "11", "12"]], ["The Americas & Caribbean", ["13", "14", "15", "16"]]];
+  const regions = [
+    ["Europe", ["01", "02", "03", "04", "05"], "Cured meats, mountain and farmhouse cheeses, mustards and hearty breads. These are closest to a classic charcuterie board, so they're the easiest place to start: most of the list is at a good supermarket deli."],
+    ["The Mediterranean & North Africa", ["06", "07"], "Dips, olives, warm flatbreads and spiced beef or lamb instead of pork. The Moroccan board leans on harissa and preserved lemons, jarred staples that keep for months."],
+    ["Asia", ["08", "09", "10", "11", "12"], "Pickles, dumplings, grilled meats and dipping sauces, with far less cheese and crackers. An Asian grocery covers most of it, and each board lists swaps for the harder-to-find items."],
+    ["The Americas & Caribbean", ["13", "14", "15", "16"], "Grilled meats, bright sauces like chimichurri and plenty of fresh fruit. These are boards for a crowd: big flavors, few fussy items, and most of it can be cooked or cut ahead."]
+  ];
   const byNum = new Map(world.map((b) => [b.number.slice(3), b]));
   const live = worldIsLive(W);
   return h.layout({
@@ -1005,7 +1010,7 @@ export function worldBookPage(h, boards) {
           <li>Plus a global pantry guide: what to buy at which kind of market</li>
         </ul>
       </div>
-      ${regions.map(([r, ns]) => `<div class="bl-section"><h2>${h.escapeHtml(r)}</h2><ul class="bl-grid bl-grid-3">${ns.map((n) => byNum.get(n)).filter(Boolean).map((b) => card(b, h)).join("\n")}</ul></div>`).join("\n")}
+      ${regions.map(([r, ns, blurb]) => `<div class="bl-section"><h2>${h.escapeHtml(r)}</h2>${blurb ? `<p>${h.escapeHtml(blurb)}</p>` : ""}<ul class="bl-grid bl-grid-3">${ns.map((n) => byNum.get(n)).filter(Boolean).map((b) => card(b, h)).join("\n")}</ul></div>`).join("\n")}
     </div>
   </section>
 ${h.newsletterPanel("world-email", "world_book_page")}

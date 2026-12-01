@@ -74,7 +74,7 @@ Dijon dominates.
 | **Maille Dijon originale** | Any grocery | The standard. Sharp, consistent, cheap. |
 | **Edmond Fallot Dijon** | Specialty, cheese shops | Stone-ground in Burgundy. Noticeably better. |
 | **Amora Dijon** | French delis | The everyday French supermarket brand. Very sharp. |
-| **Tarragon or green peppercorn Dijon** | Specialty | Flavoured versions. Good with pâté. |
+| **Tarragon or green peppercorn Dijon** | Specialty | Flavored versions. Good with pâté. |
 | **Honey Dijon** | Any grocery | Sweetened. Softer, and better with ham than with pâté. |
 
 **Label check:** the ingredients should include white wine or wine vinegar rather

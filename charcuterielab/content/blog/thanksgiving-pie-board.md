@@ -13,6 +13,11 @@ tags: "["thanksgiving pie board", "pie charcuterie board", "thanksgiving dessert
 
 # Thanksgiving Pie Board: How to Build a Dessert Board of Pies
 
+:::html
+<p class="bl-note" data-season-note data-from="2026-11-27" data-to="2027-09-01" hidden><strong>Thanksgiving 2026 is over.</strong> Planning the next one? See <a href="/holidays/christmas/">Christmas charcuterie boards</a> or <a href="/holidays/new-years-eve/">New Year's Eve boards</a>.</p>
+<script>(function(){try{var e=document.querySelector("[data-season-note]"),t=new Date().toISOString().slice(0,10);if(e&&t>=e.dataset.from&&t<e.dataset.to)e.hidden=false}catch(x){}})();</script>
+:::
+
 > **Quick Answer:** Serve **3 or 4 pies** cut into small wedges, with toppings. Cut each pie into **12 to 16 slices** so guests try two or three. Plan **3 pies for 12**, and keep cream pies cold until serving.
 
 ## Why a pie board works

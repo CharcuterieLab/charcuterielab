@@ -279,7 +279,7 @@ export function createBoard(data) {
   // Returns { amount, note } for one item.
   // The site-wide quantity standard (same as the Party Planner, scripts/party.mjs):
   // meat and cheese per guest 2 oz before a meal, 3 oz as the party food, 4 oz
-  // as the meal; +10% from 20 guests, because crowds eat the favourites first.
+  // as the meal; +10% from 20 guests, because crowds eat the favorites first.
   const PER_GUEST = { app: 2, main: 3, meal: 4 };
   const CRACKERS = { app: 7, main: 11, meal: 13 };
   const buffer = (g) => (g >= 20 ? 1.1 : 1);

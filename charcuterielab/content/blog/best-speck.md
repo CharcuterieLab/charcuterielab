@@ -63,7 +63,7 @@ Speck is prosciutto's smoky Alpine cousin: a ham that's both lightly smoked and 
 
 :::html
 <h2 id="how-to-choose">How to buy and serve speck</h2>
-<ul class="sk-checks"><li><strong>Look for the seal.</strong> The consortium&#x27;s &quot;Speck Alto Adige PGI/IGP&quot; mark guarantees it was made and inspected in South Tyrol.</li><li><strong>Slice it paper-thin.</strong> Like prosciutto. Thick slices taste chewy and too smoky.</li><li><strong>Keep the fat.</strong> The white rim carries flavor; don&#x27;t trim it.</li><li><strong>Pair it Alpine.</strong> Rye or dark bread, mountain cheeses like Gruyère and Comté, pickles, apples and horseradish.</li><li><strong>Pour Gewürztraminer.</strong> culture calls a floral Gewürztraminer from Alto Adige the most traditional match; a dry Riesling or a pilsner also works.</li></ul>
+<ul class="sk-checks"><li><strong>Look for the seal.</strong> The consortium&#x27;s &quot;Speck Alto Adige PGI/IGP&quot; mark guarantees it was made and inspected in South Tyrol.</li><li><strong>Slice it paper-thin.</strong> Like prosciutto. Thick slices taste chewy and too smoky.</li><li><strong>Keep the fat.</strong> The white rim carries flavor; don&#x27;t trim it.</li><li><strong>Pair it Alpine.</strong> Rye or dark bread, mountain cheeses like Gruyère and Comté, pickles, apples and horseradish.</li><li><strong>Pour Gewürztraminer.</strong> <em>Culture</em> magazine calls a floral Gewürztraminer from Alto Adige the most traditional match; a dry Riesling or a pilsner also works.</li></ul>
 <p class="sk-note">More: the <a href="/ingredients/speck/">speck guide</a>, the <a href="/blog/best-prosciutto-brands/">best prosciutto brands</a> and <a href="/blog/italian-cured-meats/">Italian cured meats, region by region</a>.</p>
 :::
 

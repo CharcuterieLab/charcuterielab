@@ -50,7 +50,7 @@ safe to put in front of guests who claim not to like spicy food.
 | **Chorizo** | Paprika, pork fat and chili. The board's whole Tex-Mex corner in two items. |
 | **Tortilla chips** | The right base — sturdy, salty, neutral. |
 | **Apples** | Crisp acid and sugar against heat and fat. It works better than people expect. |
-| **Honey** | Sweet against chili is a rule. A thread of honey over a cube of pepper jack converts sceptics. |
+| **Honey** | Sweet against chili is a rule. A thread of honey over a cube of pepper jack converts skeptics. |
 | **Pepper jelly** | Doubling down deliberately. Sweet, hot and sticky on mild cheese is a Southern classic. |
 
 **Skip it with:** fine cured ham, bloomy French cheese and delicate preserves. It
@@ -72,7 +72,7 @@ is a loud cheese in quiet company.
 | Product | Where | Notes |
 |---|---|---|
 | **Pepper jack block** | Any grocery | The default. Cheap and consistent. Buy a block, not slices. |
-| **Creamery pepper jack** | Cheese counters, farmers markets | Better milk and a longer make. Noticeably more flavour. |
+| **Creamery pepper jack** | Cheese counters, farmers markets | Better milk and a longer make. Noticeably more flavor. |
 | **Habanero jack** | Larger supermarkets | Genuinely hot. Label it on the board. |
 | **Dry Jack** | Cheese counters | Aged Monterey Jack, no peppers. Hard, nutty and much more interesting. |
 | **Queso fresco with chili** | Mexican grocers | Fresher, crumblier, saltier. A different route to the same idea. |

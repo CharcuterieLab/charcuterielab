@@ -46,10 +46,10 @@ the cheese.
 | Pair it with | Why it works |
 |---|---|
 | **Butter crackers (Ritz)** | The correct base. Salty, buttery, and soft enough not to fight the spread. |
-| **Pepper jelly** | Sweet heat over savoury fat — the two Southern staples, stacked. |
+| **Pepper jelly** | Sweet heat over savory fat — the two Southern staples, stacked. |
 | **Celery sticks** | The traditional lighter service. Cold, wet, crunchy against thick and rich. |
-| **Tomato jam** | Sweet-savoury against sharp and creamy. |
-| **Aged cheddar** | Same flavour in a different form; the contrast in texture is the point. |
+| **Tomato jam** | Sweet-savory against sharp and creamy. |
+| **Aged cheddar** | Same flavor in a different form; the contrast in texture is the point. |
 | **White bread, crusts off** | The sandwich it was invented for. Not board food, but worth knowing. |
 
 **Skip it with:** delicate aged cheeses and anything subtle. It's rich and sharp
@@ -62,7 +62,7 @@ and it takes over.
 2. **Make it:** 8 oz sharp cheddar grated on the large holes, 1/2 cup good
    mayonnaise, 4 oz diced pimentos drained, 1/4 tsp cayenne, black pepper.
 3. **Mix by hand, not in a processor.** Texture is the whole point.
-4. **Chill an hour** so it firms and the flavours settle.
+4. **Chill an hour** so it firms and the flavors settle.
 5. **Serve at cool room temperature**, in a bowl with a spreader.
 6. **Serve 1 oz per person.**
 7. **Fix:** too stiff? A spoonful more mayonnaise. Too loose? More grated cheese.

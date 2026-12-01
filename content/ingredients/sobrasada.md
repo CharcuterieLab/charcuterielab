@@ -21,7 +21,7 @@ faq: "[{"question": "Is sobrasada the same as 'nduja?", "answer": "Same idea, di
 
 ## The short version
 
-A soft, spreadable cured sausage from Mallorca, coloured deep orange by
+A soft, spreadable cured sausage from Mallorca, colored deep orange by
 pimentón. It's 'nduja's calmer cousin — paprika-sweet rather than chili-hot —
 and the traditional way to eat it is warmed onto bread with honey drizzled over.
 
@@ -38,7 +38,7 @@ IGP.
 **Look:** vivid orange-red paste, glossy with fat
 
 Paprika volume is the mechanism. Sobrasada carries so much pimentón that the
-spice functions as both preservative and bulk — it's what colours the fat,
+spice functions as both preservative and bulk — it's what colors the fat,
 carries the smoke, and keeps the paste stable. Where 'nduja gets its heat from
 Calabrian chili, sobrasada gets sweetness and smoke from Spanish paprika.
 

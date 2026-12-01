@@ -15,7 +15,7 @@ allergens: []
 tags: ["spanish", "peppers", "tapas", "vegan", "antipasto"]
 pairs_with: ["manchego", "fresh-chevre", "jamon-serrano", "anchovies", "roncal", "romesco"]
 avoid_with: []
-faq: "[{"question": "What is the difference between piquillo and roasted red peppers?", "answer": "Piquillos are a specific small Spanish variety roasted over wood fire and peeled by hand, never with water or lye. They are sweeter, deeper and firmer."}, {"question": "Are piquillo peppers spicy?", "answer": "No. The name means little beak, not little hot pepper. They are sweet with the faintest warmth."}, {"question": "What do you stuff piquillos with?", "answer": "Goat cheese, salt cod brandade, or tuna. Stuffed piquillos are a tapas standard and travel well to a board."}, {"question": "Is the DOP version worth it?", "answer": "Piquillo de Lodosa DOP costs more and is noticeably better — firmer flesh and more concentrated flavour."}, {"question": "How much per person?", "answer": "About three-quarters of an ounce, or one to two whole peppers."}]"
+faq: "[{"question": "What is the difference between piquillo and roasted red peppers?", "answer": "Piquillos are a specific small Spanish variety roasted over wood fire and peeled by hand, never with water or lye. They are sweeter, deeper and firmer."}, {"question": "Are piquillo peppers spicy?", "answer": "No. The name means little beak, not little hot pepper. They are sweet with the faintest warmth."}, {"question": "What do you stuff piquillos with?", "answer": "Goat cheese, salt cod brandade, or tuna. Stuffed piquillos are a tapas standard and travel well to a board."}, {"question": "Is the DOP version worth it?", "answer": "Piquillo de Lodosa DOP costs more and is noticeably better — firmer flesh and more concentrated flavor."}, {"question": "How much per person?", "answer": "About three-quarters of an ounce, or one to two whole peppers."}]"
 ---
 
 ## The short version
@@ -36,7 +36,7 @@ their own juices, and sold whole in jars or tins.
 **Look:** dark glossy red, small, pointed
 
 The mechanism is dry peeling. Ordinary roasted peppers are peeled in water baths,
-which pulls out sugar and flavour along with the skin and leaves them waterlogged.
+which pulls out sugar and flavor along with the skin and leaves them waterlogged.
 Piquillos are peeled by hand while dry, so everything the fire concentrated stays
 in the pepper. That single step is the entire difference in taste.
 
@@ -95,7 +95,7 @@ travel well to a board.
 
 **Is the DOP version worth it?**
 Piquillo de Lodosa DOP costs more and is noticeably better — firmer flesh and more
-concentrated flavour.
+concentrated flavor.
 
 **How much per person?**
 About three-quarters of an ounce, or one to two whole peppers.

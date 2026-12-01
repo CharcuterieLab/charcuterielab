@@ -7,7 +7,7 @@ the scannable format (.sk-* components, piloted on best-cheese-knife-sets).
 Reads content/blog/<slug>.md and rewrites it in place. Nothing is lost: every
 product's full write-up and sources move into a fold on its card, the score
 table and method move into the fold at the end, and any section the converter
-doesn't recognise is kept as-is. Already-converted files (containing ":::html")
+doesn't recognize is kept as-is. Already-converted files (containing ":::html")
 are skipped. Frontmatter is untouched, so titles, FAQ schema and URLs don't change.
 """
 import html as H, json, re, sys

@@ -27,7 +27,7 @@ interchangeable, and most board recipes mean the cold-smoked kind.
 ## What it is
 
 Cold-smoked salmon is salt-cured for hours to days, then smoked below about
-30°C — warm enough to flavour, too cool to cook. Hot-smoked salmon is smoked at
+30°C — warm enough to flavor, too cool to cook. Hot-smoked salmon is smoked at
 70–80°C and comes out fully cooked. Regional styles differ: Scottish is dry-
 cured and firm, Norwegian is milder and fattier, Nova is lightly brined.
 
@@ -62,7 +62,7 @@ Smoked salmon is expensive and delicate — give it its own corner.
 1. **Know which type you have.** Silky sheets are cold-smoked; flaky chunks are
    hot-smoked. Serve them differently.
 2. **Cold-smoked: drape slices in loose ribbons**, never flat-stacked. Lift from
-   the centre and let them fall.
+   the center and let them fall.
 3. **Hot-smoked: break into rough flakes** with a fork and pile them.
 4. **Temper only 15 minutes.** It should be cool, not cold — and never warm.
 5. **Serve 1–1.5 oz per person.**

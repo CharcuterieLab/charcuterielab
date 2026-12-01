@@ -37,7 +37,7 @@ any neglect. On a board it's used whole and mostly uneaten.
 **Look:** dark blue-green needles, four to six inch sprigs
 
 The mechanism is aroma without contact. Rosemary's oils are volatile enough that
-guests smell the board before they taste anything, which primes them for savoury
+guests smell the board before they taste anything, which primes them for savory
 food. Structurally, it's the only cheap ingredient stiff enough to bridge a gap
 between two piles without collapsing — so it does presentation work no soft herb
 can.
@@ -75,7 +75,7 @@ resinous eaten raw.
 | Product | Where | Notes |
 |---|---|---|
 | **Fresh rosemary clamshell** | Any grocery | A dollar or two, lasts two weeks in the fridge. |
-| **A rosemary plant** | Garden centre, grocery | Almost unkillable. Cheaper than three clamshells and always on hand. |
+| **A rosemary plant** | Garden center, grocery | Almost unkillable. Cheaper than three clamshells and always on hand. |
 | **Fresh thyme** | Grocery | Softer and finer. Better scattered than laid. Has its own page. |
 | **Bay leaves (fresh)** | Specialty, farmers markets | Glossy and dramatic. An underused alternative. |
 

@@ -47,7 +47,7 @@ dark red flecks against pale cheese make a board look composed.
 | **Stilton and blue cheese** | Sharp acid rather than flat sugar against the salt — a cleaner pairing than dates make. |
 | **Aged cheddar** | The classic. Cheddar with dried cherries is sold as one product for a reason. |
 | **Fresh goat cheese** | Roll a goat cheese log in chopped dried cherries and pistachios; it's a standard for good reason. |
-| **Walnuts and pecans** | Tannin and tart, the flavour base of every good trail mix. |
+| **Walnuts and pecans** | Tannin and tart, the flavor base of every good trail mix. |
 | **Duck prosciutto and game meats** | Cherry with duck is a classical pairing; dried is the board-friendly version. |
 | **Dark chocolate** | The dessert corner. Tart cuts sweet. |
 
@@ -79,7 +79,7 @@ burrata or mozzarella.
 **Label check:** check for added sugar and oil. A little sugar is standard; a lot
 means candy. Sunflower oil is used to stop clumping and is fine.
 
-**Skip:** anything labelled "cherry flavoured fruit pieces" — usually apple.
+**Skip:** anything labeled "cherry flavored fruit pieces" — usually apple.
 
 **Our buyer's guide:** see [the best dried fruit](/blog/best-dried-fruit-for-charcuterie/).
 

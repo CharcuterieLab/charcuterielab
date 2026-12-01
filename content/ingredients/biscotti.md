@@ -52,7 +52,7 @@ topping the way a cracker carries cheese.
 | **Gorgonzola** | Unexpected and good — sweet nutty biscuit against salt and funk, the same logic as honey. |
 | **Vin santo, dessert wine, espresso** | The traditional service, and the point of the texture. |
 
-**Skip it with:** savoury cheese and cured meat. Biscotti are sweet and belong at
+**Skip it with:** savory cheese and cured meat. Biscotti are sweet and belong at
 the end.
 
 ## How to prep it for the board

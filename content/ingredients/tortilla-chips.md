@@ -30,7 +30,7 @@ plain one whenever somebody at the table avoids wheat.
 
 Nixtamalised corn — cooked in an alkaline solution, hulled and ground — pressed
 into tortillas, cut and fried. The nixtamal step is what gives real corn chips
-their flavour and is the difference between a tortilla chip and a corn snack.
+their flavor and is the difference between a tortilla chip and a corn snack.
 
 **Taste:** toasted corn, salt, a faint lime note from the nixtamal
 **Texture:** hard, brittle, snapping cleanly
@@ -53,7 +53,7 @@ cracker crumbles.
 | **Queso fresco** | Fresh, mild and milky against toasted corn. Traditional and correct. |
 | **Hummus** | Not traditional at all, and it works — a thick dip needs a strong scoop more than it needs a matching cuisine. |
 
-**Skip it with:** delicate bloomy cheese and fine dry-cured ham. The corn flavour
+**Skip it with:** delicate bloomy cheese and fine dry-cured ham. The corn flavor
 is stronger than either.
 
 ## How to prep it for the board
@@ -73,7 +73,7 @@ is stronger than either.
 | Product | Where | Notes |
 |---|---|---|
 | **Restaurant-style thick tortilla chips** | Any grocery | The default and the right choice. Sturdy enough for anything. |
-| **Blue corn chips** | Larger supermarkets, health food shops | Nuttier, and a genuinely different colour on the board. |
+| **Blue corn chips** | Larger supermarkets, health food shops | Nuttier, and a genuinely different color on the board. |
 | **Local tortilleria chips** | Mexican grocers | Fried that morning. Not comparable to a bag. |
 | **Lightly salted or unsalted chips** | Any grocery | Better beside salty cheese and cured meat. |
 | **Scoop-shaped chips** | Any grocery | Ugly, and unbeatable for thick dips on a family board. |
@@ -81,7 +81,7 @@ is stronger than either.
 **Label check:** corn, oil, salt, and lime or calcium hydroxide. That last one means
 real nixtamal.
 
-**Skip:** flavoured chips. Ranch and chili-lime dust fights everything on a board.
+**Skip:** flavored chips. Ranch and chili-lime dust fights everything on a board.
 
 **Ranked picks:** for a warm dip, our top-rated store-bought queso is **Marketside Queso Blanco** (4.5 out of 5). See [the full ranking of the best queso](/blog/best-queso/).
 

@@ -3,7 +3,7 @@ title: "Pickled Beets"
 slug: "pickled-beets"
 section: "ingredients"
 category: "Pickles, Olives & Briny"
-board_role: "Sweet-sour colour"
+board_role: "Sweet-sour color"
 role_group: "Pickles"
 excerpt: "Earthy, sweet and sharply sour, and the only deep magenta thing you can put on a board. Serve them well drained and in their own dish."
 date: 2026-09-08
@@ -12,17 +12,17 @@ price_tier: "$"
 serving_per_person: "0.75 oz"
 prep_time: "3 minutes"
 allergens: []
-tags: ["nordic", "pickles", "vegan", "budget", "colour"]
+tags: ["nordic", "pickles", "vegan", "budget", "color"]
 pairs_with: ["fresh-chevre", "gravlax", "rye-crispbread", "smoked-trout", "walnuts", "dill-pickles"]
 avoid_with: []
-faq: "[{"question": "Do pickled beets go on a charcuterie board?", "answer": "Yes, particularly a Nordic or smoked-fish board. They bring sweetness, acid and the only real colour most boards have."}, {"question": "Will they stain everything?", "answer": "Yes, if you let them. Drain and blot them, serve them in their own dish and keep them off bare wood."}, {"question": "What cheese goes with pickled beets?", "answer": "Fresh goat cheese above all. The classic beetroot and chevre pairing works exactly as well on a board as on a plate."}, {"question": "What is the difference between pickled and roasted beets?", "answer": "Pickled beets are cooked then held in vinegar brine, so they are sharp. Roasted beets are sweeter and softer and need dressing."}, {"question": "How much per person?", "answer": "About three-quarters of an ounce."}]"
+faq: "[{"question": "Do pickled beets go on a charcuterie board?", "answer": "Yes, particularly a Nordic or smoked-fish board. They bring sweetness, acid and the only real color most boards have."}, {"question": "Will they stain everything?", "answer": "Yes, if you let them. Drain and blot them, serve them in their own dish and keep them off bare wood."}, {"question": "What cheese goes with pickled beets?", "answer": "Fresh goat cheese above all. The classic beetroot and chevre pairing works exactly as well on a board as on a plate."}, {"question": "What is the difference between pickled and roasted beets?", "answer": "Pickled beets are cooked then held in vinegar brine, so they are sharp. Roasted beets are sweeter and softer and need dressing."}, {"question": "How much per person?", "answer": "About three-quarters of an ounce."}]"
 ---
 
 ## The short version
 
 Cooked beetroot held in sweetened vinegar. They taste earthy and sweet with a hard
 sour edge, and they are the only ingredient that will put a genuine deep magenta on
-your board. Every other colour on a charcuterie board is some version of brown,
+your board. Every other color on a charcuterie board is some version of brown,
 cream or red. Serve them drained, in their own dish, and they will not ruin
 anything.
 
@@ -46,7 +46,7 @@ beside them, which on a board means cheese.
 
 | Pair it with | Why it works |
 |---|---|
-| **Fresh goat cheese** | The pairing everything else here is measured against. Chalky lactic tang against earth and sugar, and the colours are spectacular together. |
+| **Fresh goat cheese** | The pairing everything else here is measured against. Chalky lactic tang against earth and sugar, and the colors are spectacular together. |
 | **Gravlax** | Beetroot-cured salmon is a real dish for a reason. Dill, salt, sugar and beet all belong together. |
 | **Rye crispbread** | Dense sour rye is the traditional base and it will not go soggy. |
 | **Smoked trout** | Smoke and earth, with the vinegar cutting the oil in the fish. |
@@ -86,7 +86,7 @@ usually mean a lot more sugar.
 
 **Do pickled beets go on a charcuterie board?**
 Yes, particularly a Nordic or smoked-fish board. They bring sweetness, acid and the
-only real colour most boards have.
+only real color most boards have.
 
 **Will they stain everything?**
 Yes, if you let them. Drain and blot them, serve them in their own dish and keep

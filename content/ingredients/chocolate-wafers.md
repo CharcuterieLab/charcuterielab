@@ -5,7 +5,7 @@ section: "ingredients"
 category: "Crackers & Breads"
 board_role: "Dark thin base"
 role_group: "Dessert base"
-excerpt: "Thin, dark and barely sweet — the only base that's the same colour as the board isn't. Excellent under mascarpone and surprisingly good with blue."
+excerpt: "Thin, dark and barely sweet — the only base that's the same color as the board isn't. Excellent under mascarpone and surprisingly good with blue."
 date: 2026-09-07
 updated: 2026-09-07
 price_tier: "$$"
@@ -48,15 +48,15 @@ actually resets the palate rather than compounding the richness.
 | **Mascarpone** | Bitter cocoa against sweet cream — the tiramisu relationship, in two components. |
 | **Gorgonzola and blue cheese** | Cocoa bitterness handles the fat, the light sugar handles the salt. Unexpected and one of the best pairings in this group. |
 | **Berries** | Dark base, red fruit, white cream. The best-looking sweet corner you can build. |
-| **Dark chocolate** | Same corner, same flavour, different texture. |
+| **Dark chocolate** | Same corner, same flavor, different texture. |
 | **Brandied cherries** | Black forest logic — cherry, chocolate, cream. |
 | **Espresso and dessert wine** | Bitter coffee and bitter cocoa reinforce each other, and a sweet wine supplies the sugar the wafer withholds. |
 
-**Skip it with:** savoury cheese and cured meat. Cocoa is unmistakably dessert.
+**Skip it with:** savory cheese and cured meat. Cocoa is unmistakably dessert.
 
 ## How to prep it for the board
 
-1. **Fan them near the sweet corner**, where the dark colour reads as deliberate.
+1. **Fan them near the sweet corner**, where the dark color reads as deliberate.
 2. **Serve them whole.** They're already thin and small.
 3. **Crumble a few** over mascarpone or ricotta — that's the best use.
 4. **Serve 0.5 oz per person** — two or three wafers.
@@ -72,7 +72,7 @@ actually resets the palate rather than compounding the richness.
 | **Thin chocolate wafers** | Grocery, baking aisle | The icebox-cake biscuit. Barely sweet and ideal. |
 | **Dark chocolate digestives** | British section, grocery | Thicker and coated on one side. Excellent with blue cheese. |
 | **Chocolate biscuits secs** | European delis | Thin, dark, lightly sweet. The best version. |
-| **Cocoa nib crackers** | Specialty, cheese shops | Savoury-leaning with real cocoa nibs. A genuine cheese cracker. |
+| **Cocoa nib crackers** | Specialty, cheese shops | Savory-leaning with real cocoa nibs. A genuine cheese cracker. |
 | **Chocolate-dipped shortbread** | Grocery, specialty | Richer, and better beside coffee than under cheese. |
 
 **Label check:** cocoa should be prominent and sugar shouldn't lead. A sweet

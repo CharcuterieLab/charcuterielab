@@ -21,7 +21,7 @@
     {
      "slug": "gluten-free-charcuterie-board",
      "name": "Gluten-Free Charcuterie Board",
-     "best_for": "A coeliac guest at a mixed table",
+     "best_for": "A celiac guest at a mixed table",
      "blurb": "Natural aged cheese and whole-muscle cured meat, with seed crackers and vegetables instead of wheat crackers. Serves 8 to 12 for $50 to $80."
     }
    ]
@@ -42,7 +42,7 @@
   {
    "id": "kids",
    "heading": "Kid-friendly board",
-   "intro": "Children eat more of what they recognise. Leading with familiar shapes and mild flavours gets more eaten than a board of interesting cheeses does.",
+   "intro": "Children eat more of what they recognize. Leading with familiar shapes and mild flavors gets more eaten than a board of interesting cheeses does.",
    "boards": [
     {
      "slug": "kid-friendly-charcuterie-board",
@@ -64,7 +64,7 @@
     },
     {
      "lead": "Check the label.",
-     "text": "Some salami and sausage use wheat as a binder or are dusted with flour, beer-washed cheeses, blue cheese made with bread-grown mould, and anything described as a spread or a dip."
+     "text": "Some salami and sausage use wheat as a binder or are dusted with flour, beer-washed cheeses, blue cheese made with bread-grown mold, and anything described as a spread or a dip."
     },
     {
      "lead": "Not safe.",
@@ -72,7 +72,7 @@
     },
     {
      "lead": "The real risk is crumbs.",
-     "text": "If one guest is coeliac rather than avoiding gluten by choice, keep the wheat crackers on a separate plate with their own knife. Crumbs in a shared bowl of jam are enough to cause a reaction."
+     "text": "If one guest is celiac rather than avoiding gluten by choice, keep the wheat crackers on a separate plate with their own knife. Crumbs in a shared bowl of jam are enough to cause a reaction."
     }
    ]
   },
@@ -85,7 +85,7 @@
      "text": "Whole grapes, whole cherry tomatoes, large olives with stones, round slices of hard sausage and whole nuts. Halve grapes and tomatoes lengthways for under-fives."
     },
     {
-     "lead": "Keep the flavours mild.",
+     "lead": "Keep the flavors mild.",
      "text": "Mild cheddar, mozzarella, string cheese and turkey get eaten. Blue cheese, washed rind and strongly spiced salami usually do not."
     },
     {
@@ -124,7 +124,7 @@
   },
   {
    "q": "What crackers can I use for a gluten-free board?",
-   "a": "Seed and nut crackers, rice crackers, corn-based crisps, or no crackers at all: cucumber rounds, endive leaves and sliced apple all carry cheese perfectly well and add colour the crackers would not."
+   "a": "Seed and nut crackers, rice crackers, corn-based crisps, or no crackers at all: cucumber rounds, endive leaves and sliced apple all carry cheese perfectly well and add color the crackers would not."
   },
   {
    "q": "How do I stop cross-contamination on a shared board?",

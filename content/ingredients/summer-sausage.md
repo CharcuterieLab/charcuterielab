@@ -15,7 +15,7 @@ allergens: []
 tags: ["cured meat", "american", "smoked", "budget"]
 pairs_with: ["landjager", "genoa-salami", "pepperoni", "aged-cheddar", "butter-crackers", "meat-sticks", "whole-grain-mustard", "spicy-brown-mustard", "dill-pickles", "pickled-red-onions", "pepper-jelly", "baby-swiss", "colby-jack"]
 avoid_with: ["delicate-fresh-cheese"]
-faq: "[{"question": "Why is it called summer sausage?", "answer": "It was made to keep without refrigeration through summer — fermented, smoked and partially dried."}, {"question": "Why is it tangy?", "answer": "Lactic fermentation, the same process behind sourdough and yoghurt. Cheap versions fake it with vinegar."}, {"question": "Is it cooked?", "answer": "Most commercial summer sausage is cooked during smoking and is ready to eat."}, {"question": "How much per person?", "answer": "1–2 oz. It's inexpensive, so be generous."}, {"question": "Is it beef or pork?", "answer": "Usually beef, or a beef-and-pork blend. Venison versions are common in the Midwest."}]"
+faq: "[{"question": "Why is it called summer sausage?", "answer": "It was made to keep without refrigeration through summer — fermented, smoked and partially dried."}, {"question": "Why is it tangy?", "answer": "Lactic fermentation, the same process behind sourdough and yogurt. Cheap versions fake it with vinegar."}, {"question": "Is it cooked?", "answer": "Most commercial summer sausage is cooked during smoking and is ready to eat."}, {"question": "How much per person?", "answer": "1–2 oz. It's inexpensive, so be generous."}, {"question": "Is it beef or pork?", "answer": "Usually beef, or a beef-and-pork blend. Venison versions are common in the Midwest."}]"
 ---
 
 ## The short version
@@ -36,7 +36,7 @@ survive summer without refrigeration.
 **Look:** deep red-brown, fine grain, often with visible mustard seeds
 
 Lactic fermentation is the mechanism, and it's the same process that makes
-sourdough sour and yoghurt tangy. Cultures acidify the meat during the first
+sourdough sour and yogurt tangy. Cultures acidify the meat during the first
 days of curing, which both preserves it and produces the distinctive sour note.
 Cheap versions add vinegar to fake it — real ones taste rounder.
 
@@ -81,7 +81,7 @@ Summer sausage is a casual-board meat and it flattens subtlety.
 **Label check:** cultured or fermented in the description rather than vinegar in
 the ingredients. Whole mustard seed visible in the slice is a good sign.
 
-**Skip:** the sweetened honey-glazed versions on a savoury board. They belong
+**Skip:** the sweetened honey-glazed versions on a savory board. They belong
 with cheese and crackers at a gift-basket level, not on a composed board.
 
 **Ranked picks:** our top-rated summer sausage is **Cloverdale Original Tangy Summer Sausage** (4.4 out of 5), and the best value is **Trader Joe's Natural Turkey Summer Sausage**. See [the full ranking of the best summer sausage](/blog/best-summer-sausage/).
@@ -95,7 +95,7 @@ It was made to keep without refrigeration through summer — fermented, smoked
 and partially dried.
 
 **Why is it tangy?**
-Lactic fermentation, the same process behind sourdough and yoghurt. Cheap
+Lactic fermentation, the same process behind sourdough and yogurt. Cheap
 versions fake it with vinegar.
 
 **Is it cooked?**

@@ -4,7 +4,7 @@ slug: "pepper-jelly"
 section: "ingredients"
 category: "Spreads, Jams & Honey"
 board_role: "Sweet-heat jelly"
-role_group: "Savoury condiments"
+role_group: "Savory condiments"
 excerpt: "Bright, translucent, and hot enough to matter. Spoon it straight over a block of cream cheese and you have the easiest appetizer in the South."
 date: 2026-09-07
 updated: 2026-11-15
@@ -29,7 +29,7 @@ cheaper than hot honey.
 
 Peppers — jalapeño, habanero, or sweet bell with chilli added — cooked with
 sugar, vinegar and pectin into a firm translucent jelly. Green and red versions
-are both common; the colour comes from the pepper, not from dye in the good jars.
+are both common; the color comes from the pepper, not from dye in the good jars.
 
 **Taste:** sweet, tangy, with heat arriving late
 **Texture:** firm set jelly, spoonable, holds its shape
@@ -47,8 +47,8 @@ the vinegar keeps it from being cloying.
 | **Cream cheese** | The Southern classic. Cold bland fat as a platform for sweet heat, with the jelly holding its shape on top. |
 | **Aged cheddar** | Sharp against sweet, with the chilli filling in where the cheese's bite ends. |
 | **Fresh goat cheese** | Tang, sugar and heat — three distinct things in one bite. |
-| **Pimento cheese** | Southern on Southern. Both are already sweet-savoury; the jelly adds the heat. |
-| **Water crackers** | A neutral base is essential; the jelly is the whole flavour. |
+| **Pimento cheese** | Southern on Southern. Both are already sweet-savory; the jelly adds the heat. |
+| **Water crackers** | A neutral base is essential; the jelly is the whole flavor. |
 | **Grilled or fried things** | Its wider habitat. Anything hot and crisp. |
 | **Lager, off-dry Riesling or rosé** | Cold, a little sweet and low in alcohol, so the heat stays pleasant instead of building. |
 
@@ -77,9 +77,9 @@ the vinegar keeps it from being cloying.
 | **Farmers market pepper jelly** | Farmers markets | Often the best, and usually hotter than commercial. |
 
 **Label check:** peppers and vinegar should be visible in the ingredients. Some
-cheap jars are apple jelly with pepper flavour and food colouring.
+cheap jars are apple jelly with pepper flavor and food coloring.
 
-**Skip:** anything with artificial colour listed.
+**Skip:** anything with artificial color listed.
 
 **Ranked picks:** our top-rated pepper jelly is **Braswell's Jalapeño Pepper Jelly** (4.8 out of 5), and the best value is **Tabasco Spicy Pepper Jelly**. See [the full ranking of the best pepper jelly](/blog/best-pepper-jelly/).
 

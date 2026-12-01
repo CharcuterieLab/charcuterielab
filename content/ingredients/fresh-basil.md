@@ -38,7 +38,7 @@ are fragile, and all are at their best within minutes of being torn.
 The mechanism is fragility. Basil's aroma compounds sit in surface cells that
 rupture the moment the leaf is torn — which is why the smell is strongest right
 then and fades within minutes. Chopping ruptures far more cells at once and also
-exposes them to enzymes that turn the cut edges black, so the tear is a flavour
+exposes them to enzymes that turn the cut edges black, so the tear is a flavor
 decision as much as a visual one.
 
 ## What it pairs with — and why
@@ -47,7 +47,7 @@ decision as much as a visual one.
 |---|---|
 | **Burrata** | The required finish. Cream, oil, salt and torn basil — the aroma is what makes it a dish rather than a ball of cheese. |
 | **Fresh mozzarella** | Caprese. Basil, tomato and mozzarella exist together for a reason. |
-| **Sun-dried tomatoes** | Concentrated sweet-savoury against fresh green aroma. |
+| **Sun-dried tomatoes** | Concentrated sweet-savory against fresh green aroma. |
 | **Olive oil** | Basil's oils are fat-soluble; oil carries and spreads them. |
 | **Balsamic glaze** | The third element of every caprese plate. |
 | **Peaches and berries** | Basil with summer fruit is underused and excellent. |
@@ -72,7 +72,7 @@ either.
 | Product | Where | Notes |
 |---|---|---|
 | **Fresh Genovese basil** | Any grocery, summer | The standard. Buy the bunch, not the clamshell, if you can. |
-| **Living basil plant** | Grocery, garden centre | Stays fresh far longer than cut basil. Best value. |
+| **Living basil plant** | Grocery, garden center | Stays fresh far longer than cut basil. Best value. |
 | **Thai basil** | Asian markets | Anise-forward, purple stems. Good on a fusion board. |
 | **Opal / purple basil** | Farmers markets | Deep purple leaves. Striking on white cheese. |
 | **Micro basil** | Specialty | Tiny leaves. Expensive and very neat if presentation matters. |

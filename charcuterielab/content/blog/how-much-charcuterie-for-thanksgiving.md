@@ -13,6 +13,11 @@ tags: "["how much charcuterie for thanksgiving", "thanksgiving charcuterie board
 
 # How Much Charcuterie for Thanksgiving? Amounts for 6 to 30 Guests
 
+:::html
+<p class="bl-note" data-season-note data-from="2026-11-27" data-to="2027-09-01" hidden><strong>Thanksgiving 2026 is over.</strong> Planning the next one? See <a href="/holidays/christmas/">Christmas charcuterie boards</a> or <a href="/holidays/new-years-eve/">New Year's Eve boards</a>.</p>
+<script>(function(){try{var e=document.querySelector("[data-season-note]"),t=new Date().toISOString().slice(0,10);if(e&&t>=e.dataset.from&&t<e.dataset.to)e.hidden=false}catch(x){}})();</script>
+:::
+
 > **Quick Answer:** Before the big meal, plan **2 oz each of meat and cheese per guest**, plus 6–8 crackers. That's **1 lb of each for 8**, **1½ lb for 12**, about **3 lb for 20**. Clear it when the turkey comes out.
 
 ## Why Thanksgiving needs less than a normal party

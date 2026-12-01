@@ -51,7 +51,7 @@ collapses under the topping rather than shattering.
 | **Brandied cherries** | Spoon the syrup over. It soaks into the crumb. |
 | **Tea and dessert wine** | Tannin in tea strips the butter from the palate, which is precisely why the pairing has lasted three centuries. |
 
-**Skip it with:** cured meat and savoury spreads. Shortbread is sweet and reads
+**Skip it with:** cured meat and savory spreads. Shortbread is sweet and reads
 as dessert.
 
 ## How to prep it for the board
@@ -80,7 +80,7 @@ as dessert.
 **Label check:** butter should be the second ingredient after flour. Anything
 listing palm oil or "vegetable fat" is not shortbread.
 
-**Skip:** thin shortbread cookies with added flavourings, and anything
+**Skip:** thin shortbread cookies with added flavorings, and anything
 chocolate-dipped for use as a base.
 
 **Ranked picks:** our top-rated store-bought shortbread is **Walkers Pure Butter Shortbread** (4.5 out of 5), and the best value is **Lorna Doone**. See [the full ranking of the best shortbread](/blog/best-shortbread/).

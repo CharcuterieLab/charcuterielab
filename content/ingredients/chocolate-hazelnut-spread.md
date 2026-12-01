@@ -15,7 +15,7 @@ allergens: ["tree nuts", "dairy", "soy"]
 tags: ["dessert", "chocolate", "italian", "kids", "sweet"]
 pairs_with: ["berries", "pizzelle", "brioche-toast-points", "mascarpone", "shortbread", "hazelnuts"]
 avoid_with: []
-faq: "[{"question": "Is chocolate hazelnut spread too childish for a board?", "answer": "The supermarket jar can be. A proper Italian gianduja spread with 30 percent or more hazelnut is a different product and reads as grown-up."}, {"question": "What is gianduja?", "answer": "The Piedmontese chocolate-and-hazelnut confection the spread descends from. Anything labelled gianduja will have far more hazelnut in it."}, {"question": "What goes with it on a board?", "answer": "Strawberries, brioche toast points, pizzelle and mascarpone. It belongs in the dessert corner."}, {"question": "Does it need to be served warm?", "answer": "No, but a jar left at room temperature spreads far better than one from the fridge."}, {"question": "How much per person?", "answer": "Half an ounce. It is very rich."}]"
+faq: "[{"question": "Is chocolate hazelnut spread too childish for a board?", "answer": "The supermarket jar can be. A proper Italian gianduja spread with 30 percent or more hazelnut is a different product and reads as grown-up."}, {"question": "What is gianduja?", "answer": "The Piedmontese chocolate-and-hazelnut confection the spread descends from. Anything labeled gianduja will have far more hazelnut in it."}, {"question": "What goes with it on a board?", "answer": "Strawberries, brioche toast points, pizzelle and mascarpone. It belongs in the dessert corner."}, {"question": "Does it need to be served warm?", "answer": "No, but a jar left at room temperature spreads far better than one from the fridge."}, {"question": "How much per person?", "answer": "Half an ounce. It is very rich."}]"
 ---
 
 ## The short version
@@ -89,7 +89,7 @@ more hazelnut is a different product and reads as grown-up.
 
 **What is gianduja?**
 The Piedmontese chocolate-and-hazelnut confection the spread descends from.
-Anything labelled gianduja will have far more hazelnut in it.
+Anything labeled gianduja will have far more hazelnut in it.
 
 **What goes with it on a board?**
 Strawberries, brioche toast points, pizzelle and mascarpone. It belongs in the

@@ -35,7 +35,7 @@ introduced lightly for the blue.
 
 **Taste:** buttery, rich, mildly tangy, gentle blue note at the finish
 **Texture:** soft, dense, spreadable, like a firm triple-crème
-**Look:** ivory paste with faint blue-grey veining, white bloomy rind
+**Look:** ivory paste with faint blue-gray veining, white bloomy rind
 
 Cream dilution is the mechanism. Added cream raises the fat content well above
 a normal blue, and fat coats the palate — which physically blunts the sharp

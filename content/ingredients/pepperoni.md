@@ -38,7 +38,7 @@ American creation with no Italian original.
 
 Fine grinding plus high paprika is the mechanism, and it's what separates
 pepperoni from soppressata. Grinding fine distributes the fat and spice
-uniformly so every bite is identical; the heavy paprika load carries colour into
+uniformly so every bite is identical; the heavy paprika load carries color into
 the fat, which is why the surface goes orange and why the slices cup when
 heated.
 
@@ -79,7 +79,7 @@ cayenne linger and flatten anything subtle after them.
 | **Ezzo or Hormel cup-and-char pepperoni** | Online, restaurant supply | The kind that cups and crisps. Excellent crisped on a board. |
 | **Creminelli or Olli** | Whole Foods, Target | Cleaner ingredients, small premium. |
 | **Soppressata piccante** | Grocery, Whole Foods | The coarse Italian spicy salami — see its own page. |
-| **Calabrese salami** | Italian delis | The Italian chili salami pepperoni is loosely modelled on. |
+| **Calabrese salami** | Italian delis | The Italian chili salami pepperoni is loosely modeled on. |
 
 **Label check:** pork and beef, paprika and cayenne. Avoid long filler lists and
 "mechanically separated" anything.

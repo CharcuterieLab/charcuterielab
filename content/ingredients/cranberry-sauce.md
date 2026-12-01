@@ -4,7 +4,7 @@ slug: "cranberry-sauce"
 section: "ingredients"
 category: "Spreads, Jams & Honey"
 board_role: "Holiday condiment"
-role_group: "Savoury condiments"
+role_group: "Savory condiments"
 excerpt: "The sharpest sweet thing you can put on a winter board, and you almost certainly have a jar already. Make the whole-berry kind, not the canned jelly."
 date: 2026-09-07
 updated: 2026-09-07
@@ -45,9 +45,9 @@ sweet condiment work with brie, ham and cheddar all at once.
 
 | Pair it with | Why it works |
 |---|---|
-| **Brie** | The baked brie topping, served cold. Sharp acid slicing soft fat, with the colour making the plate. |
+| **Brie** | The baked brie topping, served cold. Sharp acid slicing soft fat, with the color making the plate. |
 | **Aged cheddar** | Sharp against sharp, with sugar as the bridge. |
-| **Fresh goat cheese** | Two acids in different registers, and the crimson against white is the best colour contrast on a winter board. |
+| **Fresh goat cheese** | Two acids in different registers, and the crimson against white is the best color contrast on a winter board. |
 | **Ham and turkey** | The holiday logic. Sweet-tart fruit with salty roast meat. |
 | **Stilton** | Sugar for the salt, acid to stop it cloying — better than fig jam on a Christmas board. |
 | **Pecans and walnuts** | Cranberry and nut is the fixed American holiday pairing. |

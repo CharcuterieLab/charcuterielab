@@ -46,7 +46,7 @@ marinade is what makes four different olives read as one dish.
 |---|---|
 | **Manchego and hard sheep cheeses** | The mix always contains something salty and something mild, so it works with a cheese of any intensity. |
 | **Prosciutto and cured meat** | Brine and acid cutting fat, in whatever intensity the guest picks. |
-| **Feta** | Same table, same flavours; the marinade's herbs tie them together. |
+| **Feta** | Same table, same flavors; the marinade's herbs tie them together. |
 | **Marcona almonds** | The full Mediterranean bar snack. |
 | **Baguette and crusty bread** | The oil at the bottom of the bowl is the reason to have bread. |
 | **Vermouth, sherry, dry white wine** | The drinks these belong beside. |
@@ -78,7 +78,7 @@ marinade is what makes four different olives read as one dish.
 | **Olives with feta or garlic** | Olive bars | Add-ins that make the bowl look fuller. |
 
 **Label check:** if buying pre-mixed, check that the olives are in oil or brine
-rather than water, and that they're not all one variety dyed different colours.
+rather than water, and that they're not all one variety dyed different colors.
 
 **Skip:** any mix where every olive is the same size and shape — that's one olive
 sold as four.

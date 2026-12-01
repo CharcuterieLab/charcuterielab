@@ -77,7 +77,7 @@ sweet.
 | **Pickled okra or green beans** | Southern grocers | Different vegetable, similar sweet-sour treatment. |
 
 **Label check:** turmeric and mustard seed should be in there — they're what make
-the flavour. Watch for high fructose corn syrup in cheap jars.
+the flavor. Watch for high fructose corn syrup in cheap jars.
 
 **Skip:** anything limp in the jar.
 

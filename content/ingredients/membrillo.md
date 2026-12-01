@@ -74,7 +74,7 @@ something that has no structure.
 | Product | Where | Notes |
 |---|---|---|
 | **Spanish membrillo** | Whole Foods, cheese shops, Spanish delis | The standard. Sold in a small block or round. |
-| **Mitica or Fermin membrillo** | Cheese shops, online | Better quality, deeper flavour. Worth it. |
+| **Mitica or Fermin membrillo** | Cheese shops, online | Better quality, deeper flavor. Worth it. |
 | **Portuguese marmelada** | Portuguese and Brazilian markets | Same product, often cheaper. |
 | **Ate de membrillo** | Latin markets | Latin American version. Sometimes sweeter. |
 | **Guava paste (ate de guayaba)** | Latin markets | Not quince, but the same idea and excellent with salty cheese. |

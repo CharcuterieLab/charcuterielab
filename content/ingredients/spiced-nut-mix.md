@@ -3,7 +3,7 @@ title: "Spiced Nut Mix"
 slug: "spiced-nut-mix"
 section: "ingredients"
 category: "Nuts & Seeds"
-board_role: "Savoury nut course"
+board_role: "Savory nut course"
 role_group: "Candied & spiced nuts"
 excerpt: "Warm rosemary-and-cayenne nuts served straight from the oven are the one thing on a board that can be hot. Make them; the bought versions are stale."
 date: 2026-09-07
@@ -32,7 +32,7 @@ with fat, herbs and spice. The canonical version is the Union Square Cafe bar nu
 recipe: rosemary, cayenne, brown sugar, butter, salt. Countless variations exist
 and almost all of them work.
 
-**Taste:** savoury, herby, warm with chilli heat, faintly sweet
+**Taste:** savory, herby, warm with chilli heat, faintly sweet
 **Texture:** crisp, lightly glazed, varied by nut
 **Look:** glossy mixed browns flecked with dark green rosemary
 
@@ -47,8 +47,8 @@ experience of it has.
 |---|---|
 | **Manchego** | Rosemary, salt and sheep milk are a Spanish combination that needs no explanation. |
 | **Aged cheddar** | Heat and herb against sharp acid; the cayenne is what makes it interesting. |
-| **Gorgonzola and blue cheese** | Savoury-sweet nuts against salt and funk, with heat cutting through the fat. |
-| **Prosciutto** | Salt on salt, with rosemary tying them together — the flavours of the same region. |
+| **Gorgonzola and blue cheese** | Savory-sweet nuts against salt and funk, with heat cutting through the fat. |
+| **Prosciutto** | Salt on salt, with rosemary tying them together — the flavors of the same region. |
 | **Aged gouda** | Caramel against herb and heat. |
 | **Cocktails, especially anything with gin** | The bar-nut context these come from. |
 

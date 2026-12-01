@@ -5,7 +5,7 @@ section: "ingredients"
 category: "Cheese"
 board_role: "Rich alpine cheese"
 role_group: "Aged & hard"
-excerpt: "The prince of Gruyères, from the French Alps. Denser and fruitier than its cousins, with a concave rind you can recognise across a counter."
+excerpt: "The prince of Gruyères, from the French Alps. Denser and fruitier than its cousins, with a concave rind you can recognize across a counter."
 date: 2026-09-07
 updated: 2026-09-07
 price_tier: "$$$"

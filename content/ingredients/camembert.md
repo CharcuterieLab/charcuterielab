@@ -35,7 +35,7 @@ cheese breathe while holding its shape as it softens. The wheels are about
 
 **Taste:** mushroomy, earthy, savory, faintly sulphurous when ripe
 **Texture:** soft to runny, more elastic than brie
-**Look:** small ivory round, white rind flecked with rust and grey
+**Look:** small ivory round, white rind flecked with rust and gray
 
 Surface-to-volume ratio is the mechanism. The rind mold does the ripening, and
 a Camembert wheel has much more rind per ounce of cheese than a wide flat brie.

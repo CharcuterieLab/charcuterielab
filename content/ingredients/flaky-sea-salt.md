@@ -27,7 +27,7 @@ costs less than a wedge of cheese.
 
 ## What it is
 
-Sea salt crystallised into thin, hollow pyramid flakes rather than dense cubes.
+Sea salt crystallized into thin, hollow pyramid flakes rather than dense cubes.
 **Maldon** is the reference; Halen Môn, Jacobsen and fleur de sel are the other
 names to know. What matters is the shape — flakes dissolve slowly and crunch
 audibly, which table salt never does.
@@ -72,7 +72,7 @@ anchovies. They don't need it.
 
 | Product | Where | Notes |
 |---|---|---|
-| **Maldon sea salt flakes** | Any grocery, specialty | The reference. Large pyramid flakes, clean flavour. Buy the box. |
+| **Maldon sea salt flakes** | Any grocery, specialty | The reference. Large pyramid flakes, clean flavor. Buy the box. |
 | **Fleur de sel** | French delis, specialty | Finer, moister, more mineral. The French finishing salt. |
 | **Jacobsen or Halen Môn** | Specialty, online | Excellent regional producers. Worth trying. |
 | **Smoked sea salt** | Specialty | Real smoke. Good on cheese and eggs, wrong on chocolate. |

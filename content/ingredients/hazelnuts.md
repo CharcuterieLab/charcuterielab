@@ -15,7 +15,7 @@ allergens: ["tree nuts"]
 tags: ["nuts", "italian", "piedmont", "year-round"]
 pairs_with: ["aged-gouda", "gruyere", "comte", "pears", "gorgonzola", "dark-chocolate", "chocolate-hazelnut-spread", "honey"]
 avoid_with: []
-faq: "[{"question": "Do I have to toast hazelnuts?", "answer": "Yes. Raw hazelnuts are hard, bitter and closed-off. Toasting is what creates the flavour people recognise."}, {"question": "How do I remove hazelnut skins?", "answer": "Toast at 350°F for 12–15 minutes, then rub the hot nuts hard in a kitchen towel. Most of the skin comes off; some will stay, and that's fine."}, {"question": "Are filberts the same as hazelnuts?", "answer": "Yes — different names for the same nut."}, {"question": "What cheese goes with hazelnuts?", "answer": "Gruyère, comté and aged gouda especially. Also blue cheese and pears."}, {"question": "How should I store them?", "answer": "In the freezer. Hazelnuts are high in oil and go rancid fast."}]"
+faq: "[{"question": "Do I have to toast hazelnuts?", "answer": "Yes. Raw hazelnuts are hard, bitter and closed-off. Toasting is what creates the flavor people recognize."}, {"question": "How do I remove hazelnut skins?", "answer": "Toast at 350°F for 12–15 minutes, then rub the hot nuts hard in a kitchen towel. Most of the skin comes off; some will stay, and that's fine."}, {"question": "Are filberts the same as hazelnuts?", "answer": "Yes — different names for the same nut."}, {"question": "What cheese goes with hazelnuts?", "answer": "Gruyère, comté and aged gouda especially. Also blue cheese and pears."}, {"question": "How should I store them?", "answer": "In the freezer. Hazelnuts are high in oil and go rancid fast."}]"
 ---
 
 ## The short version
@@ -36,7 +36,7 @@ the prized variety behind Nutella and gianduja.
 **Look:** round pale-gold kernels once skinned; brown and papery before
 
 The mechanism is aroma released by heat. Raw hazelnut is closed and bitter;
-roasting triggers Maillard reactions that produce the compounds we recognise as
+roasting triggers Maillard reactions that produce the compounds we recognize as
 "hazelnut". Those compounds overlap heavily with what's in aged alpine cheeses,
 which is why gruyère and comté taste like they were designed for this nut.
 
@@ -74,7 +74,7 @@ ricotta.
 | **Raw hazelnuts** | Grocery, bulk bins, Trader Joe's | The standard buy. Toast and skin them yourself. |
 | **Blanched hazelnuts** | Baking aisle, specialty | Skins already removed. Saves the messiest step. |
 | **Oregon hazelnuts (Freddy Guys, etc.)** | Online, farmers markets | Larger and sweeter than imported. Worth the premium. |
-| **Piedmont Tonda Gentile** | Italian delis, online | The best in the world. Expensive; buy them for the flavour, not the board's looks. |
+| **Piedmont Tonda Gentile** | Italian delis, online | The best in the world. Expensive; buy them for the flavor, not the board's looks. |
 | **Roasted salted hazelnuts** | Trader Joe's, specialty | Ready to go, if you skip the home-toasting step. Less aromatic. |
 | **In-shell hazelnuts** | Grocery, autumn | Always fresh. Put out a nutcracker. |
 
@@ -87,7 +87,7 @@ store them in the freezer.
 
 **Do I have to toast hazelnuts?**
 Yes. Raw hazelnuts are hard, bitter and closed-off. Toasting is what creates the
-flavour people recognise.
+flavor people recognize.
 
 **How do I remove hazelnut skins?**
 Toast at 350°F for 12–15 minutes, then rub the hot nuts hard in a kitchen towel.

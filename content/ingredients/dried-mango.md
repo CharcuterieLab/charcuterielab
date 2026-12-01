@@ -15,14 +15,14 @@ allergens: []
 tags: ["fruit", "dried", "tropical", "fusion"]
 pairs_with: ["manchego", "fresh-chevre", "aged-gouda", "coppa", "cashews", "macadamia-nuts", "soppressata"]
 avoid_with: []
-faq: "[{"question": "Why is some dried mango bright orange?", "answer": "It's sweetened and usually sulphured. That kind is closer to candy — good, but not what you want beside cheese."}, {"question": "What's the best dried mango for a charcuterie board?", "answer": "Unsweetened, unsulphured — darker in colour and noticeably tarter."}, {"question": "How do I serve it?", "answer": "Snip the long strips into 2-inch pieces with scissors and fan them out."}, {"question": "What cheese goes with dried mango?", "answer": "Manchego, fresh goat cheese, and aged gouda. Skip blue cheese."}, {"question": "Is freeze-dried mango the same?", "answer": "No — it's crisp rather than chewy, and it's a good texture contrast on a board that's otherwise soft."}]"
+faq: "[{"question": "Why is some dried mango bright orange?", "answer": "It's sweetened and usually sulphured. That kind is closer to candy — good, but not what you want beside cheese."}, {"question": "What's the best dried mango for a charcuterie board?", "answer": "Unsweetened, unsulphured — darker in color and noticeably tarter."}, {"question": "How do I serve it?", "answer": "Snip the long strips into 2-inch pieces with scissors and fan them out."}, {"question": "What cheese goes with dried mango?", "answer": "Manchego, fresh goat cheese, and aged gouda. Skip blue cheese."}, {"question": "Is freeze-dried mango the same?", "answer": "No — it's crisp rather than chewy, and it's a good texture contrast on a board that's otherwise soft."}]"
 ---
 
 ## The short version
 
 Two entirely different products share the name. **Unsweetened dried mango** is
 pale brownish-orange, leathery, and intensely tart-sweet — real fruit. The
-**bright neon-orange sweetened strips** are candy with mango flavouring. On a
+**bright neon-orange sweetened strips** are candy with mango flavoring. On a
 cheese board only the first is worth buying, though the second is genuinely good
 in a dessert corner.
 
@@ -72,9 +72,9 @@ aromas fight.
 
 | Product | Where | Notes |
 |---|---|---|
-| **Unsweetened dried mango** | Trader Joe's, Whole Foods, bulk bins | The board version. Darker, tarter, real fruit flavour. |
+| **Unsweetened dried mango** | Trader Joe's, Whole Foods, bulk bins | The board version. Darker, tarter, real fruit flavor. |
 | **Philippine dried mango (7D, Cebu)** | Asian markets, Costco | Sweetened, bright orange, hugely popular. Candy — good, but candy. |
-| **Thai dried mango** | Asian markets | Usually a middle ground: lightly sweetened, still recognisable as fruit. |
+| **Thai dried mango** | Asian markets | Usually a middle ground: lightly sweetened, still recognizable as fruit. |
 | **Freeze-dried mango** | Trader Joe's, health stores | Crisp rather than chewy. Great texture contrast, disappears fast. |
 
 **Label check:** ingredients should read "mango" — maybe "mango, sugar". If sugar
@@ -92,7 +92,7 @@ It's sweetened and usually sulphured. That kind is closer to candy — good, but
 not what you want beside cheese.
 
 **What's the best dried mango for a charcuterie board?**
-Unsweetened, unsulphured — darker in colour and noticeably tarter.
+Unsweetened, unsulphured — darker in color and noticeably tarter.
 
 **How do I serve it?**
 Snip the long strips into 2-inch pieces with scissors and fan them out.

@@ -3,7 +3,7 @@ title: "Honeycomb"
 slug: "honeycomb"
 section: "ingredients"
 category: "Spreads, Jams & Honey"
-board_role: "Centrepiece"
+board_role: "Centerpiece"
 role_group: "Honey"
 excerpt: "The single most photogenic thing you can put on a board. Cut a square, put it in the middle, and let it do all the visual work."
 date: 2026-09-07
@@ -12,7 +12,7 @@ price_tier: "$$$"
 serving_per_person: "0.5 oz"
 prep_time: "3 minutes"
 allergens: []
-tags: ["spread", "honey", "luxury", "centrepiece", "crowd-pleaser"]
+tags: ["spread", "honey", "luxury", "centerpiece", "crowd-pleaser"]
 pairs_with: ["gorgonzola", "manchego", "brie", "aged-cheddar", "walnuts", "fresh-chevre", "ricotta", "pears", "apples"]
 avoid_with: []
 faq: "[{"question": "Can you eat the honeycomb wax?", "answer": "Yes. Beeswax is edible — soft, mildly chewy, and it breaks down as you chew. Some people chew and discard it like gum; both are fine."}, {"question": "What cheese goes with honeycomb?", "answer": "Blue cheese above all, plus manchego, brie and aged cheddar."}, {"question": "How do I serve honeycomb on a board?", "answer": "Cut a two- or three-inch square, set it on a small plate so the drips are contained, and put a knife beside it."}, {"question": "Is comb honey better than regular honey?", "answer": "It doesn't taste dramatically different. What it adds is texture and presentation."}, {"question": "How do I stop it making a mess?", "answer": "Serve it on a small plate or slate rather than directly on the board, and let it come to room temperature so it cuts cleanly."}]"
@@ -35,9 +35,9 @@ honey. Nothing has been processed, heated, or filtered.
 **Texture:** liquid honey inside a soft chewable wax
 **Look:** golden hexagons, dripping — the most striking thing on any board
 
-The mechanism is presentation over flavour. The honey inside tastes much like any
+The mechanism is presentation over flavor. The honey inside tastes much like any
 raw honey. What the comb adds is structure and spectacle: it gives the board a
-visual centre, a reason for guests to ask a question, and something that reads as
+visual center, a reason for guests to ask a question, and something that reads as
 expensive without being complicated.
 
 ## What it pairs with — and why
@@ -62,7 +62,7 @@ other.
 1. **Cut a square with a sharp knife**, two to three inches. Don't put out the
    whole box.
 2. **Set it on a small plate or slate**, not on bare wood — it leaks steadily.
-3. **Put it near the centre.** It's the centrepiece; treat it as one.
+3. **Put it near the center.** It's the centerpiece; treat it as one.
 4. **Give people a knife.** They cut off a chunk and eat it, wax and all.
 5. **Tell people the wax is edible.** Most guests will hesitate otherwise.
 6. **Serve 0.5 oz per person.**
@@ -79,7 +79,7 @@ other.
 | **Savannah Bee or Bee Raw comb** | Whole Foods, online | Reliable retail brands. |
 
 **Label check:** it should be raw comb honey with nothing added. Buy from
-somewhere with turnover; comb crystallises over time and gets grainy.
+somewhere with turnover; comb crystallizes over time and gets grainy.
 
 **Skip:** honeycomb candy (cinder toffee). Different product entirely, despite
 the name.

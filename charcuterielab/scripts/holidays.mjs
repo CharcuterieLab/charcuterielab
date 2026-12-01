@@ -169,7 +169,7 @@ export function holidayPage(h, hol, { boardsBySlug, known, blogTitles, holidays 
         <p class="hol-count" data-countdown='${JSON.stringify(hol.dates)}' data-plan="hol-plan"></p>
         <p class="hol-answer">${h.escapeHtml(hol.answer)}</p>
         ${h.byline ? `<p class="bl-byline">${h.byline(h.longDate ? ` · Updated ${h.longDate(updated)}` : "")}</p>` : ""}
-        <p class="bl-cta-row"><a class="button primary" href="${builderPreset(hol.builder.items, hol.builder.guests, `holiday_${hol.slug}`)}">Plan a ${h.escapeHtml(hol.name)} board for your guest count</a></p>
+        <p class="bl-cta-row"><a class="button primary" href="${builderPreset(hol.builder.items, hol.builder.guests, `holiday_${hol.slug}`)}">Plan ${/^[aeiou]/i.test(hol.name) ? "an" : "a"} ${h.escapeHtml(hol.name)} board for your guest count</a></p>
       </div>
       <img class="hol-photo" src="${h.escapeHtml(hol.image)}" alt="${h.escapeHtml(hol.name)} charcuterie board" width="1200" height="800" fetchpriority="high">
     </header>
@@ -261,8 +261,8 @@ ${boards.map((b) => card(b, h)).join("\n")}
 
     <section class="bl-section" aria-labelledby="more-h">
       <h2 id="more-h">Keep planning</h2>
-      ${blogs.length ? `<p class="bl-note">Read more: ${blogs.map((s) => `<a href="/blog/${s}/">${h.escapeHtml(blogTitles.get(s))}</a>`).join(" · ")}</p>` : ""}
-      <p class="bl-note">Not set on a ${h.escapeHtml(hol.name)} board? See all <a href="/blog/charcuterie-board-ideas/">charcuterie board ideas</a>, sorted by occasion, guests, budget and time.</p>
+      ${blogs.length ? (() => { const li = (s) => `<li><a href="/blog/${s}/">${h.escapeHtml(String(blogTitles.get(s) || s).split(/: | \(/)[0])}</a></li>`; const first = blogs.slice(0, 6), rest = blogs.slice(6); return `<div class="bl-note bl-readmore"><p><strong>Read more</strong></p><ul>${first.map(li).join("")}</ul>${rest.length ? `<details><summary>${rest.length} more ${h.escapeHtml(hol.name)} guides</summary><ul>${rest.map(li).join("")}</ul></details>` : ""}</div>`; })() : ""}
+      <p class="bl-note">Not set on ${/^[aeiou]/i.test(hol.name) ? "an" : "a"} ${h.escapeHtml(hol.name)} board? See all <a href="/blog/charcuterie-board-ideas/">charcuterie board ideas</a>, sorted by occasion, guests, budget and time.</p>
       <p class="bl-note">Other holidays: ${others.map((x) => `<a href="/holidays/${x.slug}/">${h.escapeHtml(x.name)}</a>`).join(" · ")} · <a href="/holidays/">All holidays</a></p>
     </section>
   </div>

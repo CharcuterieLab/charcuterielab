@@ -15,7 +15,7 @@ allergens: []
 tags: ["cured meat", "spanish", "cooked", "adventurous"]
 pairs_with: ["chorizo", "salchichon", "manchego", "tostada-rounds", "crostini", "apples", "piquillo-peppers"]
 avoid_with: ["delicate-fresh-cheese"]
-faq: "[{"question": "Is morcilla safe to eat without cooking?", "answer": "It's already cooked when sold, so yes — but it's much better crisped, and that's how it's eaten in Spain."}, {"question": "What does it taste like?", "answer": "Mineral and savoury with sweet onion, rather than metallic. Closer to liver than to a regular sausage."}, {"question": "Burgos or León?", "answer": "Burgos has rice and crumbles when cooked. León has more onion and paprika and stays softer."}, {"question": "How much per person?", "answer": "About 1 oz, served hot in small pieces."}, {"question": "Will my guests eat it?", "answer": "More than you'd expect, if you crisp it, put it on toast, and tell them what it is before they taste it rather than after."}]"
+faq: "[{"question": "Is morcilla safe to eat without cooking?", "answer": "It's already cooked when sold, so yes — but it's much better crisped, and that's how it's eaten in Spain."}, {"question": "What does it taste like?", "answer": "Mineral and savory with sweet onion, rather than metallic. Closer to liver than to a regular sausage."}, {"question": "Burgos or León?", "answer": "Burgos has rice and crumbles when cooked. León has more onion and paprika and stays softer."}, {"question": "How much per person?", "answer": "About 1 oz, served hot in small pieces."}, {"question": "Will my guests eat it?", "answer": "More than you'd expect, if you crisp it, put it on toast, and tell them what it is before they taste it rather than after."}]"
 ---
 
 ## The short version
@@ -36,8 +36,8 @@ safety.
 **Texture:** crumbly with rice, or soft and spreadable, depending on style
 **Look:** near-black, sometimes with visible rice grains
 
-Iron is the mechanism behind the flavour people find distinctive. Blood is
-protein and iron rather than fat, so morcilla reads as mineral and savoury
+Iron is the mechanism behind the flavor people find distinctive. Blood is
+protein and iron rather than fat, so morcilla reads as mineral and savory
 rather than rich — closer to liver than to sausage. Crisping in a pan browns the
 surface and adds the Maillard sweetness that balances it.
 
@@ -82,7 +82,7 @@ board. It also needs a warning label of sorts — see the prep notes.
 | **Any Spanish or Latin market** | Local | Often has it fresh and cheap. |
 
 **Label check:** rice or onion listed as the filler tells you which style you
-have. It should be firm and dark, not soft and grey.
+have. It should be firm and dark, not soft and gray.
 
 **Skip:** serving it cold and sliced like salami. It's a cooked sausage and it
 needs heat to be good.
@@ -94,7 +94,7 @@ It's already cooked when sold, so yes — but it's much better crisped, and
 that's how it's eaten in Spain.
 
 **What does it taste like?**
-Mineral and savoury with sweet onion, rather than metallic. Closer to liver than
+Mineral and savory with sweet onion, rather than metallic. Closer to liver than
 to a regular sausage.
 
 **Burgos or León?**

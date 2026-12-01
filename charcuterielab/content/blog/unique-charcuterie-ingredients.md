@@ -225,7 +225,7 @@ One rule before the list: **use two or three, not twenty-five.** These work by c
 
 ### 20. Lupini beans: the olive bowl alternative
 
-![Lupini beans: glossy golden brined beans with chili flakes and lemon zest, popped beans, empty skins and green olives, on grey wood](/images/ingredients/lupini-beans.jpg "thumb")
+![Lupini beans: glossy golden brined beans with chili flakes and lemon zest, popped beans, empty skins and green olives, on gray wood](/images/ingredients/lupini-beans.jpg "thumb")
 
 [**Lupini beans**](https://charcuterielab.com/ingredients/lupini-beans/) are big golden brined beans that you pop out of their skins. Cento sells them in jars.
 
@@ -235,7 +235,7 @@ One rule before the list: **use two or three, not twenty-five.** These work by c
 
 ### 21. Pickled quail eggs: one perfect bite
 
-![Pickled quail eggs: ivory and beet-pink peeled eggs, halves showing yolks, speckled raw quail eggs and jalapeño rings, on grey wood](/images/ingredients/pickled-quail-eggs.jpg "thumb")
+![Pickled quail eggs: ivory and beet-pink peeled eggs, halves showing yolks, speckled raw quail eggs and jalapeño rings, on gray wood](/images/ingredients/pickled-quail-eggs.jpg "thumb")
 
 [**Pickled quail eggs**](https://charcuterielab.com/ingredients/pickled-quail-eggs/) are tiny eggs pickled in a spiced or jalapeño brine.
 
@@ -245,7 +245,7 @@ One rule before the list: **use two or three, not twenty-five.** These work by c
 
 ### 22. Pickled watermelon rind: a Southern heirloom
 
-![Pickled watermelon rind: translucent green-gold cubes with pink edges in syrup with cinnamon and cloves, country ham and saltines, on grey wood](/images/ingredients/pickled-watermelon-rind.jpg "thumb")
+![Pickled watermelon rind: translucent green-gold cubes with pink edges in syrup with cinnamon and cloves, country ham and saltines, on gray wood](/images/ingredients/pickled-watermelon-rind.jpg "thumb")
 
 [**Pickled watermelon rind**](https://charcuterielab.com/ingredients/pickled-watermelon-rind/) is the white part of the rind simmered in sweet, spiced vinegar until it turns translucent.
 

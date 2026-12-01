@@ -32,7 +32,7 @@ left in. **Lao Gan Ma** is the reference; the crispy chilli style contains fried
 garlic, shallot, soybean, and often Sichuan pepper. Heat levels range from mild to
 serious.
 
-**Taste:** savoury, salty, umami-rich, warmly hot
+**Taste:** savory, salty, umami-rich, warmly hot
 **Texture:** oil plus crisp fried bits — the crunch is the point
 **Look:** deep red oil with a dense layer of solids at the bottom
 
@@ -47,7 +47,7 @@ cheese has no other way of getting.
 |---|---|
 | **Burrata** | The best use of both. Cream with no seasoning, and an oil that brings salt, heat, umami and crunch in one spoon. |
 | **Cream cheese** | Spoon it over a block with crackers — the Asian answer to pepper jelly on cream cheese. |
-| **Fresh goat cheese** | Tang against heat, with the fried garlic doing the savoury work. |
+| **Fresh goat cheese** | Tang against heat, with the fried garlic doing the savory work. |
 | **Whipped feta** | Salty and creamy, topped with hot and crunchy. |
 | **Water crackers and neutral bases** | The plainer the base, the better this reads. |
 | **Cucumber and raw vegetables** | The cooling half. Standard in Sichuan cooking. |
@@ -70,7 +70,7 @@ cheese has no other way of getting.
 
 | Product | Where | Notes |
 |---|---|---|
-| **Lao Gan Ma crispy chilli** | Asian markets, most groceries | The benchmark. Cheap, savoury, moderately hot. |
+| **Lao Gan Ma crispy chilli** | Asian markets, most groceries | The benchmark. Cheap, savory, moderately hot. |
 | **Fly By Jing Sichuan Chili Crisp** | Specialty, online | More complex and much more expensive. Excellent. |
 | **Chiu Chow chilli oil (Lee Kum Kee)** | Asian markets | Garlicky and mild. A good starting point. |
 | **Calabrian chilli oil** | Italian delis | The Italian equivalent. Fruitier, no fried solids. |

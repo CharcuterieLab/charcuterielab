@@ -5,7 +5,7 @@ section: "ingredients"
 category: "Nuts & Seeds"
 board_role: "Sweet shatter"
 role_group: "Candied & spiced nuts"
-excerpt: "Caramelised sugar set hard around toasted nuts. The dessert corner's only real crunch, and it doubles as the thing people take a photo of."
+excerpt: "Caramelized sugar set hard around toasted nuts. The dessert corner's only real crunch, and it doubles as the thing people take a photo of."
 date: 2026-09-08
 updated: 2026-09-08
 price_tier: "$$"
@@ -15,7 +15,7 @@ allergens: ["tree nuts"]
 tags: ["dessert", "holiday", "caramel", "crunch", "sweet"]
 pairs_with: ["dark-chocolate", "mascarpone", "stilton", "aged-gouda", "cocoa-nibs", "pears"]
 avoid_with: []
-faq: "[{"question": "What is the difference between brittle and praline?", "answer": "Brittle is cooked to hard crack and shatters. Praline in the American South is softer and creamier; in France it is ground into paste."}, {"question": "Which nut is best?", "answer": "Almond and hazelnut hold their flavour best against caramel. Peanut brittle is the most familiar and the sweetest."}, {"question": "Does brittle go with cheese?", "answer": "Yes — blue cheese and aged gouda in particular. Caramel and salt crystals are already what those cheeses taste of."}, {"question": "How do I stop it going sticky?", "answer": "Keep it in an airtight container away from anything moist and put it on the board at the last minute."}, {"question": "How much per person?", "answer": "Half an ounce — one or two shards."}]"
+faq: "[{"question": "What is the difference between brittle and praline?", "answer": "Brittle is cooked to hard crack and shatters. Praline in the American South is softer and creamier; in France it is ground into paste."}, {"question": "Which nut is best?", "answer": "Almond and hazelnut hold their flavor best against caramel. Peanut brittle is the most familiar and the sweetest."}, {"question": "Does brittle go with cheese?", "answer": "Yes — blue cheese and aged gouda in particular. Caramel and salt crystals are already what those cheeses taste of."}, {"question": "How do I stop it going sticky?", "answer": "Keep it in an airtight container away from anything moist and put it on the board at the last minute."}, {"question": "How much per person?", "answer": "Half an ounce — one or two shards."}]"
 ---
 
 ## The short version
@@ -47,9 +47,9 @@ than a mouthful of caramel.
 
 | Pair it with | Why it works |
 |---|---|
-| **Dark chocolate** | Bitter against burnt sugar. Two versions of the same roasted flavour. |
+| **Dark chocolate** | Bitter against burnt sugar. Two versions of the same roasted flavor. |
 | **Mascarpone** | Soft cream and hard sugar. Push a shard upright into the bowl. |
-| **Stilton and blue cheese** | Salt and funk want sweetness, and caramel is more interesting than jam. The best savoury use of brittle there is. |
+| **Stilton and blue cheese** | Salt and funk want sweetness, and caramel is more interesting than jam. The best savory use of brittle there is. |
 | **Aged gouda** | The cheese already tastes of butterscotch and has crunchy crystals. Brittle makes that explicit. |
 | **Cocoa nibs** | Bitter crunch beside sweet crunch. Scatter nibs across the shards. |
 | **Pears** | Cool, wet and floral against hot-tasting caramel. An autumn pairing. |
@@ -71,7 +71,7 @@ than a mouthful of caramel.
 
 | Product | Where | Notes |
 |---|---|---|
-| **Almond or hazelnut brittle** | Confectioners, farmers markets | The best flavour against cheese. Look for visible salt. |
+| **Almond or hazelnut brittle** | Confectioners, farmers markets | The best flavor against cheese. Look for visible salt. |
 | **Peanut brittle** | Any grocery, sweet counters | The familiar one. Sweeter and cheaper. |
 | **Sesame brittle (pasteli)** | Greek and Middle Eastern grocers | Honey-based, less sweet, excellent with feta and blue cheese. |
 | **Croccante or torrone duro** | Italian delis | The Italian almond version. Usually better made. |
@@ -89,7 +89,7 @@ Brittle is cooked to hard crack and shatters. Praline in the American South is
 softer and creamier; in France it is ground into paste.
 
 **Which nut is best?**
-Almond and hazelnut hold their flavour best against caramel. Peanut brittle is the
+Almond and hazelnut hold their flavor best against caramel. Peanut brittle is the
 most familiar and the sweetest.
 
 **Does brittle go with cheese?**

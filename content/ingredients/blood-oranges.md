@@ -3,9 +3,9 @@ title: "Blood Oranges"
 slug: "blood-oranges"
 section: "ingredients"
 category: "Fruit"
-board_role: "Winter colour"
+board_role: "Winter color"
 role_group: "Citrus"
-excerpt: "The only fruit that makes a January board look like it means it. Slice into crosswise wheels, skin and all, and don't hide the colour under anything."
+excerpt: "The only fruit that makes a January board look like it means it. Slice into crosswise wheels, skin and all, and don't hide the color under anything."
 date: 2026-09-07
 updated: 2026-09-07
 price_tier: "$$"
@@ -46,10 +46,10 @@ as fruit *on top of* something creamy.
 | Pair it with | Why it works |
 |---|---|
 | **Burrata** | The defining winter pairing. Acid and bitterness cutting straight through cream, with olive oil and salt. |
-| **Fresh ricotta** | Mild sweet curd needs an acid; the blood orange supplies it and the colour. |
+| **Fresh ricotta** | Mild sweet curd needs an acid; the blood orange supplies it and the color. |
 | **Fresh goat cheese** | Two acids, different registers — citric against lactic. |
 | **Prosciutto** | Salt and citrus, the way orange works in a Sicilian salad. |
-| **Pistachios** | Sicilian logic: green, red, salt, sweet. Also the strongest colour combination on the board. |
+| **Pistachios** | Sicilian logic: green, red, salt, sweet. Also the strongest color combination on the board. |
 | **Fennel and olives** | Anise and brine against citrus — this is a Sicilian salad on a board. |
 
 **Skip it with:** aged hard cheeses and blue. Citrus acid clashes with the
@@ -57,7 +57,7 @@ ammoniated edge in both.
 
 ## How to prep it for the board
 
-1. **Slice crosswise into wheels**, 1/4 inch. Segments waste the colour.
+1. **Slice crosswise into wheels**, 1/4 inch. Segments waste the color.
 2. **Cut the peel off first** if the skin is thick — top and bottom flat, then
    knife down the sides. Thin-skinned ones can be left unpeeled.
 3. **Blot the slices** on paper towel. Citrus juice will run across a board and
@@ -65,7 +65,7 @@ ammoniated edge in both.
 4. **Set them on a small plate or in a shallow bowl**, not directly on wood.
 5. **Finish with flaky salt and olive oil** if they're going next to cheese.
 6. **Serve cold**, sliced within an hour.
-7. **Fix:** pale and disappointing inside? Colour depends on how cold the growing
+7. **Fix:** pale and disappointing inside? Color depends on how cold the growing
    season was. Sicilian imports are more reliably dark than Californian.
 
 ## What to buy
@@ -75,10 +75,10 @@ ammoniated edge in both.
 | **Moro blood oranges** | Grocery, Dec–Apr | Darkest flesh, strongest berry note. The one you want. |
 | **Tarocco** | Italian grocers, specialty | Sweetest and least acidic. Partly red, not solid. |
 | **Sicilian imports** | Whole Foods, Italian delis | More reliably pigmented than domestic. |
-| **Cara Cara oranges** | Any grocery, winter | Pink-fleshed navel, not a true blood orange, but sweet and low-acid with good colour. |
+| **Cara Cara oranges** | Any grocery, winter | Pink-fleshed navel, not a true blood orange, but sweet and low-acid with good color. |
 
 **Label check:** heavy for its size means juicy. A blotchy red blush on the peel
-often signals deeper colour inside, though it isn't a guarantee.
+often signals deeper color inside, though it isn't a guarantee.
 
 **Skip:** blood oranges out of season — from May onward they're storage fruit,
 pale and dry.

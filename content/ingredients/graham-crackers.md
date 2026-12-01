@@ -51,7 +51,7 @@ why it works where a cookie wouldn't.
 | **Apple butter** | Spiced apple on wholemeal honey — an autumn board in two ingredients. |
 | **Marshmallow and chocolate, on a kids' board** | The obvious one, and worth knowing. |
 
-**Skip it with:** cured meat and sharp savoury spreads. The honey clashes.
+**Skip it with:** cured meat and sharp savory spreads. The honey clashes.
 
 ## How to prep it for the board
 
@@ -74,7 +74,7 @@ why it works where a cookie wouldn't.
 | **Chocolate graham crackers** | Grocery | Dessert corner only. |
 
 **Label check:** whole wheat or graham flour should be listed. Some brands are
-mostly white flour with molasses colour.
+mostly white flour with molasses color.
 
 **Skip:** graham cracker crumbs, which are for crusts, not boards.
 

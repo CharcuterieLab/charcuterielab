@@ -53,7 +53,7 @@
      "slug": "champagne-bottle-charcuterie-board",
      "name": "Champagne Pop Board",
      "best_for": "New Year's Eve",
-     "blurb": "There is no bottle: folded Genoa salami draws the shape on black slate and you fill it in like a colouring book. 75 minutes."
+     "blurb": "There is no bottle: folded Genoa salami draws the shape on black slate and you fill it in like a coloring book. 75 minutes."
     },
     {
      "slug": "hot-air-balloon-charcuterie-board",
@@ -72,13 +72,13 @@
   {
    "id": "animals",
    "heading": "Creatures and animals",
-   "intro": "These use the shingle technique: overlapping rows of sliced meat, laid like roof tiles, which read as scales, feathers or fur. Switching meats between rows gives you the colour change.",
+   "intro": "These use the shingle technique: overlapping rows of sliced meat, laid like roof tiles, which read as scales, feathers or fur. Switching meats between rows gives you the color change.",
    "boards": [
     {
      "slug": "dragon-charcuterie-board",
      "name": "Dragon Board",
      "best_for": "The one people photograph",
-     "blurb": "The body is overlapping rows of sliced meat like roof shingles, switching between soppressata and salami for the colour. 2 hours, 4 of 5."
+     "blurb": "The body is overlapping rows of sliced meat like roof shingles, switching between soppressata and salami for the color. 2 hours, 4 of 5."
     },
     {
      "slug": "octopus-charcuterie-board",
@@ -181,8 +181,8 @@
     {
      "slug": "mandala-charcuterie-board",
      "name": "Mandala Board",
-     "best_for": "A calm, symmetrical centrepiece",
-     "blurb": "Concentric rings worked from the centre out, which is forgiving because each ring hides the one before. 2 hours."
+     "best_for": "A calm, symmetrical centerpiece",
+     "blurb": "Concentric rings worked from the center out, which is forgiving because each ring hides the one before. 2 hours."
     },
     {
      "slug": "tropical-island-charcuterie-board",
@@ -208,7 +208,7 @@
     },
     {
      "lead": "The shingle.",
-     "text": "Overlapping rows of sliced meat, laid like roof tiles. This is what makes scales, feathers, fur and fans. Switching meat between rows gives the colour change."
+     "text": "Overlapping rows of sliced meat, laid like roof tiles. This is what makes scales, feathers, fur and fans. Switching meat between rows gives the color change."
     },
     {
      "lead": "The hidden support.",
@@ -230,7 +230,7 @@
     },
     {
      "lead": "Dry everything.",
-     "text": "Pat fruit, olives and anything from a jar dry with kitchen paper. Moisture is what makes a shape slide and colours bleed."
+     "text": "Pat fruit, olives and anything from a jar dry with kitchen paper. Moisture is what makes a shape slide and colors bleed."
     },
     {
      "lead": "Outline first, fill last.",
@@ -262,11 +262,11 @@
   },
   {
    "q": "Which shaped board should I start with?",
-   "a": "A jack-o'-lantern, a football field or a campfire board. All are rated 2 of 5, take about 75 minutes, and are made of rows and blocks of colour rather than fine detail."
+   "a": "A jack-o'-lantern, a football field or a campfire board. All are rated 2 of 5, take about 75 minutes, and are made of rows and blocks of color rather than fine detail."
   },
   {
    "q": "How many people does a showpiece board feed?",
-   "a": "Most of these serve 12 to 15, because the shape needs the surface area. They work best as the centrepiece of a party rather than as a side."
+   "a": "Most of these serve 12 to 15, because the shape needs the surface area. They work best as the centerpiece of a party rather than as a side."
   }
  ]
 }

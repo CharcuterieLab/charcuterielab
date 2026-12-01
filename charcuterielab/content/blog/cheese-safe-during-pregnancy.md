@@ -28,7 +28,7 @@ The concern is *Listeria*, a bacterium that's rare but more dangerous in pregnan
 
 ## What UK advice says (stricter on soft cheese)
 
-The NHS agrees that hard cheeses are fine, even unpasteurized ones, and that pasteurized soft cheeses like mozzarella, feta, cream cheese, ricotta, halloumi and goat's cheese without a white rind are fine. But it says **mould-ripened soft cheeses with a white rind** (brie, Camembert, rinded goat's cheese) and **soft blue cheeses** (gorgonzola, Danish blue, Roquefort) should be eaten **only when cooked until steaming hot**, pasteurized or not. ([NHS](https://www.nhs.uk/pregnancy/keeping-well/foods-to-avoid/))
+The NHS agrees that hard cheeses are fine, even unpasteurized ones, and that pasteurized soft cheeses like mozzarella, feta, cream cheese, ricotta, halloumi and goat's cheese without a white rind are fine. But it says **mold-ripened soft cheeses with a white rind** (brie, Camembert, rinded goat's cheese) and **soft blue cheeses** (gorgonzola, Danish blue, Roquefort) should be eaten **only when cooked until steaming hot**, pasteurized or not. ([NHS](https://www.nhs.uk/pregnancy/keeping-well/foods-to-avoid/))
 
 If you want the most cautious approach, follow the UK advice for brie and blue cheese.
 

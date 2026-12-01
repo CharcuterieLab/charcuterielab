@@ -21,7 +21,7 @@ faq: "[{"question": "Why is Valençay shaped like a cut-off pyramid?", "answer":
 ## The short version
 
 A small goat's-milk cheese shaped like a pyramid with its top cut off, coated
-in grey vegetable ash. Bright, lemony and dense when young; softer and nuttier
+in gray vegetable ash. Bright, lemony and dense when young; softer and nuttier
 with age. It's a genuine sculpture, and it does more for a board's composition
 than any garnish.
 
@@ -35,11 +35,11 @@ shape is real and protected.
 
 **Taste:** lemony, tangy, nutty, faintly goaty
 **Texture:** dense and chalky young; softer under the rind with age
-**Look:** grey-black ash-covered pyramid with the top cut flat
+**Look:** gray-black ash-covered pyramid with the top cut flat
 
 Ash is the mechanism, and it's functional as well as decorative. Vegetable ash
 lowers the surface acidity of a fresh goat cheese, which lets rind molds
-establish and slows moisture loss. The grey-blue bloom that develops over the
+establish and slows moisture loss. The gray-blue bloom that develops over the
 black is the mold doing its work — a well-aged Valençay looks dusty, not
 uniformly black.
 
@@ -84,7 +84,7 @@ a delicate, expensive cheese and it's easily overwhelmed.
 | **Humboldt Fog** | Whole Foods, cheese counters | The American ash cheese. Easier to find — see its own page. |
 | **Bucheron** | Grocery cheese case | The everyday aged goat log at a fraction of the price. |
 
-**Label check:** the AOP mark and a rind showing grey-blue bloom over the black
+**Label check:** the AOP mark and a rind showing gray-blue bloom over the black
 ash. A uniformly black, matte surface means it's very young.
 
 **Skip:** buying it for a large board. It's small and expensive — use it as a

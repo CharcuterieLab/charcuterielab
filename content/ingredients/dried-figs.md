@@ -15,7 +15,7 @@ allergens: []
 tags: ["fruit", "dried", "mediterranean", "year-round"]
 pairs_with: ["gorgonzola", "manchego", "parmigiano-reggiano", "prosciutto-di-parma", "walnuts"]
 avoid_with: []
-faq: "[{"question": "Should I cut dried figs for a board?", "answer": "Yes — halve them lengthwise so the seeded interior shows. Whole figs look like brown lumps."}, {"question": "Turkish or Black Mission figs?", "answer": "Turkish are larger, golden, and nuttier. Black Mission are sweeter and darker, with better colour contrast."}, {"question": "What's the white powder on my dried figs?", "answer": "Sugar bloom — natural sugars crystallising on the surface. It's harmless."}, {"question": "How do I soften hard dried figs?", "answer": "Soak in warm water, wine or brandy for ten minutes and pat dry."}, {"question": "What cheese goes with dried figs?", "answer": "Blue cheese, manchego, Parmigiano-Reggiano, and aged goat cheese."}]"
+faq: "[{"question": "Should I cut dried figs for a board?", "answer": "Yes — halve them lengthwise so the seeded interior shows. Whole figs look like brown lumps."}, {"question": "Turkish or Black Mission figs?", "answer": "Turkish are larger, golden, and nuttier. Black Mission are sweeter and darker, with better color contrast."}, {"question": "What's the white powder on my dried figs?", "answer": "Sugar bloom — natural sugars crystallizing on the surface. It's harmless."}, {"question": "How do I soften hard dried figs?", "answer": "Soak in warm water, wine or brandy for ten minutes and pat dry."}, {"question": "What cheese goes with dried figs?", "answer": "Blue cheese, manchego, Parmigiano-Reggiano, and aged goat cheese."}]"
 ---
 
 ## The short version
@@ -33,12 +33,12 @@ darker, sweeter and jammier. Both are sold whole and pressed flat.
 
 **Taste:** honeyed, jammy, faintly nutty, with a seed crunch
 **Texture:** dense and chewy, seeds throughout
-**Look:** dark or golden halves showing a pale seeded centre
+**Look:** dark or golden halves showing a pale seeded center
 
 The mechanism is sugar plus texture. A date is pure caramel with no structure; a
 dried fig delivers similar sweetness with thousands of tiny crunchy seeds
 running through it. On a board of soft cheese and soft cured meat, that texture
-is doing as much work as the flavour.
+is doing as much work as the flavor.
 
 ## What it pairs with — and why
 
@@ -65,7 +65,7 @@ anchor and let it work.
 5. **Serve 1 oz per person** — two or three figs.
 6. **Soak in warm water, wine or brandy for ten minutes** if they've gone hard,
    then pat dry.
-7. **Fix:** white powder on the outside? That's sugar bloom, not mould. Wipe or
+7. **Fix:** white powder on the outside? That's sugar bloom, not mold. Wipe or
    ignore it.
 
 ## What to buy
@@ -73,9 +73,9 @@ anchor and let it work.
 | Product | Where | Notes |
 |---|---|---|
 | **Turkish / Calimyrna figs** | Any grocery, Trader Joe's, Costco | Large, golden, nutty. The best all-rounder. |
-| **Black Mission figs** | Grocery, Whole Foods | Smaller, darker, sweeter, jammier. Best colour contrast on a board. |
+| **Black Mission figs** | Grocery, Whole Foods | Smaller, darker, sweeter, jammier. Best color contrast on a board. |
 | **Fig cake / pan de higo** | Spanish delis, Whole Foods | Pressed figs with almonds, sold as a disc. Slice thin — outstanding with manchego. |
-| **Adriatic figs** | Specialty, online | Pale green-gold, delicate. A step up in price and flavour. |
+| **Adriatic figs** | Specialty, online | Pale green-gold, delicate. A step up in price and flavor. |
 | **Fig jam** | Grocery | The spreadable version. Different ingredient, same partners. |
 
 **Label check:** pliable and soft through the bag. Hard bricks of fig need
@@ -93,10 +93,10 @@ brown lumps.
 
 **Turkish or Black Mission figs?**
 Turkish are larger, golden, and nuttier. Black Mission are sweeter and darker,
-with better colour contrast.
+with better color contrast.
 
 **What's the white powder on my dried figs?**
-Sugar bloom — natural sugars crystallising on the surface. It's harmless.
+Sugar bloom — natural sugars crystallizing on the surface. It's harmless.
 
 **How do I soften hard dried figs?**
 Soak in warm water, wine or brandy for ten minutes and pat dry.

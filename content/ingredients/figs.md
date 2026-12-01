@@ -34,7 +34,7 @@ sweeter and more delicate.
 
 **Taste:** honeyed, jammy, faintly floral, mildly seedy
 **Texture:** soft flesh, tender skin, crunchy seeds
-**Look:** teardrop shape; halved, a pink-red centre in a pale ring
+**Look:** teardrop shape; halved, a pink-red center in a pale ring
 
 Sugar concentration is the mechanism. Ripe figs run to around 20% sugar, higher
 than almost any other fresh fruit, which is why they behave like a preserve on
@@ -53,7 +53,7 @@ involved.
 | **Manchego and aged sheep cheese** | Nutty salt against jammy sweetness. |
 | **Port, Sauternes, prosecco** | Sweet fortified wine, or bubbles to cut the sugar. |
 
-**Skip it with:** nothing on flavour grounds. The constraint is money and
+**Skip it with:** nothing on flavor grounds. The constraint is money and
 timing — figs are expensive and they're only good for a couple of days.
 
 ## How to prep it for the board
@@ -61,7 +61,7 @@ timing — figs are expensive and they're only good for a couple of days.
 1. **Halve or quarter them lengthwise** so the pink interior faces up. Whole
    figs on a board are wasted — the cut face is the entire visual appeal.
 2. **Cut them within an hour of serving.** The cut surface darkens.
-3. **Don't peel.** The skin is edible and it's the colour contrast.
+3. **Don't peel.** The skin is edible and it's the color contrast.
 4. **Serve one to two figs per person.**
 5. **Handle them once.** Figs bruise from being moved around; place each half
    where it will stay.

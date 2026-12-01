@@ -54,7 +54,7 @@ fuet or ordinary saucisson at the same seasoning level.
 | **Beaujolais** | The Lyonnais wine, and the classic match. |
 | **Cornichons again** | Worth repeating — a plate of rosette without them is unbalanced. |
 
-**Skip it with:** delicate fresh cheeses. It's a big, savoury sausage and it
+**Skip it with:** delicate fresh cheeses. It's a big, savory sausage and it
 dominates anything subtle.
 
 ## How to prep it for the board

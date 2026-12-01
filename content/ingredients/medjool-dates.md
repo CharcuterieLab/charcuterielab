@@ -27,7 +27,7 @@ prosciutto is the most reliably popular single bite on any board.
 
 ## What it is
 
-A large date variety, semi-soft, with a thin skin over dense caramel-coloured
+A large date variety, semi-soft, with a thin skin over dense caramel-colored
 flesh and a single long pit. Deglet Noor is the other common date — smaller,
 drier, chewier, and better for chopping than for stuffing.
 
@@ -44,7 +44,7 @@ that a date can't cover. It's also why one or two per person is enough.
 
 | Pair it with | Why it works |
 |---|---|
-| **Blue cheese (gorgonzola, stilton)** | Sugar blunting salt and funk directly. The strongest sweet-savoury pairing on any board. |
+| **Blue cheese (gorgonzola, stilton)** | Sugar blunting salt and funk directly. The strongest sweet-savory pairing on any board. |
 | **Fresh goat cheese** | Stuff the date with it. Lactic tang inside caramel sweetness, and the textures are opposites. |
 | **Prosciutto** | Wrap a stuffed date in a half-slice. Salt, fat, sugar, tang — a complete bite. |
 | **Manchego** | Nutty sheep milk against molasses. A Spanish standard. |
@@ -57,7 +57,7 @@ makes a board that reads as one flat sugary note.
 
 ## How to prep it for the board
 
-1. **Buy soft, glossy dates.** Dull, hard, crystallised ones are old.
+1. **Buy soft, glossy dates.** Dull, hard, crystallized ones are old.
 2. **Split lengthwise on one side only** — not all the way through. The date
    should open like a book and stay in one piece.
 3. **Pull the pit out.** It comes cleanly from a soft Medjool.

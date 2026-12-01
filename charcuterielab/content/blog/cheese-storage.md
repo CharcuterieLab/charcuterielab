@@ -22,11 +22,11 @@ Plastic wrap traps moisture, so cheese sweats and goes flat. Here's what each wr
 
 Cheese is not inert once it's cut. It continues to exchange gases with its environment — releasing carbon dioxide, managing moisture levels, and in some cases continuing microbial and enzymatic activity that affects flavor.
 
-**The rind is part of the system.** Natural rinds — the orange, grey, or white exterior on aged cheeses — are semi-permeable surfaces that evolved precisely to regulate moisture while allowing gas exchange. A natural rind lets the interior breathe without drying out too quickly. When you wrap that rind in plastic, you interrupt this regulation.
+**The rind is part of the system.** Natural rinds — the orange, gray, or white exterior on aged cheeses — are semi-permeable surfaces that evolved precisely to regulate moisture while allowing gas exchange. A natural rind lets the interior breathe without drying out too quickly. When you wrap that rind in plastic, you interrupt this regulation.
 
 **Moisture trapped = wrong environment.** Plastic wrap creates an anaerobic, high-humidity microclimate against the surface of the cheese. This promotes:
 
-- Growth of unwanted molds (the grey-green-black varieties that produce off-flavors, as opposed to the white *Penicillium* molds used intentionally in rinds like Brie or Camembert)
+- Growth of unwanted molds (the gray-green-black varieties that produce off-flavors, as opposed to the white *Penicillium* molds used intentionally in rinds like Brie or Camembert)
 - Ammonia accumulation — the byproduct of protein breakdown that gives poorly stored soft cheese its harsh, chemical edge
 - Condensation against the cut face, which leads to a slippery, softened texture and washed-out flavor on the exposed surface
 

@@ -15,7 +15,7 @@ allergens: []
 tags: ["cured meat", "polish", "smoked", "budget"]
 pairs_with: ["landjager", "andouille", "black-forest-ham", "cocktail-rye", "aged-cheddar", "honey-mustard", "dill-pickles", "ajvar", "pumpernickel"]
 avoid_with: ["delicate-fresh-cheese", "smoked-gouda"]
-faq: "[{"question": "What does kielbasa mean?", "answer": "Just 'sausage' in Polish. It's a category, not a single product — which is why the styles vary so much."}, {"question": "Which kind goes on a board?", "answer": "Krakowska for slicing cold, or kabanosy sticks. The fresh horseshoe ring is better seared."}, {"question": "Do I have to cook it?", "answer": "Dry and semi-dry styles, no. The fresh smoked ring is fully cooked but much better warm."}, {"question": "How much per person?", "answer": "1–1.5 oz."}, {"question": "What's the flavour I can't place?", "answer": "Marjoram. It's the Polish signature and it's what distinguishes kielbasa from German smoked sausage."}]"
+faq: "[{"question": "What does kielbasa mean?", "answer": "Just 'sausage' in Polish. It's a category, not a single product — which is why the styles vary so much."}, {"question": "Which kind goes on a board?", "answer": "Krakowska for slicing cold, or kabanosy sticks. The fresh horseshoe ring is better seared."}, {"question": "Do I have to cook it?", "answer": "Dry and semi-dry styles, no. The fresh smoked ring is fully cooked but much better warm."}, {"question": "How much per person?", "answer": "1–1.5 oz."}, {"question": "What's the flavor I can't place?", "answer": "Marjoram. It's the Polish signature and it's what distinguishes kielbasa from German smoked sausage."}]"
 ---
 
 ## The short version
@@ -35,7 +35,7 @@ The styles for a board:
 
 All lean on garlic, marjoram and pepper, and most are smoked over fruitwood.
 
-**Taste:** garlicky, smoky, marjoram-scented, savoury
+**Taste:** garlicky, smoky, marjoram-scented, savory
 **Texture:** firm and sliceable in dry styles; juicy and snappy in fresh ones
 **Look:** deep red-brown, smooth or coarse depending on style
 
@@ -108,6 +108,6 @@ better warm.
 **How much per person?**
 1–1.5 oz.
 
-**What's the flavour I can't place?**
+**What's the flavor I can't place?**
 Marjoram. It's the Polish signature and it's what distinguishes kielbasa from
 German smoked sausage.

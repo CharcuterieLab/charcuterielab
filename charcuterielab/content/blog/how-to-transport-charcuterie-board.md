@@ -163,4 +163,8 @@ No more than 2 hours at room temperature, or 1 hour above 90°F. Time in a coole
 
 **How do you keep food from sliding on a charcuterie board in the car?**
 
-Pack it tightly so there are no gaps, use bigger pieces like cheese wedges and folded meat as bumpers, put loose round foods like olives and nuts in lidded cups, wrap the board tightly with plastic wrap pressed onto the food, and set it on a non-slip mat or towel on the car floor.
+1. Pack it tightly so there are no gaps.
+2. Use bigger pieces, like cheese wedges and folded meat, as bumpers.
+3. Put loose round foods like olives and nuts in lidded cups.
+4. Wrap the board tightly, pressing plastic wrap onto the food.
+5. Set it on a non-slip mat or towel on the car floor.

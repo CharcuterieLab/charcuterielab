@@ -45,7 +45,7 @@ slowly, rather than dispersing the way an oil would.
 | Pair it with | Why it works |
 |---|---|
 | **Pecorino romano and aged sheep cheese** | The definitive pairing. Hard, extremely salty, and mineral — the truffle's earthiness sits directly on top of it. |
-| **Parmigiano-Reggiano** | Crystalline salt and umami; truffle amplifies the savoury notes already there. |
+| **Parmigiano-Reggiano** | Crystalline salt and umami; truffle amplifies the savory notes already there. |
 | **Burrata** | Cream as a blank canvas for aroma. Restaurant-plate territory. |
 | **Aged gouda** | Caramel underneath, earth on top. An unexpected pairing that works. |
 | **Brie and soft-ripened cheese** | Mushroom notes are already in a bloomy rind; truffle extends them. |
@@ -77,7 +77,7 @@ a plain salty surface, not competition.
 | **Truffle-infused hot honey** | Specialty | A recent hybrid. Better than it sounds with salami. |
 
 **Label check:** ingredients should list truffle (*Tuber aestivum*) rather than
-only "truffle flavour" or "aroma". Visible black flecks are a good sign.
+only "truffle flavor" or "aroma". Visible black flecks are a good sign.
 
 **Skip:** anything cheap. Truffle honey under about ten dollars is honey with
 synthetic aroma, and it tastes like it.

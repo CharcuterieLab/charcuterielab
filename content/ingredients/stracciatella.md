@@ -6,7 +6,7 @@ section: "ingredients"
 category: "Cheese"
 board_role: "Spoonable fresh cream"
 role_group: "Soft & fresh"
-excerpt: "The inside of burrata, sold on its own in a tub. All of the cream, none of the cutting theatre — and much easier to portion on a board."
+excerpt: "The inside of burrata, sold on its own in a tub. All of the cream, none of the cutting theater — and much easier to portion on a board."
 date: 2026-09-07
 updated: 2026-09-07
 price_tier: "$$"

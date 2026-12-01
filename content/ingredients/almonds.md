@@ -5,7 +5,7 @@ section: "ingredients"
 category: "Nuts & Seeds"
 board_role: "Default nut"
 role_group: "Nuts"
-excerpt: "The safest nut on any board — no allergies beyond the obvious, no strong flavour, and they cost nothing. Buy roasted and salted, not raw."
+excerpt: "The safest nut on any board — no allergies beyond the obvious, no strong flavor, and they cost nothing. Buy roasted and salted, not raw."
 date: 2026-09-07
 updated: 2026-09-07
 price_tier: "$"
@@ -37,9 +37,9 @@ their own page.
 **Look:** brown-skinned ovals, or pale ivory if blanched
 
 The mechanism is neutrality plus structure. Most board ingredients are strongly
-flavoured; almonds provide crunch and salt without an opinion. That makes them
+flavored; almonds provide crunch and salt without an opinion. That makes them
 the connective tissue of a board — the thing that fills gaps and separates
-strong flavours from each other without adding a third argument.
+strong flavors from each other without adding a third argument.
 
 ## What it pairs with — and why
 
@@ -49,7 +49,7 @@ strong flavours from each other without adding a third argument.
 | **Aged cheddar** | Crunch against crumble; the almond's mildness lets the cheddar lead. |
 | **Dried apricots** | Botanically related fruit and nut. The aromas are almost the same compound. |
 | **Grapes** | Wet and sweet against dry and salty. |
-| **Prosciutto** | Fat and salt need something to break them; almonds do it without adding flavour. |
+| **Prosciutto** | Fat and salt need something to break them; almonds do it without adding flavor. |
 | **Honey and blue cheese** | Almonds are the crunch in the classic three-part bite. |
 
 **Skip it with:** nothing — but don't put out three kinds of nut. One or two is a
@@ -75,7 +75,7 @@ board; four is a bar snack.
 |---|---|---|
 | **Roasted salted almonds** | Any grocery, Costco | The default. Buy the big bag; they keep. |
 | **Blanched almonds** | Grocery, baking aisle | Skinless, pale, cleaner-looking on a white board. |
-| **Rosemary or garlic almonds** | Trader Joe's, Whole Foods | Flavoured versions. Good, but they compete with the cheese. |
+| **Rosemary or garlic almonds** | Trader Joe's, Whole Foods | Flavored versions. Good, but they compete with the cheese. |
 | **Marcona almonds** | Whole Foods, Spanish delis | The Spanish upgrade — softer, sweeter, oil-fried. Worth it. |
 | **Smoked almonds** | Any grocery | A different ingredient. Strong, and better beside cheddar than beside delicate cheese. |
 | **Sliced / slivered almonds** | Baking aisle | For coating cheese logs, not for eating loose. |
@@ -83,7 +83,7 @@ board; four is a bar snack.
 **Label check:** "dry roasted" means no added oil; "roasted" usually means oil.
 Both are fine. Check the salt level — some brands are very heavy.
 
-**Skip:** raw almonds for board use, and anything flavoured with sweet coatings
+**Skip:** raw almonds for board use, and anything flavored with sweet coatings
 unless it's going in the dessert corner.
 
 ## Quick FAQ

@@ -49,11 +49,11 @@ ready to eat.
 
 **Taste:** mineral and livery, sweet from onion, warm with allspice
 **Texture:** smooth, soft, spreadable, sometimes coarse-flecked
-**Look:** pale grey-pink, smooth, often in a chub or ring
+**Look:** pale gray-pink, smooth, often in a chub or ring
 
 Emulsification is the mechanism, and it's why liverwurst reads so differently
 from a coarse country pâté. Grinding liver and fat to a uniform paste
-distributes the mineral flavour evenly and removes all texture contrast — so
+distributes the mineral flavor evenly and removes all texture contrast — so
 the liver arrives smooth and constant rather than in bursts. Whether that's
 better or worse is taste; it's certainly milder.
 

@@ -37,7 +37,7 @@ square shape with rounded edges and a puckered top.
 
 Salinity is the mechanism, and it's the thing that distinguishes Mahón from
 every other cow's-milk cheese in its class. Where cheddar goes acidic and gouda
-goes sweet with age, Mahón goes savoury-saline — closer to the way a hard sheep
+goes sweet with age, Mahón goes savory-saline — closer to the way a hard sheep
 cheese behaves, in a cow's-milk cheese at a cow's-milk price.
 
 ## What it pairs with — and why

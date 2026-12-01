@@ -39,11 +39,11 @@ What *is* bad manners is scooping the soft middle out of a wheel and leaving the
 - **A strong ammonia smell.** A faint whiff is normal on ripe brie. A sharp smell that doesn't fade after the cheese has breathed for 20 to 30 minutes means it's overripe.
 - **Pink, black or green mold.** Brie's rind should be white to ivory, sometimes with light brown streaks. Other colors mean something has gone wrong. ([Cheese Scientist](https://cheesescientist.com/science/eat-brie-rind/))
 - **A sticky, slimy or cracked, hard rind.** Signs the cheese is past its best.
-- **Pregnancy.** The [NHS](https://www.nhs.uk/pregnancy/keeping-well/foods-to-avoid/) advises that mould-ripened soft cheeses like brie are eaten only when cooked until steaming hot. Baked brie, rind and all, is fine; cold brie on a board isn't.
+- **Pregnancy.** The [NHS](https://www.nhs.uk/pregnancy/keeping-well/foods-to-avoid/) advises that mold-ripened soft cheeses like brie are eaten only when cooked until steaming hot. Baked brie, rind and all, is fine; cold brie on a board isn't.
 
 ## Can you eat brie rind if you're allergic to penicillin?
 
-**Usually, but ask your doctor first.** Brie's white rind is *Penicillium camemberti*. It's a cousin of the mold behind the antibiotic, not the same one, and an allergist answering for the [American Academy of Allergy, Asthma & Immunology](https://www.aaaai.org/allergist-resources/ask-the-expert/answers/old-ask-the-experts/bluecheese) notes that cheese molds like camemberti "are not penicillin producers." So being allergic to the drug doesn't automatically mean you'll react to the cheese ([BBC Science Focus](https://www.sciencefocus.com/science/if-you-are-allergic-to-penicillin-can-you-eat-stilton)).
+**Usually, but ask your doctor first.** Brie's white rind is *Penicillium camemberti*. It's a cousin of the mold behind the antibiotic, not the same one. An allergist answering for the [American Academy of Allergy, Asthma & Immunology](https://www.aaaai.org/allergist-resources/ask-the-expert/answers/old-ask-the-experts/bluecheese) notes that cheese molds like camemberti "are not penicillin producers." So being allergic to the drug doesn't automatically mean you'll react to the cheese ([BBC Science Focus](https://www.sciencefocus.com/science/if-you-are-allergic-to-penicillin-can-you-eat-stilton)).
 
 A small number of people do react to cheese molds themselves. If you've ever had a reaction after eating brie, Camembert or blue cheese, or your penicillin allergy is severe, check with an allergist before eating it. They can test with the cheese itself.
 

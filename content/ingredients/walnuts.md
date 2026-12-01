@@ -60,7 +60,7 @@ and burrata.
    important step on this page.
 2. **Rub off the loose skin** in a towel while warm if you want less bitterness.
    Leave it on if you want more.
-3. **Salt lightly while warm** if the board is savoury.
+3. **Salt lightly while warm** if the board is savory.
 4. **Use halves, not pieces**, on the board — pieces look like baking supplies.
 5. **Serve 0.5–1 oz per person.**
 6. **Buy them in small quantities.** Walnuts are the fastest nut to go rancid.
@@ -74,7 +74,7 @@ and burrata.
 | **Raw walnut halves** | Any grocery, Costco | Buy raw and toast them yourself. Halves, not pieces. |
 | **Californian walnuts** | Grocery | The standard. Mild and reliable. |
 | **French Grenoble walnuts** | Specialty, online | Sweeter and less bitter. Sold in shell in autumn. |
-| **In-shell walnuts with a nutcracker** | Grocery, autumn | Put them on the board in shell — it's theatre, and they're always fresh. |
+| **In-shell walnuts with a nutcracker** | Grocery, autumn | Put them on the board in shell — it's theater, and they're always fresh. |
 | **Candied walnuts** | Grocery, make them | Sweet version. A different ingredient with different partners. |
 | **Black walnuts** | Farmers markets, online | Intense, almost medicinal. For people who already know they like them. |
 

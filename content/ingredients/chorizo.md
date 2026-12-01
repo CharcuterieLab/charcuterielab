@@ -15,12 +15,12 @@ allergens: []
 tags: ["cured meat", "spanish", "paprika", "budget"]
 pairs_with: ["salchichon", "fuet", "manchego", "mahon", "olive-oil-crackers", "manzanilla-olives", "pickled-jalapenos", "pepper-jack", "marcona-almonds", "membrillo"]
 avoid_with: ["delicate-fresh-cheese"]
-faq: "[{"question": "What's the difference between Spanish and Mexican chorizo?", "answer": "Spanish chorizo is cured, firm and sliceable, flavoured with smoked paprika. Mexican chorizo is raw, soft and made with fresh chilies and vinegar — it has to be cooked."}, {"question": "Dulce or picante?", "answer": "Dulce is sweet-smoky and mild; picante has hot pimentón. Dulce is the safer board choice."}, {"question": "Why is the fat orange?", "answer": "Paprika is fat-soluble, so the colour leaches into the fat during curing."}, {"question": "How much per person?", "answer": "1–2 oz as one of several meats."}, {"question": "Can I eat the casing?", "answer": "Natural casing is edible but tough. Most people peel it."}, {"question": "What wine goes with chorizo?", "answer": "A Spanish red like Rioja or Tempranillo, a Malbec, or a dry rosé, whose acid handles the paprika heat. For something lighter, a dry hard cider works well."}, {"question": "What cheese goes with chorizo?", "answer": "Manchego is the classic: its nutty sheep's milk flavor softens the smoke and paprika. Mahón and Idiazábal are other Spanish matches, and pepper Jack fits a Tex-Mex board."}]"
+faq: "[{"question": "What's the difference between Spanish and Mexican chorizo?", "answer": "Spanish chorizo is cured, firm and sliceable, flavored with smoked paprika. Mexican chorizo is raw, soft and made with fresh chilies and vinegar — it has to be cooked."}, {"question": "Dulce or picante?", "answer": "Dulce is sweet-smoky and mild; picante has hot pimentón. Dulce is the safer board choice."}, {"question": "Why is the fat orange?", "answer": "Paprika is fat-soluble, so the color leaches into the fat during curing."}, {"question": "How much per person?", "answer": "1–2 oz as one of several meats."}, {"question": "Can I eat the casing?", "answer": "Natural casing is edible but tough. Most people peel it."}, {"question": "What wine goes with chorizo?", "answer": "A Spanish red like Rioja or Tempranillo, a Malbec, or a dry rosé, whose acid handles the paprika heat. For something lighter, a dry hard cider works well."}, {"question": "What cheese goes with chorizo?", "answer": "Manchego is the classic: its nutty sheep's milk flavor softens the smoke and paprika. Mahón and Idiazábal are other Spanish matches, and pepper Jack fits a Tex-Mex board."}]"
 ---
 
 ## The short version
 
-Spanish cured pork sausage coloured and flavoured almost entirely by smoked
+Spanish cured pork sausage colored and flavored almost entirely by smoked
 paprika. Firm, brick-red and sliceable. **Mexican chorizo is a different
 product** — raw, loose and made to be cooked — and buying it by mistake is the
 single most common error in this category.
@@ -40,7 +40,7 @@ picante*. Mexican chorizo uses fresh chilies and vinegar and is sold raw.
 
 Pimentón is the mechanism, and it isn't just seasoning. Spanish paprika is made
 from peppers dried slowly over oak smoke, so it brings smoke, sweetness and
-colour in one ingredient. That's why chorizo tastes smoked without ever seeing
+color in one ingredient. That's why chorizo tastes smoked without ever seeing
 a smokehouse, and why the fat runs orange.
 
 Choosing between this and an Italian salami? [Salami vs chorizo](/blog/salami-vs-chorizo/) compares spice, texture and how to serve each.
@@ -97,7 +97,7 @@ lists paprika rather than pimentón. The smoke is the point.
 ## Quick FAQ
 
 **What's the difference between Spanish and Mexican chorizo?**
-Spanish chorizo is cured, firm and sliceable, flavoured with smoked paprika.
+Spanish chorizo is cured, firm and sliceable, flavored with smoked paprika.
 Mexican chorizo is raw, soft and made with fresh chilies and vinegar — it has to
 be cooked.
 
@@ -106,7 +106,7 @@ be cooked.
 board choice.
 
 **Why is the fat orange?**
-Paprika is fat-soluble, so the colour leaches into the fat during curing.
+Paprika is fat-soluble, so the color leaches into the fat during curing.
 
 **How much per person?**
 1–2 oz as one of several meats.

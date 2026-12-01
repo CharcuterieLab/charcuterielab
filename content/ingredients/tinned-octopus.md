@@ -37,7 +37,7 @@ sliced rounds show the suckers, which is most of the visual appeal.
 
 The mechanism is slow heat on collagen. Octopus muscle is dense with collagen,
 which is tough until it converts to gelatin — a process that needs hours of gentle
-heat. The retort used to sterilise a tin does exactly that, which is why tinned
+heat. The retort used to sterilize a tin does exactly that, which is why tinned
 octopus is reliably tender when a quickly cooked fresh one is not.
 
 ## What it pairs with — and why

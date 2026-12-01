@@ -31,9 +31,9 @@ claim the best. Pork belly and shoulder are simmered in lard for hours until the
 meat surrenders, then pulled into threads, seasoned, packed and sealed with a
 layer of fat. The fat cap excludes air, which is why a pot keeps for weeks.
 
-**Taste:** deeply porky, savoury, gently peppery, rich
+**Taste:** deeply porky, savory, gently peppery, rich
 **Texture:** stringy and rough, spreadable when warm, firm when cold
-**Look:** pale beige-grey, visibly shredded, under a white fat seal
+**Look:** pale beige-gray, visibly shredded, under a white fat seal
 
 Confit is the mechanism. Cooking meat submerged in fat at a low temperature
 breaks down connective tissue without ever browning or drying the meat, so it
@@ -49,7 +49,7 @@ texture — which is why rillettes are so rich and why they last so long.
 | **Grainy mustard** | Vinegar and seed texture against a smooth wall of pork fat. |
 | **Pickled onions and caperberries** | More acid, more bite. |
 | **Toasted country bread** | Warm toast loosens the fat into the crumb. |
-| **Cherry or fig preserve** | Sweetness against savoury fat — less traditional, very good. |
+| **Cherry or fig preserve** | Sweetness against savory fat — less traditional, very good. |
 | **Chinon, Vouvray, dry cider** | Loire wines, and the acid is doing the work. |
 
 **Skip it with:** smoked cheese, and any other very rich spread. One potted fat
@@ -66,7 +66,7 @@ per board.
 4. **Serve 1–1.5 oz per person.**
 5. **Put torn baguette and cornichons directly beside it.**
 6. **Rough it up with a fork** before serving so it looks shredded rather than
-   moulded.
+   molded.
 7. **Fix:** too firm to spread? More time out. Never microwave — it separates.
 
 ## What to buy

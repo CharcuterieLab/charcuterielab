@@ -15,7 +15,7 @@ allergens: []
 tags: ["fruit", "dried", "budget", "beginner", "holiday"]
 pairs_with: ["aged-cheddar", "fresh-chevre", "brie", "stilton", "pecans", "walnuts"]
 avoid_with: []
-faq: "[{"question": "Are dried cranberries always sweetened?", "answer": "Almost always — raw cranberries are too sour to dry palatably. Apple-juice- sweetened versions are the tartest widely available option."}, {"question": "What's the difference between Craisins and dried cranberries?", "answer": "Craisins is Ocean Spray's brand name for sweetened dried cranberries. Same thing."}, {"question": "How do I use them on a board?", "answer": "Scatter them across gaps for colour, or roll a goat cheese log in them with chopped nuts."}, {"question": "What cheese goes with dried cranberries?", "answer": "Aged cheddar, brie, stilton, and fresh goat cheese."}, {"question": "How much per person?", "answer": "About half an ounce — they're a scatter, not a serving."}]"
+faq: "[{"question": "Are dried cranberries always sweetened?", "answer": "Almost always — raw cranberries are too sour to dry palatably. Apple-juice- sweetened versions are the tartest widely available option."}, {"question": "What's the difference between Craisins and dried cranberries?", "answer": "Craisins is Ocean Spray's brand name for sweetened dried cranberries. Same thing."}, {"question": "How do I use them on a board?", "answer": "Scatter them across gaps for color, or roll a goat cheese log in them with chopped nuts."}, {"question": "What cheese goes with dried cranberries?", "answer": "Aged cheddar, brie, stilton, and fresh goat cheese."}, {"question": "How much per person?", "answer": "About half an ounce — they're a scatter, not a serving."}]"
 ---
 
 ## The short version
@@ -35,7 +35,7 @@ all carry a light coating of sunflower oil to stop them clumping.
 **Texture:** chewy and slightly leathery
 **Look:** small deep-red pieces, glossy
 
-The mechanism is colour more than flavour. Cranberries are the only cheap dried
+The mechanism is color more than flavor. Cranberries are the only cheap dried
 fruit that stays genuinely red, and on a board dominated by cream, beige and tan,
 red is what makes a photograph work. The tartness is real but modest once
 sweetened — it supports rather than leads.
@@ -45,7 +45,7 @@ sweetened — it supports rather than leads.
 | Pair it with | Why it works |
 |---|---|
 | **Aged cheddar** | Sharp against sweet-tart. The pairing behind every cranberry-studded cheddar sold at holidays. |
-| **Fresh goat cheese** | Roll a log in them with pistachios. Colour, texture, and acid, in one move. |
+| **Fresh goat cheese** | Roll a log in them with pistachios. Color, texture, and acid, in one move. |
 | **Brie** | Cool tart fruit against warm soft fat; the standard baked-brie topping, served cold. |
 | **Stilton** | Sweet blunting salt, with the tartness keeping it from cloying. |
 | **Pecans and walnuts** | The base of every holiday nut mix — cranberry and pecan is a fixed pair. |
@@ -58,7 +58,7 @@ taste, and stacking them with jam and honey flattens a board.
 
 1. **No prep.** Straight from the bag.
 2. **Scatter widely.** They're at their best distributed across the board as
-   colour, not gathered in one pile.
+   color, not gathered in one pile.
 3. **Roll a goat cheese log in them**, chopped, with nuts — one of the highest
    return-per-effort things you can do.
 4. **Serve 0.5 oz per person.**
@@ -73,13 +73,13 @@ taste, and stacking them with jam and honey flattens a board.
 | **Ocean Spray Craisins** | Any grocery | The default. Cane sugar, consistent, cheap. |
 | **Apple-juice-sweetened cranberries** | Trader Joe's, Whole Foods | Tarter and less candied. The better board option. |
 | **Unsweetened dried cranberries** | Health stores, online | Genuinely sour, and hard going for most guests. Good with strong blue. |
-| **Cranberries with orange** | Grocery, seasonal | Flavoured version. Works well with brie and holiday boards. |
+| **Cranberries with orange** | Grocery, seasonal | Flavored version. Works well with brie and holiday boards. |
 | **Freeze-dried cranberries** | Health stores | Crisp and very tart. A texture change rather than a substitute. |
 
 **Label check:** read what they're sweetened with. Apple or fruit juice
 concentrate beats corn syrup. Sunflower oil in the ingredients is normal.
 
-**Skip:** anything with added flavourings beyond fruit juice.
+**Skip:** anything with added flavorings beyond fruit juice.
 
 **Our buyer's guide:** see [the best dried fruit](/blog/best-dried-fruit-for-charcuterie/).
 
@@ -93,7 +93,7 @@ sweetened versions are the tartest widely available option.
 Craisins is Ocean Spray's brand name for sweetened dried cranberries. Same thing.
 
 **How do I use them on a board?**
-Scatter them across gaps for colour, or roll a goat cheese log in them with
+Scatter them across gaps for color, or roll a goat cheese log in them with
 chopped nuts.
 
 **What cheese goes with dried cranberries?**

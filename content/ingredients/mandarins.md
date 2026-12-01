@@ -60,12 +60,12 @@ taste metallic.
 2. **Pull off the white pith strings.** Thirty seconds, and it's the difference
    between tidy and scruffy.
 3. **Fan the segments** in a curve, or pile them into a small bowl.
-4. **Leave one whole, unpeeled, on the board** for colour and to signal what
+4. **Leave one whole, unpeeled, on the board** for color and to signal what
    the segments are.
 5. **Serve cold.** Citrus is better straight from the fridge.
 6. **Prep within an hour** — segments dry at the edges after that.
 7. **Fix:** seedy? You've got tangerines rather than clementines. Buy Halos,
-   Cuties, or anything labelled seedless.
+   Cuties, or anything labeled seedless.
 
 ## What to buy
 
@@ -74,7 +74,7 @@ taste metallic.
 | **Clementines (Cuties, Halos)** | Any grocery, Nov–Mar | The default. Seedless, sturdy segments, cheap by the bag. |
 | **Satsumas** | Grocery, farmers markets, winter | Sweetest and easiest to peel. Delicate — handle gently. |
 | **Sumo Citrus / Dekopon** | Grocery, Jan–Apr | Large, bumpy-topped, exceptionally sweet. Expensive and worth it once. |
-| **Tangerines** | Grocery, winter | More acidic and often seedy. Better flavour, more work. |
+| **Tangerines** | Grocery, winter | More acidic and often seedy. Better flavor, more work. |
 | **Kishu mandarins** | Farmers markets, specialty | Tiny, seedless, intensely sweet. Beautiful on a board. |
 
 **Label check:** buy loose rather than bagged when you can — bags hide soft

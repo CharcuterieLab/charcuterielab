@@ -141,7 +141,7 @@ export async function calmHubs(dist) {
   for await (const [file, path] of pages(dist)) {
     await edit(file, (html) => {
       const before = html;
-      // ---- Labelled paragraphs become short lists; diet key becomes chips (9 Nov 2026)
+      // ---- Labeled paragraphs become short lists; diet key becomes chips (9 Nov 2026)
       { const r = readLists(html, path); if (r.n) { html = r.html; n.lists = (n.lists || 0) + r.n; } }
       { const r = foldLongPost(html, path); if (r.n) { html = addOpenJs(r.html); n.folds = (n.folds || 0) + r.n; } }
       { const r = deepDive(html, path, dist); if (r.n) { html = addOpenJs(r.html); n.deep = (n.deep || 0) + 1; } }

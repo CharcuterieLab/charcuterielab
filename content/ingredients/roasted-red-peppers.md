@@ -39,7 +39,7 @@ version.
 The mechanism is roasted sugar. Charring converts the pepper's sugars and drives
 off water, so a roasted pepper is several times sweeter and deeper than a raw
 one, with smoke on top. That sweetness sits between a jam and a vegetable — it
-adds sugar to a savoury board without reading as dessert.
+adds sugar to a savory board without reading as dessert.
 
 ## What it pairs with — and why
 
@@ -48,7 +48,7 @@ adds sugar to a savoury board without reading as dessert.
 | **Fresh goat cheese** | Sweet and smoky against chalky lactic tang. The most reliable pairing in this whole category. |
 | **Manchego** | Spanish on Spanish. Sheep-milk salt against roasted sugar. |
 | **Burrata** | Cream, sweetness, smoke and olive oil — a restaurant plate for four dollars. |
-| **Hummus and dips** | Chopped over the top. Colour, sweetness and the smoke that hummus lacks. |
+| **Hummus and dips** | Chopped over the top. Color, sweetness and the smoke that hummus lacks. |
 | **Romesco** | Peppers in the sauce and peppers beside it. Doubling down works here. |
 | **Anchovies** | The Catalan combination. Sweet, salty, oily. |
 
@@ -73,7 +73,7 @@ adds sugar to a savoury board without reading as dessert.
 | **Piquillo peppers** | Spanish delis, Whole Foods | Woodfire-roasted, small, sweet and deep. The best version by far. |
 | **Jarred roasted red peppers** | Any grocery | The cheap default. Fine after draining and dressing. |
 | **Fire-roasted peppers in oil** | Italian delis, olive bars | Richer and smokier than brined. |
-| **Ajvar** | Balkan grocers | Roasted pepper spread. A different form, same flavour. |
+| **Ajvar** | Balkan grocers | Roasted pepper spread. A different form, same flavor. |
 | **Home-roasted** | Make it | Char bell peppers over a flame or under a broiler until black, steam in a covered bowl, peel. |
 
 **Label check:** packed in juices or oil rather than water and vinegar. Piquillo

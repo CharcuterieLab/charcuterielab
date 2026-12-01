@@ -41,7 +41,7 @@ from smooth spread to chunky preserve with visible fruit and seeds.
 The mechanism is low acid and high body. Bright jams — raspberry, apricot,
 marmalade — bring acid that competes with the cheese's own. Fig jam is
 comparatively low in acid and high in pectin and seed, so it reads as sweetness
-plus texture rather than as a second flavour fighting for attention. That's why
+plus texture rather than as a second flavor fighting for attention. That's why
 it's the safe default across a whole board rather than the perfect match for one
 cheese.
 
@@ -53,7 +53,7 @@ cheese.
 | **Gorgonzola and blue cheese** | Sugar blunts salt and funk directly, and fig's faint tannin keeps it from turning cloying. |
 | **Manchego** | Sheep-milk nuttiness and fig honey are a fixed Spanish pairing, usually with membrillo alongside. |
 | **Prosciutto** | Salt and fat against dark sugar. Spread it thin on the cracker, then lay the meat over. |
-| **Water crackers and neutral bases** | The jam is the flavour; the cracker just has to hold it without adding anything. |
+| **Water crackers and neutral bases** | The jam is the flavor; the cracker just has to hold it without adding anything. |
 | **Goat cheese** | Tang cutting sugar. The two-ingredient board that always works. |
 
 **Skip it with:** other sweet things. Fig jam plus honey plus dates is one flat
@@ -85,7 +85,7 @@ note across the whole board.
 **Label check:** figs should be the first ingredient, not sugar or glucose syrup.
 A jar where sugar leads will be sweet and thin.
 
-**Skip:** fig-flavoured jelly with no visible seeds — the seeds are half the point.
+**Skip:** fig-flavored jelly with no visible seeds — the seeds are half the point.
 
 **Ranked picks:** our top-rated fig jam is **Dalmatia Original Fig Spread** (4.4 out of 5), and the best value is **Bonne Maman Fig Preserves**. See [the full ranking of the best fig jam](/blog/best-fig-jam/).
 

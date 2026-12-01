@@ -5,7 +5,7 @@ section: "ingredients"
 category: "Fruit"
 board_role: "Sweet tropical fruit"
 role_group: "Tropical fruit"
-excerpt: "Buy Ataulfo, not the big red ones — no fibre, no stringiness, and it slices into clean gold ribbons. The sweetest thing you can put on a board."
+excerpt: "Buy Ataulfo, not the big red ones — no fiber, no stringiness, and it slices into clean gold ribbons. The sweetest thing you can put on a board."
 date: 2026-09-07
 updated: 2026-09-07
 price_tier: "$"
@@ -15,13 +15,13 @@ allergens: []
 tags: ["fruit", "tropical", "budget", "fusion"]
 pairs_with: ["prosciutto-di-parma", "fresh-chevre", "manchego", "feta", "coppa", "dragon-fruit", "soppressata"]
 avoid_with: []
-faq: "[{"question": "Which mango is best for a charcuterie board?", "answer": "Ataulfo — small, yellow, kidney-shaped, sold as honey or champagne mango. No fibre, so it slices cleanly."}, {"question": "How do I tell if a mango is ripe?", "answer": "By squeeze and smell, not colour. It should give slightly and smell sweet at the stem."}, {"question": "How do I cut a mango?", "answer": "Slice down either side of the flat central pit, then either score and invert the skin, or peel and cut ribbons."}, {"question": "What cheese goes with mango?", "answer": "Fresh goat cheese, feta, and manchego. Skip blue cheese unless there's chilli involved."}, {"question": "Why is my mango stringy?", "answer": "Tommy Atkins and similar large red varieties are fibrous. Buy Ataulfo instead."}]"
+faq: "[{"question": "Which mango is best for a charcuterie board?", "answer": "Ataulfo — small, yellow, kidney-shaped, sold as honey or champagne mango. No fiber, so it slices cleanly."}, {"question": "How do I tell if a mango is ripe?", "answer": "By squeeze and smell, not color. It should give slightly and smell sweet at the stem."}, {"question": "How do I cut a mango?", "answer": "Slice down either side of the flat central pit, then either score and invert the skin, or peel and cut ribbons."}, {"question": "What cheese goes with mango?", "answer": "Fresh goat cheese, feta, and manchego. Skip blue cheese unless there's chilli involved."}, {"question": "Why is my mango stringy?", "answer": "Tommy Atkins and similar large red varieties are fibrous. Buy Ataulfo instead."}]"
 ---
 
 ## The short version
 
 Variety is the whole decision. **Ataulfo** (also sold as honey or champagne
-mango) is small, yellow, flat, and has no fibre — it slices into smooth gold
+mango) is small, yellow, flat, and has no fiber — it slices into smooth gold
 ribbons. The big red-and-green Tommy Atkins mangoes in most supermarkets are
 stringy and will leave floss between your teeth. Same fruit name, different
 ingredient.
@@ -29,7 +29,7 @@ ingredient.
 ## What it is
 
 A tropical stone fruit with a large flat pit that runs the length of the fruit.
-Ripeness is judged by give and smell, not colour — a red mango can be rock hard,
+Ripeness is judged by give and smell, not color — a red mango can be rock hard,
 and a green Keitt can be perfectly ripe.
 
 **Taste:** very sweet, low acid, resinous-floral
@@ -58,7 +58,7 @@ sweetness makes blue taste soapy.
 ## How to prep it for the board
 
 1. **Buy Ataulfo** — small, kidney-shaped, yellow. Not the big red ones.
-2. **Judge ripeness by squeeze and smell**, never colour. It should give like a
+2. **Judge ripeness by squeeze and smell**, never color. It should give like a
    ripe avocado and smell sweet at the stem.
 3. **Slice down either side of the flat pit**, then score the flesh in a grid
    and turn the skin inside out — or peel and cut ribbons off.
@@ -75,7 +75,7 @@ sweetness makes blue taste soapy.
 |---|---|---|
 | **Ataulfo / honey / champagne mango** | Grocery, Latin markets, Mar–Jul | The board mango. Fibreless, dense, gold. |
 | **Alphonso mango** | Indian grocers, spring | The best mango in the world and priced accordingly. Very short season. |
-| **Keitt mango** | Grocery, late summer | Stays green when ripe. Large, low-fibre, good. |
+| **Keitt mango** | Grocery, late summer | Stays green when ripe. Large, low-fiber, good. |
 | **Tommy Atkins** | Any grocery, year-round | The big red one. Fibrous and mild. Usable but not ideal. |
 | **Frozen mango chunks** | Freezer aisle | Fine for purée, wrong texture for a board once thawed. |
 | **Dried mango** | Trader Joe's, bulk bins | Excellent. Buy unsweetened and unsulphured. |
@@ -90,10 +90,10 @@ fermented.
 
 **Which mango is best for a charcuterie board?**
 Ataulfo — small, yellow, kidney-shaped, sold as honey or champagne mango. No
-fibre, so it slices cleanly.
+fiber, so it slices cleanly.
 
 **How do I tell if a mango is ripe?**
-By squeeze and smell, not colour. It should give slightly and smell sweet at the
+By squeeze and smell, not color. It should give slightly and smell sweet at the
 stem.
 
 **How do I cut a mango?**

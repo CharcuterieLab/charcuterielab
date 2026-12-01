@@ -32,12 +32,12 @@ Mackerel fillets, cooked and packed in olive oil, sunflower oil, brine or tomato
 sauce. Because mackerel is a very oily fish, tinning suits it — the flesh stays
 moist and holds together where leaner fish shreds.
 
-**Taste:** rich, savoury and clearly of the sea, with a long oily finish
+**Taste:** rich, savory and clearly of the sea, with a long oily finish
 **Texture:** firm, flaking into large meaty pieces
-**Look:** pale grey-brown fillets, sometimes with dark silver skin
+**Look:** pale gray-brown fillets, sometimes with dark silver skin
 
-The mechanism is fat carrying flavour. Mackerel is around 15 percent fat in season,
-several times an average white fish, and oil is where fish flavour lives. That
+The mechanism is fat carrying flavor. Mackerel is around 15 percent fat in season,
+several times an average white fish, and oil is where fish flavor lives. That
 richness is why the fish reads as substantial — closer to pâté than to tuna — and
 why it demands something sharp beside it rather than something creamy.
 

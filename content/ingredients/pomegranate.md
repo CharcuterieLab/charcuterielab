@@ -54,7 +54,7 @@ up a slot.
 | **Roasted vegetables and grain salads** | Worth knowing — the arils are as useful elsewhere on a table. |
 | **Sparkling wine, rosé, Prosecco** | Bubbles and acid refresh the palate the way the tart seeds do, and the wine's acid matches the fruit's rather than fighting it. |
 
-**Skip it with:** nothing on flavour. The scatter is small enough that it never
+**Skip it with:** nothing on flavor. The scatter is small enough that it never
 dominates.
 
 ## How to prep it for the board

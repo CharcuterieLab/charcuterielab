@@ -5,7 +5,7 @@ section: "ingredients"
 category: "Finishing Touches"
 board_role: "Dry heat"
 role_group: "Salt & spice"
-excerpt: "A pinch of Aleppo or Calabrian flakes adds heat and colour with no moisture at all. Skip the generic pizza-shop kind — it's mostly seeds."
+excerpt: "A pinch of Aleppo or Calabrian flakes adds heat and color with no moisture at all. Skip the generic pizza-shop kind — it's mostly seeds."
 date: 2026-09-07
 updated: 2026-09-07
 price_tier: "$"
@@ -15,7 +15,7 @@ allergens: []
 tags: ["finishing", "spice", "spicy", "budget", "year-round"]
 pairs_with: ["burrata", "whipped-feta", "hummus", "honey", "fresh-chevre", "olive-oil"]
 avoid_with: []
-faq: "[{"question": "What is Aleppo pepper?", "answer": "A mild, fruity Middle Eastern chilli flake, burgundy in colour and slightly oily. The best default finishing flake for a cheese board."}, {"question": "How is it different from crushed red pepper?", "answer": "Crushed red pepper is hotter, sharper and mostly seeds. Aleppo is milder with much more flavour."}, {"question": "Can I make hot honey with chilli flakes?", "answer": "Yes. Stir a teaspoon into a small pot of honey and let it sit for twenty minutes."}, {"question": "What do I sprinkle them on?", "answer": "Burrata, whipped feta, hummus, fresh goat cheese, and olive oil."}, {"question": "Do chilli flakes go stale?", "answer": "They fade within about a year. Buy small quantities from a shop with turnover."}]"
+faq: "[{"question": "What is Aleppo pepper?", "answer": "A mild, fruity Middle Eastern chilli flake, burgundy in color and slightly oily. The best default finishing flake for a cheese board."}, {"question": "How is it different from crushed red pepper?", "answer": "Crushed red pepper is hotter, sharper and mostly seeds. Aleppo is milder with much more flavor."}, {"question": "Can I make hot honey with chilli flakes?", "answer": "Yes. Stir a teaspoon into a small pot of honey and let it sit for twenty minutes."}, {"question": "What do I sprinkle them on?", "answer": "Burrata, whipped feta, hummus, fresh goat cheese, and olive oil."}, {"question": "Do chilli flakes go stale?", "answer": "They fade within about a year. Buy small quantities from a shop with turnover."}]"
 ---
 
 ## The short version
@@ -49,7 +49,7 @@ migrating to everything around it.
 | **Whipped feta** | Salt and cream with a fruity dry heat scattered over. |
 | **Hummus** | The traditional finish, with olive oil. Aleppo is the correct flake here. |
 | **Honey** | Sprinkle flakes into a pot of honey and you've made hot honey. Cheaper than buying it. |
-| **Fresh goat cheese** | Tang and heat, with the colour doing visual work on a white log. |
+| **Fresh goat cheese** | Tang and heat, with the color doing visual work on a white log. |
 | **Olive oil and bread** | Oil, flakes and salt in a shallow dish. Ten seconds. |
 
 **Skip it with:** delicate aged cheeses. Heat covers subtlety.
@@ -58,7 +58,7 @@ migrating to everything around it.
 
 1. **Pinch and scatter from a height** so the flakes spread rather than clump.
 2. **Use Aleppo as the default.** It's mild enough to use generously and fruity
-   enough to add flavour, not just burn.
+   enough to add flavor, not just burn.
 3. **Add it last**, over pale surfaces where it shows.
 4. **Put a small dish out** so guests can add their own.
 5. **Make hot honey**: stir a teaspoon of flakes into a small pot of honey and let
@@ -81,17 +81,17 @@ migrating to everything around it.
 **Label check:** buy from a shop with turnover — chilli flakes fade badly within a
 year. Aleppo should look burgundy and feel slightly damp, not bright red and dusty.
 
-**Skip:** anything that's mostly pale seeds. Seeds carry heat but no flavour.
+**Skip:** anything that's mostly pale seeds. Seeds carry heat but no flavor.
 
 ## Quick FAQ
 
 **What is Aleppo pepper?**
-A mild, fruity Middle Eastern chilli flake, burgundy in colour and slightly oily.
+A mild, fruity Middle Eastern chilli flake, burgundy in color and slightly oily.
 The best default finishing flake for a cheese board.
 
 **How is it different from crushed red pepper?**
 Crushed red pepper is hotter, sharper and mostly seeds. Aleppo is milder with much
-more flavour.
+more flavor.
 
 **Can I make hot honey with chilli flakes?**
 Yes. Stir a teaspoon into a small pot of honey and let it sit for twenty minutes.

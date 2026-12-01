@@ -27,7 +27,13 @@ Below: a cost chart from 4 to 50 guests, what businesses charge, and where the m
 | Standard | $5 to $8 | $8 to $12 | Three cheeses including one good one, two meats, two crackers, fruit, nuts, a jam |
 | Luxury | $12 to $25+ | $18 to $35+ | Imported cheeses like Parmigiano-Reggiano, prosciutto di Parma, truffle honey, Marcona almonds |
 
-These ranges come from the boards we've priced on this site: the [$20 board for four](/blog/20-dollar-charcuterie-board-challenge/), the [$25 budget board for 6 to 8](/boards/25-dollar-budget-charcuterie-board/), the [Friendsgiving board](/blog/friendsgiving-charcuterie-board/) at $4.50 to $7 a guest, the [Costco board for 20](/blog/costco-charcuterie-board/) at $9.50 to $11.50 a guest as the party food, and the [luxury board](/boards/luxury-charcuterie-board/) at $150 to $250 for 8 to 12.
+These ranges come from boards we've priced on this site:
+
+- [$20 board for four](/blog/20-dollar-charcuterie-board-challenge/)
+- [$25 budget board](/boards/25-dollar-budget-charcuterie-board/) for 6 to 8
+- [Friendsgiving board](/blog/friendsgiving-charcuterie-board/): $4.50 to $7 a guest
+- [Costco board for 20](/blog/costco-charcuterie-board/): $9.50 to $11.50 a guest as the party food
+- [Luxury board](/boards/luxury-charcuterie-board/): $150 to $250 for 8 to 12
 
 For a board-by-board version, see [24 charcuterie boards by price](/boards/by-price/): boards from $15 for four to $250 for ten, plus crowd boards for 20 to 100, each with its estimated total, cost per guest and the store it was priced at.
 

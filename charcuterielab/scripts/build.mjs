@@ -150,8 +150,13 @@ const stripMarkdown = (value = "") =>
     .replace(/\s+/g, " ")
     .trim();
 
-const clampText = (value, limit) =>
-  value.length > limit ? `${value.slice(0, limit - 3).trimEnd()}...` : value;
+// cut at the last whole word, never mid-word (30 Nov 2026)
+const clampText = (value, limit) => {
+  if (value.length <= limit) return value;
+  const head = value.slice(0, limit - 1);
+  const space = head.lastIndexOf(" ");
+  return `${(space > limit * 0.6 ? head.slice(0, space) : head).replace(/[\s,;:.\u2014-]+$/, "")}\u2026`;
+};
 
 // Search engines and social cards both read this. Priority: the description
 // the author actually wrote, then the excerpt (but only when it is not just a
@@ -585,7 +590,7 @@ function resolveSiteLink(href = "") {
   // A survivor can also be a full path, e.g. a holiday page (2 Nov 2026).
   if (linkIndex.merged[slug]) return (linkIndex.merged[slug].startsWith("/") ? linkIndex.merged[slug] : `/blog/${linkIndex.merged[slug]}/`) + tail;
   if (path === "blog" ) return "/blog/" + tail;
-  if (!linkIndex.live) return `/blog/${slug}/` + tail; // index not ready (ingredient pages): old behaviour
+  if (!linkIndex.live) return `/blog/${slug}/` + tail; // index not ready (ingredient pages): old behavior
   if (linkIndex.live.has(slug)) return `/blog/${slug}/` + tail;
   const bare = "/" + path;
   if (linkIndex.redirects.has(bare) || linkIndex.redirects.has(bare + "/")) return bare + tail;
@@ -855,7 +860,7 @@ const CATEGORY_ORDER = [
   "Finishing Touches"
 ];
 
-// Each category gets an accent colour and a line glyph. The glyph fills the
+// Each category gets an accent color and a line glyph. The glyph fills the
 // card thumbnail until a real photograph exists at /images/ingredients/<slug>.jpg,
 // so the grid reads as pictures rather than as a list of links from day one.
 const CATEGORY_ART = {
@@ -916,6 +921,8 @@ const SPEC_ICONS = {
 
 const slugify = (value = "") =>
   String(value)
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
     .toLowerCase()
     .replace(/&/g, " and ")
     .replace(/[^a-z0-9]+/g, "-")
@@ -1946,7 +1953,7 @@ function bookButtons(campaign, { size = "" } = {}) {
     </div>`;
 }
 
-const bookFormatsLine = `Instant PDF download on Gumroad, or a full-colour paperback from Amazon.`;
+const bookFormatsLine = `Instant PDF download on Gumroad, or a full-color paperback from Amazon.`;
 
 // Slim banner for the top of a page: the book, both editions, nothing else.
 function bookBar(campaign, label = "The Charcuterie Lab book") {
@@ -2074,7 +2081,7 @@ ${items.map((i) => `        <li><a class="home-pop" href="${i.href}"><img src="$
   </section>${up.length ? countdownJs() : ""}`;
 }
 
-// Homepage shop (20 Oct 2026): three picks instead of the whole catalogue.
+// Homepage shop (20 Oct 2026): three picks instead of the whole catalog.
 // The book, the seasonal pack and the best starting printable; everything
 // else is one click away on /shop/.
 const HOME_SHOP_PICKS = ["holiday-hosting-pack", "classic-entertaining-board-blueprint"];
@@ -2306,7 +2313,7 @@ function ebookPage() {
           <p class="edition-tag">Paperback</p>
           <p class="edition-price">${paperbackPrice}</p>
           <ul>
-            <li>259 pages, full colour, 8.5&Prime; &times; 11&Prime;</li>
+            <li>259 pages, full color, 8.5&Prime; &times; 11&Prime;</li>
             <li>Lies open on the counter while you build</li>
             <li>Printed and shipped by Amazon</li>
           </ul>
@@ -2399,7 +2406,7 @@ ${X.list}
       <div class="ebook-faq-list">
         <details open>
           <summary>What's the difference between the ebook and the paperback?</summary>
-          <p>Nothing in the content: the same 50 boards, shopping lists, pairing logic and build notes. The ebook (${ebookPrice}) is a PDF you download instantly from Gumroad. The paperback (${paperbackPrice}) is 259 full-colour pages, printed and shipped by Amazon.</p>
+          <p>Nothing in the content: the same 50 boards, shopping lists, pairing logic and build notes. The ebook (${ebookPrice}) is a PDF you download instantly from Gumroad. The paperback (${paperbackPrice}) is 259 full-color pages, printed and shipped by Amazon.</p>
         </details>
         <details>
           <summary>Can I see inside before I buy?</summary>
@@ -2717,7 +2724,7 @@ function privacyPage() {
         <p>This site is meant for adults and is not directed at children under 13.</p>
 
         <h2>Your choices</h2>
-        <p>You can block cookies and trackers in your browser, unsubscribe from the newsletter at any time, or write to me to ask what has been collected about you or to have it deleted. If you are in the EU or UK, GDPR gives you those rights explicitly; I will honour them regardless of where you live.</p>
+        <p>You can block cookies and trackers in your browser, unsubscribe from the newsletter at any time, or write to me to ask what has been collected about you or to have it deleted. If you are in the EU or UK, GDPR gives you those rights explicitly; I will honor them regardless of where you live.</p>
 
         <h2>Changes</h2>
         <p>If what the site collects changes, this page changes with it.</p>
@@ -3144,7 +3151,7 @@ function demoteBodyHeadings(html, title) {
 }
 
 // Set once per build, in build(): the book's 50 boards, the funnel blocks and
-// the printables catalogue (scripts/funnel.mjs).
+// the printables catalog (scripts/funnel.mjs).
 let BOOK_BOARDS = new Map();
 let FUNNEL = null;
 let PRINTABLES = null;

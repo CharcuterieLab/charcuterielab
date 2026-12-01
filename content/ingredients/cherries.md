@@ -5,7 +5,7 @@ section: "ingredients"
 category: "Fruit"
 board_role: "Summer stone fruit"
 role_group: "Fresh fruit"
-excerpt: "Leave the stems on and put out a bowl for the pits. A short season, deep colour, and the one fruit that makes people slow down and eat properly."
+excerpt: "Leave the stems on and put out a bowl for the pits. A short season, deep color, and the one fruit that makes people slow down and eat properly."
 date: 2026-09-07
 updated: 2026-09-07
 price_tier: "$$"
@@ -15,7 +15,7 @@ allergens: []
 tags: ["fruit", "fresh", "summer", "seasonal"]
 pairs_with: ["berries", "grapes", "brandied-cherries", "fresh-chevre", "duck-prosciutto", "almonds", "dark-chocolate", "aged-gouda"]
 avoid_with: []
-faq: "[{"question": "Should I pit cherries for a board?", "answer": "No. Pitted cherries weep and collapse. Leave the stems and pits and put out a small bowl for the pits."}, {"question": "Bing or Rainier?", "answer": "Bing for deep colour and reliability, Rainier for sweetness and a striking gold-and-red look."}, {"question": "When are cherries in season?", "answer": "Roughly May through August in the US. Outside that, use dried or brandied."}, {"question": "How much per person?", "answer": "2–3 oz."}, {"question": "Why do cherry and almond go together?", "answer": "Both contain benzaldehyde — the compound behind almond scent. The link is chemical, not just traditional."}]"
+faq: "[{"question": "Should I pit cherries for a board?", "answer": "No. Pitted cherries weep and collapse. Leave the stems and pits and put out a small bowl for the pits."}, {"question": "Bing or Rainier?", "answer": "Bing for deep color and reliability, Rainier for sweetness and a striking gold-and-red look."}, {"question": "When are cherries in season?", "answer": "Roughly May through August in the US. Outside that, use dried or brandied."}, {"question": "How much per person?", "answer": "2–3 oz."}, {"question": "Why do cherry and almond go together?", "answer": "Both contain benzaldehyde — the compound behind almond scent. The link is chemical, not just traditional."}]"
 ---
 
 ## The short version
@@ -35,7 +35,7 @@ raw.
 **Texture:** firm skin, dense juicy flesh
 **Look:** deep red-black to gold-blush, glossy, on green stems
 
-Benzaldehyde is the mechanism behind the flavour people can't name. It's the
+Benzaldehyde is the mechanism behind the flavor people can't name. It's the
 compound that gives almonds their scent, and cherries carry it — which is why
 cherry and almond taste related, and why cherries pair unusually well with
 marzipan, amaretto and nuts.
@@ -76,7 +76,7 @@ half.
 |---|---|---|
 | **Bing cherries** | Any grocery, May–August | The dark red standard. Sweet, firm, reliable. |
 | **Rainier cherries** | Grocery, farmers markets, summer | Yellow with a red blush. Sweeter and more delicate. Striking on a board. |
-| **Lapins or Skeena** | Grocery, summer | Large and very firm. Good travellers. |
+| **Lapins or Skeena** | Grocery, summer | Large and very firm. Good travelers. |
 | **Farmers market cherries** | Local, in season | Noticeably better — cherries lose sugar and firmness in transit. |
 | **Brandied cherries** | Specialty, bar suppliers | The year-round substitute — see their own page. |
 | **Dried cherries** | Any grocery | The other off-season answer — see their own page. |
@@ -94,7 +94,7 @@ No. Pitted cherries weep and collapse. Leave the stems and pits and put out a
 small bowl for the pits.
 
 **Bing or Rainier?**
-Bing for deep colour and reliability, Rainier for sweetness and a striking
+Bing for deep color and reliability, Rainier for sweetness and a striking
 gold-and-red look.
 
 **When are cherries in season?**

@@ -51,7 +51,7 @@ cloying. That's why it partners the strongest cheeses better than a date does.
 | **Armagnac-soaked, with anything** | Soak them in Armagnac for an hour and they become a luxury ingredient at no real cost. |
 | **Aged sheep cheeses** | Salty, dry, nutty against moist and dark. |
 
-**Skip it with:** delicate fresh cheeses. The flavour is too dark and heavy for
+**Skip it with:** delicate fresh cheeses. The flavor is too dark and heavy for
 burrata or ricotta.
 
 ## How to prep it for the board
@@ -75,7 +75,7 @@ burrata or ricotta.
 | **Prunes in Armagnac** | French specialty, online | Sold in jars. A luxury board ingredient straight out of the jar. |
 | **Stuffed prunes (mi-cuit)** | French delis | Half-dried, very moist, sometimes filled with prune paste. |
 
-**Label check:** buy moist-pack. Prunes labelled "bite size" or feeling hard
+**Label check:** buy moist-pack. Prunes labeled "bite size" or feeling hard
 through the bag are old.
 
 **Skip:** anything with added sugar or corn syrup. Prunes are sweet enough.

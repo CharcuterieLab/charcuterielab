@@ -20,8 +20,8 @@ faq: "[{"question": "Are pink peppercorns real pepper?", "answer": "No. They are
 
 ## The short version
 
-Small rose-coloured berries that look like peppercorns and are not. They have very
-little heat and a sweet, resinous, faintly piney flavour. Nobody buys them for
+Small rose-colored berries that look like peppercorns and are not. They have very
+little heat and a sweet, resinous, faintly piney flavor. Nobody buys them for
 taste — they buy them because six of them crushed over a white cheese make a board
 photograph like a magazine, and a jar lasts a year.
 
@@ -35,7 +35,7 @@ whole and are too fragile for a peppermill.
 **Texture:** brittle shell that crushes to almost nothing
 **Look:** matte rose-pink spheres, sometimes with paler flecks
 
-The mechanism is aroma without weight. The flavour lives in volatile resins in the
+The mechanism is aroma without weight. The flavor lives in volatile resins in the
 brittle shell, and there is so little material in each berry that crushing them
 releases scent without adding any measurable seasoning. That is why they are a
 finishing ingredient: they change how a bite smells and how a plate looks, and
@@ -47,7 +47,7 @@ almost nothing else.
 |---|---|
 | **Fresh goat cheese** | White on white with pink flecks. The most photographed pairing on any board, and the resin genuinely suits the lactic tang. |
 | **Smoked salmon** | Pink on pink, and the piney note sits well against smoke. |
-| **Triple-crème** | Rich, mild and pale. It needs an aromatic more than it needs a flavour. |
+| **Triple-crème** | Rich, mild and pale. It needs an aromatic more than it needs a flavor. |
 | **Burrata** | With olive oil and flaky salt. Three finishes, one dish. |
 | **Gravlax** | Dill and pink peppercorn are already a Nordic pairing. |
 | **Edible flowers** | If you are styling, style properly. They belong together. |
@@ -73,13 +73,13 @@ invisible and pointless.
 |---|---|---|
 | **Whole pink peppercorns** | Spice shops, specialty grocers | The only form worth buying. A small jar lasts a year. |
 | **Rainbow peppercorn blend** | Any grocery | Contains a few pink ones among black, white and green. Fine, but you cannot pick them out easily. |
-| **Freeze-dried pink peppercorns** | Specialty, online | Brighter colour, stronger aroma. Expensive. |
+| **Freeze-dried pink peppercorns** | Specialty, online | Brighter color, stronger aroma. Expensive. |
 | **Pink peppercorns in brine** | Specialty | Soft and much more pungent. A different ingredient, good with fish. |
 | **Ground pink pepper** | Rare | Loses the point. The visual is most of the value. |
 
-**Label check:** bright, even rose colour. Brown, dull berries have lost their oils.
+**Label check:** bright, even rose color. Brown, dull berries have lost their oils.
 
-**Skip:** dusty jars from the back of a supermarket shelf. Colour is the whole
+**Skip:** dusty jars from the back of a supermarket shelf. Color is the whole
 product here.
 
 ## Quick FAQ

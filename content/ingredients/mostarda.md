@@ -4,7 +4,7 @@ slug: "mostarda"
 section: "ingredients"
 category: "Spreads, Jams & Honey"
 board_role: "Fruit and mustard preserve"
-role_group: "Savoury condiments"
+role_group: "Savory condiments"
 excerpt: "Candied fruit in a mustard syrup — sweet, then a sharp mustard burn in the nose. The Italian answer to how you make cheese interesting."
 date: 2026-09-07
 updated: 2026-09-07
@@ -34,7 +34,7 @@ usually apple or quince and smoother.
 
 **Taste:** very sweet, then sharp mustard heat in the sinuses
 **Texture:** firm candied fruit in thick syrup
-**Look:** translucent jewel-coloured fruit, glossy
+**Look:** translucent jewel-colored fruit, glossy
 
 The mechanism is delayed pungency. Mustard essence carries allyl isothiocyanate,
 which is volatile and hits the nose rather than the tongue — so the sugar
@@ -71,7 +71,7 @@ three directions at once.
 
 | Product | Where | Notes |
 |---|---|---|
-| **Mostarda di Cremona** | Italian delis, Eataly | Mixed candied fruit, brightly coloured, sharply mustardy. The showpiece. |
+| **Mostarda di Cremona** | Italian delis, Eataly | Mixed candied fruit, brightly colored, sharply mustardy. The showpiece. |
 | **Mostarda di frutta (pear or quince)** | Italian delis | Milder and smoother. A better first mostarda. |
 | **Fig mostarda** | Cheese shops, specialty | Mild and jammy. The easiest one to like. |
 | **Mostarda di Mantova** | Italian specialty | Apple-based, gentler. Traditional with boiled meats. |

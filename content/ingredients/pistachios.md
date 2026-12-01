@@ -3,7 +3,7 @@ title: "Pistachios"
 slug: "pistachios"
 section: "ingredients"
 category: "Nuts & Seeds"
-board_role: "Colour and crunch"
+board_role: "Color and crunch"
 role_group: "Nuts"
 excerpt: "The only green nut, which is most of why it's on the board. Buy them shelled for eating, in-shell for looks — and never both in the same bowl."
 date: 2026-09-07
@@ -15,7 +15,7 @@ allergens: ["tree nuts"]
 tags: ["nuts", "middle-eastern", "sicilian", "crowd-pleaser"]
 pairs_with: ["fresh-chevre", "manchego", "medjool-dates", "blood-oranges", "mortadella", "figs", "honey"]
 avoid_with: []
-faq: "[{"question": "Shelled or in-shell pistachios for a board?", "answer": "In-shell look better and cost less, but guests need a bowl for the shells. Shelled are essential if you're scattering or coating anything."}, {"question": "Why are some pistachios greener?", "answer": "Variety and origin. Sicilian Bronte and Iranian pistachios are much greener than Californian."}, {"question": "What goes with pistachios?", "answer": "Fresh goat cheese, dates, blood oranges, mortadella, and manchego."}, {"question": "Are red pistachios different?", "answer": "Only in dye. It's an old practice to mask shell staining, and the colour comes off on your fingers."}, {"question": "How much per person?", "answer": "About an ounce shelled, more in-shell since half the weight is shell."}]"
+faq: "[{"question": "Shelled or in-shell pistachios for a board?", "answer": "In-shell look better and cost less, but guests need a bowl for the shells. Shelled are essential if you're scattering or coating anything."}, {"question": "Why are some pistachios greener?", "answer": "Variety and origin. Sicilian Bronte and Iranian pistachios are much greener than Californian."}, {"question": "What goes with pistachios?", "answer": "Fresh goat cheese, dates, blood oranges, mortadella, and manchego."}, {"question": "Are red pistachios different?", "answer": "Only in dye. It's an old practice to mask shell staining, and the color comes off on your fingers."}, {"question": "How much per person?", "answer": "About an ounce shelled, more in-shell since half the weight is shell."}]"
 ---
 
 ## The short version
@@ -35,9 +35,9 @@ more intense; Californian are larger, paler and milder.
 **Texture:** firm and slightly waxy, crisp rather than hard
 **Look:** pale green kernels with a purple-tinged skin
 
-The mechanism is colour plus a distinctive resinous aroma that pairs with fruit
-rather than fighting it. Most nuts are savoury supporting players; a pistachio has
-enough of its own perfume to work as a flavour in its own right, which is why it
+The mechanism is color plus a distinctive resinous aroma that pairs with fruit
+rather than fighting it. Most nuts are savory supporting players; a pistachio has
+enough of its own perfume to work as a flavor in its own right, which is why it
 appears in desserts, in mortadella, and rolled onto goat cheese.
 
 ## What it pairs with — and why
@@ -98,7 +98,7 @@ Californian.
 Fresh goat cheese, dates, blood oranges, mortadella, and manchego.
 
 **Are red pistachios different?**
-Only in dye. It's an old practice to mask shell staining, and the colour comes
+Only in dye. It's an old practice to mask shell staining, and the color comes
 off on your fingers.
 
 **How much per person?**

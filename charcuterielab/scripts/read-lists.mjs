@@ -1,6 +1,6 @@
 // 9 Nov 2026: easier reading. Paragraphs that pack three or more bold labels
 // ("<strong>2 people:</strong> 8–10 inch. <strong>4–6:</strong> ...") become a
-// short labelled list, and the Safe / Check the label / Skip key on the diet
+// short labeled list, and the Safe / Check the label / Skip key on the diet
 // pages becomes three chips that match the badges below it.
 // Called from hub-calm.mjs on every page after the build.
 import { readFileSync, existsSync } from "node:fs";

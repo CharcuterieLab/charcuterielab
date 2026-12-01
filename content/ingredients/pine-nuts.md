@@ -23,7 +23,7 @@ faq: "[{"question": "Do I need to toast pine nuts?", "answer": "Yes. Two to thre
 Pine nuts are a finishing ingredient, not a bowl of nuts. Toasted and scattered
 over goat cheese, burrata or ricotta, they add a soft resinous crunch that
 nothing else provides. Buy Mediterranean (Italian, Spanish, Turkish) rather than
-Chinese if the budget allows — the flavour is much better and there's no risk of
+Chinese if the budget allows — the flavor is much better and there's no risk of
 "pine mouth".
 
 ## What it is
@@ -48,12 +48,12 @@ Italian cooking.
 |---|---|
 | **Manchego and golden raisins** | The Spanish trio. Sheep cheese, sweet raisin, resinous nut — a fixed tapa. |
 | **Burrata** | Scatter over the top with olive oil and salt. Texture in an otherwise texture-free ingredient. |
-| **Fresh ricotta** | Same logic. With honey it becomes a dessert; with salt and oil it stays savoury. |
+| **Fresh ricotta** | Same logic. With honey it becomes a dessert; with salt and oil it stays savory. |
 | **Fresh goat cheese** | Roll or scatter. The nut's sweetness balances the tang. |
-| **Basil and pesto flavours** | If the board leans Italian, pine nuts tie it together. |
+| **Basil and pesto flavors** | If the board leans Italian, pine nuts tie it together. |
 | **Raisins and currants** | Sicilian cooking pairs them constantly, for good reason. |
 
-**Skip it with:** anything strongly smoked or aggressively salty. The flavour is
+**Skip it with:** anything strongly smoked or aggressively salty. The flavor is
 delicate and gets lost.
 
 ## How to prep it for the board
@@ -74,7 +74,7 @@ delicate and gets lost.
 
 | Product | Where | Notes |
 |---|---|---|
-| **Italian or Spanish pine nuts** | Italian delis, specialty, online | Long, slim, sweet. The best flavour, and the highest price. |
+| **Italian or Spanish pine nuts** | Italian delis, specialty, online | Long, slim, sweet. The best flavor, and the highest price. |
 | **Turkish pine nuts** | Middle Eastern markets | Very good and cheaper than Italian. The best value in the category. |
 | **Chinese pine nuts** | Any grocery, Trader Joe's | Short and fat, more resinous, much cheaper. Occasionally cause pine mouth. |
 | **Frozen pine nuts** | Trader Joe's, Costco | Sold frozen for a reason. Fresher than the shelf-stable ones. |

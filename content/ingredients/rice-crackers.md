@@ -39,7 +39,7 @@ sesame or chili.
 Glutamates are the mechanism. Soy sauce and nori are both loaded with them,
 which means a rice cracker arrives with umami already in place. On a board
 that's a real asset next to mild things and a liability next to a cheese that
-was going to supply the savoury depth itself.
+was going to supply the savory depth itself.
 
 ## What it pairs with — and why
 

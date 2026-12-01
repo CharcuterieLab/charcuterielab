@@ -23,7 +23,7 @@ faq: "[{"question": "What's the straw for?", "answer": "Structural support. The 
 A tapered goat's-milk log from the Loire, coated in vegetable ash with a piece
 of rye straw running lengthwise through the center. Bright, lemony and dense.
 The straw has a job, and pulling it out at the table is a small piece of
-theatre.
+theater.
 
 ## What it is
 
@@ -34,7 +34,7 @@ making it a traceable mark of authenticity as well as a spine.
 
 **Taste:** lemony, tangy, nutty, gently goaty
 **Texture:** dense and chalky in the middle, softer under the rind with age
-**Look:** tapered grey-black ash log with a straw protruding from one end
+**Look:** tapered gray-black ash log with a straw protruding from one end
 
 Structural support is the mechanism, and it's an honest piece of engineering.
 Fresh goat curd at this moisture level would slump and crack under its own
@@ -61,7 +61,7 @@ expensive cheese and both erase it.
 1. **Leave the straw in until the cheese is on the board**, then pull it out in
    front of people. It's a small moment and it's free.
 2. **Cut discs with floss or a wire.** A blade drags the ash into the paste and
-   greys the whole slice.
+   grays the whole slice.
 3. **Lay the discs so the ash edge shows** against the white interior.
 4. **Temper 30 minutes.**
 5. **Serve 1–1.5 oz per person.** One log serves six to eight.

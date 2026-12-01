@@ -31,7 +31,7 @@ Chickpeas blended with tahini, lemon, garlic and olive oil. The ratio of tahini 
 chickpea is what separates good hummus from paste — the best versions are close to
 half tahini and taste nutty rather than beany.
 
-**Taste:** nutty, lemony, garlicky, savoury
+**Taste:** nutty, lemony, garlicky, savory
 **Texture:** smooth and thick, ideally silky
 **Look:** pale beige, swirled, with an oil pool and a topping
 
@@ -46,14 +46,14 @@ correctly beside salty cheese rather than reading as filler.
 |---|---|
 | **Pita chips and lavash** | The base it was designed for. Sturdy enough to scoop without snapping. |
 | **Feta** | Brine and salt against mild nutty bulk — the standard mezze combination. |
-| **Kalamata olives** | Two savoury things from the same table, and the brine cuts the tahini's fat. |
+| **Kalamata olives** | Two savory things from the same table, and the brine cuts the tahini's fat. |
 | **Roasted red peppers** | Sweetness and smoke against lemon and garlic. Also the best-looking topping for it. |
 | **Dukkah or za'atar** | Sprinkled on top. Turns a plain tub into something that looks made. |
 | **Cucumber and raw vegetables** | The lighter half of a mezze board. |
 | **Crisp white wine, dry rosé or lager** | Light and acidic, so it cuts the tahini and doesn't fight the garlic. |
 
 **Skip it with:** delicate cheeses and sweet jams. Garlic dominates a board's
-neighbourhood.
+neighborhood.
 
 ## How to prep it for the board
 
@@ -75,8 +75,8 @@ neighbourhood.
 |---|---|---|
 | **Local Middle Eastern deli hummus** | Middle Eastern grocers | Almost always the best. Higher tahini, better texture. |
 | **Sabra or Cedar's** | Any grocery | The supermarket standard. Reliable, a bit thick. |
-| **Trader Joe's hummus** | Trader Joe's | Good value, and their flavoured versions are decent. |
-| **Roasted red pepper hummus** | Grocery | The most useful flavoured version on a board. |
+| **Trader Joe's hummus** | Trader Joe's | Good value, and their flavored versions are decent. |
+| **Roasted red pepper hummus** | Grocery | The most useful flavored version on a board. |
 | **Homemade** | Make it | Canned chickpeas, good tahini, lemon, garlic, ice water. Ten minutes. |
 
 **Label check:** tahini should be high in the ingredients. Anything led by

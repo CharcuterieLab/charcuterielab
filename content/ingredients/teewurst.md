@@ -31,14 +31,14 @@ with salt and spices, cased, cold-smoked over beech, and then briefly ripened.
 That short fermentation gives it a gentle tang. Rügenwalder Teewurst is the
 best-known style, and the sausage carries a German PGI.
 
-**Taste:** mildly smoky, savoury, faintly tangy, gently spiced
+**Taste:** mildly smoky, savory, faintly tangy, gently spiced
 **Texture:** very soft and smooth, spreadable straight from the fridge
 **Look:** pale salmon-pink paste, sometimes in a small cloth-tied casing
 
 High fat plus fine grinding is the mechanism. Grinding pork and bacon to a
 paste and keeping the fat content high produces a spread that never firms up,
 so the sausage stays soft without needing to be cooked or emulsified. Cold
-smoke then flavours it without setting it.
+smoke then flavors it without setting it.
 
 If you like it, try [liverwurst](/ingredients/liverwurst/), the cooked liver sausage from the same German deli counter.
 

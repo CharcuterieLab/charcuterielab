@@ -3,7 +3,7 @@ title: "Tapenade"
 slug: "tapenade"
 section: "ingredients"
 category: "Spreads, Jams & Honey"
-board_role: "Salty savoury spread"
+board_role: "Salty savory spread"
 role_group: "Dips & spreads"
 excerpt: "Olives, capers and anchovy pounded to a coarse paste. Intensely salty, and the only spread on the board that isn't sweet at all."
 date: 2026-09-07
@@ -12,15 +12,15 @@ price_tier: "$$"
 serving_per_person: "0.5 oz"
 prep_time: "5 minutes"
 allergens: ["fish"]
-tags: ["dip", "french", "provencal", "savoury", "mediterranean"]
+tags: ["dip", "french", "provencal", "savory", "mediterranean"]
 pairs_with: ["fresh-chevre", "baguette", "burrata", "roasted-red-peppers", "manchego", "crostini"]
 avoid_with: []
-faq: "[{"question": "What is tapenade?", "answer": "A Provençal paste of olives, capers, anchovy and olive oil, served on bread or with fresh cheese."}, {"question": "Is tapenade vegetarian?", "answer": "Usually not — traditional tapenade contains anchovy. Anchovy-free versions exist and are labelled as such."}, {"question": "What cheese goes with tapenade?", "answer": "Fresh goat cheese above all, plus burrata and hard sheep cheeses like manchego."}, {"question": "Why is it called tapenade if it's mostly olives?", "answer": "The name comes from *tapeno*, the Provençal word for caper."}, {"question": "How much per person?", "answer": "About half an ounce. It's very salty and a little goes far."}]"
+faq: "[{"question": "What is tapenade?", "answer": "A Provençal paste of olives, capers, anchovy and olive oil, served on bread or with fresh cheese."}, {"question": "Is tapenade vegetarian?", "answer": "Usually not — traditional tapenade contains anchovy. Anchovy-free versions exist and are labeled as such."}, {"question": "What cheese goes with tapenade?", "answer": "Fresh goat cheese above all, plus burrata and hard sheep cheeses like manchego."}, {"question": "Why is it called tapenade if it's mostly olives?", "answer": "The name comes from *tapeno*, the Provençal word for caper."}, {"question": "How much per person?", "answer": "About half an ounce. It's very salty and a little goes far."}]"
 ---
 
 ## The short version
 
-A Provençal paste of olives, capers, anchovy and olive oil. It's the most savoury
+A Provençal paste of olives, capers, anchovy and olive oil. It's the most savory
 thing you can put on a board — no sugar anywhere — which makes it the counterweight
 to a table full of jam and honey. Use it sparingly; it's very salty.
 
@@ -36,7 +36,7 @@ green is milder and more herbal.
 **Look:** near-black or olive-green, glossy
 
 The mechanism is salt and glutamate together. Olives, capers and anchovy are all
-high in free glutamate, so tapenade delivers savoury depth rather than just
+high in free glutamate, so tapenade delivers savory depth rather than just
 saltiness. Against a fresh, mild cheese that depth does what a jam's sugar does —
 it makes the cheese taste of more — but from the opposite direction.
 
@@ -89,7 +89,7 @@ with fresh cheese.
 
 **Is tapenade vegetarian?**
 Usually not — traditional tapenade contains anchovy. Anchovy-free versions exist
-and are labelled as such.
+and are labeled as such.
 
 **What cheese goes with tapenade?**
 Fresh goat cheese above all, plus burrata and hard sheep cheeses like manchego.

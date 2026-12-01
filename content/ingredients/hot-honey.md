@@ -69,7 +69,7 @@ Use dried chilies rather than fresh. Fresh peppers add moisture, and garlic or f
 
 1. **Decant into a small pot with a dipper**, same as honey.
 2. **Drizzle over the burrata** in front of people. It's a visual as much as a
-   flavour.
+   flavor.
 3. **Keep it off the crackers** — it soaks in and softens them.
 4. **Serve 0.5 oz per person.**
 5. **Make it:** warm 1 cup honey with 2 tsp chilli flakes and 1 tbsp cider
@@ -88,7 +88,7 @@ Use dried chilies rather than fresh. Fresh peppers add moisture, and garlic or f
 | **Homemade** | Make it | Twenty minutes, and you control the heat exactly. |
 
 **Label check:** look for real chilli in the ingredients rather than "natural
-flavour", and check whether vinegar is included — it's what keeps it from being
+flavor", and check whether vinegar is included — it's what keeps it from being
 sickly.
 
 **Skip:** anything where sugar or corn syrup outranks honey.

@@ -15,7 +15,7 @@ allergens: []
 tags: ["olives", "greek", "budget", "beginner", "mediterranean"]
 pairs_with: ["feta", "manchego", "hummus", "aged-cheddar", "pita-chips", "labneh", "black-olives", "tapenade"]
 avoid_with: []
-faq: "[{"question": "What's the difference between Kalamata and black olives?", "answer": "Kalamatas are a Greek variety brine-cured with wine vinegar — winey and sharp. Canned black olives are lye-cured and oxidised, and much milder."}, {"question": "Are Kalamata olives salty?", "answer": "Yes, noticeably. Rinse them briefly and dress with olive oil if they're too much."}, {"question": "Pitted or with pits?", "answer": "With pits. Pitted Kalamatas absorb more brine and go soft."}, {"question": "What cheese goes with Kalamata olives?", "answer": "Feta above all, plus manchego, hard sheep cheeses, and aged cheddar."}, {"question": "How much per person?", "answer": "About an ounce — four or five olives."}]"
+faq: "[{"question": "What's the difference between Kalamata and black olives?", "answer": "Kalamatas are a Greek variety brine-cured with wine vinegar — winey and sharp. Canned black olives are lye-cured and oxidized, and much milder."}, {"question": "Are Kalamata olives salty?", "answer": "Yes, noticeably. Rinse them briefly and dress with olive oil if they're too much."}, {"question": "Pitted or with pits?", "answer": "With pits. Pitted Kalamatas absorb more brine and go soft."}, {"question": "What cheese goes with Kalamata olives?", "answer": "Feta above all, plus manchego, hard sheep cheeses, and aged cheddar."}, {"question": "How much per person?", "answer": "About an ounce — four or five olives."}]"
 ---
 
 ## The short version
@@ -30,7 +30,7 @@ genuinely good.
 A Greek variety grown around Kalamata in the Peloponnese, harvested ripe and
 brine-cured, usually with red wine vinegar. Firm and meaty, with a pit. The
 canned "black olives" in American supermarkets are a completely different thing —
-lye-cured, oxidised, and mild to the point of blandness.
+lye-cured, oxidized, and mild to the point of blandness.
 
 **Taste:** salty, winey, fruity, moderately bitter
 **Texture:** meaty and firm, with a slight chew
@@ -45,7 +45,7 @@ and a lot of oil.
 
 | Pair it with | Why it works |
 |---|---|
-| **Feta** | The Greek pairing. Both salty, but feta is soft and lactic while the olive is meaty and winey — the contrast is texture as much as flavour. |
+| **Feta** | The Greek pairing. Both salty, but feta is soft and lactic while the olive is meaty and winey — the contrast is texture as much as flavor. |
 | **Manchego and hard sheep cheeses** | Salt and nuttiness against fruity brine. |
 | **Hummus and mezze dips** | Brine cutting through tahini's fat, on the same plate they come from. |
 | **Aged cheddar** | Sharp against sharp; the vinegar in the cure meets the cheese's acidity. |
@@ -87,7 +87,7 @@ vinegar. PDO Kalamata from Greece is the real thing.
 
 **What's the difference between Kalamata and black olives?**
 Kalamatas are a Greek variety brine-cured with wine vinegar — winey and sharp.
-Canned black olives are lye-cured and oxidised, and much milder.
+Canned black olives are lye-cured and oxidized, and much milder.
 
 **Are Kalamata olives salty?**
 Yes, noticeably. Rinse them briefly and dress with olive oil if they're too much.

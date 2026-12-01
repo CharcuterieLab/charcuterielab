@@ -6,7 +6,7 @@ section: "ingredients"
 category: "Finishing Touches"
 board_role: "Fine herb scatter"
 role_group: "Fresh herbs & garnish"
-excerpt: "Softer and finer than rosemary — scatter it over soft cheese and honey rather than laying it in gaps. Tiny leaves, real flavour, edible."
+excerpt: "Softer and finer than rosemary — scatter it over soft cheese and honey rather than laying it in gaps. Tiny leaves, real flavor, edible."
 date: 2026-09-07
 updated: 2026-09-07
 price_tier: "$"
@@ -34,11 +34,11 @@ by running your fingers down it against the direction of growth.
 
 **Taste:** earthy, faintly floral, mildly peppery, less resinous than rosemary
 **Texture:** tiny soft leaves, edible raw
-**Look:** small grey-green leaves, sometimes with pale flowers
+**Look:** small gray-green leaves, sometimes with pale flowers
 
 The mechanism is scale. Rosemary needles are too big and too tough to eat raw;
 thyme leaves are small enough to disappear into a bite while still carrying aroma.
-That means it's the one fresh herb that can be a flavour ingredient on a cold
+That means it's the one fresh herb that can be a flavor ingredient on a cold
 board rather than only a decoration.
 
 ## What it pairs with — and why
@@ -71,8 +71,8 @@ board rather than only a decoration.
 | Product | Where | Notes |
 |---|---|---|
 | **Fresh thyme clamshell** | Any grocery | A dollar or two. Keeps about ten days in the fridge. |
-| **Lemon thyme** | Farmers markets, garden centres | Citrusy and floral. Excellent with fresh cheese and honey. |
-| **A thyme plant** | Garden centre | Cheap, hardy, and always available for a scatter. |
+| **Lemon thyme** | Farmers markets, garden centers | Citrusy and floral. Excellent with fresh cheese and honey. |
+| **A thyme plant** | Garden center | Cheap, hardy, and always available for a scatter. |
 | **Thyme flowers** | Farmers markets, summer | Tiny purple flowers, edible. Beautiful on white cheese. |
 | **Fresh rosemary** | Grocery | The structural counterpart. Its own page. |
 

@@ -49,7 +49,7 @@ acidic or salty things that supply the edge themselves.
 | **Fresh goat cheese** | Roll a log in chopped pecans and cranberries. Tang, sugar, crunch. |
 | **Dried cranberries** | The fixed American pairing — tart red fruit and sweet buttery nut. |
 | **Apples and pears** | Autumn logic, and the pecan's maple note suits both. |
-| **Bourbon and maple** | Not on the board, but it's the flavour family a pecan belongs to. |
+| **Bourbon and maple** | Not on the board, but it's the flavor family a pecan belongs to. |
 
 **Skip it with:** heavily smoked meats. Pecan sweetness and smoke both push in
 the same direction and the result is muddy.
@@ -58,7 +58,7 @@ the same direction and the result is muddy.
 
 1. **Toast them.** 350°F for 7–8 minutes — less than walnuts, since they're
    oilier and burn faster.
-2. **Salt lightly while warm** if the board is savoury.
+2. **Salt lightly while warm** if the board is savory.
 3. **Use halves.** Pecan halves are the best-looking nut on any board.
 4. **Chop them** only for rolling cheese logs.
 5. **Serve 0.5–1 oz per person.**
@@ -72,7 +72,7 @@ the same direction and the result is muddy.
 |---|---|---|
 | **Raw pecan halves** | Any grocery, Costco | Buy raw and toast yourself. Mammoth halves look best. |
 | **Georgia or Texas pecans** | Farmers markets, online, autumn | Fresher and noticeably sweeter than supermarket stock. |
-| **In-shell pecans** | Grocery, autumn | Always fresh, and a bowl with a cracker is good board theatre. |
+| **In-shell pecans** | Grocery, autumn | Always fresh, and a bowl with a cracker is good board theater. |
 | **Candied / praline pecans** | Grocery, Trader Joe's | Sweet version. Belongs in the dessert corner. |
 | **Smoked pecans** | Specialty, online | Underrated. Excellent with cheddar. |
 

@@ -405,7 +405,7 @@ ${script}`
 // ------------------------------------------------------------------ pages ---
 export function pairingPages(h, idx, { categoryArt, categories, boardsUsing, boardsBySlug, scriptSrc, dataSrc, photos = new Set() }) {
   // Drink photos are optional: drop <name>.webp|jpg|png into public/images/pairings/
-  // and the page switches from its colour card to the photo on the next build.
+  // and the page switches from its color card to the photo on the next build.
   const photo = (name) => {
     const f = ["webp", "jpg", "jpeg", "png"].map((e) => `${name}.${e}`).find((x) => photos.has(x));
     return f ? `/images/pairings/${f}` : "";
@@ -1133,7 +1133,7 @@ ${featured("pairs", 4).map((c) => comboCard(h, idx, art, c)).join("\n")}
       ${bite ? `<img class="pr-bite-photo" src="${bite}" alt="${B(`${it.title} with ${plate.map((x) => x.p.title).join(", ")}${drinks[0] ? ` and a glass of ${drinks[0].d.name}` : ""}`)}" width="1024" height="572" fetchpriority="high" decoding="async">` : ""}
       ${buy ? `<p class="pr-buy"><span>The one to buy:</span> <a href="/blog/${buy.slug}/">${B(buy.pick)}</a> <em>Our Best Buys pick</em></p>` : ""}
       <p class="bl-cta-row"><a class="button primary" href="${builderPreset([f.slug, ...f.top, ...plate.map((x) => x.p.slug)], 6, `pairings_food_${f.slug}`)}">Build a board around ${B(it.title)}</a> <a class="button" href="/ingredients/${f.slug}/">Everything about ${B(it.title)}</a></p>
-      <nav class="pr-jump" aria-label="On this page"><a href="#top-h">Top ${topPicks.length}</a><a href="#bite-h">The perfect bite</a>${qa.length ? `<a href="#qa-h">Quick answers</a>` : ""}${f.serve && f.serve.length ? `<a href="#serve-h">How to serve</a>` : ""}<a href="#all-h">All ${all.length}, ranked</a>${drinks.length ? `<a href="#drinks-h">Drinks</a>` : ""}${it.avoidWith.length ? `<a href="#skip-h">Skip these</a>` : ""}</nav>
+      <nav class="pr-jump" aria-label="On this page"><a href="#top-h">Top ${topPicks.length}</a>${plate.length >= 2 ? `<a href="#bite-h">The perfect bite</a>` : ""}${qa.length ? `<a href="#qa-h">Quick answers</a>` : ""}${f.serve && f.serve.length ? `<a href="#serve-h">How to serve</a>` : ""}<a href="#all-h">All ${all.length}, ranked</a>${drinks.length ? `<a href="#drinks-h">Drinks</a>` : ""}${it.avoidWith.length ? `<a href="#skip-h">Skip these</a>` : ""}</nav>
     </header>
 
     <section class="bl-section" aria-labelledby="top-h">
@@ -1344,7 +1344,7 @@ ${featured("pairs", 4).map((c) => comboCard(h, idx, art, c)).join("\n")}
       <h2 id="wc-${id}-h">${B(q)}</h2>
       <p>${B(line)}</p>
       <ul class="mc-rows">${list.map((c) => { const yes = wcYes(c.slug).filter((x) => x.w.family !== "beer"); const best = yes[0]; return `<li><strong>${pairLink(h, idx, c.slug)}</strong>: ${yes.map(({ w }) => `<a href="${w.url}">${B(w.name)}</a>`).join(", ")}${best ? ` <span class="mc-proven">Best bet, ${B(best.w.name)}: ${B(best.why)}</span>` : ""}</li>`; }).join("")}</ul>
-      ${no.length ? `<p class="wc-skip"><strong>Skip:</strong> ${no.slice(0, 4).map(({ w, c, why }) => `${B(w.name)} with ${B(c.title)} (${B(why.replace(/\.$/, "").toLowerCase())})`).join("; ")}.</p>` : ""}
+      ${no.length ? `<div class="wc-skip"><p><strong>Skip:</strong></p><ul>${no.slice(0, 4).map(({ w, c, why }) => `<li>${B(w.name)} with ${B(c.title)}: ${B(why.replace(/\.$/, "").toLowerCase())}</li>`).join("")}</ul></div>` : ""}
     </section>`;
     }).join("\n    ")}
     ${wcOther.length ? `<section class="bl-section" aria-labelledby="wc-other-h"><h2 id="wc-other-h">More cheeses on the chart</h2><ul class="mc-rows">${wcOther.map((c) => `<li><strong>${pairLink(h, idx, c.slug)}</strong>: ${wcYes(c.slug).filter((x) => x.w.family !== "beer").map(({ w }) => `<a href="${w.url}">${B(w.name)}</a>`).join(", ")}</li>`).join("")}</ul></section>` : ""}

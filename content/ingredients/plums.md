@@ -3,9 +3,9 @@ title: "Plums"
 slug: "plums"
 section: "ingredients"
 category: "Fruit"
-board_role: "Late-summer colour"
+board_role: "Late-summer color"
 role_group: "Fresh fruit"
-excerpt: "Dark red-purple wedges are the strongest colour you can put on a board. Buy Italian prune plums for slicing — round ones fall apart."
+excerpt: "Dark red-purple wedges are the strongest color you can put on a board. Buy Italian prune plums for slicing — round ones fall apart."
 date: 2026-09-07
 updated: 2026-09-07
 price_tier: "$"
@@ -15,7 +15,7 @@ allergens: []
 tags: ["fruit", "fresh", "late-summer", "seasonal"]
 pairs_with: ["gorgonzola", "brie", "prosciutto-di-parma", "walnuts", "aged-gouda"]
 avoid_with: []
-faq: "[{"question": "Which plums are best for a charcuterie board?", "answer": "Italian prune plums. They're freestone, firm, and cut into clean wedges that hold their shape."}, {"question": "Do I peel plums?", "answer": "No. The skin carries the colour and most of the flavour."}, {"question": "Do plums brown on the board?", "answer": "Barely. They hold much better than apples or peaches."}, {"question": "When are plums in season?", "answer": "July through September, with prune plums arriving late August."}, {"question": "What if my plums are bland?", "answer": "Roast the halves at 400°F for ten minutes with honey. Roasted plums are better than mediocre fresh ones."}]"
+faq: "[{"question": "Which plums are best for a charcuterie board?", "answer": "Italian prune plums. They're freestone, firm, and cut into clean wedges that hold their shape."}, {"question": "Do I peel plums?", "answer": "No. The skin carries the color and most of the flavor."}, {"question": "Do plums brown on the board?", "answer": "Barely. They hold much better than apples or peaches."}, {"question": "When are plums in season?", "answer": "July through September, with prune plums arriving late August."}, {"question": "What if my plums are bland?", "answer": "Roast the halves at 400°F for ten minutes with honey. Roasted plums are better than mediocre fresh ones."}]"
 ---
 
 ## The short version
@@ -27,7 +27,7 @@ slice them.
 
 ## What it is
 
-A stone fruit with a tart skin and a sweeter interior — the flavour gradient is
+A stone fruit with a tart skin and a sweeter interior — the flavor gradient is
 the point. Prune plums (also sold as damsons, Empress, or Italian plums) are
 firm, dense, and freestone. Round plums like Santa Rosa or black plums are
 juicier, sweeter, and messier.
@@ -46,7 +46,7 @@ sugar alone can't reach.
 | Pair it with | Why it works |
 |---|---|
 | **Blue cheese** | Tannic skin and tart flesh against salt and funk — the same reason port works with stilton. |
-| **Brie** | Acid cutting soft fat, with a colour contrast nothing else matches. |
+| **Brie** | Acid cutting soft fat, with a color contrast nothing else matches. |
 | **Aged gouda** | Caramel and butterscotch notes in the cheese against wine-like fruit. |
 | **Prosciutto** | Sharper than melon, so it works on a board that's already rich. |
 | **Walnuts** | Two tannins reinforcing each other; both are astringent in the same direction. |
@@ -61,7 +61,7 @@ overwhelms them.
    freestone and hold a wedge.
 2. **Halve along the seam and twist** — with prune plums the pit lifts out.
    With round plums, cut wedges off the pit instead.
-3. **Leave the skin on.** The skin is the colour and half the flavour.
+3. **Leave the skin on.** The skin is the color and half the flavor.
 4. **Cut into sixths or eighths** — thick wedges, cut-side up.
 5. **Skip the lemon.** Plums brown very slowly; you don't need it.
 6. **Buy slightly firm.** A soft plum bleeds onto the board.
@@ -74,7 +74,7 @@ overwhelms them.
 |---|---|---|
 | **Italian prune plums** | Grocery, farmers markets, Aug–Sep | The board plum. Freestone, firm, clean wedges. |
 | **Black plums** | Grocery, summer | Juicier and sweeter. Cut wedges off the pit. |
-| **Pluots** | Grocery, summer | Plum-apricot cross. Sweeter, firmer, excellent colour. |
+| **Pluots** | Grocery, summer | Plum-apricot cross. Sweeter, firmer, excellent color. |
 | **Damsons** | UK, farmers markets, autumn | Very tart and small. Better cooked into a paste than served raw. |
 | **Greengages** | Farmers markets, late summer | Green, honeyed, expensive. A different pairing entirely — good with sheep cheese. |
 
@@ -91,7 +91,7 @@ Italian prune plums. They're freestone, firm, and cut into clean wedges that
 hold their shape.
 
 **Do I peel plums?**
-No. The skin carries the colour and most of the flavour.
+No. The skin carries the color and most of the flavor.
 
 **Do plums brown on the board?**
 Barely. They hold much better than apples or peaches.

@@ -38,7 +38,7 @@ to romesco in construction — nuts and bread for body — but sweeter and soure
 The mechanism is pomegranate molasses. It's intensely sour and slightly bitter,
 and it does what lemon can't — it adds acid with body and depth rather than
 brightness. Combined with the pepper's sweetness and the walnut's tannin, the
-result hits sweet, sour, bitter and savoury in one spoon.
+result hits sweet, sour, bitter and savory in one spoon.
 
 ## What it pairs with — and why
 
@@ -47,8 +47,8 @@ result hits sweet, sour, bitter and savoury in one spoon.
 | **Pita chips and lavash** | The intended base. Thick enough to need something sturdy. |
 | **Feta** | Salt and brine against sweet-sour and nutty. The mezze pairing that makes both better. |
 | **Fresh goat cheese** | Lactic tang against fruit acid, with the walnut supplying texture neither has. |
-| **Pomegranate seeds** | Scattered on top. The same flavour in fresh form, plus crunch and colour. |
-| **Hummus and baba ganoush** | The three-dip mezze board. Pale, grey and red — they look right together. |
+| **Pomegranate seeds** | Scattered on top. The same flavor in fresh form, plus crunch and color. |
+| **Hummus and baba ganoush** | The three-dip mezze board. Pale, gray and red — they look right together. |
 | **Grilled lamb and kebabs** | Pomegranate sourness cuts lamb fat, and the walnut echoes the char. The meal this dip was built around. |
 
 **Skip it with:** delicate cheeses and sweet jams. It's already sweet, sour and

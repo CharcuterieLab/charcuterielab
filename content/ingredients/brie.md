@@ -96,7 +96,7 @@ to a strong blue on the board — put something between them.
 | **Costco Kirkland Brie** | Costco | Large format, good price for a big board. |
 
 **Label check:** look for a soft, giving feel when pressed gently through the
-package, and a rind that's white with faint reddish-brown flecks — not grey,
+package, and a rind that's white with faint reddish-brown flecks — not gray,
 and not shrunken away from the paste.
 
 **Skip:** pre-cut brie wedges sold in plastic. They dry at the cut faces and

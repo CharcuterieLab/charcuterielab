@@ -15,7 +15,7 @@ allergens: ["dairy", "eggs"]
 tags: ["dessert", "citrus", "british", "vegetarian", "sweet"]
 pairs_with: ["shortbread", "mascarpone", "berries", "fresh-chevre", "digestive-biscuits", "pizzelle"]
 avoid_with: []
-faq: "[{"question": "Is lemon curd the same as lemon jam?", "answer": "No. Curd is thickened with egg yolk and butter, which makes it rich and opaque. Lemon jam or marmalade is fruit and sugar, and is clear."}, {"question": "Does lemon curd go on a cheese board?", "answer": "On a dessert board, yes — with mascarpone, shortbread and berries. On a savoury charcuterie board it is out of place."}, {"question": "What cheese goes with lemon curd?", "answer": "Mascarpone above all, then fresh goat cheese, where the acid in both lines up."}, {"question": "How long does an open jar last?", "answer": "About two weeks refrigerated. It contains egg, so treat it like a fresh product rather than a preserve."}, {"question": "How much per person?", "answer": "Half an ounce. It is very sweet."}]"
+faq: "[{"question": "Is lemon curd the same as lemon jam?", "answer": "No. Curd is thickened with egg yolk and butter, which makes it rich and opaque. Lemon jam or marmalade is fruit and sugar, and is clear."}, {"question": "Does lemon curd go on a cheese board?", "answer": "On a dessert board, yes — with mascarpone, shortbread and berries. On a savory charcuterie board it is out of place."}, {"question": "What cheese goes with lemon curd?", "answer": "Mascarpone above all, then fresh goat cheese, where the acid in both lines up."}, {"question": "How long does an open jar last?", "answer": "About two weeks refrigerated. It contains egg, so treat it like a fresh product rather than a preserve."}, {"question": "How much per person?", "answer": "Half an ounce. It is very sweet."}]"
 ---
 
 ## The short version
@@ -48,7 +48,7 @@ so they meet rather than fight.
 | **Berries** | Raspberries especially. Their acid matches the curd rather than competing. |
 | **Fresh goat cheese** | The surprise. Lactic tang and citrus tang are the same note, and the curd's sugar softens both. |
 | **Digestive biscuits** | Wheaty and barely sweet, which is exactly what a very sweet spread needs. |
-| **Pizzelle and thin wafers** | Crisp, neutral, and they let the curd be the whole flavour. |
+| **Pizzelle and thin wafers** | Crisp, neutral, and they let the curd be the whole flavor. |
 
 **Skip it with:** cured meat and anything salty. Curd is a dessert-corner item and
 does not travel across the board.
@@ -76,7 +76,7 @@ does not travel across the board.
 | **Vegan lemon curd** | Health food shops | Coconut oil and starch. Sweeter and less sharp, but it works for the dairy-free board. |
 
 **Label check:** real butter and egg yolk. Palm oil and starch means it is a
-lemon-flavoured filling, not a curd.
+lemon-flavored filling, not a curd.
 
 **Skip:** anything bright yellow enough to look artificial. Real curd is pale.
 
@@ -87,7 +87,7 @@ No. Curd is thickened with egg yolk and butter, which makes it rich and opaque.
 Lemon jam or marmalade is fruit and sugar, and is clear.
 
 **Does lemon curd go on a cheese board?**
-On a dessert board, yes — with mascarpone, shortbread and berries. On a savoury
+On a dessert board, yes — with mascarpone, shortbread and berries. On a savory
 charcuterie board it is out of place.
 
 **What cheese goes with lemon curd?**

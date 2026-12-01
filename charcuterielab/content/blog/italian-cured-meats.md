@@ -193,7 +193,7 @@ In Italy a board of mixed sliced meats is called an *affettato misto*, served on
 - **Take it out 20 to 30 minutes early.** Fat tastes of nothing when it's cold. Room temperature lets the sweetness come through. Don't leave it out more than 2 hours.
 - **Go from mild to strong.** Start with mortadella, prosciutto and bresaola, then salami, then spicy soppressata or 'nduja.
 - **Peel the salami.** Most casings on larger salami aren't meant to be eaten. Thin casings on small salami are fine.
-- **Serve bread, not just crackers.** <a href="/ingredients/grissini/">Grissini</a>, focaccia, crusty bread, flatbreads or fried dough. See [the best bread for a charcuterie board](/blog/what-bread-for-charcuterie-board/).
+- **Serve bread, not just crackers.** [Grissini](/ingredients/grissini/), focaccia, crusty bread, flatbreads or fried dough. See [the best bread for a charcuterie board](/blog/what-bread-for-charcuterie-board/).
 - **Fold, don't fan.** Loose folds of prosciutto look generous and are easy to pick up. For a showpiece, try a [prosciutto rose](/blog/prosciutto-rose/) or a [salami rose](/blog/how-to-make-a-salami-rose/).
 
 :::html

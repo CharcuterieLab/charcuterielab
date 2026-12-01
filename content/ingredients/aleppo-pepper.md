@@ -5,7 +5,7 @@ section: "ingredients"
 category: "Finishing Touches"
 board_role: "Mild fruity heat"
 role_group: "Salt & spice"
-excerpt: "Coarse red flakes with the warmth of chili and the flavour of sun-dried fruit. The heat you can scatter on anything without ruining it."
+excerpt: "Coarse red flakes with the warmth of chili and the flavor of sun-dried fruit. The heat you can scatter on anything without ruining it."
 date: 2026-09-08
 updated: 2026-09-08
 price_tier: "$$"
@@ -15,7 +15,7 @@ allergens: []
 tags: ["spice", "syrian", "turkish", "mild-heat", "vegan"]
 pairs_with: ["labneh", "whipped-feta", "hummus", "halloumi", "olive-oil", "marcona-almonds"]
 avoid_with: []
-faq: "[{"question": "How hot is Aleppo pepper?", "answer": "Mild — roughly a quarter the heat of a standard chili flake. It is used for flavour more than for burn."}, {"question": "What does it taste like?", "answer": "Sun-dried tomato and raisin, with salt and a slow warmth. Much fruitier than ordinary crushed red pepper."}, {"question": "Why is it oily?", "answer": "It is cured with salt and a little oil, which keeps it soft rather than dusty. That is normal and correct."}, {"question": "What can I substitute?", "answer": "Turkish pul biber or Maras pepper is nearly identical. Half sweet paprika and half chili flake is a rough stand-in."}, {"question": "How much per person?", "answer": "A pinch. It is a finish."}]"
+faq: "[{"question": "How hot is Aleppo pepper?", "answer": "Mild — roughly a quarter the heat of a standard chili flake. It is used for flavor more than for burn."}, {"question": "What does it taste like?", "answer": "Sun-dried tomato and raisin, with salt and a slow warmth. Much fruitier than ordinary crushed red pepper."}, {"question": "Why is it oily?", "answer": "It is cured with salt and a little oil, which keeps it soft rather than dusty. That is normal and correct."}, {"question": "What can I substitute?", "answer": "Turkish pul biber or Maras pepper is nearly identical. Half sweet paprika and half chili flake is a rough stand-in."}, {"question": "How much per person?", "answer": "A pinch. It is a finish."}]"
 ---
 
 ## The short version
@@ -39,7 +39,7 @@ biber, which is very close.
 
 The mechanism is slow capsaicin with sugar behind it. The pepper is low in
 capsaicin and comparatively high in sugars, so heat arrives late and stays low
-while fruit flavour arrives first. Ordinary crushed red pepper does the opposite,
+while fruit flavor arrives first. Ordinary crushed red pepper does the opposite,
 which is why it obliterates a delicate dip and Aleppo does not.
 
 ## What it pairs with — and why
@@ -60,7 +60,7 @@ still chili.
 
 1. **Scatter it late.** The oil in the flakes dulls if it sits.
 2. **Use it on pale, soft things** — dips, fresh cheese, yogurt. It is a visual
-   ingredient as much as a flavour one.
+   ingredient as much as a flavor one.
 3. **Steep it in olive oil** for a fast, gentle chili oil.
 4. **Combine it with za'atar or sumac** rather than with other chilies.
 5. **A pinch per serving.**
@@ -87,7 +87,7 @@ interesting thing.
 ## Quick FAQ
 
 **How hot is Aleppo pepper?**
-Mild — roughly a quarter the heat of a standard chili flake. It is used for flavour
+Mild — roughly a quarter the heat of a standard chili flake. It is used for flavor
 more than for burn.
 
 **What does it taste like?**

@@ -21,7 +21,7 @@ faq: "[{"question": "Do I peel kiwi?", "answer": "Yes, for a board — a vegetab
 
 ## The short version
 
-Kiwi earns its place on colour. Nothing else available in February is that
+Kiwi earns its place on color. Nothing else available in February is that
 green, and the seeded cross-section is one of the better-looking things you can
 slice. Cut crosswise into wheels, not wedges. Like pineapple, it carries a
 protein-digesting enzyme — keep it away from cream cheeses and off the board
@@ -35,7 +35,7 @@ black seeds. **Green (Hayward)** is the standard, tart and bright.
 
 **Taste:** tart, sweet, faintly like strawberry and gooseberry
 **Texture:** soft, juicy, with crunchy seeds
-**Look:** green wheels with a white centre and a black seed ring
+**Look:** green wheels with a white center and a black seed ring
 
 The mechanism is actinidin — kiwi's version of pineapple's bromelain. It breaks
 down protein, which is why kiwi tingles and why a slice left on burrata for an
@@ -48,7 +48,7 @@ down, so the acid does clean work instead.
 |---|---|
 | **Aged cheddar** | Sharp acid against sharp cheese, and the cheese is dry enough to resist the enzyme. |
 | **Manchego** | Nutty and salty against bright green acid. |
-| **Fresh goat cheese** | Works if you plate it right before serving — tang plus tang, colour plus white. |
+| **Fresh goat cheese** | Works if you plate it right before serving — tang plus tang, color plus white. |
 | **Aged gouda** | Caramel against tart; a bigger contrast than it sounds. |
 | **Prosciutto** | Salt and acid. Less obvious than melon and just as good. |
 | **Gold kiwi with honey and ricotta** | Low-acid gold kiwi is safe with mild cheese in a way green kiwi isn't. |
@@ -66,7 +66,7 @@ on the board for an hour.
    kiwi is on the board.
 5. **Blot and plate late.** Cut kiwi weeps and, with the enzyme, degrades
    anything creamy it touches.
-6. **Serve 1 oz per person** — it's a colour accent, not a centrepiece.
+6. **Serve 1 oz per person** — it's a color accent, not a centerpiece.
 7. **Fix:** hard and sour? Two days on the counter next to a banana. There's no
    quick fix.
 

@@ -40,7 +40,7 @@ instantly.
 Steam is the mechanism, and it's the reason this belongs on a board rather than
 in a bag. A papadum cooked to order arrives at the table warm, puffed and
 audibly crisp. Nothing else in this section is *made* in front of your guests
-in half a minute, and that theatre is a large part of the appeal.
+in half a minute, and that theater is a large part of the appeal.
 
 ## What it pairs with — and why
 
@@ -82,7 +82,7 @@ most fragile thing here after pane carasau.
 | **Swad Papad** | Indian groceries, Amazon | Reliable and cheap. |
 | **Patak's Papadums** | Grocery international aisle, Whole Foods | The easiest to find in a mainstream supermarket. |
 | **Any Indian grocery** | Local | Best selection and roughly a third of the price. Ask for *urad dal* papad. |
-| **Ready-cooked papadums** | Grocery international aisle | Convenient, but you lose the warmth and the theatre. |
+| **Ready-cooked papadums** | Grocery international aisle | Convenient, but you lose the warmth and the theater. |
 
 **Label check:** urad dal (black gram) or chickpea flour first. Most are
 naturally gluten-free, but some rice-flour blends add wheat — check if it

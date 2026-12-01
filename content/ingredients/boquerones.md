@@ -16,7 +16,7 @@ allergens: ["fish"]
 tags: ["spanish", "tapas", "seafood", "mild", "vinegar"]
 pairs_with: ["piquillo-peppers", "manchego", "castelvetrano-olives", "crostini", "roasted-red-peppers", "marinated-artichokes"]
 avoid_with: []
-faq: "[{"question": "What is the difference between boquerones and anchovies?", "answer": "Boquerones are cured in vinegar and stay white, soft and mild. Salt-cured anchovies are brown, firm and intensely savoury. Same fish, completely different product."}, {"question": "Are boquerones raw?", "answer": "They are cured rather than cooked, in the same way ceviche is. Commercial versions are frozen first, which handles the parasite risk."}, {"question": "Do they taste fishy?", "answer": "Much less than you would expect. The vinegar and oil dominate, and the flesh is mild and clean."}, {"question": "Where do I find them?", "answer": "The refrigerated deli case, not the tinned fish aisle. They are a fresh product."}, {"question": "How much per person?", "answer": "Two or three fillets."}]"
+faq: "[{"question": "What is the difference between boquerones and anchovies?", "answer": "Boquerones are cured in vinegar and stay white, soft and mild. Salt-cured anchovies are brown, firm and intensely savory. Same fish, completely different product."}, {"question": "Are boquerones raw?", "answer": "They are cured rather than cooked, in the same way ceviche is. Commercial versions are frozen first, which handles the parasite risk."}, {"question": "Do they taste fishy?", "answer": "Much less than you would expect. The vinegar and oil dominate, and the flesh is mild and clean."}, {"question": "Where do I find them?", "answer": "The refrigerated deli case, not the tinned fish aisle. They are a fresh product."}, {"question": "How much per person?", "answer": "Two or three fillets."}]"
 ---
 
 ## The short version
@@ -39,7 +39,7 @@ fresh product with a short shelf life, not a preserve.
 The mechanism is acid denaturation. Vinegar unfolds the muscle proteins the way
 heat would, so the flesh sets without cooking and stays pale. Salt curing does
 something different — it draws water out over months and concentrates everything,
-which is why the brown anchovy is savoury and intense while this one is fresh and
+which is why the brown anchovy is savory and intense while this one is fresh and
 light.
 
 ## What it pairs with — and why
@@ -79,13 +79,13 @@ light.
 **Label check:** they must be refrigerated and white. Anything brown, or on a
 shelf, is salt-cured anchovy.
 
-**Skip:** dried-out fillets with grey edges. They should look wet and pearly.
+**Skip:** dried-out fillets with gray edges. They should look wet and pearly.
 
 ## Quick FAQ
 
 **What is the difference between boquerones and anchovies?**
 Boquerones are cured in vinegar and stay white, soft and mild. Salt-cured anchovies
-are brown, firm and intensely savoury. Same fish, completely different product.
+are brown, firm and intensely savory. Same fish, completely different product.
 
 **Are boquerones raw?**
 They are cured rather than cooked, in the same way ceviche is. Commercial versions

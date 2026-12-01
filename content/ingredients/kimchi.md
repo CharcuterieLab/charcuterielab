@@ -15,13 +15,13 @@ allergens: ["fish"]
 tags: ["korean", "fermented", "fusion", "spicy", "umami"]
 pairs_with: ["aged-cheddar", "pancetta", "cream-cheese", "smoked-gouda", "rice-crackers", "tortilla-chips", "lap-cheong"]
 avoid_with: []
-faq: "[{"question": "Does kimchi belong on a cheese board?", "answer": "On a fusion or Korean-leaning board, absolutely. Its acid and funk do the same job as a cornichon, only louder, and it is genuinely good with aged cheddar."}, {"question": "Is kimchi vegetarian?", "answer": "Usually not — most kimchi contains fish sauce or salted shrimp. Vegan kimchi is widely available and clearly labelled."}, {"question": "How spicy is it?", "answer": "Moderate. Korean chili flake is more fragrant than fiery, and the fermentation softens it further."}, {"question": "How do I keep it from getting everywhere?", "answer": "Serve it in its own small bowl, drained, and never directly on wood. The brine stains and the smell transfers."}, {"question": "How much per person?", "answer": "About three-quarters of an ounce. It is intense."}]"
+faq: "[{"question": "Does kimchi belong on a cheese board?", "answer": "On a fusion or Korean-leaning board, absolutely. Its acid and funk do the same job as a cornichon, only louder, and it is genuinely good with aged cheddar."}, {"question": "Is kimchi vegetarian?", "answer": "Usually not — most kimchi contains fish sauce or salted shrimp. Vegan kimchi is widely available and clearly labeled."}, {"question": "How spicy is it?", "answer": "Moderate. Korean chili flake is more fragrant than fiery, and the fermentation softens it further."}, {"question": "How do I keep it from getting everywhere?", "answer": "Serve it in its own small bowl, drained, and never directly on wood. The brine stains and the smell transfers."}, {"question": "How much per person?", "answer": "About three-quarters of an ounce. It is intense."}]"
 ---
 
 ## The short version
 
 Napa cabbage salted, then fermented with Korean chili flake, garlic, ginger and
-usually fish sauce or salted shrimp. It is sour, savoury, funky and warm all at
+usually fish sauce or salted shrimp. It is sour, savory, funky and warm all at
 once, and it is the single ingredient that turns a conventional cheese board into a
 fusion board. Serve it in its own bowl, drained, and do not put it on the wood.
 
@@ -32,13 +32,13 @@ the cabbage, lactobacillus takes over, and the acid it produces preserves
 everything and keeps developing. Fresh kimchi is crunchy and mild; older kimchi is
 soft, sour and much stronger.
 
-**Taste:** sour, salty, garlicky, deeply savoury, with moderate warmth
+**Taste:** sour, salty, garlicky, deeply savory, with moderate warmth
 **Texture:** crisp when young, softening with age
 **Look:** deep red-orange, glossy, wet
 
 The mechanism is lactic acid plus glutamate. The ferment produces acid, which cuts
 fat exactly the way a pickle does, and the fish sauce and cabbage together produce
-free glutamate, which reads as savoury depth. That combination — sharp and meaty at
+free glutamate, which reads as savory depth. That combination — sharp and meaty at
 the same time — is why kimchi works next to aged cheese, which is built on the same
 two things.
 
@@ -73,9 +73,9 @@ Kimchi flattens all of it.
 |---|---|---|
 | **Refrigerated napa cabbage kimchi** | Korean grocers, most supermarkets now | The default. Buy the freshest date you can find. |
 | **Kkakdugi (radish kimchi)** | Korean grocers | Cubed daikon. Crunchier, less messy, excellent on a board. |
-| **Vegan kimchi** | Health food shops, Korean grocers | No fish sauce. Slightly less savoury, still very good. |
+| **Vegan kimchi** | Health food shops, Korean grocers | No fish sauce. Slightly less savory, still very good. |
 | **White kimchi (baek kimchi)** | Korean grocers | No chili at all. Mild, clean and a genuinely elegant board pickle. |
-| **Shelf-stable jarred kimchi** | Supermarket international aisle | Pasteurised and flatter. Use it if there is nothing else. |
+| **Shelf-stable jarred kimchi** | Supermarket international aisle | Pasteurized and flatter. Use it if there is nothing else. |
 
 **Label check:** it should be in the refrigerated case. Shelf-stable means the
 ferment has been killed.
@@ -91,7 +91,7 @@ as a cornichon, only louder, and it is genuinely good with aged cheddar.
 
 **Is kimchi vegetarian?**
 Usually not — most kimchi contains fish sauce or salted shrimp. Vegan kimchi is
-widely available and clearly labelled.
+widely available and clearly labeled.
 
 **How spicy is it?**
 Moderate. Korean chili flake is more fragrant than fiery, and the fermentation

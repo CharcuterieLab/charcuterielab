@@ -4,7 +4,7 @@ slug: "mango-chutney"
 section: "ingredients"
 category: "Spreads, Jams & Honey"
 board_role: "Spiced sweet condiment"
-role_group: "Savoury condiments"
+role_group: "Savory condiments"
 excerpt: "Sweet, sour and warmly spiced — the British cheeseboard condiment, and the reason mature cheddar tastes better with something Indian beside it."
 date: 2026-09-07
 updated: 2026-09-07
@@ -15,7 +15,7 @@ allergens: []
 tags: ["condiment", "chutney", "indian", "british", "budget"]
 pairs_with: ["aged-cheddar", "stilton", "fresh-chevre", "oatcakes", "coppa", "biltong"]
 avoid_with: []
-faq: "[{"question": "What cheese goes with mango chutney?", "answer": "Mature cheddar above all, plus stilton and other blues, and fresh goat cheese."}, {"question": "What is Major Grey's chutney?", "answer": "A style rather than a brand — the sweet, mild Anglo-Indian mango chutney sold in most supermarkets."}, {"question": "Is chutney the same as jam?", "answer": "No. Chutney has vinegar and spice as well as sugar, so it's sour and savoury as well as sweet."}, {"question": "What crackers go with chutney?", "answer": "Sturdy ones — oatcakes and digestive biscuits. Thin water crackers snap under it."}, {"question": "How much per person?", "answer": "About half an ounce, spooned rather than spread."}]"
+faq: "[{"question": "What cheese goes with mango chutney?", "answer": "Mature cheddar above all, plus stilton and other blues, and fresh goat cheese."}, {"question": "What is Major Gray's chutney?", "answer": "A style rather than a brand — the sweet, mild Anglo-Indian mango chutney sold in most supermarkets."}, {"question": "Is chutney the same as jam?", "answer": "No. Chutney has vinegar and spice as well as sugar, so it's sour and savory as well as sweet."}, {"question": "What crackers go with chutney?", "answer": "Sturdy ones — oatcakes and digestive biscuits. Thin water crackers snap under it."}, {"question": "How much per person?", "answer": "About half an ounce, spooned rather than spread."}]"
 ---
 
 ## The short version
@@ -23,12 +23,12 @@ faq: "[{"question": "What cheese goes with mango chutney?", "answer": "Mature ch
 Mango cooked with vinegar, sugar, ginger and warm spice. On a cheese board it
 does three things at once — sweet, sour, spiced — which is more than any jam
 manages, and it's the traditional partner for a mature cheddar in Britain.
-Major Grey's is the style you'll find everywhere and it's a good one.
+Major Gray's is the style you'll find everywhere and it's a good one.
 
 ## What it is
 
 Chunks of underripe mango preserved in a sweet-sour spiced syrup with ginger,
-garlic, chilli, mustard seed and vinegar. **Major Grey's** is the standard
+garlic, chilli, mustard seed and vinegar. **Major Gray's** is the standard
 Anglo-Indian sweet style; Indian *aam chunda* and hot mango pickle are much
 sharper and saltier things.
 
@@ -63,7 +63,7 @@ own. Chutney is loud.
 4. **Put it beside the cheddar**, which is what it's for.
 5. **Use a sturdy base.** Oatcakes and digestive biscuits hold it; water crackers
    snap.
-6. **Buy Major Grey's style** for a cheese board rather than hot mango pickle,
+6. **Buy Major Gray's style** for a cheese board rather than hot mango pickle,
    which is a different and much saltier thing.
 7. **Fix:** too sweet? A spoonful of lime juice or cider vinegar sharpens it.
 
@@ -71,7 +71,7 @@ own. Chutney is loud.
 
 | Product | Where | Notes |
 |---|---|---|
-| **Major Grey's mango chutney** | Any grocery | The standard sweet style. Cheap and reliable. |
+| **Major Gray's mango chutney** | Any grocery | The standard sweet style. Cheap and reliable. |
 | **Geeta's Premium mango chutney** | British and Indian grocers | Better fruit, more ginger. A clear step up. |
 | **Sharwood's mango chutney** | Grocery, British aisle | The British supermarket default. |
 | **Hot mango chutney** | Indian grocers | Chilli-forward. Excellent with blue cheese. |
@@ -88,12 +88,12 @@ ingredient, but not this one.
 **What cheese goes with mango chutney?**
 Mature cheddar above all, plus stilton and other blues, and fresh goat cheese.
 
-**What is Major Grey's chutney?**
+**What is Major Gray's chutney?**
 A style rather than a brand — the sweet, mild Anglo-Indian mango chutney sold in
 most supermarkets.
 
 **Is chutney the same as jam?**
-No. Chutney has vinegar and spice as well as sugar, so it's sour and savoury as
+No. Chutney has vinegar and spice as well as sugar, so it's sour and savory as
 well as sweet.
 
 **What crackers go with chutney?**

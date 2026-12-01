@@ -60,7 +60,7 @@ board.
 ## How to prep it for the board
 
 1. **Slice with floss or wire**, not a knife — a blade drags the coating into
-   the paste and greys the slice.
+   the paste and grays the slice.
 2. **Lay the discs flat so the red-and-white edge shows.** That cross-section
    is what you're serving.
 3. **Temper 20 minutes.** Cold, the coating is hard and the cheese is mute.

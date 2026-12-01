@@ -27,7 +27,7 @@ them, don't pile them.
 
 ## What it is
 
-Thompson seedless grapes, dried with sulphur dioxide to preserve the pale colour
+Thompson seedless grapes, dried with sulphur dioxide to preserve the pale color
 rather than sun-dried to brown. **Sultanas** are the same idea. Golden raisins
 keep more acid and more moisture than dark raisins.
 
@@ -35,7 +35,7 @@ keep more acid and more moisture than dark raisins.
 **Texture:** plump and chewy, softer than dark raisins
 **Look:** pale amber, translucent, glossy
 
-The mechanism is retained acidity. Sun-drying caramelises grape sugar and drives
+The mechanism is retained acidity. Sun-drying caramelizes grape sugar and drives
 out acid, which is why dark raisins read as pure sweetness. Golden raisins keep
 enough tartness to work like a very small dried apricot — sweet enough to blunt
 salt, sharp enough not to cloy.

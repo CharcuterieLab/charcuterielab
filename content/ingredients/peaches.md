@@ -15,7 +15,7 @@ allergens: []
 tags: ["fruit", "fresh", "summer", "seasonal"]
 pairs_with: ["prosciutto-di-parma", "burrata", "fresh-chevre", "fresh-mozzarella", "almonds", "marcona-almonds"]
 avoid_with: []
-faq: "[{"question": "Freestone or clingstone?", "answer": "Freestone. The pit comes out cleanly and you get proper crescents."}, {"question": "Do I peel peaches for a board?", "answer": "No — the skin holds the slice together and provides all the colour."}, {"question": "How do I stop them browning?", "answer": "Brush with lemon juice and cut them right before serving. They brown faster than apples."}, {"question": "What if peaches aren't in season?", "answer": "Grill or broil them cut-side down for a few minutes, or use dried apricots instead."}, {"question": "Peaches or nectarines?", "answer": "Nectarines are firmer and hold up better on a board that sits out. Peaches are juicier. Both work."}]"
+faq: "[{"question": "Freestone or clingstone?", "answer": "Freestone. The pit comes out cleanly and you get proper crescents."}, {"question": "Do I peel peaches for a board?", "answer": "No — the skin holds the slice together and provides all the color."}, {"question": "How do I stop them browning?", "answer": "Brush with lemon juice and cut them right before serving. They brown faster than apples."}, {"question": "What if peaches aren't in season?", "answer": "Grill or broil them cut-side down for a few minutes, or use dried apricots instead."}, {"question": "Peaches or nectarines?", "answer": "Nectarines are firmer and hold up better on a board that sits out. Peaches are juicier. Both work."}]"
 ---
 
 ## The short version
@@ -50,7 +50,7 @@ enough to cut prosciutto's fat without the harshness of citrus.
 | **Fresh mozzarella** | Milky blandness lets the peach's perfume do all the talking. |
 | **Fresh goat cheese** | Tang against sugar; the chalky texture against the slip of the fruit. |
 | **Almonds and marcona almonds** | Peach and almond share aroma compounds — they're botanically close relatives. |
-| **Blue cheese, grilled peach** | Caramelised sugar stands up to strong funk in a way raw peach can't. |
+| **Blue cheese, grilled peach** | Caramelized sugar stands up to strong funk in a way raw peach can't. |
 
 **Skip it with:** hard aged cheeses and heavily smoked meats. A peach is too
 delicate to survive either.
@@ -61,7 +61,7 @@ delicate to survive either.
    into clean crescents.
 2. **Ripen on the counter, stem-down**, until it smells like a peach at the
    stem end. Fridge only after that, and only for a day or two.
-3. **Don't peel.** The skin is where the colour is.
+3. **Don't peel.** The skin is where the color is.
 4. **Cut into eighths** around the pit — thick crescents, not thin slices,
    which go limp.
 5. **Brush with lemon.** Peaches brown faster than apples.
@@ -79,10 +79,10 @@ delicate to survive either.
 | **Nectarines** | Grocery, summer | The same fruit without fuzz. Firmer, so they hold their shape longer on a board. |
 | **Grilled peach halves** | Make them | The out-of-season fix and a good ingredient in its own right. |
 
-**Label check:** smell the stem end. No smell means no flavour, and no amount of
+**Label check:** smell the stem end. No smell means no flavor, and no amount of
 counter time fixes a peach picked green.
 
-**Skip:** rock-hard peaches with a green ground colour and canned peaches in syrup.
+**Skip:** rock-hard peaches with a green ground color and canned peaches in syrup.
 
 ## Quick FAQ
 
@@ -90,7 +90,7 @@ counter time fixes a peach picked green.
 Freestone. The pit comes out cleanly and you get proper crescents.
 
 **Do I peel peaches for a board?**
-No — the skin holds the slice together and provides all the colour.
+No — the skin holds the slice together and provides all the color.
 
 **How do I stop them browning?**
 Brush with lemon juice and cut them right before serving. They brown faster

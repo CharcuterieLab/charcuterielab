@@ -15,14 +15,14 @@ allergens: []
 tags: ["fruit", "garnish", "visual", "vegan", "styling"]
 pairs_with: ["dark-chocolate", "brie", "mascarpone", "triple-creme", "berries", "honey"]
 avoid_with: []
-faq: "[{"question": "What is physalis called?", "answer": "Cape gooseberry, goldenberry, ground cherry and Peruvian groundcherry all refer to it. Physalis is the genus name and what most shops use."}, {"question": "Do you eat the husk?", "answer": "No. Peel it back like petals and leave it attached — it is the handle and the whole visual effect."}, {"question": "What does it taste like?", "answer": "Sharply sweet and tart, with a tomato-like note underneath. Closer to a tart pineapple than to a berry."}, {"question": "Is it related to the tomatillo?", "answer": "Yes, closely. Tomatillos are the savoury member of the same family and grow in the same papery husk."}, {"question": "How much per person?", "answer": "Two or three berries. They are a garnish and a punctuation mark."}]"
+faq: "[{"question": "What is physalis called?", "answer": "Cape gooseberry, goldenberry, ground cherry and Peruvian groundcherry all refer to it. Physalis is the genus name and what most shops use."}, {"question": "Do you eat the husk?", "answer": "No. Peel it back like petals and leave it attached — it is the handle and the whole visual effect."}, {"question": "What does it taste like?", "answer": "Sharply sweet and tart, with a tomato-like note underneath. Closer to a tart pineapple than to a berry."}, {"question": "Is it related to the tomatillo?", "answer": "Yes, closely. Tomatillos are the savory member of the same family and grow in the same papery husk."}, {"question": "How much per person?", "answer": "Two or three berries. They are a garnish and a punctuation mark."}]"
 ---
 
 ## The short version
 
 A marble-sized orange berry wrapped in a dry papery husk. Peel the husk back into
 petals and leave it attached, and you have a fruit with a built-in handle that
-looks like it came from a restaurant. They are tart, sweet and faintly savoury, and
+looks like it came from a restaurant. They are tart, sweet and faintly savory, and
 three of them on a board do more visual work than a whole bowl of grapes.
 
 ## What it is
@@ -33,13 +33,13 @@ imported from Colombia, Peru or South Africa.
 
 **Taste:** tart and sweet at once, with a faint tomato note behind it
 **Texture:** taut skin that bursts, with tiny soft seeds inside
-**Look:** glossy amber-orange berry inside a straw-coloured paper husk
+**Look:** glossy amber-orange berry inside a straw-colored paper husk
 
 The mechanism is acid in a small package. The berry is high in citric and malic
 acid for its size, so a single one delivers a sharp hit that a grape cannot — and
 because it comes with its own handle, it can sit on a board for hours without being
 touched, then still be picked up cleanly. It is one of very few fruits that solves
-both the flavour and the handling problem at once.
+both the flavor and the handling problem at once.
 
 ## What it pairs with — and why
 
@@ -76,10 +76,10 @@ dessert-corner ingredient.
 | **Dried goldenberries** | Health food shops | Chewy and very tart. A good dried fruit, no visual effect. |
 | **Ground cherries** | Farmers markets, late summer | The smaller sweeter North American cousin. Worth buying on sight. |
 
-**Label check:** husks should be straw-coloured and dry, not green or damp. Berries
+**Label check:** husks should be straw-colored and dry, not green or damp. Berries
 should feel firm.
 
-**Skip:** punnets with any sign of mould inside the husks — it spreads fast.
+**Skip:** punnets with any sign of mold inside the husks — it spreads fast.
 
 ## Quick FAQ
 
@@ -96,7 +96,7 @@ Sharply sweet and tart, with a tomato-like note underneath. Closer to a tart
 pineapple than to a berry.
 
 **Is it related to the tomatillo?**
-Yes, closely. Tomatillos are the savoury member of the same family and grow in the
+Yes, closely. Tomatillos are the savory member of the same family and grow in the
 same papery husk.
 
 **How much per person?**

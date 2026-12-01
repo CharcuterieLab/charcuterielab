@@ -15,13 +15,13 @@ allergens: ["gluten", "wheat", "soy"]
 tags: ["japanese", "fusion", "spicy", "crunch", "budget"]
 pairs_with: ["rice-crackers", "smoked-gouda", "kimchi", "cream-cheese", "smoked-almonds", "aged-cheddar"]
 avoid_with: []
-faq: "[{"question": "Do wasabi peas contain real wasabi?", "answer": "Almost never. The heat comes from horseradish and mustard powder with green colouring. Real wasabi is rare and expensive even in Japan."}, {"question": "How hot are they?", "answer": "Sharp but very short. The burn is nasal rather than on the tongue, and it clears in a few seconds."}, {"question": "Are they gluten-free?", "answer": "No. The coating is wheat starch. Gluten-free versions exist but are uncommon."}, {"question": "What do they go with on a board?", "answer": "Smoked cheese, cream cheese, rice crackers and kimchi. Anything on a fusion or Asian-leaning board."}, {"question": "How much per person?", "answer": "Half an ounce. People eat more than they intend to."}]"
+faq: "[{"question": "Do wasabi peas contain real wasabi?", "answer": "Almost never. The heat comes from horseradish and mustard powder with green coloring. Real wasabi is rare and expensive even in Japan."}, {"question": "How hot are they?", "answer": "Sharp but very short. The burn is nasal rather than on the tongue, and it clears in a few seconds."}, {"question": "Are they gluten-free?", "answer": "No. The coating is wheat starch. Gluten-free versions exist but are uncommon."}, {"question": "What do they go with on a board?", "answer": "Smoked cheese, cream cheese, rice crackers and kimchi. Anything on a fusion or Asian-leaning board."}, {"question": "How much per person?", "answer": "Half an ounce. People eat more than they intend to."}]"
 ---
 
 ## The short version
 
-Dried green peas in a hard starch shell flavoured with horseradish, mustard and
-green colouring. They are cheap, they keep forever, and they do something no nut on
+Dried green peas in a hard starch shell flavored with horseradish, mustard and
+green coloring. They are cheap, they keep forever, and they do something no nut on
 your board does: a sharp burn that goes up rather than down and disappears in five
 seconds. On a fusion board they are the crunch and the heat in one item.
 
@@ -61,7 +61,7 @@ walk over all of it.
 2. **Keep them dry.** Any moisture turns the shell soft and dull within an hour.
 3. **Crush a few** to scatter over cream cheese or labneh if you want the heat
    without the whole pea.
-4. **Warn guests.** The colour reads as sweet to anyone who has not met them.
+4. **Warn guests.** The color reads as sweet to anyone who has not met them.
 5. **Serve 0.5 oz per person.**
 6. **Flag the gluten** — the coating is wheat.
 7. **Fix:** gone soft? Five minutes in a low oven crisps them again completely.
@@ -85,7 +85,7 @@ mustard is what you are buying, and that is fine.
 
 **Do wasabi peas contain real wasabi?**
 Almost never. The heat comes from horseradish and mustard powder with green
-colouring. Real wasabi is rare and expensive even in Japan.
+coloring. Real wasabi is rare and expensive even in Japan.
 
 **How hot are they?**
 Sharp but very short. The burn is nasal rather than on the tongue, and it clears in

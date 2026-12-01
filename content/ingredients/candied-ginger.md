@@ -15,7 +15,7 @@ allergens: []
 tags: ["dessert", "holiday", "warm-spice", "vegan", "palate-cleanser"]
 pairs_with: ["dark-chocolate", "aged-gouda", "stilton", "gingersnaps", "pears", "mascarpone"]
 avoid_with: []
-faq: "[{"question": "Is candied ginger spicy?", "answer": "It has real warmth, yes — the sugar softens it but does not remove it. The heat builds after the sweetness fades."}, {"question": "What cheese goes with candied ginger?", "answer": "Aged gouda and blue cheese. Both carry enough sweetness of their own to meet it, and enough salt to balance it."}, {"question": "Crystallised or uncrystallised?", "answer": "Crystallised is coated in sugar and drier. Uncrystallised is softer and more intense. For a board, crystallised is easier to pick up."}, {"question": "Is it the same as stem ginger in syrup?", "answer": "Same idea, wetter. Stem ginger is excellent but needs a bowl and a spoon."}, {"question": "How much per person?", "answer": "A quarter ounce — two or three pieces."}]"
+faq: "[{"question": "Is candied ginger spicy?", "answer": "It has real warmth, yes — the sugar softens it but does not remove it. The heat builds after the sweetness fades."}, {"question": "What cheese goes with candied ginger?", "answer": "Aged gouda and blue cheese. Both carry enough sweetness of their own to meet it, and enough salt to balance it."}, {"question": "Crystallized or uncrystallised?", "answer": "Crystallized is coated in sugar and drier. Uncrystallised is softer and more intense. For a board, crystallized is easier to pick up."}, {"question": "Is it the same as stem ginger in syrup?", "answer": "Same idea, wetter. Stem ginger is excellent but needs a bowl and a spoon."}, {"question": "How much per person?", "answer": "A quarter ounce — two or three pieces."}]"
 ---
 
 ## The short version
@@ -69,7 +69,7 @@ both.
 
 | Product | Where | Notes |
 |---|---|---|
-| **Crystallised ginger chunks** | Any grocery, baking aisle | The default. Cheap, keeps forever, easy to handle. |
+| **Crystallized ginger chunks** | Any grocery, baking aisle | The default. Cheap, keeps forever, easy to handle. |
 | **Australian glace ginger** | Specialty grocers | Larger, softer, more expensive and much better. |
 | **Uncrystallised ginger** | Health food shops | No sugar coating. More intense and less sticky-sweet. |
 | **Stem ginger in syrup** | British import shelves | Soft, wet, excellent. Needs a bowl and a spoon. |
@@ -89,9 +89,9 @@ builds after the sweetness fades.
 Aged gouda and blue cheese. Both carry enough sweetness of their own to meet it,
 and enough salt to balance it.
 
-**Crystallised or uncrystallised?**
-Crystallised is coated in sugar and drier. Uncrystallised is softer and more
-intense. For a board, crystallised is easier to pick up.
+**Crystallized or uncrystallised?**
+Crystallized is coated in sugar and drier. Uncrystallised is softer and more
+intense. For a board, crystallized is easier to pick up.
 
 **Is it the same as stem ginger in syrup?**
 Same idea, wetter. Stem ginger is excellent but needs a bowl and a spoon.

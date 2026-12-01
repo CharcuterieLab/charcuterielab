@@ -6,7 +6,7 @@ section: "ingredients"
 category: "Pickles, Olives & Briny"
 board_role: "Small intense olive"
 role_group: "Olives"
-excerpt: "Tiny, dark and intensely flavoured, with a pit that's most of the olive. Worth the fiddle for a French board — and unbeatable with goat cheese."
+excerpt: "Tiny, dark and intensely flavored, with a pit that's most of the olive. Worth the fiddle for a French board — and unbeatable with goat cheese."
 date: 2026-09-07
 updated: 2026-09-07
 price_tier: "$$$"
@@ -16,13 +16,13 @@ allergens: []
 tags: ["olives", "french", "provencal", "luxury", "unique"]
 pairs_with: ["fresh-chevre", "bucheron", "anchovies", "baguette", "comte", "tapenade"]
 avoid_with: []
-faq: "[{"question": "What are Niçoise olives?", "answer": "Small dark Provençal olives of the Cailletier variety, brine-cured with herbs. Intensely flavoured and mostly pit by volume."}, {"question": "Why are they so small?", "answer": "It's the variety. The Cailletier tree produces small fruit, which is why they cost more per usable ounce."}, {"question": "What can I use instead?", "answer": "Taggiasca olives from Liguria are very similar and usually cheaper."}, {"question": "What cheese goes with Niçoise olives?", "answer": "Fresh goat cheese and aged goat cheeses like Bucheron, plus comté and alpine cheeses."}, {"question": "How much per person?", "answer": "About three-quarters of an ounce. They're intense, so people take fewer."}]"
+faq: "[{"question": "What are Niçoise olives?", "answer": "Small dark Provençal olives of the Cailletier variety, brine-cured with herbs. Intensely flavored and mostly pit by volume."}, {"question": "Why are they so small?", "answer": "It's the variety. The Cailletier tree produces small fruit, which is why they cost more per usable ounce."}, {"question": "What can I use instead?", "answer": "Taggiasca olives from Liguria are very similar and usually cheaper."}, {"question": "What cheese goes with Niçoise olives?", "answer": "Fresh goat cheese and aged goat cheeses like Bucheron, plus comté and alpine cheeses."}, {"question": "How much per person?", "answer": "About three-quarters of an ounce. They're intense, so people take fewer."}]"
 ---
 
 ## The short version
 
 Small, wrinkled, purple-brown olives from Provence, cured in brine with herbs.
-They're intensely flavoured for their size, mostly pit by volume, and expensive
+They're intensely flavored for their size, mostly pit by volume, and expensive
 per usable ounce. They're also the correct olive for a French board and the best
 one with goat cheese.
 
@@ -38,7 +38,7 @@ frequently sold as a substitute.
 **Look:** small dark purple-brown ovals, often with herbs clinging
 
 The mechanism is concentration in a small package. A Niçoise carries as much
-flavour as an olive three times its size, so a small bowl reads as generous. The
+flavor as an olive three times its size, so a small bowl reads as generous. The
 herbal note from the cure is what separates it from a Kalamata — it brings thyme
 and rosemary to the board without you adding any.
 
@@ -88,7 +88,7 @@ smooth and uniformly black is a different olive.
 
 **What are Niçoise olives?**
 Small dark Provençal olives of the Cailletier variety, brine-cured with herbs.
-Intensely flavoured and mostly pit by volume.
+Intensely flavored and mostly pit by volume.
 
 **Why are they so small?**
 It's the variety. The Cailletier tree produces small fruit, which is why they cost

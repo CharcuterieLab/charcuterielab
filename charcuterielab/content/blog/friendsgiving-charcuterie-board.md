@@ -13,6 +13,11 @@ tags: "["friendsgiving charcuterie board", "friendsgiving appetizers", "thanksgi
 
 # Friendsgiving Charcuterie Board: Amounts for 8, 12 or 20 + Potluck Plan
 
+:::html
+<p class="bl-note" data-season-note data-from="2026-11-27" data-to="2027-09-01" hidden><strong>Thanksgiving 2026 is over.</strong> Planning the next one? See <a href="/holidays/christmas/">Christmas charcuterie boards</a> or <a href="/holidays/new-years-eve/">New Year's Eve boards</a>.</p>
+<script>(function(){try{var e=document.querySelector("[data-season-note]"),t=new Date().toISOString().slice(0,10);if(e&&t>=e.dataset.from&&t<e.dataset.to)e.hidden=false}catch(x){}})();</script>
+:::
+
 > **Quick Answer:** It comes before a big meal, so plan **2 oz each of meat and cheese per guest**: **1 lb each for 8, 1½ lb for 12**. Use fall cheeses, salami, apples, pecans and fig jam. Bring the meat and cheese yourself.
 
 Dinner time at Friendsgiving is a guess. A board holds people over without replacing the meal.

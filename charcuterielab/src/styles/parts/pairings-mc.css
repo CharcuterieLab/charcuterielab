@@ -50,3 +50,4 @@ button.mc-chip{cursor:pointer}
 .wc-serve thead th{background:var(--cream)}
 .wc-serve a{color:var(--green)}
 #pr-chart td[data-why]{cursor:pointer}
+.wc-skip ul{margin:.25em 0 0;padding-left:1.2em}

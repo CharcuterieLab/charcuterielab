@@ -14,7 +14,7 @@
 //   scripts/board-builder.mjs            data + page HTML (this file)
 //   src/board-builder/board-logic.js     scoring, advice, amounts, prep and
 //                                        presentation (no DOM, reusable)
-//   src/board-builder/board-builder.js   the page's behaviour
+//   src/board-builder/board-builder.js   the page's behavior
 //   src/board-builder/board-builder.css  the page's styles
 // Output: /assets/board-builder-data.json (loaded first) and
 //         /assets/board-builder-prep.json (loaded when the list opens)

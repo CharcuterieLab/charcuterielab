@@ -63,7 +63,7 @@ buries them.
    mouthful.
 4. **Serve 0.5 oz per person.**
 5. **Buy in shell for a holiday board** — a bowl of mixed in-shell nuts with a
-   cracker is a real thing, and Brazil nuts are the centrepiece.
+   cracker is a real thing, and Brazil nuts are the centerpiece.
 6. **Keep them cold.** Very high oil content.
 7. **Fix:** waxy and bland? Toasting fixes most of it. Salt while warm.
 
@@ -72,8 +72,8 @@ buries them.
 | Product | Where | Notes |
 |---|---|---|
 | **Shelled Brazil nuts** | Grocery, bulk bins, Trader Joe's | The default. Buy whole, not pieces. |
-| **In-shell Brazil nuts** | Grocery, autumn and Christmas | Freshest, and good board theatre with a nutcracker. |
-| **Roasted salted Brazil nuts** | Specialty, bulk | Harder to find, and better than raw for a savoury board. |
+| **In-shell Brazil nuts** | Grocery, autumn and Christmas | Freshest, and good board theater with a nutcracker. |
+| **Roasted salted Brazil nuts** | Specialty, bulk | Harder to find, and better than raw for a savory board. |
 | **Chocolate-covered Brazil nuts** | Confectioners | Dessert corner. Very good. |
 
 **Label check:** rancidity is the main risk — the oil content is high and turnover

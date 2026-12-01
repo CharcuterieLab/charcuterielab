@@ -40,7 +40,7 @@ Table grapes are bred for eating rather than wine: thicker skins, lower acid, us
 
 Water is the mechanism, and it's why grapes appear on every board. Cured meat
 and aged cheese are salt and fat with almost no moisture. A grape is 80% water
-with a little acid — it resets the palate physically as well as by flavour,
+with a little acid — it resets the palate physically as well as by flavor,
 which is why one between bites makes the next bite of cheese taste new.
 
 ## What it pairs with — and why
@@ -81,7 +81,7 @@ grapes scattered across a board look like an afterthought.
 | **Red or black seedless** | Any grocery | The default. Sweeter and better-looking than green on a board. |
 | **Champagne grapes** | Whole Foods, farmers markets, seasonal | Tiny, dense, spectacular clusters. The best-looking grape you can buy. |
 | **Cotton candy grapes** | Grocery, seasonal | Genuinely taste of spun sugar. A talking point. |
-| **Concord grapes** | Farmers markets, autumn | Slip-skin and musky. Strong flavour — better beside blue cheese than brie. |
+| **Concord grapes** | Farmers markets, autumn | Slip-skin and musky. Strong flavor — better beside blue cheese than brie. |
 | **Green Thompson seedless** | Any grocery | Tarter and crisper. Good with rich cheeses. |
 | **Grapes on the vine, boxed** | Costco, Whole Foods | Sold as intact clusters. Saves you the scissors. |
 

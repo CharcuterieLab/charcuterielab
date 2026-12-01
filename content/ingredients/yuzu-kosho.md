@@ -4,7 +4,7 @@ slug: "yuzu-kosho"
 section: "ingredients"
 category: "Spreads, Jams & Honey"
 board_role: "Citrus chili paste"
-role_group: "Savoury condiments"
+role_group: "Savory condiments"
 excerpt: "A Japanese paste of yuzu peel, fresh chili and salt. A dab adds floral citrus, heat and salt all at once, and it wakes up fatty meats and creamy cheeses."
 date: 2026-10-13
 updated: 2026-10-13

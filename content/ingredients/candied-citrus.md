@@ -15,7 +15,7 @@ allergens: []
 tags: ["fruit", "preserved", "italian", "dessert", "holiday"]
 pairs_with: ["gorgonzola", "mascarpone", "ricotta", "aged-gouda", "almonds", "pistachios"]
 avoid_with: []
-faq: "[{"question": "Is candied citrus the same as fruitcake mix?", "answer": "No. Fruitcake mix is dyed, diced, and mostly flavourless. Good candied peel is translucent amber and tastes strongly of citrus."}, {"question": "What goes with candied orange peel?", "answer": "Blue cheese, mascarpone, ricotta, dark chocolate, and almonds."}, {"question": "Where does it go on a board?", "answer": "The dessert corner, with chocolate and nuts — away from the cured meat."}, {"question": "How much per person?", "answer": "About half an ounce. It's very sweet and very concentrated."}, {"question": "Can I make it myself?", "answer": "Yes — peel simmered in sugar syrup for an hour or two, then dried. It takes time but almost no skill."}]"
+faq: "[{"question": "Is candied citrus the same as fruitcake mix?", "answer": "No. Fruitcake mix is dyed, diced, and mostly flavorless. Good candied peel is translucent amber and tastes strongly of citrus."}, {"question": "What goes with candied orange peel?", "answer": "Blue cheese, mascarpone, ricotta, dark chocolate, and almonds."}, {"question": "Where does it go on a board?", "answer": "The dessert corner, with chocolate and nuts — away from the cured meat."}, {"question": "How much per person?", "answer": "About half an ounce. It's very sweet and very concentrated."}, {"question": "Can I make it myself?", "answer": "Yes — peel simmered in sugar syrup for an hour or two, then dried. It takes time but almost no skill."}]"
 ---
 
 ## The short version
@@ -63,7 +63,7 @@ doesn't sit well against salami.
 5. **Serve 0.5 oz per person.** It's very sweet.
 6. **Buy whole wheels** if presentation matters — candied blood orange slices are
    spectacular.
-7. **Fix:** hard and crystallised? Warm briefly in a low oven or steam for a
+7. **Fix:** hard and crystallized? Warm briefly in a low oven or steam for a
    minute; it softens.
 
 ## What to buy
@@ -77,14 +77,14 @@ doesn't sit well against salami.
 | **Chocolate-dipped orange peel** | Chocolatiers, specialty | Dessert-ready. Put it out as-is. |
 
 **Label check:** the ingredients should be citrus peel, sugar, glucose. Avoid
-anything with artificial colour — that's the fruitcake mix.
+anything with artificial color — that's the fruitcake mix.
 
 **Skip:** diced "candied fruit mix" in tubs. Different product, and not a good one.
 
 ## Quick FAQ
 
 **Is candied citrus the same as fruitcake mix?**
-No. Fruitcake mix is dyed, diced, and mostly flavourless. Good candied peel is
+No. Fruitcake mix is dyed, diced, and mostly flavorless. Good candied peel is
 translucent amber and tastes strongly of citrus.
 
 **What goes with candied orange peel?**

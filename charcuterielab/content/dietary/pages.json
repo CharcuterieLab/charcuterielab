@@ -555,6 +555,10 @@
       "sources": [
         "nca-meat",
         "fda-gf"
+      ],
+      "guide": [
+        "best salami brands",
+        "/blog/best-salami-brands/"
       ]
     },
     {
@@ -592,6 +596,10 @@
       ],
       "sources": [
         "nca-meat"
+      ],
+      "guide": [
+        "best prosciutto brands",
+        "/blog/best-prosciutto-brands/"
       ]
     },
     {
@@ -632,6 +640,10 @@
       ],
       "sources": [
         "fda-gf"
+      ],
+      "guide": [
+        "best gluten-free crackers",
+        "/blog/best-gluten-free-crackers/"
       ]
     },
     {
@@ -669,6 +681,10 @@
       "sources": [
         "parm-calf",
         "vegsoc-cheese"
+      ],
+      "guide": [
+        "best Parmesan brands",
+        "/blog/best-parmesan-brands/"
       ]
     },
     {
@@ -766,6 +782,10 @@
       "sources": [
         "mortadella",
         "fda-label"
+      ],
+      "guide": [
+        "best mortadella brands",
+        "/blog/best-mortadella-brands/"
       ]
     },
     {
@@ -839,6 +859,10 @@
         "nca-meat",
         "boarshead-gf",
         "fda-gf"
+      ],
+      "guide": [
+        "best pepperoni brands",
+        "/blog/best-pepperoni-brands/"
       ]
     },
     {
@@ -874,6 +898,10 @@
       "sources": [
         "nca-meat",
         "fda-gf"
+      ],
+      "guide": [
+        "best summer sausage",
+        "/blog/best-summer-sausage/"
       ]
     },
     {
@@ -911,6 +939,10 @@
       "sources": [
         "gfd-blue",
         "fda-gf"
+      ],
+      "guide": [
+        "best blue cheese brands",
+        "/blog/best-blue-cheese-brands/"
       ]
     },
     {
@@ -947,6 +979,10 @@
       ],
       "sources": [
         "vegsoc-cheese"
+      ],
+      "guide": [
+        "best Gorgonzola",
+        "/blog/best-gorgonzola/"
       ]
     }
   ],

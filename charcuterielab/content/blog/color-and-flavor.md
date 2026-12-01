@@ -26,7 +26,7 @@ The visual cortex processes incoming information in roughly 150 milliseconds —
 - **Orange:** Ripe fruit (moderately sweet), or spiced (orange rind, paprika)
 - **Dark brown/charcoal:** Aged, fermented, complex (rye, dark chocolate, aged meats)
 
-These associations are partly cultural, partly evolutionary (unripe fruit is green and bitter; ripe fruit is red/yellow and sweet), and they're surprisingly robust across individuals. They also directly influence taste perception: research by Charles Spence at Oxford's Crossmodal Lab has shown that changing the color of a food changes what people taste — a wine colored with an odorless red dye leads tasters to describe it using red fruit flavor descriptors, even when the wine's chemical composition is unchanged.
+These associations are partly cultural, partly evolutionary (unripe fruit is green and bitter; ripe fruit is red/yellow and sweet), and they're surprisingly robust across individuals. They also change what we taste. Research by Charles Spence at Oxford's Crossmodal Lab shows that changing a food's color changes how it tastes. Dye a white wine red with an odorless dye and tasters describe red-fruit flavors, even though the wine itself hasn't changed.
 
 **The implication for charcuterie boards:** Color distribution on the board isn't just aesthetics. It's the first layer of flavor communication. A board with all muted, beige-cream tones tells the eye "mild, neutral, fatty" before anything is tasted. A board with green, red, golden, and cream distributed throughout tells the eye "contrast, variety, balance" — and activates anticipation in a way that makes the actual tasting more rewarding.
 

@@ -43,7 +43,7 @@ It only works with dark chocolate and the right cheeses. Milk chocolate is too s
 
 2–4 small squares per person (roughly 0.5oz) is the right quantity for a mixed board. This is a finishing accent element, not a featured component.
 
-Break the chocolate into rough pieces rather than presenting whole squares or a intact bar. Rough-broken pieces look intentional and natural on a board; they also create size variety that gives guests a choice between small and large pieces.
+Break the chocolate into rough pieces rather than presenting whole squares or an intact bar. Rough-broken pieces look intentional and natural on a board; they also create size variety that gives guests a choice between small and large pieces.
 
 For a board of 8 people: break one standard 3.5oz bar into roughly 20–25 pieces. That's the right visual cluster and the right per-person quantity.
 

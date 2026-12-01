@@ -69,7 +69,7 @@ where capers are a seasoning.
 | Product | Where | Notes |
 |---|---|---|
 | **Caperberries in brine** | Grocery, olive bars, Spanish delis | The standard. Sold in jars with stems on. |
-| **Spanish caperberries (alcaparrones)** | Spanish delis | Usually the best. Firmer and better-flavoured. |
+| **Spanish caperberries (alcaparrones)** | Spanish delis | Usually the best. Firmer and better-flavored. |
 | **Mezzetta or Divina caperberries** | Grocery | Widely available brands. Reliable. |
 | **Caperberries in olive oil** | Specialty | Milder and richer. Good with cheese. |
 | **Capers** | Any grocery | The buds. A different ingredient — see the capers page. |

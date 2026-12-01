@@ -66,7 +66,7 @@ Bresaola is the most delicate meat here after San Daniele.
    the single most important step on the page.
 2. **Slice paper-thin and serve within fifteen minutes.** Lean meat has no fat
    to protect it and the edges curl and darken fast.
-3. **Lay slices flat and slightly overlapping**, not folded. The colour is
+3. **Lay slices flat and slightly overlapping**, not folded. The color is
    striking and folds hide it.
 4. **Temper only 15 minutes.** Less than pork — there's no fat to soften.
 5. **Serve 1–1.5 oz per person.** It's intense and expensive.

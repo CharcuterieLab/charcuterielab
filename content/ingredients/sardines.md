@@ -15,7 +15,7 @@ allergens: ["fish"]
 tags: ["seafood", "tinned", "conservas", "budget luxury"]
 pairs_with: ["anchovies", "smoked-trout", "bottarga", "saltines", "olive-oil-crackers", "cornichons"]
 avoid_with: ["delicate-fresh-cheese", "blue-cheese"]
-faq: "[{"question": "Do you eat the bones?", "answer": "Yes — they're soft, edible and full of calcium. Skinless-boneless tins exist if you'd rather not."}, {"question": "Why do people age tinned sardines?", "answer": "The oil slowly permeates the flesh, softening texture and marrying flavours. Premium Portuguese tins are dated and laid down like wine."}, {"question": "What crackers go with them?", "answer": "Saltines. It's the traditional and still the best answer — cheap, dry and neutral."}, {"question": "How much per person?", "answer": "Two to three fillets, or roughly a tin per three people."}, {"question": "Olive oil or water packed?", "answer": "Olive oil, for a board. Water-packed is a cooking product."}]"
+faq: "[{"question": "Do you eat the bones?", "answer": "Yes — they're soft, edible and full of calcium. Skinless-boneless tins exist if you'd rather not."}, {"question": "Why do people age tinned sardines?", "answer": "The oil slowly permeates the flesh, softening texture and marrying flavors. Premium Portuguese tins are dated and laid down like wine."}, {"question": "What crackers go with them?", "answer": "Saltines. It's the traditional and still the best answer — cheap, dry and neutral."}, {"question": "How much per person?", "answer": "Two to three fillets, or roughly a tin per three people."}, {"question": "Olive oil or water packed?", "answer": "Olive oil, for a board. Water-packed is a cooking product."}]"
 ---
 
 ## The short version
@@ -33,13 +33,13 @@ and premium tins are laid down to age, during which the oil and flesh mellow
 and the texture improves. Portuguese, Spanish and Galician tins are the
 benchmark.
 
-**Taste:** rich, oily, savoury, briny, mineral
+**Taste:** rich, oily, savory, briny, mineral
 **Texture:** soft and yielding, flaking cleanly, sometimes with edible bones
 **Look:** silver-blue skin, pale flesh, glossy with oil
 
 Oil packing is the mechanism, and it's why tinned sardines improve where most
 tinned food degrades. The oil excludes air and slowly permeates the flesh, so
-proteins soften and flavours marry over months or years. A five-year-old tin
+proteins soften and flavors marry over months or years. A five-year-old tin
 from a good producer is a better product than a fresh one.
 
 ## What it pairs with — and why
@@ -78,7 +78,7 @@ is a hard pairing generally — build a tinned fish corner rather than mixing.
 | **Portuguese conservas (Nuri, José Gourmet, Briosa)** | Specialty grocers, online, Whole Foods | The benchmark. Beautiful tins, excellent fish. |
 | **Matiz sardines** | Whole Foods, grocery, specialty | Spanish, widely available, very good value. |
 | **King Oscar** | Most grocery stores | Norwegian, widely stocked, reliably decent and cheap. |
-| **Fishwife** | Whole Foods, Target, online | American brand, modern flavours, well made. |
+| **Fishwife** | Whole Foods, Target, online | American brand, modern flavors, well made. |
 | **Ortiz** | Whole Foods, specialty | Spanish, premium, excellent anchovies too. |
 | **Patagonia Provisions** | Whole Foods, REI, online | Sustainably sourced, good quality. |
 
@@ -96,7 +96,7 @@ Yes — they're soft, edible and full of calcium. Skinless-boneless tins exist i
 you'd rather not.
 
 **Why do people age tinned sardines?**
-The oil slowly permeates the flesh, softening texture and marrying flavours.
+The oil slowly permeates the flesh, softening texture and marrying flavors.
 Premium Portuguese tins are dated and laid down like wine.
 
 **What crackers go with them?**

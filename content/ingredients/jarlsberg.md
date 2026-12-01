@@ -28,7 +28,7 @@ purist and a better one for a board where nobody should be intimidated.
 
 ## What it is
 
-A pasteurised cow's milk cheese with large round eyes and a firm, pliable paste.
+A pasteurized cow's milk cheese with large round eyes and a firm, pliable paste.
 Aged around three months for the standard version and up to a year for the reserve,
 which is a genuinely different and much better cheese.
 
@@ -38,9 +38,9 @@ which is a genuinely different and much better cheese.
 
 The mechanism is propionic acid bacteria. The same culture that makes Emmental
 produces carbon dioxide, which forms the holes, and propionic acid, which produces
-the sweet nutty flavour. Jarlsberg is made with a higher moisture content and a
-shorter age, so it carries less of that flavour and more sweetness — the reason it
-tastes gentle where Emmental tastes savoury.
+the sweet nutty flavor. Jarlsberg is made with a higher moisture content and a
+shorter age, so it carries less of that flavor and more sweetness — the reason it
+tastes gentle where Emmental tastes savory.
 
 ## What it pairs with — and why
 
@@ -74,14 +74,14 @@ gets lost.
 |---|---|---|
 | **Jarlsberg** | Any grocery, deli counters | The standard. Cheap, reliable, universally available. |
 | **Jarlsberg Reserve** | Larger supermarkets, cheese counters | Aged 12 months or more. Nutty, crystalline, genuinely good. |
-| **Emmental** | Cheese counters | The original. Sharper and more savoury. Worth comparing side by side. |
+| **Emmental** | Cheese counters | The original. Sharper and more savory. Worth comparing side by side. |
 | **Norwegian Nokkelost** | Nordic and specialty grocers | Caraway-studded and quite different. Good on a rye board. |
 | **Pre-sliced Jarlsberg** | Any grocery | Fine for a sandwich, poor on a board. Buy a wedge. |
 
 **Label check:** it should be a wedge with visible holes, not a rectangular block
 of processed slices.
 
-**Skip:** anything labelled "Swiss-style" with no producer named. That is usually a
+**Skip:** anything labeled "Swiss-style" with no producer named. That is usually a
 harsher, rubberier cheese.
 
 ## Quick FAQ

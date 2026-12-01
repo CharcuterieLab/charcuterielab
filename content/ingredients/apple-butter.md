@@ -15,12 +15,12 @@ allergens: []
 tags: ["spread", "american", "autumn", "budget", "seasonal"]
 pairs_with: ["aged-cheddar", "brie", "black-forest-ham", "aged-gouda", "fresh-chevre", "graham-crackers", "gingersnaps"]
 avoid_with: []
-faq: "[{"question": "Does apple butter contain butter?", "answer": "No. The name describes its smooth, buttery texture. It's just apples, sugar and spice."}, {"question": "What's the difference between apple butter and applesauce?", "answer": "Apple butter is cooked far longer, so it's darker, thicker, and less sweet, with caramelised flavour."}, {"question": "What cheese goes with apple butter?", "answer": "Aged cheddar above all, plus brie, aged gouda, and fresh goat cheese."}, {"question": "Does it work with meat?", "answer": "Yes — especially smoked ham. It's the pork-and-apple pairing in spreadable form."}, {"question": "How much per person?", "answer": "About half an ounce."}]"
+faq: "[{"question": "Does apple butter contain butter?", "answer": "No. The name describes its smooth, buttery texture. It's just apples, sugar and spice."}, {"question": "What's the difference between apple butter and applesauce?", "answer": "Apple butter is cooked far longer, so it's darker, thicker, and less sweet, with caramelized flavor."}, {"question": "What cheese goes with apple butter?", "answer": "Aged cheddar above all, plus brie, aged gouda, and fresh goat cheese."}, {"question": "Does it work with meat?", "answer": "Yes — especially smoked ham. It's the pork-and-apple pairing in spreadable form."}, {"question": "How much per person?", "answer": "About half an ounce."}]"
 ---
 
 ## The short version
 
-Apples cooked slowly until the sugars caramelise into a dark, thick, spiced
+Apples cooked slowly until the sugars caramelize into a dark, thick, spiced
 spread. There's no butter in it — the name describes the texture. It's cheap,
 it's smooth enough to spread on anything, and it's the obvious partner for
 cheddar and smoked ham on an autumn board.
@@ -31,13 +31,13 @@ Apples cooked for hours with cider, sugar and warm spices — cinnamon, clove,
 allspice — until they reduce to a dense brown paste. Much darker and less sweet
 than applesauce, and far thicker than apple jelly.
 
-**Taste:** caramelised apple, warm spice, mild sweetness
+**Taste:** caramelized apple, warm spice, mild sweetness
 **Texture:** smooth, dense, spreadable
 **Look:** deep brown, matte, no visible fruit
 
-The mechanism is caramelisation rather than acid. Long cooking converts the
+The mechanism is caramelization rather than acid. Long cooking converts the
 apple's sugars into darker, less sweet compounds, which is why apple butter tastes
-richer than any apple jam and reads as savoury-adjacent. That makes it usable with
+richer than any apple jam and reads as savory-adjacent. That makes it usable with
 smoked meat, where a bright fruit jam would clash.
 
 ## What it pairs with — and why
@@ -45,9 +45,9 @@ smoked meat, where a bright fruit jam would clash.
 | Pair it with | Why it works |
 |---|---|
 | **Aged cheddar** | Apple and cheddar is a fixed pairing, and cooking the apple down adds the caramel the raw fruit doesn't have. |
-| **Black forest ham and smoked meats** | Smoke and caramelised apple — the pork-and-apple sauce logic, on a board. |
+| **Black forest ham and smoked meats** | Smoke and caramelized apple — the pork-and-apple sauce logic, on a board. |
 | **Brie** | Soft fat against dense sweet spice, with the spice doing what acid usually does. |
-| **Aged gouda** | Two caramel flavours reinforcing each other. |
+| **Aged gouda** | Two caramel flavors reinforcing each other. |
 | **Fresh goat cheese** | The tang cuts the density and makes it read as brighter than it is. |
 | **Gingersnaps and spiced crackers** | The dessert-adjacent version, with the spice doubled. |
 
@@ -89,7 +89,7 @@ spice.
 
 **What's the difference between apple butter and applesauce?**
 Apple butter is cooked far longer, so it's darker, thicker, and less sweet, with
-caramelised flavour.
+caramelized flavor.
 
 **What cheese goes with apple butter?**
 Aged cheddar above all, plus brie, aged gouda, and fresh goat cheese.

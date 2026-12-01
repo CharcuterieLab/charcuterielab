@@ -38,7 +38,7 @@ and aged a few months.
 
 **Taste:** creamy, milky, earthy truffle, warm spice from the rind
 **Texture:** semi-soft and smooth, melts easily
-**Look:** dark grey-brown rind, pale yellow paste with black flecks
+**Look:** dark gray-brown rind, pale yellow paste with black flecks
 
 Truffle aroma is strong, so a little goes a long way and it doesn't need much
 company.

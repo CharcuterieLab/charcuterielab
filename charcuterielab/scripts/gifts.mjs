@@ -125,7 +125,7 @@ const ITEMS = {
 
 // Other authors' books (no affiliation). Honest one-liners.
 const OTHER_BOOKS = {
-  mullen: { asin: "0593157591", name: "That Cheese Plate Will Change Your Life", by: "Marissa Mullen", price: [14, 20], q: "That Cheese Plate Will Change Your Life Marissa Mullen", note: "A colourful, step-by-step styling book built on Mullen's \"Cheese by Numbers\" method. Great for someone who loves how boards look." },
+  mullen: { asin: "0593157591", name: "That Cheese Plate Will Change Your Life", by: "Marissa Mullen", price: [14, 20], q: "That Cheese Plate Will Change Your Life Marissa Mullen", note: "A colorful, step-by-step styling book built on Mullen's \"Cheese by Numbers\" method. Great for someone who loves how boards look." },
   balslev: { asin: "1524878049", name: "Little Book of Charcuterie and Cheese", by: "Lynda Balslev", price: [7, 16], q: "Little Book of Charcuterie and Cheese Balslev", note: "A small hardback with pairing basics and simple board ideas. Fits in a stocking." },
   ruhlman: { asin: "0393240053", name: "Charcuterie: The Craft of Salting, Smoking, and Curing", by: "Michael Ruhlman and Brian Polcyn", price: [22, 30], q: "Charcuterie Craft of Salting Smoking Curing Ruhlman", note: "The classic on making your own bacon, sausage and cured meats. For the person who wants to cure, not just serve." }
 };
@@ -1122,7 +1122,7 @@ const GUIDES = [
       ["What is the best charcuterie subscription gift?", "Olympia Provisions' Salami of the Month Club is the best value at $105 for 6 months. Formaggio Kitchen's Charcuterie Club ($85 a month) is the best full charcuterie box."],
       ["Can I give a food subscription for Christmas if it's too late to ship?", "Yes. That's the best thing about a club: buy it, print the gift note and choose a January start. Nothing has to arrive by Christmas."],
       ["What is the best cheese of the month club to give?", "Murray's Cheese Explorer's Club, about $70 a month with free shipping. For a set price, Zingerman's sells a 3-month Artisan Cheese Club for $250. Our full ranking compares seven clubs."],
-      ["Do food subscriptions renew automatically?", "Monthly plans usually do until cancelled. Prepaid gift plans (3, 6 or 12 months) don't, which is why they're better as gifts."],
+      ["Do food subscriptions renew automatically?", "Monthly plans usually do until canceled. Prepaid gift plans (3, 6 or 12 months) don't, which is why they're better as gifts."],
       ["How much does a salami of the month club cost?", "Olympia Provisions charges $105 for a 6-month gift and $185 for 12 months. Charcuterie clubs with several items run about $85 to $89 a month."]
     ],
     related: [["Best cheese-of-the-month clubs, ranked", "/blog/best-cheese-of-the-month-clubs/"], ["Last-minute charcuterie gifts", "/gifts/last-minute/"], ["Gifts for someone who has everything", "/gifts/has-everything/"], ["Luxury charcuterie gifts", "/gifts/luxury/"]]
@@ -1143,7 +1143,7 @@ for (const g of GUIDES) {
 // 9 Nov 2026: quick answers read as a short list (no longer rendered: the quick
 // answer box was removed from the hub and guides later the same day; kept for reuse).
 // Original note: one line per kind of person
-// or budget, instead of one paragraph. "Label: text." becomes a labelled row;
+// or budget, instead of one paragraph. "Label: text." becomes a labeled row;
 // a sentence with no short label stays a plain row.
 function quickList(html) {
   const parts = html.split(/(?<=[.!?])\s+(?=[A-Z<"])/).map((x) => x.trim()).filter(Boolean);
@@ -1507,7 +1507,7 @@ document.querySelectorAll(".gf-fd-opt").forEach(function(b){b.addEventListener("
     ["2026-12-18", "Last day for USPS Priority Mail: Friday, Dec 18."],
     ["2026-12-19", "Last day for USPS Priority Mail Express: Saturday, Dec 19."]
   ];
-  const shipStrip = `<p class="gf-ship" data-gf-ship data-steps="${esc(JSON.stringify(SHIP_LINES))}"><strong>Christmas 2026:</strong> ${esc(SHIP_LINES[0][1])} <a href="/gifts/#order-by">Every deadline</a></p>
+  const shipStrip = `<p class="gf-ship" data-gf-ship data-steps="${esc(JSON.stringify(SHIP_LINES))}"><strong>Christmas 2026:</strong> ${esc((SHIP_LINES.find(([by]) => by >= new Date().toISOString().slice(0, 10)) || SHIP_LINES[SHIP_LINES.length - 1])[1])} <a href="/gifts/#order-by">Every deadline</a></p>
   <script>(function(){try{var e=document.querySelector("[data-gf-ship]");if(!e)return;var S=JSON.parse(e.dataset.steps),t=new Date(),d=new Date(t.getFullYear(),t.getMonth(),t.getDate());if(t.getMonth()===11&&t.getDate()>=26||t.getMonth()===0){e.hidden=true;return}var a=' <a href="/gifts/#order-by">Every deadline</a>';for(var i=0;i<S.length;i++){var p=S[i][0].split("-"),b=new Date(+p[0],+p[1]-1,+p[2]);if(d<=b){e.innerHTML="<strong>Christmas 2026:</strong> "+S[i][1]+a;return}}e.classList.add("gf-ship-late");e.innerHTML='<strong>Too late to ship?</strong> Give something instant: an ebook or a <a href="/gifts/subscription-gifts/">cheese club gift</a>, with our <a href="/gifts/#gift-card">free printable gift card</a>. <a href="/gifts/last-minute/">10 last-minute gifts</a>'}catch(x){}})();</script>`;
 
   function calendarSection(id = "order-by") {
@@ -1695,7 +1695,7 @@ document.querySelectorAll(".gf-fd-opt").forEach(function(b){b.addEventListener("
         <ul>
           <li>50 complete boards, from a $25 budget board to a 30-person showstopper</li>
           <li>Every board has the shopping list with amounts, a build order and a swap for every ingredient</li>
-          <li>259 full-colour pages that lie open on the counter while they build</li>
+          <li>259 full-color pages that lie open on the counter while they build</li>
         </ul>
         ${bookButtons(main, "gift_hub_top")}
         <p class="gf-fine"><a href="/ebook/">Look inside the book</a></p>
@@ -1717,7 +1717,7 @@ document.querySelectorAll(".gf-fd-opt").forEach(function(b){b.addEventListener("
 
     ${fold("sets", "Ready-made gift sets, about $35 to $90", "Three sets, each a book with the board, knives or jars to go with it.", `<section class="gf-sets" id="sets" aria-labelledby="gf-sets-h">
       <p class="section-kicker">Ready-made gift sets</p>
-      <h2 id="gf-sets-h">Build the gift: three sets, each with a book at the centre</h2>
+      <h2 id="gf-sets-h">Build the gift: three sets, each with a book at the center</h2>
       <p>A board and knives are a nice gift. A board, knives and a book that tells them exactly what to put on it is a better one.</p>
       <div class="gf-set-grid">${["starter", "host", "cheese"].map((k) => setCard(k, "gift_hub_set")).join("\n      ")}</div>
       <p class="gf-fine">Book prices are our list prices. Other items are typical ranges, checked ${PRICES_CHECKED}; check the price at checkout.</p>

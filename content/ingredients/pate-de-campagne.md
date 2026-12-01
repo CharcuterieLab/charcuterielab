@@ -15,13 +15,13 @@ allergens: ["dairy", "eggs"]
 tags: ["cured meat", "french", "pate", "rustic"]
 pairs_with: ["rillettes", "liverwurst", "melba-toast", "baguette", "whole-grain-mustard", "dijon-mustard", "cornichons", "caperberries", "cherry-preserves", "fig-jam"]
 avoid_with: ["smoked-cheese"]
-faq: "[{"question": "Is pâté de campagne the same as liver pâté?", "answer": "It contains liver but isn't dominated by it. Coarse pork is the bulk; liver is maybe a fifth to a third."}, {"question": "Is it cooked?", "answer": "Yes — baked in a terrine mould, then chilled. It's ready to eat."}, {"question": "How is it different from rillettes?", "answer": "Pâté is ground and baked into a sliceable loaf. Rillettes are slow-cooked shredded meat packed in fat, and they spread."}, {"question": "How much per person?", "answer": "1–1.5 oz. It's rich."}, {"question": "Do I need the cornichons?", "answer": "Effectively yes. Acid is what keeps a fatty liver terrine from feeling heavy."}]"
+faq: "[{"question": "Is pâté de campagne the same as liver pâté?", "answer": "It contains liver but isn't dominated by it. Coarse pork is the bulk; liver is maybe a fifth to a third."}, {"question": "Is it cooked?", "answer": "Yes — baked in a terrine mold, then chilled. It's ready to eat."}, {"question": "How is it different from rillettes?", "answer": "Pâté is ground and baked into a sliceable loaf. Rillettes are slow-cooked shredded meat packed in fat, and they spread."}, {"question": "How much per person?", "answer": "1–1.5 oz. It's rich."}, {"question": "Do I need the cornichons?", "answer": "Effectively yes. Acid is what keeps a fatty liver terrine from feeling heavy."}]"
 ---
 
 ## The short version
 
 A coarse country terrine of pork, pork liver and fat, baked in a loaf and
-served in slices. Rustic, peppery and deeply savoury. With a baguette, butter
+served in slices. Rustic, peppery and deeply savory. With a baguette, butter
 and cornichons it's an entire French charcuterie plate for very little money.
 
 ## What it is
@@ -31,15 +31,15 @@ and liver are mixed with onion, garlic, pepper, sometimes brandy or wine, packed
 into a terrine and baked. It's often wrapped in caul fat or lined with bacon.
 Unlike a smooth mousse, the texture is deliberately rough.
 
-**Taste:** savoury, peppery, mineral from the liver, gently sweet from onion
+**Taste:** savory, peppery, mineral from the liver, gently sweet from onion
 **Texture:** coarse and crumbly, firm enough to slice
-**Look:** grey-pink flecked loaf, often with a darker bacon edge or a bay leaf
+**Look:** gray-pink flecked loaf, often with a darker bacon edge or a bay leaf
 on top
 
 Liver proportion is the mechanism. Enough liver gives the mineral depth that
 makes it taste like pâté rather than meatloaf; too much and it turns bitter and
 pasty. Country pâté sits at a modest ratio — usually a fifth to a third — which
-is why it reads as savoury and rustic rather than rich and livery.
+is why it reads as savory and rustic rather than rich and livery.
 
 For a sliceable German take on a liver spread, try [liverwurst](/ingredients/liverwurst/).
 
@@ -100,7 +100,7 @@ It contains liver but isn't dominated by it. Coarse pork is the bulk; liver is
 maybe a fifth to a third.
 
 **Is it cooked?**
-Yes — baked in a terrine mould, then chilled. It's ready to eat.
+Yes — baked in a terrine mold, then chilled. It's ready to eat.
 
 **How is it different from rillettes?**
 Pâté is ground and baked into a sliceable loaf. Rillettes are slow-cooked

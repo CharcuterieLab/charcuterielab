@@ -49,7 +49,7 @@ partner for cured meat rather than a competitor to it.
 | **Fresh goat cheese** | Tang supplies the acid the fruit lacks; the fruit supplies the sugar the cheese lacks. |
 | **Blue cheese** | Low-acid sweetness blunts salt without the sharp edge an apple would add. |
 | **Walnuts** | Tannin and crunch against dense soft flesh. |
-| **Aged gouda** | Both carry caramel notes; they read as one flavour. |
+| **Aged gouda** | Both carry caramel notes; they read as one flavor. |
 
 **Skip it with:** very acidic pickles and cornichons nearby — the contrast makes
 the persimmon taste flat and soapy.
@@ -76,7 +76,7 @@ the persimmon taste flat and soapy.
 | **Fuyu persimmon** | Grocery, Oct–Dec | The board persimmon. Firm, sweet, sliceable. |
 | **Sharon fruit** | UK and specialty grocers | Israeli Fuyu-type, bred non-astringent. Same use. |
 | **Hachiya persimmon** | Farmers markets, autumn | Only when jam-soft. Spoon it onto crostini, don't slice it. |
-| **Dried persimmon (hoshigaki)** | Japanese grocers, specialty | Expensive, spectacular. Slice thin — tastes like caramelised apricot. |
+| **Dried persimmon (hoshigaki)** | Japanese grocers, specialty | Expensive, spectacular. Slice thin — tastes like caramelized apricot. |
 
 **Label check:** shape decides everything. Flat bottom = Fuyu = slice it.
 Pointed bottom = Hachiya = wait.

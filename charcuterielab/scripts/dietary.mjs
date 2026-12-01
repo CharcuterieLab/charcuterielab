@@ -497,6 +497,7 @@ export function dietaryPages(h, idx, { categories, scriptSrc, dataSrc }) {
       <h2 id="swap-h">What to use instead</h2>
       <p>${inline(h, q.swap.text)}</p>
       <p class="pr-chips">${q.swap.slugs.map((s) => `<a class="pr-chip" href="/ingredients/${s}/">${B(idx.bySlug.get(s).title)}</a>`).join("")}</p>
+      ${q.guide ? `<p>Picking a brand? Our <a href="${q.guide[1]}">${B(q.guide[0])}</a> guide ranks the ones worth buying. Check each label against the list above before you serve it.</p>` : ""}
       <p><a class="pr-more" href="/dietary/${d.slug}/">The full ${dietName(d)} guide: every ingredient, swaps and setup &rarr;</a></p>
     </section>
 

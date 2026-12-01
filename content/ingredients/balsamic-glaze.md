@@ -76,13 +76,13 @@ sweet and sticky.
 | **Bertolli or Colavita glaze** | Any grocery | Widely available and fine. |
 | **Homemade reduction** | Make it | Ten minutes with a cheap bottle. Less sweet and better. |
 | **Aceto balsamico tradizionale di Modena DOP** | Specialty, very expensive | The real thing, aged 12–25 years. Naturally syrupy, extraordinary, and used by the drop. |
-| **Fig or cherry balsamic glaze** | Specialty | Flavoured versions. Good with cheese, sometimes over-sweet. |
+| **Fig or cherry balsamic glaze** | Specialty | Flavored versions. Good with cheese, sometimes over-sweet. |
 
 **Label check:** on glazes, check where sugar sits in the ingredients — a lot of
 them are more sugar than vinegar. On vinegar, "Aceto Balsamico di Modena IGP" is
 the reliable everyday grade.
 
-**Skip:** anything labelled "balsamic dressing" — that's a vinaigrette.
+**Skip:** anything labeled "balsamic dressing" — that's a vinaigrette.
 
 **Ranked picks:** our top-rated balsamic glaze is **Bertolli Balsamic Glaze** (4.7 out of 5), and the least sweet is **DeLallo**. See [the full ranking of the best balsamic glaze](/blog/best-balsamic-glaze/).
 

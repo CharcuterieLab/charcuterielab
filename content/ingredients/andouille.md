@@ -15,13 +15,13 @@ allergens: []
 tags: ["cured meat", "french", "cajun", "smoked"]
 pairs_with: ["kielbasa", "chorizo", "morcilla", "aged-cheddar", "tostada-rounds", "pickled-okra", "apples", "cornichons"]
 avoid_with: ["delicate-fresh-cheese", "smoked-gouda"]
-faq: "[{"question": "Why are there two different andouilles?", "answer": "Louisiana andouille descends from the French one via Acadian settlers, but changed completely — losing the offal and gaining smoke, garlic and cayenne."}, {"question": "Is French andouille made from intestines?", "answer": "Yes — layered pork tripe and chitterlings. That's the traditional product and it's why it's pungent."}, {"question": "Do I cook Louisiana andouille?", "answer": "It's fully smoked and safe to eat, but it's much better seared. Cold, it's rubbery."}, {"question": "How much per person?", "answer": "1–1.5 oz."}, {"question": "What's andouillette?", "answer": "A smaller, fresher, even more strongly flavoured French tripe sausage. Not a board item unless you know your crowd very well."}]"
+faq: "[{"question": "Why are there two different andouilles?", "answer": "Louisiana andouille descends from the French one via Acadian settlers, but changed completely — losing the offal and gaining smoke, garlic and cayenne."}, {"question": "Is French andouille made from intestines?", "answer": "Yes — layered pork tripe and chitterlings. That's the traditional product and it's why it's pungent."}, {"question": "Do I cook Louisiana andouille?", "answer": "It's fully smoked and safe to eat, but it's much better seared. Cold, it's rubbery."}, {"question": "How much per person?", "answer": "1–1.5 oz."}, {"question": "What's andouillette?", "answer": "A smaller, fresher, even more strongly flavored French tripe sausage. Not a board item unless you know your crowd very well."}]"
 ---
 
 ## The short version
 
 Two very different sausages under one name. **French andouille** is made from
-tripe and chitterlings, pale grey, sliced cold, and genuinely pungent.
+tripe and chitterlings, pale gray, sliced cold, and genuinely pungent.
 **Louisiana andouille** is coarse smoked pork with cayenne and garlic, and it
 wants a hot pan. Most Americans mean the second.
 
@@ -35,7 +35,7 @@ cayenne and black pepper, double-smoked over pecan or sugarcane.
 
 **French:** pungent, offaly, smoky, firm and rubbery — concentric ringed slices
 **Louisiana:** smoky, garlicky, peppery, coarse and meaty — deep red-brown
-**Look:** French: pale grey slices with concentric rings. Louisiana: thick, deep red-brown smoked links, coarse-cut inside
+**Look:** French: pale gray slices with concentric rings. Louisiana: thick, deep red-brown smoked links, coarse-cut inside
 
 Shared ancestry and divergent ingredients are the mechanism, and the reason for
 the confusion. Both are smoked pork sausages named andouille; only one is made
@@ -59,7 +59,7 @@ per board. The French version in particular travels across a board.
 
 ## How to prep it for the board
 
-1. **Know which one you have.** Grey with visible concentric rings is French,
+1. **Know which one you have.** Gray with visible concentric rings is French,
    eaten cold. Deep red-brown and coarse is Louisiana, and it wants heat.
 2. **Louisiana: slice into coins and sear** two minutes a side in a dry pan
    until the edges char. Serve warm.
@@ -107,5 +107,5 @@ rubbery.
 1–1.5 oz.
 
 **What's andouillette?**
-A smaller, fresher, even more strongly flavoured French tripe sausage. Not a
+A smaller, fresher, even more strongly flavored French tripe sausage. Not a
 board item unless you know your crowd very well.

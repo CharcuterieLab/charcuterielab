@@ -44,14 +44,14 @@ plain chocolate does.
 
 | Pair it with | Why it works |
 |---|---|
-| **Dark chocolate shards** | Same flavour, different texture and format. They belong in the same corner. |
+| **Dark chocolate shards** | Same flavor, different texture and format. They belong in the same corner. |
 | **Dried cherries** | Tart fruit, bitter chocolate, toasted nut — the three-part dessert bite. |
 | **Gorgonzola and blue cheese** | Bitter chocolate handles the salt, the almond adds crunch. Better than plain chocolate for this. |
 | **Aged gouda** | Caramel and butterscotch against cocoa and toasted almond. |
 | **Medjool dates** | Both very sweet and dense. The Middle Eastern dessert corner. |
 | **Espresso** | If the board runs into after-dinner territory. |
 
-**Skip it with:** cured meat and savoury cheese. Keep it in the sweet corner.
+**Skip it with:** cured meat and savory cheese. Keep it in the sweet corner.
 
 ## How to prep it for the board
 

@@ -32,7 +32,7 @@ pepper, fermented briefly, then cold-smoked and dried while pressed under
 weights. The pressing gives the flat rectangular cross-section that identifies
 it. The name translates roughly as country hunter or gamekeeper.
 
-**Taste:** smoky, tangy, caraway-scented, deeply savoury
+**Taste:** smoky, tangy, caraway-scented, deeply savory
 **Texture:** firm and chewy, semi-dry — not brittle like a snack stick
 **Look:** flat dark brown-black rectangles, usually sold in linked pairs
 

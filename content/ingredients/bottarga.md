@@ -15,23 +15,23 @@ allergens: ["fish"]
 tags: ["seafood", "italian", "umami", "specialty"]
 pairs_with: ["anchovies", "sardines", "pane-carasau", "olive-oil-crackers", "burrata", "mojama", "olive-oil", "ricotta"]
 avoid_with: ["delicate-fresh-cheese", "blue-cheese", "smoked-cheese"]
-faq: "[{"question": "What is bottarga?", "answer": "Salt-cured, pressed and dried fish roe — usually grey mullet or tuna — sold as a firm block and shaved thin."}, {"question": "Mullet or tuna?", "answer": "Mullet is finer, more delicate and more expensive. Tuna is stronger, coarser and cheaper. Mullet first."}, {"question": "How much do I serve?", "answer": "About a quarter ounce per person. It's the most concentrated item here."}, {"question": "Do I need olive oil with it?", "answer": "Yes. Fat and acid are what carry the flavour — plain bottarga on a dry cracker just reads as salt."}, {"question": "Is it like caviar?", "answer": "No. Caviar is loose fresh eggs; bottarga is the whole sac, pressed and dried into a firm block. Completely different texture and use."}]"
+faq: "[{"question": "What is bottarga?", "answer": "Salt-cured, pressed and dried fish roe — usually gray mullet or tuna — sold as a firm block and shaved thin."}, {"question": "Mullet or tuna?", "answer": "Mullet is finer, more delicate and more expensive. Tuna is stronger, coarser and cheaper. Mullet first."}, {"question": "How much do I serve?", "answer": "About a quarter ounce per person. It's the most concentrated item here."}, {"question": "Do I need olive oil with it?", "answer": "Yes. Fat and acid are what carry the flavor — plain bottarga on a dry cracker just reads as salt."}, {"question": "Is it like caviar?", "answer": "No. Caviar is loose fresh eggs; bottarga is the whole sac, pressed and dried into a firm block. Completely different texture and use."}]"
 ---
 
 ## The short version
 
-The whole roe sac of grey mullet or tuna, salted, pressed and air-dried into a
-firm amber block. Shaved paper-thin it delivers more savoury intensity per gram
+The whole roe sac of gray mullet or tuna, salted, pressed and air-dried into a
+firm amber block. Shaved paper-thin it delivers more savory intensity per gram
 than anything else in this section. A little goes a very long way.
 
 ## What it is
 
-Bottarga di muggine (grey mullet) is the Sardinian and Sicilian standard, and
+Bottarga di muggine (gray mullet) is the Sardinian and Sicilian standard, and
 the finer of the two; bottarga di tonno (tuna) is darker, coarser and stronger.
 The intact roe sac is salted, pressed under weights for weeks, then air-dried
 for months. Some blocks are sealed in wax for keeping.
 
-**Taste:** intensely savoury, briny, nutty, faintly bitter at the finish
+**Taste:** intensely savory, briny, nutty, faintly bitter at the finish
 **Texture:** firm and waxy, shaving into translucent flakes
 **Look:** amber to deep orange-brown block, sometimes wax-coated
 
@@ -46,14 +46,14 @@ shavings measured in grams rather than ounces.
 |---|---|
 | **Olive oil and lemon on plain crackers** | Fat and acid are the only things that carry it. The Sardinian service. |
 | **Pane carasau** | Sardinian roe on Sardinian bread. Paper-thin against paper-thin. |
-| **Burrata or fresh ricotta** | Cool bland milk fat against extreme savouriness. Excellent. |
+| **Burrata or fresh ricotta** | Cool bland milk fat against extreme savoriness. Excellent. |
 | **Raw fennel or celery** | Crisp, cold and slightly sweet. |
 | **Cherry tomatoes** | Acid and sweetness against salt. |
 | **Butter on bread** | Same logic as anchovies — fat blunts salt and carries umami. |
 | **Vermentino, Champagne, Fino sherry** | Saline, high-acid, cold. |
 
 **Skip it with:** every cheese except very mild fresh ones, and any other
-strong savoury item. Bottarga is the single most concentrated thing you can put
+strong savory item. Bottarga is the single most concentrated thing you can put
 on a board.
 
 ## How to prep it for the board
@@ -75,14 +75,14 @@ on a board.
 
 | Product | Where | Notes |
 |---|---|---|
-| **Bottarga di muggine (grey mullet)** | Italian delis, specialty grocers, online | The finer type. Amber, delicate, expensive. Start here. |
+| **Bottarga di muggine (gray mullet)** | Italian delis, specialty grocers, online | The finer type. Amber, delicate, expensive. Start here. |
 | **Bottarga di tonno (tuna)** | Italian delis, specialty | Darker, coarser, stronger and cheaper. |
 | **Grated bottarga in a jar** | Italian markets, online | Convenient for pasta. Loses aroma fast — a whole block is better. |
 | **Karasumi** | Japanese markets | The Japanese equivalent, made from mullet roe. |
 | **Anchovies** | Whole Foods, specialty | The other Mediterranean umami bomb — see its own page. |
 | **Any Italian specialty importer** | Online | Best selection; availability in general grocery is poor. |
 
-**Label check:** *muggine* means grey mullet, *tonno* means tuna. A whole block
+**Label check:** *muggine* means gray mullet, *tonno* means tuna. A whole block
 keeps far better than pre-grated.
 
 **Skip:** treating it as a portion of fish. It's a seasoning with a place on a
@@ -91,7 +91,7 @@ board, not a serving of seafood.
 ## Quick FAQ
 
 **What is bottarga?**
-Salt-cured, pressed and dried fish roe — usually grey mullet or tuna — sold as
+Salt-cured, pressed and dried fish roe — usually gray mullet or tuna — sold as
 a firm block and shaved thin.
 
 **Mullet or tuna?**
@@ -102,7 +102,7 @@ cheaper. Mullet first.
 About a quarter ounce per person. It's the most concentrated item here.
 
 **Do I need olive oil with it?**
-Yes. Fat and acid are what carry the flavour — plain bottarga on a dry cracker
+Yes. Fat and acid are what carry the flavor — plain bottarga on a dry cracker
 just reads as salt.
 
 **Is it like caviar?**

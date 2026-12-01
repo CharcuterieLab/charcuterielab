@@ -167,7 +167,7 @@ export function makeFunnel(h) {
     if (!board || !board.single) return "";
     // Bundles (17 Oct 2026): the pack this board comes in, when there is one.
     const pack = (h.bundlesForBoard ? h.bundlesForBoard(board.n) : [])[0];
-    const packLine = pack ? `<p class="fx-single">Hosting more than once? It's in the <a href="/printables/${esc(pack.slug)}/">${esc(pack.title)}</a> with ${(pack.boards || []).length + (pack.contains || []).length - 1} more plans · ${esc(pack.priceShort)} <span>${esc(pack.separately)} separately</span></p>` : "";
+    const packLine = pack ? `<p class="fx-single">Hosting more than once? It's in ${/^the\s/i.test(pack.title) ? "" : "the "}<a href="/printables/${esc(pack.slug)}/">${esc(pack.title)}</a> with ${(pack.boards || []).length + (pack.contains || []).length - 1} more plans · ${esc(pack.priceShort)} <span>${esc(pack.separately)} separately</span></p>` : "";
     return `<p class="fx-single">Only need this one? <a href="${esc(withTracking(board.single.url, `${campaign}_single`))}" target="_blank" rel="noopener">Get just the ${esc(board.name.replace(/^The /, ""))} plan · ${esc(board.single.price)}</a> <span>5-page printable PDF</span></p>${packLine}`;
   }
 
@@ -398,7 +398,7 @@ export function makePrintables(h, products) {
       ["What if it's not what I expected?", "Reply to your Gumroad receipt within 30 days and you'll get a full refund. No forms."],
       ["Can I share it?", p.share || "It's for your own parties and events. Print as many copies as you like for your guests, but please don't resell or post the file."],
       ["Who made it?", "Jimmy Wilson at Charcuterie Lab, who also runs a local charcuterie catering business. Every amount follows the same standard as the free Party Planner on this site."],
-      ...(inBundle ? [["Is it in a bundle?", `Yes. It's in the ${packs.map((b) => `${b.title} (${b.pagesLabel} for ${b.priceShort})`).join(" and the ")}.`]] : []),
+      ...(inBundle ? [["Is it in a bundle?", `Yes. It's in ${packs.map((b) => `${/^the\s/i.test(b.title) ? "" : "the "}${b.title} (${b.pagesLabel} for ${b.priceShort})`).join(" and ")}.`]] : []),
       ...(p.bundle ? [["Can I buy them one at a time?", `Yes, each plan is sold on its own too. Together they're ${p.separately}; the pack is ${p.priceShort}, so you save ${p.save}.`]] : [])
     ];
     return h.layout({
@@ -448,7 +448,7 @@ ${h.breadcrumbSchema([["Home", "/"], ["Shop", "/shop/"], ["Printables", "/shop/p
 
   // Shop rebuild (2 Nov 2026). /shop/ is a short storefront: the book that
   // sells (50 Boards) first, a "What are you shopping for?" row, the books,
-  // the bundles, six favourite printables and a $3 plans teaser. The full
+  // the bundles, six favorite printables and a $3 plans teaser. The full
   // catalog lives on /shop/printables/. Holiday printables lead Oct–Dec.
   const inSeason = (d = new Date()) => d.getMonth() >= 9;
   const T = (src, size = "m") => (h.thumb || ((x) => x))(src, size);
@@ -567,7 +567,7 @@ ${h.breadcrumbSchema([["Home", "/"], ["Shop", "/shop/"]])}`,
   </section>` : ""}
 
   <section class="fx-p-paid" id="printables" aria-labelledby="fx-paid">
-    <h2 id="fx-paid">Favourite printables</h2>
+    <h2 id="fx-paid">Favorite printables</h2>
     <div class="fx-p-grid">
       ${favs.map((p) => pcard(p, "printables_hub")).join("\n      ")}
     </div>
@@ -642,7 +642,7 @@ ${h.breadcrumbSchema([["Home", "/"], ["Shop", "/shop/"]])}`,
     ${singles.length > 12 ? `<p class="bl-more-wrap"><button type="button" class="button bl-more" data-singles-more>Show all ${singles.length} board plans</button></p>
     <script>(function(){var b=document.querySelector("[data-singles-more]"),g=document.getElementById("shop-singles-grid");if(!b||!g)return;if(location.hash==="#singles"){}b.addEventListener("click",function(){g.classList.remove("is-capped");b.parentNode.hidden=true})})();</script>` : ""}
   </section>` : ""}
-  <p class="bl-more-wrap"><a class="button" href="/shop/">&larr; Back to the shop: books and favourites</a></p>
+  <p class="bl-more-wrap"><a class="button" href="/shop/">&larr; Back to the shop: books and favorites</a></p>
   ${faqHtml}
 </main>`
     });

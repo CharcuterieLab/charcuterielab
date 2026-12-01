@@ -15,12 +15,12 @@ allergens: ["gluten", "egg", "dairy"]
 tags: ["crackers", "dessert", "italian", "unique", "holiday"]
 pairs_with: ["mascarpone", "ricotta", "berries", "dark-chocolate", "brandied-cherries", "lemon-curd", "chocolate-hazelnut-spread", "honey"]
 avoid_with: []
-faq: "[{"question": "What are pizzelle?", "answer": "Thin Italian wafers pressed in a patterned iron, flavoured with anise or vanilla. Crisp, fragile, and highly decorative."}, {"question": "Can you put cheese on a pizzelle?", "answer": "Not really — they're too thin and fragile. Use them to scoop soft cheese, or lean them upright as a visual element."}, {"question": "Why anise?", "answer": "It's the traditional Abruzzese flavouring. Vanilla and lemon versions are widely available if anise isn't for you."}, {"question": "How do I keep them crisp?", "answer": "Leave them in the tin until the moment you serve, and don't put them next to anything wet."}, {"question": "How many per person?", "answer": "One or two, about half an ounce."}]"
+faq: "[{"question": "What are pizzelle?", "answer": "Thin Italian wafers pressed in a patterned iron, flavored with anise or vanilla. Crisp, fragile, and highly decorative."}, {"question": "Can you put cheese on a pizzelle?", "answer": "Not really — they're too thin and fragile. Use them to scoop soft cheese, or lean them upright as a visual element."}, {"question": "Why anise?", "answer": "It's the traditional Abruzzese flavoring. Vanilla and lemon versions are widely available if anise isn't for you."}, {"question": "How do I keep them crisp?", "answer": "Leave them in the tin until the moment you serve, and don't put them next to anything wet."}, {"question": "How many per person?", "answer": "One or two, about half an ounce."}]"
 ---
 
 ## The short version
 
-Thin Italian wafers pressed in a patterned iron, usually flavoured with anise or
+Thin Italian wafers pressed in a patterned iron, usually flavored with anise or
 vanilla. They're too fragile to carry cheese, which isn't the point — they lean
 against a bowl of mascarpone or stand upright behind the fruit and make the sweet
 corner look like a bakery window.
@@ -29,13 +29,13 @@ corner look like a bakery window.
 
 A batter of flour, eggs, sugar and butter pressed thin in a hot patterned iron —
 the same idea as a waffle, taken to wafer thinness. Traditionally Abruzzese, and
-usually flavoured with anise seed, though vanilla and lemon versions are common.
+usually flavored with anise seed, though vanilla and lemon versions are common.
 
 **Taste:** lightly sweet, buttery, anise or vanilla
 **Texture:** crisp and brittle, shatters easily
 **Look:** thin pale discs with an intricate snowflake pattern
 
-The mechanism is thinness. A pizzelle is a fraction of a millimetre thick, so it
+The mechanism is thinness. A pizzelle is a fraction of a millimeter thick, so it
 dissolves rather than crunching, and it contributes almost no bulk to a bite.
 That makes it useless as a base and excellent as a texture and a shape — the one
 sweet element on a board that works vertically.
@@ -71,7 +71,7 @@ sweet element on a board that works vertically.
 | Product | Where | Notes |
 |---|---|---|
 | **Italian pizzelle** | Italian delis, grocery | Reko and similar brands. Anise or vanilla. |
-| **Anise pizzelle** | Italian delis | The traditional flavour. Divisive and worth trying. |
+| **Anise pizzelle** | Italian delis | The traditional flavor. Divisive and worth trying. |
 | **Vanilla or lemon pizzelle** | Grocery | Safer with a mixed crowd. |
 | **A pizzelle iron** | Online, Italian shops | If you're going to make them regularly. They're easy and much better fresh. |
 | **Krumkake** | Scandinavian delis | The Norwegian equivalent, often rolled into cones. Equally decorative. |
@@ -84,7 +84,7 @@ ones taste burnt at the edges.
 ## Quick FAQ
 
 **What are pizzelle?**
-Thin Italian wafers pressed in a patterned iron, flavoured with anise or vanilla.
+Thin Italian wafers pressed in a patterned iron, flavored with anise or vanilla.
 Crisp, fragile, and highly decorative.
 
 **Can you put cheese on a pizzelle?**
@@ -92,7 +92,7 @@ Not really — they're too thin and fragile. Use them to scoop soft cheese, or l
 them upright as a visual element.
 
 **Why anise?**
-It's the traditional Abruzzese flavouring. Vanilla and lemon versions are widely
+It's the traditional Abruzzese flavoring. Vanilla and lemon versions are widely
 available if anise isn't for you.
 
 **How do I keep them crisp?**

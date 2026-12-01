@@ -3,7 +3,7 @@ title: "Edible Flowers"
 slug: "edible-flowers"
 section: "ingredients"
 category: "Finishing Touches"
-board_role: "Visual centrepiece"
+board_role: "Visual centerpiece"
 role_group: "Fresh herbs & garnish"
 excerpt: "Purely visual and unapologetically so — nothing else makes a board photograph like this. Buy food-grade, and never florist flowers."
 date: 2026-09-07
@@ -34,14 +34,14 @@ Flowers grown without pesticides and sold for eating. The common ones:
 - **Nasturtiums:** peppery, like watercress
 - **Borage:** blue, faintly cucumber
 - **Calendula:** petals, mildly bitter
-- **Chive or thyme flowers:** savoury
+- **Chive or thyme flowers:** savory
 
 **Taste:** mild to nearly none, except nasturtium and chive flowers
 **Texture:** delicate, papery, wilts fast
 **Look:** vivid purple, yellow, orange and blue against cream and white
 
 The mechanism is contrast. A board's palette runs cream, tan and brown, with red
-fruit as the usual break. A violet or an orange nasturtium is a colour that
+fruit as the usual break. A violet or an orange nasturtium is a color that
 appears nowhere else in food, which is why a few flowers change a photograph more
 than any amount of extra cheese does.
 
@@ -49,11 +49,11 @@ than any amount of extra cheese does.
 
 | Pair it with | Why it works |
 |---|---|
-| **Fresh goat cheese** | Press flowers onto a log or scatter over. White is the best background for them, and the cheese's tang carries the flavour they lack. |
-| **Burrata and ricotta** | Same logic — pale, soft, and improved by anything with colour. |
+| **Fresh goat cheese** | Press flowers onto a log or scatter over. White is the best background for them, and the cheese's tang carries the flavor they lack. |
+| **Burrata and ricotta** | Same logic — pale, soft, and improved by anything with color. |
 | **Berries** | Spring board logic. Flowers and fruit read as one arrangement. |
 | **Honey** | A flower on a honey-drizzled cheese is the whole aesthetic in one bite. |
-| **Nasturtium with anything savoury** | The one flower with real flavour — peppery enough to work with cured meat. |
+| **Nasturtium with anything savory** | The one flower with real flavor — peppery enough to work with cured meat. |
 | **Chive flowers with fresh cheese** | Purple, oniony, and actually a seasoning. |
 
 **Skip it with:** nothing, but don't scatter them everywhere. Restraint is what
@@ -61,13 +61,13 @@ separates a board from a wedding cake.
 
 ## How to prep it for the board
 
-1. **Buy food-grade only.** Florist and garden-centre flowers are sprayed with
+1. **Buy food-grade only.** Florist and garden-center flowers are sprayed with
    pesticides not approved for food.
 2. **Rinse gently in cold water** and dry on paper towel. They bruise instantly.
 3. **Add them last**, right before serving. Most wilt within an hour out of water.
 4. **Use a few, placed deliberately** — three to five on a standard board, not
    scattered like confetti.
-5. **Put them on the pale things**, where the colour shows.
+5. **Put them on the pale things**, where the color shows.
 6. **Say they're edible.** Guests assume garnish means decoration and leave them.
 7. **Fix:** wilting? Float them in ice water for ten minutes and dry gently. It
    revives most of them.
@@ -77,16 +77,16 @@ separates a board from a wedding cake.
 | Product | Where | Notes |
 |---|---|---|
 | **Food-grade edible flowers** | Whole Foods, specialty grocers, online | Sold in small clamshells near the herbs. Expensive and short-lived. |
-| **Nasturtiums** | Farmers markets, grow them | Peppery and genuinely flavourful. The most useful edible flower. |
-| **Pansies and violas** | Specialty, spring | The classic board flower. Mild and vividly coloured. |
-| **Chive or thyme flowers** | Farmers markets, garden | Savoury and free if you grow the herb. |
+| **Nasturtiums** | Farmers markets, grow them | Peppery and genuinely flavorful. The most useful edible flower. |
+| **Pansies and violas** | Specialty, spring | The classic board flower. Mild and vividly colored. |
+| **Chive or thyme flowers** | Farmers markets, garden | Savory and free if you grow the herb. |
 | **Dried edible flowers** | Specialty, online | Longer-lasting, much less striking. Fine on a cheese log. |
 | **Grow your own** | Seed packets | Nasturtiums and violas are among the easiest things to grow. |
 
 **Label check:** the package should say edible or food-grade explicitly. If it
 doesn't, don't.
 
-**Skip:** anything from a florist, a garden centre, or the roadside. Also skip
+**Skip:** anything from a florist, a garden center, or the roadside. Also skip
 lilies, foxglove, hydrangea and oleander — all toxic.
 
 ## Quick FAQ

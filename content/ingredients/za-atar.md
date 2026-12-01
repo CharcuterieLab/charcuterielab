@@ -32,7 +32,7 @@ seeds, ground sumac, and salt. Regional versions vary: **Lebanese** za'atar is
 sumac-heavy and reddish; **Palestinian** is thyme-forward and greener;
 **Jordanian** often adds more sesame.
 
-**Taste:** herbal, sour, nutty, savoury
+**Taste:** herbal, sour, nutty, savory
 **Texture:** coarse and dry, with visible sesame
 **Look:** dusty green-red, flecked with pale sesame
 
@@ -53,7 +53,7 @@ directly onto bread, cheese or oil without softening anything.
 | **Cucumber and raw vegetables** | The Levantine breakfast plate, and it works cold on a board. |
 
 **Skip it with:** delicate aged cheeses and sweet elements. Za'atar is herbal and
-sour and belongs on the savoury side.
+sour and belongs on the savory side.
 
 ## How to prep it for the board
 

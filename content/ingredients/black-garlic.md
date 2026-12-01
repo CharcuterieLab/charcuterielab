@@ -5,7 +5,7 @@ slug: "black-garlic"
 section: "ingredients"
 category: "Spreads, Jams & Honey"
 board_role: "Sweet aged garlic"
-role_group: "Savoury condiments"
+role_group: "Savory condiments"
 excerpt: "Black garlic is regular garlic aged in warm, humid heat for three to six weeks until the cloves turn black, soft and sweet. It isn't fermented: slow browning reactions do the work. It tastes like balsamic, molasses and dried plum, with almost no garlic bite."
 date: 2026-10-13
 updated: 2026-11-01

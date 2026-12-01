@@ -5,7 +5,7 @@ section: "ingredients"
 category: "Pickles, Olives & Briny"
 board_role: "Concentrated umami"
 role_group: "Peppers & briny"
-excerpt: "Chewy, intensely savoury and very sweet — the most concentrated vegetable you can put on a board. Buy them in oil, never dry in a bag."
+excerpt: "Chewy, intensely savory and very sweet — the most concentrated vegetable you can put on a board. Buy them in oil, never dry in a bag."
 date: 2026-09-07
 updated: 2026-09-07
 price_tier: "$$"
@@ -21,7 +21,7 @@ faq: "[{"question": "Oil-packed or dry sun-dried tomatoes?", "answer": "Oil-pack
 ## The short version
 
 Tomatoes dried until they're a fraction of their size, which concentrates
-everything — sugar, acid and glutamate. On a board they're the most savoury
+everything — sugar, acid and glutamate. On a board they're the most savory
 vegetable available, and they behave more like a cured meat than a salad. Buy
 them packed in oil; the dry ones in bags need rehydrating and are rarely worth it.
 
@@ -31,12 +31,12 @@ Plum tomatoes halved, salted and dried in the sun or in a dehydrator, then eithe
 packed in olive oil with herbs or sold dry. Oil-packed versions are soft and ready
 to eat; dry ones are leathery and need soaking.
 
-**Taste:** intensely sweet, acidic and savoury, with a salty edge
+**Taste:** intensely sweet, acidic and savory, with a salty edge
 **Texture:** chewy and dense, softer when oil-packed
 **Look:** deep brick red, wrinkled, glossy with oil
 
 The mechanism is glutamate concentration. Tomatoes are naturally high in free
-glutamate — the compound behind savouriness — and drying multiplies it several
+glutamate — the compound behind savoriness — and drying multiplies it several
 times over. That's why a sun-dried tomato reads as meaty rather than vegetal, and
 why it works on a vegetarian board where you'd otherwise miss the salami.
 
@@ -44,12 +44,12 @@ why it works on a vegetarian board where you'd otherwise miss the salami.
 
 | Pair it with | Why it works |
 |---|---|
-| **Fresh goat cheese** | Chalky lactic tang against dense sweet-savoury chew. The classic, and it works because neither has any moisture in common. |
+| **Fresh goat cheese** | Chalky lactic tang against dense sweet-savory chew. The classic, and it works because neither has any moisture in common. |
 | **Fresh mozzarella** | Very mild milk with a very intense tomato — the caprese logic, concentrated. |
 | **Manchego** | Salt and nuttiness against sugar and umami. |
 | **Prosciutto** | Two concentrated, chewy, salty things. Surprisingly good. |
 | **Baguette and focaccia** | The oil they're packed in is a dressing; bread is what carries it. |
-| **Pesto and basil** | The Italian flavour set. Relevant if the board leans that way. |
+| **Pesto and basil** | The Italian flavor set. Relevant if the board leans that way. |
 
 **Skip it with:** delicate bloomy cheeses. Sun-dried tomatoes are loud and sweet.
 

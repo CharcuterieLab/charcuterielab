@@ -3896,7 +3896,7 @@
    },
    "serve": "Neat or with a few drops of water, in a small pour. Room temperature, never over ice for a pairing.",
    "answer": "Whisky goes best with aged cheddar, aged gouda, stilton, dark chocolate and candied pecans. Whisky is far stronger than wine, so pair it with cheese that has age, salt and crystal crunch — anything soft or delicate disappears underneath it.",
-   "intro": "Whisky is the hardest drink on a board to get right, because it arrives at roughly three times the strength of wine and most cheese simply surrenders to it. The cheeses that survive have two things in common: age and salt. A two-year cheddar, an aged gouda or a hard alpine wheel all have concentrated flavour and tyrosine crystals that give the palate something to push back with, and the long finish on a good malt then has somewhere to go. Pour small — an ounce is plenty — and give people water alongside, because palate fatigue arrives much faster than it does with wine. If the whisky is peated, treat the smoke as an ingredient in its own right and pair it like you would a smoked meat.",
+   "intro": "Whisky is the hardest drink on a board to get right, because it arrives at roughly three times the strength of wine and most cheese simply surrenders to it. The cheeses that survive have two things in common: age and salt. A two-year cheddar, an aged gouda or a hard alpine wheel all have concentrated flavor and tyrosine crystals that give the palate something to push back with, and the long finish on a good malt then has somewhere to go. Pour small — an ounce is plenty — and give people water alongside, because palate fatigue arrives much faster than it does with wine. If the whisky is peated, treat the smoke as an ingredient in its own right and pair it like you would a smoked meat.",
    "matches": [
     {
      "s": "aged-cheddar",
@@ -3925,7 +3925,7 @@
     },
     {
      "s": "stilton",
-     "why": "The traditional British pairing. Blue salt against whisky sweetness, and the mould handles the alcohol better than any soft cheese.",
+     "why": "The traditional British pairing. Blue salt against whisky sweetness, and the mold handles the alcohol better than any soft cheese.",
      "rule": "salt-sweet"
     },
     {
@@ -3935,7 +3935,7 @@
     },
     {
      "s": "dark-chocolate",
-     "why": "70% and up. Bitter cocoa and cask char are the same flavour family, which is why the pairing feels seamless.",
+     "why": "70% and up. Bitter cocoa and cask char are the same flavor family, which is why the pairing feels seamless.",
      "rule": "salt-sweet"
     },
     {

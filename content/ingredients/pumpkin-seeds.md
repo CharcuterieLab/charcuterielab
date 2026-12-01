@@ -21,7 +21,7 @@ faq: "[{"question": "What's the difference between pepitas and pumpkin seeds?", 
 ## The short version
 
 The nut-free board's crunch. Pepitas — hulled green pumpkin seeds — cost almost
-nothing, toast in three minutes, and add both texture and colour. They're also the
+nothing, toast in three minutes, and add both texture and color. They're also the
 right scatter for a goat cheese log when someone at the table has a nut allergy.
 
 ## What it is
@@ -76,7 +76,7 @@ everything.
 | **Chilli-lime pepitas** | Trader Joe's, Mexican markets | Ready-spiced and very good. |
 | **Whole in-shell pumpkin seeds** | Grocery, autumn | Chewier and more work. A different ingredient. |
 
-**Label check:** pepitas should be bright green and smell clean. Dull, greyish
+**Label check:** pepitas should be bright green and smell clean. Dull, grayish
 seeds are old and will taste of oil.
 
 **Skip:** anything that smells faintly of paint — that's rancidity.

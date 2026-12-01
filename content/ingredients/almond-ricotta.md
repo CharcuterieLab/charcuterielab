@@ -15,7 +15,7 @@ allergens: ["tree nuts"]
 tags: ["cheese", "plant-based", "vegan", "dairy-free"]
 pairs_with: ["cashew-cheese", "vegan-cream-cheese", "ricotta", "crostini", "olive-oil", "figs", "peaches", "hot-honey", "almonds", "pistachios"]
 avoid_with: ["dairy-cheese-comparisons"]
-faq: "[{"question": "Is almond ricotta like real ricotta?", "answer": "Closer than most plant-based substitutes, because almonds don't blend completely smooth and the graininess reads as ricotta-like."}, {"question": "Can I make it at home?", "answer": "Yes, easily. Soak blanched almonds, blend with lemon, salt, water and olive oil. Twenty minutes."}, {"question": "Why blanched almonds?", "answer": "The skins make it grey and slightly bitter. Blanched almonds give a white, clean-tasting result."}, {"question": "Does it contain nuts?", "answer": "Yes — almonds. It's dairy-free, not allergen-free."}, {"question": "How much per person?", "answer": "1–2 oz, seasoned and served with crostini."}]"
+faq: "[{"question": "Is almond ricotta like real ricotta?", "answer": "Closer than most plant-based substitutes, because almonds don't blend completely smooth and the graininess reads as ricotta-like."}, {"question": "Can I make it at home?", "answer": "Yes, easily. Soak blanched almonds, blend with lemon, salt, water and olive oil. Twenty minutes."}, {"question": "Why blanched almonds?", "answer": "The skins make it gray and slightly bitter. Blanched almonds give a white, clean-tasting result."}, {"question": "Does it contain nuts?", "answer": "Yes — almonds. It's dairy-free, not allergen-free."}, {"question": "How much per person?", "answer": "1–2 oz, seasoned and served with crostini."}]"
 ---
 
 ## The short version
@@ -77,7 +77,7 @@ top.
 
 | Product | Where | Notes |
 |---|---|---|
-| **Blanched almonds** | Any grocery, baking aisle | The homemade route, and the best one. Blanched matters — skins make it grey and bitter. |
+| **Blanched almonds** | Any grocery, baking aisle | The homemade route, and the best one. Blanched matters — skins make it gray and bitter. |
 | **Kite Hill almond milk ricotta** | Whole Foods, most grocery | The most widely available packaged version. Decent. |
 | **Kite Hill almond milk cream cheese style** | Whole Foods, grocery | The firmer sibling. Good for spreading on crackers. |
 | **Miyoko's cashew products** | Whole Foods, Target | Richer and tangier — see cashew cheese. |
@@ -102,7 +102,7 @@ Yes, easily. Soak blanched almonds, blend with lemon, salt, water and olive
 oil. Twenty minutes.
 
 **Why blanched almonds?**
-The skins make it grey and slightly bitter. Blanched almonds give a white,
+The skins make it gray and slightly bitter. Blanched almonds give a white,
 clean-tasting result.
 
 **Does it contain nuts?**

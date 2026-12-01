@@ -5,7 +5,7 @@ section: "ingredients"
 category: "Cheese"
 board_role: "Herbal goat cheese"
 role_group: "Goat & sheep"
-excerpt: "A Catalan goat cheese under a velvet-grey mold rind. Tastes of hazelnut and wet forest — and it was revived from extinction in the 1980s."
+excerpt: "A Catalan goat cheese under a velvet-gray mold rind. Tastes of hazelnut and wet forest — and it was revived from extinction in the 1980s."
 date: 2026-09-07
 updated: 2026-09-07
 price_tier: "$$"
@@ -15,12 +15,12 @@ allergens: ["dairy"]
 tags: ["cheese", "spanish", "goat", "underrated"]
 pairs_with: ["ossau-iraty", "manchego", "drunken-goat", "rosemary-crackers", "jamon-serrano", "membrillo", "marcona-almonds", "figs", "grapes", "honey"]
 avoid_with: ["blue-cheese", "everything-crackers"]
-faq: "[{"question": "Is the grey rind safe to eat?", "answer": "Yes — it's a natural Penicillium mold rind, deliberately developed. It's edible but chalky, and most people trim it."}, {"question": "What does Garrotxa taste like?", "answer": "Hazelnut, fresh herbs and damp forest floor, with a mild goat tang. Subtler than most goat cheeses."}, {"question": "Is it a rare cheese?", "answer": "It nearly died out and was revived in the 1980s. It's now made by several Catalan producers and reasonably available at good US counters."}, {"question": "How is it different from French goat cheese?", "answer": "Firmer and less acidic, with herbal and nutty notes rather than lemony tang."}, {"question": "How much per person?", "answer": "1–1.5 oz."}]"
+faq: "[{"question": "Is the gray rind safe to eat?", "answer": "Yes — it's a natural Penicillium mold rind, deliberately developed. It's edible but chalky, and most people trim it."}, {"question": "What does Garrotxa taste like?", "answer": "Hazelnut, fresh herbs and damp forest floor, with a mild goat tang. Subtler than most goat cheeses."}, {"question": "Is it a rare cheese?", "answer": "It nearly died out and was revived in the 1980s. It's now made by several Catalan producers and reasonably available at good US counters."}, {"question": "How is it different from French goat cheese?", "answer": "Firmer and less acidic, with herbal and nutty notes rather than lemony tang."}, {"question": "How much per person?", "answer": "1–1.5 oz."}]"
 ---
 
 ## The short version
 
-A semi-firm Catalan goat cheese covered in a soft grey-blue mold rind that
+A semi-firm Catalan goat cheese covered in a soft gray-blue mold rind that
 looks like velvet. It tastes of hazelnut, fresh herbs and damp forest floor.
 Almost nobody outside Spain knows it, and it's one of the best-value cheeses at
 any good counter.
@@ -35,10 +35,10 @@ rind.
 
 **Taste:** hazelnut, fresh herbs, damp earth, mild goat tang
 **Texture:** semi-firm, smooth, dense, slightly springy
-**Look:** bright white paste under a thick velvet grey-blue rind
+**Look:** bright white paste under a thick velvet gray-blue rind
 
 The mold rind is the mechanism. Unlike a bloomy white rind, which softens the
-paste beneath, Garrotxa's grey mold sits on a firm cheese and contributes
+paste beneath, Garrotxa's gray mold sits on a firm cheese and contributes
 aroma rather than texture — those herbal, forest-floor notes come from the rind
 inward. It's why the cheese smells more complex than a plain aged goat cheese
 tastes.
@@ -60,11 +60,11 @@ herbal, and both bury it.
 
 ## How to prep it for the board
 
-1. **Cut wedges with the grey rind attached.** The velvet rind against stark
+1. **Cut wedges with the gray rind attached.** The velvet rind against stark
    white paste is a genuinely striking cross-section.
 2. **Temper 30 minutes** — the herbal notes are muted cold.
 3. **Serve 1–1.5 oz per person.**
-4. **Point out the rind.** People assume grey mold means spoilage; it's a
+4. **Point out the rind.** People assume gray mold means spoilage; it's a
    deliberate natural rind and it's part of the flavor.
 5. **Trim the rind before eating** — it's edible but chalky, and most people
    prefer it off.
@@ -83,15 +83,15 @@ herbal, and both bury it.
 | **Ossau-Iraty** | Cheese counters | The French Basque sheep alternative — see its own page. |
 | **Manchego** | Most grocery | The default Spanish cheese if Garrotxa isn't stocked. |
 
-**Label check:** a thick, even, velvety grey rind. Patchy or cracked rind means
+**Label check:** a thick, even, velvety gray rind. Patchy or cracked rind means
 the wheel has dried out.
 
-**Skip:** trimming the rind before it reaches the board. The grey-on-white
+**Skip:** trimming the rind before it reaches the board. The gray-on-white
 cross-section is half of why you bought it.
 
 ## Quick FAQ
 
-**Is the grey rind safe to eat?**
+**Is the gray rind safe to eat?**
 Yes — it's a natural *Penicillium* mold rind, deliberately developed. It's
 edible but chalky, and most people trim it.
 

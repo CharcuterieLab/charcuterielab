@@ -40,7 +40,7 @@ water.
 Osmosis is the mechanism, and it's why this works without heat or smoke. Salt
 and sugar draw water out of the flesh and firm the proteins, which both
 preserves the fish and changes its texture from raw to sliceable. Dill is
-flavour only — the cure does the work.
+flavor only — the cure does the work.
 
 ## What it pairs with — and why
 
@@ -82,7 +82,7 @@ delicate than smoked salmon because there's no smoke to give it weight.
 | **Cold-smoked salmon** | Grocery, Whole Foods | The smoked alternative — see its own page. |
 | **Smoked trout** | Whole Foods, specialty | Cheaper and milder — see its own page. |
 
-**Label check:** salmon, salt, sugar, dill. Anything with smoke flavouring
+**Label check:** salmon, salt, sugar, dill. Anything with smoke flavoring
 isn't gravlax.
 
 **Skip:** buying it if you have three days. Homemade gravlax is one of the few

@@ -73,7 +73,7 @@ on any board.
 |---|---|---|
 | **Champagne grapes** | Farmers markets, upscale grocers, late summer | The real thing. Short season, buy on sight. |
 | **Small black seedless grapes** | Any grocery | The year-round substitute. Not as small, still good. |
-| **Muscat grapes** | Specialty, autumn | Larger but intensely floral. A genuine upgrade in flavour. |
+| **Muscat grapes** | Specialty, autumn | Larger but intensely floral. A genuine upgrade in flavor. |
 | **Concord grapes** | Farmers markets, autumn | Slip-skin and very aromatic. Seedy but memorable. |
 | **Dried Zante currants** | Any grocery, baking aisle | The same fruit dried. Useful when the fresh ones are gone. |
 

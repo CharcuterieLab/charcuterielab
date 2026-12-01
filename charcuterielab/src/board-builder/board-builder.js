@@ -983,7 +983,7 @@ async function share(kind) {
   if (kind === "native") {
     try {
       await navigator.share({ title: "My charcuterie board", text: `The board I built for ${peopleText(state.guests)} on Charcuterie Lab`, url });
-    } catch (e) { /* cancelled */ }
+    } catch (e) { /* canceled */ }
     return;
   }
   try {

@@ -29,7 +29,7 @@ the reputation and the cheese is the widest of anything in this section.
 Limburger originated in the Duchy of Limburg, in what's now Belgium, and is
 now made mostly in Germany and Wisconsin. The rind is washed with brine
 containing *Brevibacterium linens*, which is the same bacterium that lives on
-human skin and produces foot odour. That's not a metaphor — it's the identical
+human skin and produces foot odor. That's not a metaphor — it's the identical
 organism producing identical compounds.
 
 **Taste:** mild, beefy, savory, faintly sweet, much gentler than the aroma

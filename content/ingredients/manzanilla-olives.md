@@ -50,7 +50,7 @@ efficiently for the price.
 | **Chorizo** | Paprika and fat cut by acid and salt. |
 | **Marcona almonds** | The full Spanish bar plate — olive, almond, cheese, ham. |
 | **Idiazábal** | Smoked sheep cheese and slightly smoky olive; the notes overlap. |
-| **Fino sherry and vermouth** | Both are dry, saline and slightly oxidised — the same flavour register the olive's fermented brine sits in. |
+| **Fino sherry and vermouth** | Both are dry, saline and slightly oxidized — the same flavor register the olive's fermented brine sits in. |
 
 **Skip it with:** delicate fresh cheeses. Manzanillas are tangier than they look.
 
@@ -71,8 +71,8 @@ efficiently for the price.
 
 | Product | Where | Notes |
 |---|---|---|
-| **Anchovy-stuffed Manzanilla** | Spanish delis, Whole Foods, olive bars | The best version. Salty, savoury, cheap. |
-| **Manzanilla with pits** | Grocery, olive bars | Firmer and more flavourful than pitted. |
+| **Anchovy-stuffed Manzanilla** | Spanish delis, Whole Foods, olive bars | The best version. Salty, savory, cheap. |
+| **Manzanilla with pits** | Grocery, olive bars | Firmer and more flavorful than pitted. |
 | **Pimento-stuffed Manzanilla** | Any grocery | The supermarket standard. Fine, and the red looks good. |
 | **Gordal olives** | Spanish delis | The other Spanish board olive — much larger, meatier, milder. |
 | **Manzanilla with garlic or almond** | Olive bars | Both good. Almond-stuffed is excellent with sherry. |

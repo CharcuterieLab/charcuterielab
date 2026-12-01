@@ -15,22 +15,22 @@ allergens: []
 tags: ["olives", "italian", "puglia", "unique", "crowd-pleaser"]
 pairs_with: ["burrata", "prosciutto-di-parma", "manchego", "fresh-mozzarella", "marcona-almonds", "ricotta"]
 avoid_with: []
-faq: "[{"question": "Why are Cerignola olives so big?", "answer": "It's the variety — Bella di Cerignola from Puglia grows to plum size naturally."}, {"question": "Are the red ones natural?", "answer": "No. Red Cerignolas are dyed with vegetable colouring. Green and black are natural."}, {"question": "Are they salty?", "answer": "Only mildly. They're cured briefly, so they're crisp and buttery rather than briny."}, {"question": "What cheese goes with Cerignola olives?", "answer": "Burrata, fresh mozzarella, manchego and fresh ricotta — mild cheeses that suit a mild olive."}, {"question": "How many per person?", "answer": "Two or three. They're large enough that an ounce is a small number."}]"
+faq: "[{"question": "Why are Cerignola olives so big?", "answer": "It's the variety — Bella di Cerignola from Puglia grows to plum size naturally."}, {"question": "Are the red ones natural?", "answer": "No. Red Cerignolas are dyed with vegetable coloring. Green and black are natural."}, {"question": "Are they salty?", "answer": "Only mildly. They're cured briefly, so they're crisp and buttery rather than briny."}, {"question": "What cheese goes with Cerignola olives?", "answer": "Burrata, fresh mozzarella, manchego and fresh ricotta — mild cheeses that suit a mild olive."}, {"question": "How many per person?", "answer": "Two or three. They're large enough that an ounce is a small number."}]"
 ---
 
 ## The short version
 
 Cerignolas are the size of a small plum — two or three fill a hand. They're mild,
-crisp and only lightly salty, and they come in three colours: bright green,
+crisp and only lightly salty, and they come in three colors: bright green,
 purple-black, and a startling red that's dyed. On a board they're a visual
-ingredient first and a flavour ingredient second, and there's nothing wrong with
+ingredient first and a flavor ingredient second, and there's nothing wrong with
 that.
 
 ## What it is
 
 The Bella di Cerignola variety from Puglia, harvested large and cured briefly in
 mild brine. **Green** is the standard and the best; **black** is the same olive
-ripened; **red** is dyed with vegetable colouring and sold mostly for looks. All
+ripened; **red** is dyed with vegetable coloring and sold mostly for looks. All
 are sold with pits.
 
 **Taste:** mild, buttery, faintly sweet, lightly salty
@@ -39,7 +39,7 @@ are sold with pits.
 
 The mechanism is scale. An olive this size changes how the bowl reads — it looks
 generous rather than fiddly, and a guest takes one rather than a handful. The mild
-cure means the flavour doesn't have to carry the ingredient; the size does.
+cure means the flavor doesn't have to carry the ingredient; the size does.
 
 ## What it pairs with — and why
 
@@ -52,7 +52,7 @@ cure means the flavour doesn't have to carry the ingredient; the size does.
 | **Fresh ricotta** | Very mild things together, where the olive's brine is the only sharp note. |
 | **Vermouth and aperitivo drinks** | Its actual purpose in Italy. |
 
-**Skip it with:** strongly flavoured blue cheeses. A Cerignola has nothing to
+**Skip it with:** strongly flavored blue cheeses. A Cerignola has nothing to
 fight back with.
 
 ## How to prep it for the board
@@ -79,7 +79,7 @@ fight back with.
 | **Bella di Cerignola (DOP)** | Italian specialty | The protected designation. Best quality. |
 | **Marinated Cerignola** | Olive bars | Herb and citrus versions. The best way to buy them. |
 
-**Label check:** the red ones are coloured — check the ingredients if that
+**Label check:** the red ones are colored — check the ingredients if that
 matters to you or a guest.
 
 **Skip:** pitted Cerignolas. They lose their crispness, which is the whole point.
@@ -90,7 +90,7 @@ matters to you or a guest.
 It's the variety — Bella di Cerignola from Puglia grows to plum size naturally.
 
 **Are the red ones natural?**
-No. Red Cerignolas are dyed with vegetable colouring. Green and black are natural.
+No. Red Cerignolas are dyed with vegetable coloring. Green and black are natural.
 
 **Are they salty?**
 Only mildly. They're cured briefly, so they're crisp and buttery rather than

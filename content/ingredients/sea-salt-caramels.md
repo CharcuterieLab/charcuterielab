@@ -22,7 +22,7 @@ faq: "[{"question": "Do salted caramels go with cheese?", "answer": "With aged c
 
 Soft caramel with flaky salt on top. It's the least surprising thing in this
 category and the most reliably eaten — everybody likes salted caramel, and on a
-board it bridges the savoury half and the sweet half better than plain chocolate
+board it bridges the savory half and the sweet half better than plain chocolate
 does. Unwrap them; a bowl of wrappers looks like a checkout counter.
 
 ## What it is
@@ -32,7 +32,7 @@ sea salt. The French *caramel au beurre salé* from Brittany is the origin —
 made with salted butter rather than salted on top. Soft caramels are the board
 version; hard toffee is a different product.
 
-**Taste:** deep caramelised sugar, butter, cream, salt
+**Taste:** deep caramelized sugar, butter, cream, salt
 **Texture:** soft, chewy, yielding
 **Look:** amber-brown squares topped with visible salt flakes
 
@@ -49,11 +49,11 @@ built into the confection.
 | **Dark chocolate** | Bitter against sweet, hard against soft. The two halves of the dessert corner. |
 | **Aged cheddar** | Genuinely good and rarely tried — sharp crystalline cheese against soft salted sugar. |
 | **Pecans and toasted nuts** | Caramel and pecan is a fixed pairing. The nut supplies the crunch. |
-| **Medjool dates** | Both caramel-flavoured and both soft. Doubling down works. |
+| **Medjool dates** | Both caramel-flavored and both soft. Doubling down works. |
 | **Flaky sea salt** | Add more if the caramels are under-salted. Most are. |
 | **Coffee and dessert wine** | Coffee's bitterness cuts the butterfat; a sweet wine matches the caramel rather than fighting it. |
 
-**Skip it with:** cured meat and savoury cheese, other than the cheddar
+**Skip it with:** cured meat and savory cheese, other than the cheddar
 exception above.
 
 ## How to prep it for the board

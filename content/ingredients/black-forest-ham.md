@@ -30,9 +30,9 @@ common with it.
 Schwarzwälder Schinken PGI is boned pork leg, dry-salted with garlic,
 coriander, juniper and pepper, cured for weeks, then cold-smoked over fir
 brush for several more, then aged. The smoke and the seasoning darken the
-exterior to near-black — the name describes the ham's colour and its home.
+exterior to near-black — the name describes the ham's color and its home.
 
-**Taste:** smoky, juniper-scented, savoury, firm salt
+**Taste:** smoky, juniper-scented, savory, firm salt
 **Texture:** firm and dense, drier than prosciutto, chewy at thicker cuts
 **Look:** deep red muscle, white fat, a distinctly dark to black rind
 

@@ -15,7 +15,7 @@ allergens: []
 tags: ["balkan", "peppers", "vegan", "budget", "dips"]
 pairs_with: ["fresh-chevre", "feta", "kielbasa", "sourdough", "roasted-red-peppers", "halloumi"]
 avoid_with: []
-faq: "[{"question": "What does ajvar taste like?", "answer": "Sweet roasted pepper with smoke and a little acid. Closer to a thick pepper relish than to a tomato sauce."}, {"question": "Is ajvar spicy?", "answer": "Mild ajvar is the default and is not spicy at all. Hot ajvar — ljuta — has chili added and is clearly labelled."}, {"question": "What is the difference between ajvar and pindjur?", "answer": "Pindjur adds tomato and is usually chunkier. Ajvar is peppers and aubergine, and smoother."}, {"question": "What cheese goes with ajvar?", "answer": "Fresh goat cheese and feta. Salty white cheese against sweet roasted pepper is the whole idea."}, {"question": "How much per person?", "answer": "About three-quarters of an ounce. It is a spread, so people take more of it than they think."}]"
+faq: "[{"question": "What does ajvar taste like?", "answer": "Sweet roasted pepper with smoke and a little acid. Closer to a thick pepper relish than to a tomato sauce."}, {"question": "Is ajvar spicy?", "answer": "Mild ajvar is the default and is not spicy at all. Hot ajvar — ljuta — has chili added and is clearly labeled."}, {"question": "What is the difference between ajvar and pindjur?", "answer": "Pindjur adds tomato and is usually chunkier. Ajvar is peppers and aubergine, and smoother."}, {"question": "What cheese goes with ajvar?", "answer": "Fresh goat cheese and feta. Salty white cheese against sweet roasted pepper is the whole idea."}, {"question": "How much per person?", "answer": "About three-quarters of an ounce. It is a spread, so people take more of it than they think."}]"
 ---
 
 ## The short version
@@ -46,7 +46,7 @@ spoonful of ajvar reads as a whole cooked dish rather than a condiment.
 |---|---|
 | **Fresh goat cheese** | Chalky lactic tang against sweet smoke. The single most reliable thing to do with ajvar. |
 | **Feta** | Salt against sugar, with the brine cutting the oil. The Balkan plate, essentially. |
-| **Kielbasa and smoked sausage** | Smoked meat and smoked pepper are the same idea twice. It works because both are savoury rather than sweet. |
+| **Kielbasa and smoked sausage** | Smoked meat and smoked pepper are the same idea twice. It works because both are savory rather than sweet. |
 | **Sourdough and rustic bread** | Ajvar was invented to go on bread. A thick slice is still the best delivery. |
 | **Roasted red peppers** | Doubling down. The whole pepper beside the spread version reads as deliberate. |
 | **Halloumi** | Squeaky salt against sweetness, and the oil in the ajvar keeps the cheese from feeling dry. |
@@ -71,7 +71,7 @@ spoonful of ajvar reads as a whole cooked dish rather than a condiment.
 | Product | Where | Notes |
 |---|---|---|
 | **Mild ajvar (blago)** | Balkan and Eastern European grocers | The default. Sweet, smoky, no heat. |
-| **Hot ajvar (ljuta)** | Balkan grocers | Chili added. Clearly labelled and genuinely warm. |
+| **Hot ajvar (ljuta)** | Balkan grocers | Chili added. Clearly labeled and genuinely warm. |
 | **Homemade / market ajvar** | Farmers markets, delis | Coarser and much better. Buy it when you see it. |
 | **Pindjur** | Balkan grocers | Ajvar's chunkier cousin with tomato. A different spread, worth knowing. |
 | **Supermarket own-brand** | Larger grocery chains | Thinner and sweeter. Fine, but drain the oil off the top. |
@@ -89,7 +89,7 @@ than to a tomato sauce.
 
 **Is ajvar spicy?**
 Mild ajvar is the default and is not spicy at all. Hot ajvar — ljuta — has chili
-added and is clearly labelled.
+added and is clearly labeled.
 
 **What is the difference between ajvar and pindjur?**
 Pindjur adds tomato and is usually chunkier. Ajvar is peppers and aubergine, and

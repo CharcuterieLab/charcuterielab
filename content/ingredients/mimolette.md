@@ -5,7 +5,7 @@ section: "ingredients"
 category: "Cheese"
 board_role: "Visual showpiece"
 role_group: "Aged & hard"
-excerpt: "A bright orange French cheese with a cratered grey rind made by cheese mites. Strange to look at, sweet and nutty to eat, and a guaranteed conversation."
+excerpt: "A bright orange French cheese with a cratered gray rind made by cheese mites. Strange to look at, sweet and nutty to eat, and a guaranteed conversation."
 date: 2026-09-07
 updated: 2026-09-07
 price_tier: "$$$"
@@ -15,12 +15,12 @@ allergens: ["dairy"]
 tags: ["cheese", "french", "aged", "showpiece"]
 pairs_with: ["aged-gouda", "edam", "aged-cheddar", "whole-wheat-crackers", "dark-chocolate", "dried-apricots", "hazelnuts", "walnuts"]
 avoid_with: ["delicate-fresh-cheese"]
-faq: "[{"question": "Are there really mites in the rind?", "answer": "Yes — cheese mites are deliberately introduced to aerate the surface during aging. They're brushed off before sale, and you trim the rind anyway."}, {"question": "Is it safe to eat?", "answer": "Yes. It's been made this way for centuries. Trim the rind and eat the paste."}, {"question": "Why is it orange?", "answer": "Annatto, a natural colouring from achiote seeds — the same thing used in orange cheddar."}, {"question": "What does it taste like?", "answer": "Butterscotch and toasted hazelnut, salty, with crystals in the aged version. Close to a very good aged gouda."}, {"question": "How much per person?", "answer": "About 1 oz. It's dense and rich."}]"
+faq: "[{"question": "Are there really mites in the rind?", "answer": "Yes — cheese mites are deliberately introduced to aerate the surface during aging. They're brushed off before sale, and you trim the rind anyway."}, {"question": "Is it safe to eat?", "answer": "Yes. It's been made this way for centuries. Trim the rind and eat the paste."}, {"question": "Why is it orange?", "answer": "Annatto, a natural coloring from achiote seeds — the same thing used in orange cheddar."}, {"question": "What does it taste like?", "answer": "Butterscotch and toasted hazelnut, salty, with crystals in the aged version. Close to a very good aged gouda."}, {"question": "How much per person?", "answer": "About 1 oz. It's dense and rich."}]"
 ---
 
 ## The short version
 
-A hard French cheese the color of a basketball, with a grey, pitted, moon-like
+A hard French cheese the color of a basketball, with a gray, pitted, moon-like
 rind. It tastes of butterscotch and toasted hazelnut and it's the single most
 striking thing you can put on a board. The rind's texture is made by living
 mites, which is either a selling point or something to mention afterwards.
@@ -30,15 +30,15 @@ mites, which is either a selling point or something to mention afterwards.
 Mimolette was made in Lille in the 1600s, reportedly so France would have its
 own version of Dutch Edam. The orange comes from annatto. As it ages, cheese
 mites are deliberately introduced to the rind — they burrow, aerate the surface
-and help the cheese breathe, leaving the cratered grey exterior.
+and help the cheese breathe, leaving the cratered gray exterior.
 
 **Taste:** butterscotch, hazelnut, salty, faintly fruity
 **Texture:** very hard, dry, crumbles into shards, crystalline when old
-**Look:** vivid orange paste, grey pitted rind like a small moon
+**Look:** vivid orange paste, gray pitted rind like a small moon
 
-Colour contrast is the mechanism on a board, and it's worth being honest that
+Color contrast is the mechanism on a board, and it's worth being honest that
 this is mostly a visual choice. Almost nothing on a charcuterie board is
-orange, and almost nothing has a grey rind. A wedge of Mimolette does more for
+orange, and almost nothing has a gray rind. A wedge of Mimolette does more for
 how a board photographs than any garnish, and it happens to taste very good.
 
 ## What it pairs with — and why
@@ -59,7 +59,7 @@ Mimolette is already sweet and doesn't need more.
 ## How to prep it for the board
 
 1. **Break it into shards**, don't slice. It's very hard and it fractures.
-2. **Leave the rind visible on some pieces.** The grey crater texture against
+2. **Leave the rind visible on some pieces.** The gray crater texture against
    orange paste is the whole visual point.
 3. **Temper 30 minutes** — cold, it's hard enough to be difficult.
 4. **Serve about 1 oz per person.** It's dense and intense.
@@ -95,7 +95,7 @@ aging. They're brushed off before sale, and you trim the rind anyway.
 Yes. It's been made this way for centuries. Trim the rind and eat the paste.
 
 **Why is it orange?**
-Annatto, a natural colouring from achiote seeds — the same thing used in orange
+Annatto, a natural coloring from achiote seeds — the same thing used in orange
 cheddar.
 
 **What does it taste like?**

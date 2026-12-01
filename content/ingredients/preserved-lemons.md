@@ -15,7 +15,7 @@ allergens: []
 tags: ["moroccan", "north-african", "citrus", "vegan", "mezze"]
 pairs_with: ["labneh", "harissa", "castelvetrano-olives", "feta", "hummus", "marinated-artichokes"]
 avoid_with: []
-faq: "[{"question": "Do you eat the whole preserved lemon?", "answer": "You eat the rind. Most cooks scrape out and discard the salty pulp, then rinse and slice the peel."}, {"question": "Are preserved lemons very salty?", "answer": "Yes, straight from the jar. Rinsing them briefly under cold water fixes it without losing the flavour."}, {"question": "What do they taste like?", "answer": "Intensely lemony but not sour, with the bitterness gone and a soft, almost floral saltiness in its place."}, {"question": "Can I make them at home?", "answer": "Yes. Quarter lemons, pack them with a lot of coarse salt and their own juice, and leave them a month at room temperature."}, {"question": "How much per person?", "answer": "A quarter ounce, chopped fine. A little goes a long way."}]"
+faq: "[{"question": "Do you eat the whole preserved lemon?", "answer": "You eat the rind. Most cooks scrape out and discard the salty pulp, then rinse and slice the peel."}, {"question": "Are preserved lemons very salty?", "answer": "Yes, straight from the jar. Rinsing them briefly under cold water fixes it without losing the flavor."}, {"question": "What do they taste like?", "answer": "Intensely lemony but not sour, with the bitterness gone and a soft, almost floral saltiness in its place."}, {"question": "Can I make them at home?", "answer": "Yes. Quarter lemons, pack them with a lot of coarse salt and their own juice, and leave them a month at room temperature."}, {"question": "How much per person?", "answer": "A quarter ounce, chopped fine. A little goes a long way."}]"
 ---
 
 ## The short version
@@ -23,7 +23,7 @@ faq: "[{"question": "Do you eat the whole preserved lemon?", "answer": "You eat 
 Lemons quartered, buried in salt and left for a month. The salt breaks down the
 pith, so the bitterness vanishes and the rind turns soft and translucent. What is
 left tastes more of lemon than a lemon does, without any of the sourness. Chopped
-fine over labneh or olives, a teaspoon lifts the whole savoury half of a board.
+fine over labneh or olives, a teaspoon lifts the whole savory half of a board.
 
 ## What it is
 
@@ -38,7 +38,7 @@ pulp is usually discarded; the peel is the ingredient.
 The mechanism is salt breaking down pith. Lemon bitterness lives in the white
 albedo, and a month in high-salt brine degrades those compounds while the aromatic
 oils in the outer peel survive. The result is the top note of a lemon without the
-sharpness or the bitterness — a flavour you cannot get any other way.
+sharpness or the bitterness — a flavor you cannot get any other way.
 
 ## What it pairs with — and why
 
@@ -48,10 +48,10 @@ sharpness or the bitterness — a flavour you cannot get any other way.
 | **Harissa** | Both Maghrebi staples. The lemon's salt-brightness stops the harissa reading as only heat. |
 | **Castelvetrano olives** | Buttery green olives tossed with chopped preserved lemon is a two-minute upgrade on the best olive there is. |
 | **Feta** | Salt on salt works when the second salt brings citrus with it. |
-| **Hummus** | Solves the flatness problem better than more lemon juice does, because it adds oil flavour as well as acid. |
+| **Hummus** | Solves the flatness problem better than more lemon juice does, because it adds oil flavor as well as acid. |
 | **Marinated artichokes** | Both oily and both a little bitter. The lemon ties them together. |
 
-**Skip it with:** sweet preserves and dessert items. This is a savoury seasoning.
+**Skip it with:** sweet preserves and dessert items. This is a savory seasoning.
 
 ## How to prep it for the board
 
@@ -88,7 +88,7 @@ slice the peel.
 
 **Are preserved lemons very salty?**
 Yes, straight from the jar. Rinsing them briefly under cold water fixes it without
-losing the flavour.
+losing the flavor.
 
 **What do they taste like?**
 Intensely lemony but not sour, with the bitterness gone and a soft, almost floral

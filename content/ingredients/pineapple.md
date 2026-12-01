@@ -49,7 +49,7 @@ cleanly: it's doing chemistry, not just contrast.
 | **Prosciutto and coppa** | Fatty cured pork is what pineapple is best at. Pineapple and ham is a cliché because it works. |
 | **Aged gouda** | Caramel notes plus tropical sugar; the cheese is dry enough to stand up. |
 | **Chilli and lime** | Tajín on pineapple is a legitimate board move — salt and heat against sugar. |
-| **Grilled, with blue cheese** | Grilling deactivates the enzyme and caramelises the sugar. Then it works with soft cheese. |
+| **Grilled, with blue cheese** | Grilling deactivates the enzyme and caramelizes the sugar. Then it works with soft cheese. |
 
 **Skip it with:** burrata, fresh mozzarella, ricotta, and brie. The enzyme
 degrades them and the acid drowns them.
@@ -78,7 +78,7 @@ degrades them and the acid drowns them.
 | **Canned rings in juice** | Any grocery | Bromelain is destroyed by canning, so these are safe near soft cheese. Blot hard. |
 
 **Label check:** smell the base. A ripe pineapple smells sweet at the bottom.
-Pull test on the leaves is unreliable — go by colour and smell.
+Pull test on the leaves is unreliable — go by color and smell.
 
 **Skip:** entirely green pineapples — they don't ripen further after picking,
 they just soften.

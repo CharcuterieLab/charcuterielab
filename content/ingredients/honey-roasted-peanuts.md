@@ -73,7 +73,7 @@ sweetness bulldozes subtlety.
 | **Planters honey roasted peanuts** | Any grocery | The standard. Cheap and consistent. |
 | **Trader Joe's honey roasted peanuts** | Trader Joe's | Slightly less sweet. |
 | **Honey roasted with sea salt** | Grocery | Better balance for a cheese board. |
-| **Boiled peanuts** | Southern grocers, roadside | A completely different, softer, savoury ingredient — excellent on a Southern board. |
+| **Boiled peanuts** | Southern grocers, roadside | A completely different, softer, savory ingredient — excellent on a Southern board. |
 | **Honey roasted almonds or cashews** | Grocery | The tree-nut versions, if peanuts are off the table. |
 
 **Label check:** many honey roasted peanuts contain wheat starch in the coating —

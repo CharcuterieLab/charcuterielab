@@ -15,14 +15,14 @@ allergens: []
 tags: ["cured meat", "french", "basque", "ham"]
 pairs_with: ["prosciutto-di-parma", "jamon-serrano", "ossau-iraty", "baguette", "comte", "figs", "melon"]
 avoid_with: ["everything-crackers", "smoked-cheese"]
-faq: "[{"question": "How is Bayonne different from prosciutto?", "answer": "Bayonne is drier and more savoury, with a wider fat cap and often a rub of Espelette pepper. Parma is sweeter and silkier."}, {"question": "Is it smoked?", "answer": "No. Some hams from the region are, but Jambon de Bayonne IGP is air-dried only."}, {"question": "What's the red dust on the rind?", "answer": "Espelette pepper — a mild Basque chili — rubbed on before the final drying."}, {"question": "How much per person?", "answer": "1–2 oz as one of several meats."}, {"question": "What's the regional pairing?", "answer": "Ossau-Iraty cheese and black cherry jam from Itxassou. All three come from the same corner of France."}]"
+faq: "[{"question": "How is Bayonne different from prosciutto?", "answer": "Bayonne is drier and more savory, with a wider fat cap and often a rub of Espelette pepper. Parma is sweeter and silkier."}, {"question": "Is it smoked?", "answer": "No. Some hams from the region are, but Jambon de Bayonne IGP is air-dried only."}, {"question": "What's the red dust on the rind?", "answer": "Espelette pepper — a mild Basque chili — rubbed on before the final drying."}, {"question": "How much per person?", "answer": "1–2 oz as one of several meats."}, {"question": "What's the regional pairing?", "answer": "Ossau-Iraty cheese and black cherry jam from Itxassou. All three come from the same corner of France."}]"
 ---
 
 ## The short version
 
 The French answer to prosciutto and serrano, from the Basque country in the
 southwest. Salted with local salt from the Adour basin, often finished with a
-rub of Espelette pepper. Softer than serrano, more savoury than Parma, and much
+rub of Espelette pepper. Softer than serrano, more savory than Parma, and much
 less known outside France.
 
 ## What it is
@@ -33,7 +33,7 @@ springs, rested through winter, then dried through spring and summer for a
 minimum of seven months — usually nine to twelve. Many are rubbed with Espelette
 pepper before the final drying.
 
-**Taste:** savoury, gently sweet, faintly peppery, moderately salty
+**Taste:** savory, gently sweet, faintly peppery, moderately salty
 **Texture:** soft and supple, more yielding than serrano
 **Look:** deep rose-pink, wide white fat cap, sometimes a red pepper-dusted rind
 
@@ -51,7 +51,7 @@ styles: drier than Parma, softer than serrano.
 | **Baguette and butter** | Plain French service. |
 | **Espelette pepper** | Already on the rind of many hams; a pinch alongside makes the link. |
 | **Melon and figs** | Sweet fruit against salt, as with any dry-cured ham. |
-| **Comté** | Nutty and firm against soft and savoury. |
+| **Comté** | Nutty and firm against soft and savory. |
 | **Irouléguy, Jurançon, dry cider** | Southwest French wines. |
 
 **Skip it with:** everything crackers and smoked cheese. It's more robust than
@@ -63,7 +63,7 @@ Parma but still a delicate dry-cured ham.
 2. **Temper 20 minutes.**
 3. **Serve 1–2 oz per person.**
 4. **Leave the fat cap on.** Bayonne hams have a generous one and it's where
-   much of the flavour sits.
+   much of the flavor sits.
 5. **Put black cherry jam beside it** if you have it — it's the regional
    pairing and almost nobody outside France does it.
 6. **Serve it alongside serrano or Parma** for a three-country comparison. The
@@ -90,7 +90,7 @@ one good ham beats three thin scatterings.
 ## Quick FAQ
 
 **How is Bayonne different from prosciutto?**
-Bayonne is drier and more savoury, with a wider fat cap and often a rub of
+Bayonne is drier and more savory, with a wider fat cap and often a rub of
 Espelette pepper. Parma is sweeter and silkier.
 
 **Is it smoked?**

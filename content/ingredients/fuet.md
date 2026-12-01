@@ -5,7 +5,7 @@ section: "ingredients"
 category: "Cured Meat & Seafood"
 board_role: "Thin snacking salami"
 role_group: "Salami"
-excerpt: "A thin Catalan salami with a white mould bloom, snapped rather than sliced. The most casual cured meat there is, and it disappears fastest."
+excerpt: "A thin Catalan salami with a white mold bloom, snapped rather than sliced. The most casual cured meat there is, and it disappears fastest."
 date: 2026-09-07
 updated: 2026-09-07
 price_tier: "$"
@@ -15,13 +15,13 @@ allergens: []
 tags: ["cured meat", "spanish", "catalan", "snacking"]
 pairs_with: ["salchichon", "chorizo", "garrotxa", "olive-oil-crackers", "manchego", "marcona-almonds", "fig-jam", "membrillo"]
 avoid_with: ["delicate-fresh-cheese"]
-faq: "[{"question": "Can you eat the white coating?", "answer": "Yes. It's an edible Penicillium mould, deliberately cultivated, and it adds flavour. Leave it on."}, {"question": "Do I slice fuet or snap it?", "answer": "Traditionally snapped into rough pieces by hand. Thin diagonal slices also work."}, {"question": "Fuet or saucisson sec?", "answer": "Fuet is thinner, milder and Catalan; saucisson is thicker, tangier and French. Fuet is the more casual of the two."}, {"question": "How much per person?", "answer": "1–1.5 oz. People graze on it, so err generous."}, {"question": "Why is it so cheap?", "answer": "It's thin, so it dries in weeks rather than months. Less time means less cost."}]"
+faq: "[{"question": "Can you eat the white coating?", "answer": "Yes. It's an edible Penicillium mold, deliberately cultivated, and it adds flavor. Leave it on."}, {"question": "Do I slice fuet or snap it?", "answer": "Traditionally snapped into rough pieces by hand. Thin diagonal slices also work."}, {"question": "Fuet or saucisson sec?", "answer": "Fuet is thinner, milder and Catalan; saucisson is thicker, tangier and French. Fuet is the more casual of the two."}, {"question": "How much per person?", "answer": "1–1.5 oz. People graze on it, so err generous."}, {"question": "Why is it so cheap?", "answer": "It's thin, so it dries in weeks rather than months. Less time means less cost."}]"
 ---
 
 ## The short version
 
 A thin, pale Catalan salami, about as thick as a thumb, dusted white with an
-edible surface mould. It's mild, faintly nutty and made for snapping into
+edible surface mold. It's mild, faintly nutty and made for snapping into
 pieces by hand. On a board it's the item people eat without thinking.
 
 ## What it is
@@ -29,11 +29,11 @@ pieces by hand. On a board it's the item people eat without thinking.
 *Fuet* means whip in Catalan — a description of the long thin shape. Lean pork
 is ground fine, seasoned lightly with black pepper and garlic, cased in a
 narrow casing and dried for two to four weeks. The white bloom on the outside is
-*Penicillium* mould, deliberately encouraged, exactly as on a French saucisson.
+*Penicillium* mold, deliberately encouraged, exactly as on a French saucisson.
 
 **Taste:** mild, nutty, gently peppery, faintly tangy
 **Texture:** firm but tender, drier at the edges, snaps cleanly
-**Look:** pale pink-beige stick, chalky white mould coating
+**Look:** pale pink-beige stick, chalky white mold coating
 
 The narrow diameter is the mechanism. A thin sausage dries in weeks rather than
 months, so fuet never develops the deep fermented tang of a fat salami — it
@@ -60,7 +60,7 @@ it's about as easy-going as cured meat gets.
 1. **Snap it, don't slice it.** Fuet is traditionally broken into rough
    two-inch lengths by hand. It looks better and it's what people expect.
 2. **Or slice it thin on a steep diagonal** for longer ovals.
-3. **Leave the white mould on.** It's edible, it's part of the flavour, and
+3. **Leave the white mold on.** It's edible, it's part of the flavor, and
    scrubbing it off makes the sausage look worse and taste blander.
 4. **Temper 15 minutes.**
 5. **Serve 1–1.5 oz per person.**
@@ -80,17 +80,17 @@ it's about as easy-going as cured meat gets.
 | **Salchichón** | Whole Foods, grocery | The wider, more peppery Spanish version — see its own page. |
 | **Snack-stick salami** | Most grocery | Not the same thing, but the same role on a casual board. |
 
-**Label check:** an even chalky white bloom, not grey or green patches. Pork,
+**Label check:** an even chalky white bloom, not gray or green patches. Pork,
 salt, pepper and garlic should be most of the list.
 
-**Skip:** peeling the mould off. It's the single most common mistake with fuet
+**Skip:** peeling the mold off. It's the single most common mistake with fuet
 and saucisson alike.
 
 ## Quick FAQ
 
 **Can you eat the white coating?**
-Yes. It's an edible *Penicillium* mould, deliberately cultivated, and it adds
-flavour. Leave it on.
+Yes. It's an edible *Penicillium* mold, deliberately cultivated, and it adds
+flavor. Leave it on.
 
 **Do I slice fuet or snap it?**
 Traditionally snapped into rough pieces by hand. Thin diagonal slices also work.

@@ -47,7 +47,7 @@ contrast, dense meat against melting fat, is the entire appeal.
 |---|---|
 | **Fig jam or cherry preserve** | Duck and dark fruit is a permanent pairing. The sweetness cuts the richness. |
 | **Fruit and nut crisps** | The cracker brings sweet and nut; the duck brings mineral fat. A complete bite. |
-| **Brie or triple-crème** | Rich on rich, which works because the duck is savoury rather than fatty-sweet. |
+| **Brie or triple-crème** | Rich on rich, which works because the duck is savory rather than fatty-sweet. |
 | **Comté** | Nutty and firm against dense and mineral. |
 | **Orange or pomegranate** | Acid and sweetness — the classic duck accompaniments. |
 | **Pistachios and walnuts** | Tannin against mineral duck fat, and crunch against a dense slice. |
@@ -85,7 +85,7 @@ distinctive, and both flatten it.
 **Label check:** it should be a single whole breast, dark red with a thick pale
 fat cap. Cured duck sold pre-sliced in a tray dries fast — check the edges.
 
-**Skip:** trimming the fat to make it look leaner. That's where the flavour and
+**Skip:** trimming the fat to make it look leaner. That's where the flavor and
 the texture live.
 
 ## Quick FAQ

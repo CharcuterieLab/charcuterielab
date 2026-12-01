@@ -79,7 +79,7 @@ vinegary ingredient.
 **Label check:** peppers, vinegar, water, salt. Whole-vegetable escabeche jars will
 say so and cost the same.
 
-**Skip:** anything grey-green and collapsed in the jar. That is old stock.
+**Skip:** anything gray-green and collapsed in the jar. That is old stock.
 
 ## Quick FAQ
 

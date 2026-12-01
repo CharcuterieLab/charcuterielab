@@ -5,7 +5,7 @@ section: "ingredients"
 category: "Finishing Touches"
 board_role: "Almond dessert biscuit"
 role_group: "Chocolate & sweets"
-excerpt: "Crisp Italian almond macaroons, intensely marzipan-flavoured and naturally gluten-free. The best-looking sweet thing you can buy in a tin."
+excerpt: "Crisp Italian almond macaroons, intensely marzipan-flavored and naturally gluten-free. The best-looking sweet thing you can buy in a tin."
 date: 2026-09-07
 updated: 2026-09-07
 price_tier: "$$"
@@ -15,7 +15,7 @@ allergens: ["tree nuts", "egg"]
 tags: ["finishing", "dessert", "italian", "gluten-free", "unique"]
 pairs_with: ["mascarpone", "gorgonzola", "brandied-cherries", "dark-chocolate", "ricotta"]
 avoid_with: []
-faq: "[{"question": "What are amaretti?", "answer": "Small Italian almond macaroons made from ground almonds, sugar and egg white. Crisp or chewy depending on style."}, {"question": "Are amaretti gluten-free?", "answer": "Traditional ones are — they contain no flour. Check the label, as some modern versions add wheat."}, {"question": "What's the difference between crisp and soft amaretti?", "answer": "*Secchi* are hard and crisp; *morbidi* are soft and chewy. Both taste the same."}, {"question": "What do they go with?", "answer": "Mascarpone and ricotta above all, plus brandied cherries, dark chocolate, and — surprisingly — gorgonzola."}, {"question": "How many per person?", "answer": "One or two. They're small but intensely flavoured."}]"
+faq: "[{"question": "What are amaretti?", "answer": "Small Italian almond macaroons made from ground almonds, sugar and egg white. Crisp or chewy depending on style."}, {"question": "Are amaretti gluten-free?", "answer": "Traditional ones are — they contain no flour. Check the label, as some modern versions add wheat."}, {"question": "What's the difference between crisp and soft amaretti?", "answer": "*Secchi* are hard and crisp; *morbidi* are soft and chewy. Both taste the same."}, {"question": "What do they go with?", "answer": "Mascarpone and ricotta above all, plus brandied cherries, dark chocolate, and — surprisingly — gorgonzola."}, {"question": "How many per person?", "answer": "One or two. They're small but intensely flavored."}]"
 ---
 
 ## The short version
@@ -37,7 +37,7 @@ name — *amaro*, bitter — comes from.
 **Look:** small domed biscuits with a cracked top, often in twisted paper wrappers
 
 The mechanism is benzaldehyde — the compound behind almond and apricot-kernel
-aroma. It's one of the most recognisable flavours in food, so a small biscuit
+aroma. It's one of the most recognizable flavors in food, so a small biscuit
 registers strongly. That intensity plus small size is why one or two per person is
 enough, and why they work as a punctuation mark rather than a serving.
 
@@ -52,7 +52,7 @@ enough, and why they work as a punctuation mark rather than a serving.
 | **Dark chocolate** | The dessert corner. Bitter almond and bitter cocoa. |
 | **Vin santo and dessert wine** | The traditional service. |
 
-**Skip it with:** savoury cheese and cured meat. This is unambiguously dessert.
+**Skip it with:** savory cheese and cured meat. This is unambiguously dessert.
 
 ## How to prep it for the board
 
@@ -70,7 +70,7 @@ enough, and why they work as a punctuation mark rather than a serving.
 | Product | Where | Notes |
 |---|---|---|
 | **Lazzaroni Amaretti di Saronno** | Italian delis, grocery | The red tin. The reference, and the paper wrappers are the look. |
-| **Amaretti morbidi** | Italian delis | Soft and chewy. Different texture, same flavour. |
+| **Amaretti morbidi** | Italian delis | Soft and chewy. Different texture, same flavor. |
 | **Amaretti di Sassello** | Italian specialty | Soft Ligurian style. Excellent. |
 | **Ricciarelli** | Italian delis, Christmas | Sienese soft almond biscuits, dusted with sugar. Related and superb. |
 | **Macarons** | Patisseries | Different biscuit, similar role. More fragile and more expensive. |
@@ -99,4 +99,4 @@ Mascarpone and ricotta above all, plus brandied cherries, dark chocolate, and �
 surprisingly — gorgonzola.
 
 **How many per person?**
-One or two. They're small but intensely flavoured.
+One or two. They're small but intensely flavored.

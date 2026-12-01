@@ -100,7 +100,7 @@ delicate fresh cheeses, which the garlic overwhelms.
 
 1. **Slice thin.** Lomo is lean and firm; a thick slice is chewy.
 2. **Lay slices flat and overlapping** so the paprika-stained rim reads as a
-   band of colour.
+   band of color.
 3. **Temper 20 minutes.**
 4. **Serve 1–1.5 oz per person.**
 5. **Add olive oil.** A light drizzle over the slices does for lomo what it

@@ -34,7 +34,7 @@ disappear within days of grinding.
 
 **Taste:** hot, floral, piney, faintly citrusy
 **Texture:** coarse gritty fragments
-**Look:** black and grey flecks, visible on pale surfaces
+**Look:** black and gray flecks, visible on pale surfaces
 
 The mechanism is piperine plus volatile aromatics. The heat comes from piperine,
 which is slower and rounder than chilli heat; the aroma comes from terpenes that
@@ -47,10 +47,10 @@ so much more with pepper than with almost any other spice.
 |---|---|
 | **Burrata** | The standard finish. Oil, flaky salt and coarse pepper on cream — three things that turn an ingredient into a dish. |
 | **Pecorino romano** | *Cacio e pepe* is the whole argument. Sheep-milk salt and pepper are a fixed pairing. |
-| **Fresh mozzarella** | Very mild cheese that needs aroma more than it needs flavour. |
+| **Fresh mozzarella** | Very mild cheese that needs aroma more than it needs flavor. |
 | **Berries and strawberries** | Pepper on strawberries sounds wrong and is excellent — the aromatics amplify the fruit's own. |
 | **Olive oil** | Pepper and good oil share the same peppery register; they reinforce each other. |
-| **Fresh figs and honey** | Pepper cuts sweetness and adds a savoury edge. |
+| **Fresh figs and honey** | Pepper cuts sweetness and adds a savory edge. |
 
 **Skip it with:** already spiced things and heavily seasoned cured meat.
 

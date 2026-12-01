@@ -5,7 +5,7 @@ section: "ingredients"
 category: "Cheese"
 board_role: "Rustic mountain cheese"
 role_group: "Semi-soft"
-excerpt: "A thick grey mountain rind over a mild, earthy paste. Low in fat, high in character, and the most rustic-looking cheese on any board."
+excerpt: "A thick gray mountain rind over a mild, earthy paste. Low in fat, high in character, and the most rustic-looking cheese on any board."
 date: 2026-09-07
 updated: 2026-09-07
 price_tier: "$$"
@@ -20,7 +20,7 @@ faq: "[{"question": "Can you eat the rind?", "answer": "Yes, technically — it'
 
 ## The short version
 
-A semi-firm French mountain cheese under a thick, grey, mottled rind that looks
+A semi-firm French mountain cheese under a thick, gray, mottled rind that looks
 like stone. The paste is mild, earthy and grassy. It's made from skimmed milk —
 historically what was left after butter — so it's leaner than it looks.
 
@@ -29,16 +29,16 @@ historically what was left after butter — so it's leaner than it looks.
 *Tomme* is a general term for a mountain cheese in the French Alps, and Tomme
 de Savoie is the best-known. Farmers made it from milk left after cream was
 skimmed for butter, so it's naturally low in fat. It's aged two to three months
-in cellars, where the rind develops its thick grey-brown mold crust.
+in cellars, where the rind develops its thick gray-brown mold crust.
 
 **Taste:** mild, earthy, grassy, faintly nutty and mushroomy
 **Texture:** semi-firm, supple, slightly elastic
-**Look:** pale ivory paste, thick grey-brown mottled rind with visible mold
+**Look:** pale ivory paste, thick gray-brown mottled rind with visible mold
 
 The rind is the mechanism here, in both flavor and appearance. Molds growing on
 the surface break down the paste beneath and contribute the earthy, cellar-like
 notes that a waxed or plastic-coated cheese never develops. It also makes Tomme
-the most rustic-looking cheese available — a wedge with an inch of grey crust
+the most rustic-looking cheese available — a wedge with an inch of gray crust
 reads as farmhouse in a way nothing else does.
 
 ## What it pairs with — and why
@@ -54,11 +54,11 @@ reads as farmhouse in a way nothing else does.
 | **Savoie whites, Beaujolais, dry cider** | Light and acidic mountain drinking. |
 
 **Skip it with:** delicate fresh cheeses, and very sweet jams — Tomme's appeal
-is savoury and earthy, and sugar flattens it.
+is savory and earthy, and sugar flattens it.
 
 ## How to prep it for the board
 
-1. **Cut wedges with a generous piece of the grey rind attached.** The rind is
+1. **Cut wedges with a generous piece of the gray rind attached.** The rind is
    the visual identity; a trimmed piece looks like any pale cheese.
 2. **Temper 30 minutes.**
 3. **Serve 1–2 oz per person.**

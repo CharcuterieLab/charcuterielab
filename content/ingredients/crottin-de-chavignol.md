@@ -33,7 +33,7 @@ a well-aged one. It's sold at every stage from ten days to several months, and
 the cheese at each stage is genuinely different.
 
 **Young:** white, soft, lemony, milky
-**Medium (*demi-sec*):** firmer, more concentrated, faint blue-grey rind
+**Medium (*demi-sec*):** firmer, more concentrated, faint blue-gray rind
 **Aged (*sec* / *repassé*):** hard, dark brown, intensely nutty and savory
 **Look:** a small flat-topped cylinder, white to dark brown depending on age
 
@@ -86,7 +86,7 @@ precise and it gets lost easily.
 | **Valençay** | Cheese counters, specialty | The Loire pyramid — see its own page. |
 
 **Label check:** the AOP mark and, ideally, an age or a description. A pale
-white crottin is young; a grey-blue one is demi-sec; a hard brown one is sec.
+white crottin is young; a gray-blue one is demi-sec; a hard brown one is sec.
 
 **Skip:** assuming a hard dark crottin has gone bad. That's the aged version and
 it's the one connoisseurs buy.

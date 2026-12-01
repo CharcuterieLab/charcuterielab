@@ -15,7 +15,7 @@ allergens: []
 tags: ["fruit", "fresh", "autumn", "everyday"]
 pairs_with: ["pears", "grapes", "aged-cheddar", "aged-gouda", "walnuts", "jarlsberg", "pepper-jack", "caramel-dip", "camembert", "speck", "pomegranate", "persimmon", "blood-oranges", "dried-cranberries", "medjool-dates"]
 avoid_with: []
-faq: "[{"question": "How do I stop apple slices browning?", "answer": "Soak them for three minutes in salt water — half a teaspoon per cup — then drain and pat dry. It works better than lemon and doesn't change the flavour."}, {"question": "Which variety is best for a cheese board?", "answer": "Honeycrisp for balance, Granny Smith for tartness, Pink Lady for density. Avoid Red Delicious."}, {"question": "Do I peel them?", "answer": "No. The skin is the colour."}, {"question": "How much per person?", "answer": "3–4 thin slices."}, {"question": "Why do apple and cheddar work?", "answer": "Malic acid and sugar against lactic acid, salt and fat. The apple resets your palate while adding the sweetness cheddar doesn't have."}]"
+faq: "[{"question": "How do I stop apple slices browning?", "answer": "Soak them for three minutes in salt water — half a teaspoon per cup — then drain and pat dry. It works better than lemon and doesn't change the flavor."}, {"question": "Which variety is best for a cheese board?", "answer": "Honeycrisp for balance, Granny Smith for tartness, Pink Lady for density. Avoid Red Delicious."}, {"question": "Do I peel them?", "answer": "No. The skin is the color."}, {"question": "How much per person?", "answer": "3–4 thin slices."}, {"question": "Why do apple and cheddar work?", "answer": "Malic acid and sugar against lactic acid, salt and fat. The apple resets your palate while adding the sweetness cheddar doesn't have."}]"
 ---
 
 ## The short version
@@ -28,7 +28,7 @@ or a brief salt-water soak. Mealy apples ruin the bite.
 
 Board apples need three things: acidity, firmness and a skin worth looking at.
 Honeycrisp is crisp and balanced, Granny Smith is sharply tart and holds
-colour, Pink Lady is dense and acidic, Braeburn is aromatic. Red Delicious has
+color, Pink Lady is dense and acidic, Braeburn is aromatic. Red Delicious has
 none of those qualities and shouldn't be near a board.
 
 **Taste:** sweet-tart, depending heavily on variety
@@ -63,7 +63,7 @@ is a bland mealy variety.
 ## How to prep it for the board
 
 1. **Slice thin — about ⅛ inch — with the skin on**, in wedges or half-moons.
-   The coloured skin edge is what makes them look like fruit rather than filler.
+   The colored skin edge is what makes them look like fruit rather than filler.
 2. **Stop the browning.** Toss slices in water with a squeeze of lemon, or a
    half-teaspoon of salt per cup of water for three minutes, then drain and pat
    dry. The salt method doesn't affect the taste and works better.
@@ -96,14 +96,14 @@ taste of it.
 
 **How do I stop apple slices browning?**
 Soak them for three minutes in salt water — half a teaspoon per cup — then
-drain and pat dry. It works better than lemon and doesn't change the flavour.
+drain and pat dry. It works better than lemon and doesn't change the flavor.
 
 **Which variety is best for a cheese board?**
 Honeycrisp for balance, Granny Smith for tartness, Pink Lady for density. Avoid
 Red Delicious.
 
 **Do I peel them?**
-No. The skin is the colour.
+No. The skin is the color.
 
 **How much per person?**
 3–4 thin slices.
