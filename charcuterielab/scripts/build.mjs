@@ -2587,7 +2587,7 @@ function advertisePage({ posts = 0, ingredients = 0, boards = 0 } = {}) {
   return layout({
     title: "Advertise with Charcuterie Lab | Newsletter and Site Sponsorships",
     canonical: "/advertise/",
-    description: "Sponsor The Lab Report newsletter or a Charcuterie Lab board. Placements for cheese, cured meat, wine, cracker, preserve and boardware brands, always labeled.",
+    description: "Sponsor The Lab Report newsletter or a spot on Charcuterie Lab. Placements for cheese, cured meat, wine, cracker, preserve and boardware brands, always labeled.",
     head: breadcrumbSchema([["Home", "/"], ["Advertise", "/advertise/"]]),
     body: `<main class="ebook-page adv-page">
 <!--no-offers-->
