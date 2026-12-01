@@ -1,5 +1,6 @@
 import { existsSync, readFileSync, readdirSync as require_readdir } from "node:fs";
-import { injectAffiliate, DISCLOSURE } from "./affiliate.mjs";
+import { injectAffiliate, DISCLOSURE, AMAZON_TAG } from "./affiliate.mjs";
+import { fetchAmazonImages } from "./amazon-images.mjs";
 import { outboundLinks } from "./outbound.mjs";
 import { injectBookLines } from "./book-lines.mjs";
 import { injectBookShelf } from "./book-shelf.mjs";
@@ -31,7 +32,7 @@ import { boardIdeasHtml, IDEAS_PATH } from "./board-ideas.mjs";
 import { injectQuickSubscribe } from "./quick-subscribe.mjs";
 import { calmHubs } from "./hub-calm.mjs";
 import { bookLandingPages } from "./bookpages.mjs";
-import { giftPages, giftsInNav } from "./gifts.mjs";
+import { giftPages, giftsInNav, GIFT_ASINS } from "./gifts.mjs";
 import { bhForm } from "./funnel.mjs";
 import { HOLIDAY_BOOK_BOARD } from "./holidays.mjs";
 import { loadBudget, writeByPriceHub, injectBudgetBoxes } from "./budget-book.mjs";
@@ -3462,7 +3463,8 @@ async function build() {
   })();
 
   // Gift guide (/gifts/): paperback is the main button on these pages.
-  const GIFT_PAGES = giftPages({ layout, escapeHtml, withTracking, jsonForScript, absoluteUrl, thumb, bhForm }, {
+  const amazonImages = await fetchAmazonImages(GIFT_ASINS, AMAZON_TAG);
+  const GIFT_PAGES = giftPages({ layout, escapeHtml, withTracking, jsonForScript, absoluteUrl, thumb, bhForm, amazonImages }, {
     main: { title: "Charcuterie Lab: 50 Boards, Built by Science", short: "50 Boards, Built by Science", path: "/ebook/", cover: "/images/book-cover.jpg", ebookUrl, ebookPrice, paperbackUrl, paperbackPrice, who: "For the host or the beginner", line: "50 complete boards for every occasion, each with a shopping list, a build order and a swap for every ingredient." },
     ...(worldIsLive(WORLD_BOOK) ? { world: { title: WORLD_BOOK.title, short: "Around the World in 16 Boards", path: "/around-the-world/", cover: WORLD_BOOK.cover, ebookUrl: WORLD_BOOK.ebookUrl, ebookPrice: WORLD_BOOK.ebookPrice, paperbackUrl: WORLD_BOOK.paperbackUrl, paperbackPrice: WORLD_BOOK.paperbackPrice, who: "For the adventurous eater", line: "16 international boards, from a Bavarian beer-hall spread to a Korean BBQ board, with shopping lists and prep countdowns." } } : {}),
     guide: { title: GUIDE_BOOK.title, short: "The Ingredient Guide", path: "/ingredients/", cover: GUIDE_BOOK.cover, ebookUrl: GUIDE_BOOK.ebookUrl, ebookPrice: GUIDE_BOOK.ebookPrice, paperbackUrl: GUIDE_BOOK.paperbackUrl, paperbackPrice: GUIDE_BOOK.paperbackPrice, who: "For the cheese nerd", line: "325 ingredients in one book: how each tastes, what pairs with it and why, and how much to buy." },
