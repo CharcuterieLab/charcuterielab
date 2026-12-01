@@ -119,6 +119,49 @@ const MAP = {
   "/boards/date-night-board-for-two/": ["Giving a night in? See our", ["couples"]]
 };
 
+// Sprint 1 of the gift hub audit (30 Nov 2026): Hanukkah, under $100, client
+// gifts and keto had only 3 to 5 links from outside the gift section. These
+// lines add 8 to 10 more each. A source already in MAP gets the keys appended.
+const EXTRA = {
+  "/holidays/": ["Shopping for a holiday? See our", ["hanukkah"]],
+  "/blog/holiday-board/": ["Bringing a gift too? See our", ["hanukkah"]],
+  "/blog/winter-charcuterie-board/": ["Giving a winter gift? See our", ["hanukkah"]],
+  "/boards/seasonal-holiday/": ["Shopping for the holidays? See our", ["hanukkah"]],
+  "/boards/holiday-entertaining-board/": ["Shopping for the holidays? See our", ["hanukkah"]],
+  "/boards/plant-based-holiday-board/": ["Shopping for the holidays? See our", ["hanukkah"]],
+  "/printables/holiday-hosting-pack/": ["Shopping for the holidays? See our", ["hanukkah"]],
+  "/blog/costco-holiday-charcuterie/": ["Shopping for gifts too? See our", ["hanukkah"]],
+  "/blog/trader-joes-holiday-charcuterie-items/": ["Shopping for gifts too? See our", ["hanukkah"]],
+  "/boards/keto-christmas-charcuterie-board/": ["Shopping for a keto friend? See our", ["keto"]],
+  "/boards/keto-starter-board/": ["Shopping for a keto friend? See our", ["keto"]],
+  "/boards/budget-keto-charcuterie-board/": ["Shopping for a keto friend? See our", ["keto"]],
+  "/boards/keto-thanksgiving-charcuterie-board/": ["Shopping for a keto friend? See our", ["keto"]],
+  "/boards/keto-date-night-board/": ["Shopping for a keto friend? See our", ["keto"]],
+  "/boards/keto-wine-night-board/": ["Shopping for a keto friend? See our", ["keto"]],
+  "/boards/dairy-free-keto-board/": ["Shopping for a keto friend? See our", ["keto"]],
+  "/boards/keto-snack-plate-for-two/": ["Shopping for a keto friend? See our", ["keto"]],
+  "/boards/15-minute-keto-board/": ["Shopping for a keto friend? See our", ["keto"]],
+  "/blog/how-to-start-a-charcuterie-business/": ["Selling to companies? See what they buy:", ["client"]],
+  "/blog/grazing-table/": ["Catering a work event? See our", ["client"]],
+  "/printables/grazing-table-planner/": ["Catering a work event? See our", ["client"]],
+  "/blog/best-charcuterie-gift-baskets-amazon/": ["Shopping by budget? See our", ["u100", "client"]],
+  "/boards/classic-budget-luxury/": ["Giving a gift instead? See our", ["u100"]],
+  "/blog/charcuterie-gift-basket/": ["", ["u100", "client"]],
+  "/blog/best-chocolate-gift-boxes/": ["", ["u100", "client"]],
+  "/blog/best-cheese-of-the-month-clubs/": ["", ["u100", "client"]],
+  "/blog/best-summer-sausage/": ["", ["client"]],
+  "/blog/best-cheese-knife-sets/": ["", ["u100"]],
+  "/blog/best-charcuterie-boards/": ["", ["u100"]],
+  "/boards/luxury-charcuterie-board/": ["", ["u100"]],
+  "/blog/best-charcuterie-board-accessories/": ["", ["u100"]],
+  "/blog/best-salami-brands/": ["", ["u100"]]
+};
+for (const [src, [lead, keys]] of Object.entries(EXTRA)) {
+  if (MAP[src]) MAP[src][1] = [...MAP[src][1], ...keys.filter((k) => !MAP[src][1].includes(k))];
+  else if (lead) MAP[src] = [lead, keys];
+  else MAP[src] = ["Shopping for a gift? See our", keys];
+}
+
 export async function injectGiftLinks(dist) {
   let lines = 0;
   const missing = [];

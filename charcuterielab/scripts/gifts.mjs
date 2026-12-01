@@ -138,10 +138,10 @@ const GUIDES = [
     card: "The best charcuterie books to give",
     cardLine: "11 books, from a $10 stocking stuffer to the full reference",
     image: "/images/book-3d-mockup.webp",
-    seoTitle: "Best Charcuterie Books 2026: 11 to Give as a Gift",
+    seoTitle: "Best Charcuterie Books 2026: 11 Gift Picks for Board Lovers",
     h1: "The best charcuterie books to give as a gift",
     kicker: "Gift guide · Books",
-    description: "The best charcuterie and cheese board books to give in 2026, matched to the person: the host, the beginner, the adventurous eater, the vegan, the keto friend and the cheese nerd.",
+    description: "11 charcuterie and cheese board books to give, matched to the person: the host, the beginner, the cheese nerd, the vegan, the keto friend and the home curer, from a $10 stocking stuffer up.",
     quick: "Best overall: <strong>50 Boards, Built by Science</strong> ($25.99), 50 boards with shopping lists. Adventurous eater: <strong>Around the World in 16 Boards</strong> ($16.99). Wants to cure meat: <em>Charcuterie</em> by Ruhlman and Polcyn.",
     intro: "A board book is a gift that keeps paying off: the person gets the book, and you get invited to the boards. The best ones tell the reader exactly what to buy and how much, not just what a board looks like in a photo. We wrote eight of the books below, and we've put them where they genuinely fit. The other three are the outside books we'd point a friend to.",
     method: "We wrote the Charcuterie Lab books, so take our ranking of them with that in mind. The other books are researched picks; we have no connection to their authors or publishers.",
@@ -207,23 +207,23 @@ const GUIDES = [
   {
     slug: "hostess-gifts",
     card: "Hostess gifts for a board-loving host",
-    cardLine: "10 gifts that won't give the host a job",
+    cardLine: "11 gifts that won't give the host a job",
     image: "/images/charcuterie-gift-basket.jpg",
-    seoTitle: "Hostess Gifts for Foodies: 10 Charcuterie Ideas (2026)",
-    h1: "Hostess gifts for foodies: 10 charcuterie ideas the host will actually use",
+    seoTitle: "Hostess Gifts for Foodies: 11 Charcuterie Ideas (2026)",
+    h1: "Hostess gifts for foodies: 11 charcuterie ideas the host will actually use",
     kicker: "Gift guide · Hostess gifts",
-    description: "10 hostess gifts for a host who loves charcuterie: a board book with fig jam, honeycomb, Marcona almonds, a condiment trio, cheese knives and more. Plus what not to bring.",
-    quick: "Best gift: something for <strong>after</strong> the party, like <strong>50 Boards, Built by Science</strong> ($25.99) with a jar of fig spread, about $33. Under $20: honeycomb, Marcona almonds or hot honey.",
+    description: "11 hostess gifts for a host who loves charcuterie: honeycomb, Marcona almonds, a fig, hot honey and mustard trio, cheese knives, a serving board and a board book. Plus what not to bring.",
+    quick: "Best gift: something for <strong>after</strong> the party, like <strong>honeycomb</strong> ($10–20) or a jar trio of <strong>fig spread, hot honey and grainy mustard</strong> (about $21–34). For a host who reads: <strong>50 Boards, Built by Science</strong> ($25.99).",
     intro: "The rule for hostess gifts is simple: don't give the host a job. Flowers need a vase, and a dish you expect to see served changes their menu. The best gifts keep. A book, a jar of something good or a tool for their next board can all be set aside tonight and enjoyed next week.",
     method: "Prices are typical ranges, checked " + PRICES_CHECKED + ". We have no paid relationship with any brand below.",
     picks: [
-      { book: "main", best: "Best overall", why: "Fifty complete boards for the next party they throw. Tie a jar of fig spread to it with ribbon and you have a $33 gift that looks planned." },
-      { book: "impossible", best: "Best for a host who goes all out", why: "Twenty-five showpiece boards, from a pirate ship to Santa's sleigh, each with the one trick that makes it work and a shopping list for 12 to 15. For the friend whose parties everyone photographs." },
-      { item: "honeycomb", best: "Best under $20" },
+      { item: "honeycomb", best: "Best overall under $20" },
       { item: "marcona", best: "Best edible gift" },
       { item: "figSpread", best: "Best jar, part 1", why: "Start a condiment trio with the jar every board needs. Our top-ranked fig jam." },
       { item: "hotHoney", best: "Best jar, part 2" },
       { item: "mustard", best: "Best jar, part 3" },
+      { book: "main", best: "Best book for the next party", why: "Fifty complete boards for the next party they throw. Tie a jar of fig spread to it with ribbon and you have a $33 gift that looks planned." },
+      { book: "impossible", best: "Best for a host who goes all out", why: "Twenty-five showpiece boards, from a pirate ship to Santa's sleigh, each with the one trick that makes it work and a shopping list for 12 to 15. For the friend whose parties everyone photographs." },
       { item: "knives3", best: "Best tool" },
       { item: "acacia", best: "Best splurge" },
       { book: "world", best: "Best for a host who travels", why: "Sixteen international boards, from Spain to Korea. Under $17, and a natural pairing with a bottle from the same country." },
@@ -251,19 +251,19 @@ const GUIDES = [
     seoTitle: "Gifts for Cheese Lovers: 12 Ideas They'll Use (2026)",
     h1: "Gifts for cheese lovers: 12 ideas they'll actually use",
     kicker: "Gift guide · Cheese lovers",
-    description: "12 gifts for cheese lovers in 2026: the Ingredient Guide, a Boska knife set, cheese storage bags, a cheese plane, a slate board, a cheese-of-the-month club and more.",
-    quick: "Makes their cheese better: <strong>Formaticum storage bags</strong> ($14–18) or a <strong>Boska knife set</strong> ($30–45). For a cheese nerd: <strong>The Ingredient Guide</strong> or <strong>50 Boards, Built by Science</strong> ($25.99).",
+    description: "12 gifts for cheese lovers in 2026: Formaticum storage bags, a Boska knife set, a cheese plane, a slate board, a glass cheese dome, a mozzarella kit, a cheese-of-the-month club and more.",
+    quick: "Makes their cheese better: <strong>Formaticum storage bags</strong> ($15–20) or a <strong>Boska knife set</strong> ($50–65). Under $20: a <strong>Norwegian cheese plane</strong>. Splurge: a <strong>cheese-of-the-month club</strong>.",
     intro: "Cheese lovers usually own a board and a knife. What they don't have is the stuff that makes cheese last longer, taste better and look better: proper storage paper, the right blade for each texture, a way to label a board. Here's what we'd give, from small to splurge.",
     method: "Prices are typical ranges, checked " + PRICES_CHECKED + ". We have no paid relationship with any brand below. We wrote the Charcuterie Lab books.",
     picks: [
-      { book: "guide", best: "Best for the cheese nerd", why: "76 cheeses and 249 other board ingredients in one book: how each tastes, what pairs with it and why, and how much to buy per person." },
-      { book: "main", best: "Best for turning cheese into boards", why: "Fifty complete boards, including an all-cheese connoisseur board and a wine and cheese pairing board, each with a shopping list and build order." },
       { item: "storage", best: "Best small gift" },
       { item: "boska", best: "Best knife set" },
       { item: "plane", best: "Best under $20" },
       { item: "slate", best: "Best board" },
-      { item: "markers", best: "Best add-on" },
       { item: "dome", best: "Best for the counter" },
+      { book: "guide", best: "Best for the cheese nerd", why: "76 cheeses and 249 other board ingredients in one book: how each tastes, what pairs with it and why, and how much to buy per person." },
+      { item: "markers", best: "Best add-on" },
+      { book: "main", best: "Best for turning cheese into boards", why: "Fifty complete boards, including an all-cheese connoisseur board and a wine and cheese pairing board, each with a shopping list and build order." },
       { item: "honeycomb", best: "Best edible pairing" },
       { other: "mullen", best: "Best styling book" },
       { item: "kit", best: "Best hands-on gift" },
@@ -429,19 +429,19 @@ const GUIDES = [
     card: "Gifts for vegan foodies",
     cardLine: "10 plant-based gifts for the board lover",
     image: "/images/books/plant/board-01.webp",
-    seoTitle: "Vegan Gifts for Foodies: 10 Plant-Based Ideas (2026)",
+    seoTitle: "Vegan Gift Basket Ideas: 10 Plant-Based Foodie Gifts (2026)",
     h1: "Gifts for vegan foodies: 10 plant-based ideas for the board lover",
     kicker: "Gift guide · Vegan",
-    description: "10 gifts for a vegan foodie: a plant-based charcuterie board book, vegan cheese, olives, fig spread, Marcona almonds, dark chocolate, a serving board and more.",
-    quick: "Best gift: <strong>15 Show-Stopping Plant-Based Boards</strong> ($18.99), 15 boards with no meat or dairy. Add-ons: <strong>Boursin Dairy-Free</strong> and a jar of <strong>Castelvetrano olives</strong>.",
+    description: "Build a vegan gift basket a foodie will love: dairy-free Boursin, Castelvetrano olives, fig spread, Marcona almonds, 70% dark chocolate, a serving board and a plant-based board book.",
+    quick: "Best vegan gift basket: <strong>Boursin Dairy-Free</strong> ($15–20), <strong>Castelvetrano olives</strong>, <strong>fig spread</strong> and <strong>Marcona almonds</strong>, about $43–60. For a reader: <strong>15 Show-Stopping Plant-Based Boards</strong> ($18.99).",
     intro: "Vegans spend a lot of parties eating the grapes off someone else's cheese board. A plant-based board gift says you thought about them specifically. Everything below is vegan; we've left honey off the list on purpose.",
     method: "Prices are typical ranges, checked " + PRICES_CHECKED + ". We have no paid relationship with any brand below. We wrote the Charcuterie Lab books. Always check labels; recipes change.",
     picks: [
-      { book: "plant", best: "Best overall", why: "Fifteen boards with no meat and no dairy, each with a shopping list, a step-by-step build and the pairing science, so the board looks as full as any other." },
-      { item: "veganCheese", best: "Best vegan cheese" },
+      { item: "veganCheese", best: "Best overall" },
       { item: "olives", best: "Best jar" },
       { item: "figSpread", best: "Best spread" },
       { item: "marcona", best: "Best snack" },
+      { book: "plant", best: "Best book", why: "Fifteen boards with no meat and no dairy, each with a shopping list, a step-by-step build and the pairing science, so the board looks as full as any other." },
       { item: "chocolate", best: "Best sweet" },
       { item: "markers", best: "Best for the host" },
       { item: "acacia", best: "Best board" },
@@ -463,20 +463,20 @@ const GUIDES = [
     card: "Housewarming gifts for foodies",
     cardLine: "10 gifts for a first party in a new home",
     image: "/images/50-boards-29-book-club-afternoon.webp",
-    seoTitle: "Housewarming Gifts for Foodies: 10 Charcuterie Ideas (2026)",
+    seoTitle: "Housewarming Gifts for Foodies: 10 Ideas, $8 to $65 (2026)",
     h1: "Housewarming gifts for foodies: 10 charcuterie ideas for a new kitchen",
     kicker: "Gift guide · Housewarming",
-    description: "10 charcuterie housewarming gifts: a board book, an acacia serving board, a slate board, small bowls, a cheese dome, a Boska knife set and more.",
-    quick: "For their first party: <strong>50 Boards, Built by Science</strong> ($25.99) and an <strong>acacia serving board</strong>, about $46–61. Smaller: dip bowls, a cheese plane or a knife set.",
+    description: "10 housewarming gifts for a foodie's new kitchen: an acacia serving board, dip cups, a Boska knife set, a slate board, a glass cheese dome, slate coasters and a board book for their first party.",
+    quick: "For their first party: an <strong>acacia serving board</strong> ($15–25) with <strong>small dip cups</strong> ($8–14). Bigger: a <strong>Boska knife set</strong> ($50–65) or a <strong>glass cheese dome</strong> ($22–30).",
     intro: "A new home means a first party, and most people move with whatever serving pieces survived the last apartment. A board, the small bowls that go with it and a book of boards to make is a gift that gets used the first month.",
     method: "Prices are typical ranges, checked " + PRICES_CHECKED + ". We have no paid relationship with any brand below. We wrote the Charcuterie Lab books.",
     picks: [
-      { book: "main", best: "Best overall", why: "Fifty complete boards, from a $25 budget board to a 30-person showstopper. Give it with a serving board and their first party is planned." },
-      { item: "acacia", best: "Best board" },
+      { item: "acacia", best: "Best overall" },
       { item: "ramekins", best: "Best practical" },
       { item: "boska", best: "Best knife set" },
       { item: "slate", best: "Best for photos" },
       { item: "dome", best: "Best for the counter" },
+      { book: "main", best: "Best book for their first party", why: "Fifty complete boards, from a $25 budget board to a 30-person showstopper. Give it with a serving board and their first party is planned." },
       { item: "coasters", best: "Best small gift" },
       { item: "plane", best: "Best under $20" },
       { book: "two", best: "Best for a couple's first place", why: "Twenty-five boards sized for two, each with a drink to pour. Lands well for a couple moving in together." },
@@ -497,21 +497,21 @@ const GUIDES = [
     card: "Charcuterie gifts for him",
     cardLine: "12 gifts for the meat lover, griller or whiskey drinker",
     image: "/images/gifts-for-him.jpg",
-    seoTitle: "Charcuterie Gifts for Men 2026: 12 Ideas for Meat Lovers",
+    seoTitle: "Charcuterie Gifts for Men: 12 Ideas for Meat Lovers (2026)",
     h1: "Charcuterie gifts for men: 12 ideas for the meat lover in your life",
     kicker: "Gift guide · For him",
-    description: "12 charcuterie gifts for men: a board book, a whole dry salami, a cheese knife set, the Wüsthof cheese plane, whisky glasses for a cheese pairing, a curing book for the DIY type and a meat and cheese box.",
-    quick: "Best gift: <strong>50 Boards, Built by Science</strong> ($25.99) with a <strong>whole dry salami</strong> and grainy mustard, about $38–50. Best tool: the <strong>Wüsthof cheese plane</strong>. To make his own salami: <em>Charcuterie</em> by Ruhlman and Polcyn.",
+    description: "12 charcuterie gifts for men: a whole dry salami, a Boska knife set, the Wüsthof cheese plane, Glencairn whisky glasses, a meat and cheese box, a curing book and a cheese club.",
+    quick: "Best gift: a <strong>whole dry salami</strong> with grainy mustard, about $16–25. Best tool: a <strong>Boska knife set</strong> ($50–65) or the <strong>Wüsthof cheese plane</strong> ($40–50). Whiskey drinker: <strong>Glencairn glasses</strong> ($20–30).",
     intro: "Men who love charcuterie are usually in it for the meat: the salami, the summer sausage, the sharp cheddar and the drink that goes with it. The best gifts lean into that. Something to eat now, a tool he'll use every time he builds a board, or, for the hands-on type, a book that teaches him to cure his own.",
     method: "Prices are typical ranges, checked " + PRICES_CHECKED + ". We have no paid relationship with any brand below. We wrote the Charcuterie Lab books. Links to Amazon are affiliate links.",
     picks: [
-      { book: "main", best: "Best overall", why: "Fifty complete boards, including a meat lover's carnivore board, a game day board and a beer and charcuterie board, each with the shopping list and amounts. Tie a whole salami to it and the first board is already started." },
-      { item: "salami", best: "Best edible gift" },
+      { item: "salami", best: "Best overall" },
       { item: "boska", best: "Best knife set" },
       { item: "wusthofPlane", best: "Best tool" },
-      { other: "ruhlman", best: "Best for the DIY type" },
       { item: "glencairn", best: "Best for a whiskey drinker" },
       { item: "giftBox", best: "Best ready-made gift" },
+      { other: "ruhlman", best: "Best for the DIY type" },
+      { book: "main", best: "Best board book", why: "Fifty complete boards, including a meat lover's carnivore board, a game day board and a beer and charcuterie board, each with the shopping list and amounts. Tie a whole salami to it and the first board is already started." },
       { item: "acacia", best: "Best for the guy who hosts" },
       { book: "world", best: "Best for the adventurous eater", why: "Sixteen international boards, from a Bavarian beer-hall spread to a Korean BBQ board. Under $17, so it pairs easily with a six-pack from the same country." },
       { item: "hotHoney", best: "Best stocking stuffer" },
@@ -537,22 +537,22 @@ const GUIDES = [
     card: "Client and corporate charcuterie gifts",
     cardLine: "9 gifts for clients, teams and the office",
     image: "/images/client-charcuterie-gifts.jpg",
-    seoTitle: "Corporate Charcuterie Gifts for Clients: 9 Ideas (2026)",
+    seoTitle: "Client Gift Ideas 2026: 9 Meat and Cheese Gifts That Impress",
     h1: "Charcuterie gifts for clients and employees: 9 corporate ideas",
     kicker: "Gift guide · Client gifts",
-    description: "9 charcuterie gifts for clients, teams and the office: ready-to-serve boards, meat and cheese boxes, engraved cheese boards, board books, and how the $25 business-gift tax rule works.",
+    description: "9 corporate charcuterie gifts for clients and teams: a Harry & David box, a Boarderie board, a $20 meat and cheese box for long lists, engraved boards, plus the $25 business-gift tax rule.",
     quick: "Top client: a <strong>Boarderie board</strong> ($129–139) or a <strong>Harry & David box</strong> (about $110). Long list: <strong>Around the World in 16 Boards</strong> ($16.99). Tax note: businesses can deduct only $25 per client per year.",
     intro: "A food gift is the safest client gift there is: almost everyone eats it, nobody has to find a shelf for it, and it lands well at an office where it can be shared. The trick is matching the gift to the relationship. A ready-to-serve board for the client who signs the big contract, something shelf-stable and cheap for the long list, and something with your name on it for the people you'll see all year.",
     method: "Prices are typical ranges, checked " + PRICES_CHECKED + ". We have no paid relationship with any brand below. We wrote the Charcuterie Lab books. Links to Amazon are affiliate links. This isn't tax advice; ask your accountant.",
     picks: [
       { item: "harryDavid", best: "Best overall client gift" },
       { item: "boarderie", best: "Best for a top client" },
-      { book: "world", best: "Best under $25", why: "Sixteen international boards, from Spain to Korea, for $16.99: a gift that's personal, keeps for years and comes in under the $25 deduction limit. Easy to mail to a home office." },
-      { book: "main", best: "Best book for a team", why: "Fifty complete boards for every occasion, including an office party board. A thank-you that turns into the next team potluck." },
       { item: "swissColony", best: "Best for a long list" },
       { item: "engraved", best: "Best keepsake with your name" },
       { item: "ctft", best: "Best board and knives" },
       { item: "laguiole", best: "Best premium tool" },
+      { book: "world", best: "Best under $25", why: "Sixteen international boards, from Spain to Korea, for $16.99: a gift that's personal, keeps for years and comes in under the $25 deduction limit. Easy to mail to a home office." },
+      { book: "main", best: "Best book for a team", why: "Fifty complete boards for every occasion, including an office party board. A thank-you that turns into the next team potluck." },
       { item: "club", best: "Best for a key account" }
     ],
     extra: {
@@ -625,11 +625,11 @@ const GUIDES = [
     picks: [
       { item: "advent", best: "Best for December" },
       { item: "dome", best: "Best for the counter" },
-      { book: "two", best: "Best for a night in", why: "25 boards sized for two, from a first date to New Year's Eve, each with a shopping list, a prep countdown and a drink to pour. The gift that comes with a plan for Friday night." },
       { item: "slate", best: "Best for the host" },
       { item: "honeycomb", best: "Best edible gift" },
       { item: "hotHoney", best: "Best jar" },
       { item: "chocolate", best: "Best small treat" },
+      { book: "two", best: "Best for a night in", why: "25 boards sized for two, from a first date to New Year's Eve, each with a shopping list, a prep countdown and a drink to pour. The gift that comes with a plan for Friday night." },
       { item: "boska", best: "Best knife set" },
       { item: "glasses", best: "Best for wine nights" },
       { book: "main", best: "Best for the board builder", why: "Fifty complete boards, from a book club afternoon to a bridal shower, each with the shopping list, amounts and build order." },
@@ -773,10 +773,10 @@ const GUIDES = [
       { item: "club", best: "Best gift that keeps arriving" },
       { item: "advent", best: "Best for December" },
       { item: "kit", best: "Best hands-on gift" },
-      { book: "impossible", best: "Best for the host who has seen it all", why: "Twenty-five showpiece boards, from a salami dragon to a cheese cake, each with the trick that makes it work and a shopping list for 12 to 15." },
       { item: "boarderie", best: "Best ready-to-serve board" },
       { item: "laguiole", best: "Best knife set" },
       { item: "engraved", best: "Best keepsake" },
+      { book: "impossible", best: "Best for the host who has seen it all", why: "Twenty-five showpiece boards, from a salami dragon to a cheese cake, each with the trick that makes it work and a shopping list for 12 to 15." },
       { other: "ruhlman", best: "Best for learning to cure meat" },
       { item: "honeycomb", best: "Best small surprise" },
       { book: "world", best: "Best for the traveler", why: "Sixteen international boards, from Spain to Korea, with the shopping list for each. A trip they can take from the kitchen." }
@@ -1130,13 +1130,16 @@ const GUIDES = [
 ];
 
 // 9 Nov 2026: other brands lead every guide, the same mix as the gift finder:
-// two non-book picks, then one of our books, repeated. The books guide and
+// two non-book picks, then one of our books, repeated (from 30 Nov: five first). The books guide and
 // last-minute (whose first pick is the instant ebook) keep their order.
 // Done once here so the #pick-N anchors, the finder and the compare table agree.
 for (const g of GUIDES) {
   if (g.slug === "charcuterie-books" || g.slug === "last-minute") continue;
   const nb = g.picks.filter((p) => !p.book), bk = g.picks.filter((p) => p.book), mix = [];
-  while (nb.length || bk.length) { if (nb.length) mix.push(nb.shift()); if (nb.length) mix.push(nb.shift()); if (bk.length) mix.push(bk.shift()); }
+  // 30 Nov 2026 (gift hub audit): five gifts lead before the first book, so a
+  // guide's top picks and its search snippet read as gifts, not a bookshop.
+  for (let i = 0; i < 5 && nb.length; i++) mix.push(nb.shift());
+  while (nb.length || bk.length) { if (bk.length) mix.push(bk.shift()); if (nb.length) mix.push(nb.shift()); if (nb.length) mix.push(nb.shift()); }
   g.picks = mix;
 }
 
@@ -1186,7 +1189,8 @@ const GIFT_PUBLISHED = { "charcuterie-books": "2026-10-11", "under-25": "2026-10
 const GIFT_AUTHOR = { "@type": "Person", "@id": "https://charcuterielab.com/about/#jimmy-wilson", name: "Jimmy Wilson", url: "https://charcuterielab.com/about/" };
 const giftLongDate = (d) => new Intl.DateTimeFormat("en", { month: "long", day: "numeric", year: "numeric", timeZone: "UTC" }).format(new Date(`${d}T00:00:00Z`));
 // A guide first published after the last full pass shows its own date (29 Nov 2026).
-const giftUpdated = (slug) => { const p = slug && GIFT_PUBLISHED[slug]; return p && p > GIFTS_UPDATED ? p : GIFTS_UPDATED; };
+const GIFT_REFRESHED = { hub: "2026-11-30", "cheese-lovers": "2026-11-30", "hostess-gifts": "2026-11-30", "for-him": "2026-11-30", "for-her": "2026-11-30", "has-everything": "2026-11-30", "housewarming": "2026-11-30", "client-gifts": "2026-11-30", "vegan-foodie-gifts": "2026-11-30", "charcuterie-books": "2026-11-30" };
+const giftUpdated = (slug) => [GIFTS_UPDATED, slug && GIFT_PUBLISHED[slug], GIFT_REFRESHED[slug || "hub"]].filter(Boolean).sort().at(-1);
 const giftByline = (slug) => `<p class="gf-byline"><span class="byline">By <a href="/about/">Jimmy Wilson</a> · Updated ${giftLongDate(giftUpdated(slug))}</span></p>`;
 
 export function giftPages(h, books) {
@@ -1662,14 +1666,14 @@ document.querySelectorAll(".gf-fd-opt").forEach(function(b){b.addEventListener("
     pages.push({
       path,
       html: h.layout({
-        title: "Charcuterie Gift Ideas 2026: For Every Board Lover",
+        title: "Charcuterie Gift Ideas 2026: 27 Guides by Budget and Person",
         canonical: path,
         image: "/images/charcuterie-gift-basket.jpg",
-        description: "Charcuterie gift ideas for 2026: board books, gifts under $25, stocking stuffers, white elephant, hostess, housewarming and client gifts, gifts for him and for cheese, wine, keto and vegan lovers, plus gift sets.",
+        description: "Charcuterie gift ideas for 2026, sorted by budget ($25, $50, $100, luxury) and by person: cheese lovers, hosts, him, her, keto, vegan and clients. With order-by dates for Christmas.",
         type: "article",
         published: "2026-10-11",
-        modified: GIFTS_UPDATED,
-        head: schema(guideCards.map(([t, u]) => [t, u]), [["Home", "/"], ["Gift guide", path]], faq, { headline: "Charcuterie Gift Ideas 2026: For Every Board Lover", description: "Charcuterie gift ideas for 2026 for every board lover and every budget.", url: path, image: "/images/charcuterie-gift-basket.jpg", published: "2026-10-11" }),
+        modified: giftUpdated(),
+        head: schema(guideCards.map(([t, u]) => [t, u]), [["Home", "/"], ["Gift guide", path]], faq, { headline: "Charcuterie Gift Ideas 2026: 27 Guides by Budget and Person", description: "Charcuterie gift ideas for 2026 for every board lover and every budget.", url: path, image: "/images/charcuterie-gift-basket.jpg", published: "2026-10-11" }),
         body: `<main class="gf-page gf-hub">
   <section class="gf-hero">
     <div class="gf-inner">
