@@ -569,7 +569,7 @@ function selectRelatedPosts(post, posts, limit = 3) {
 // post gets its /blog/ URL, an old slug with a Netlify redirect keeps it, and
 // anything else renders as plain text so readers never hit a 404. The link
 // switches on by itself the day its post publishes.
-const SITE_SECTIONS = /^(search|thanks|about|ebook|images|ingredients|board-builder|privacy|assets|pairings|dietary|holidays|boards|shop|books|gifts|around-the-world|party-planner|printables|newsletter|downloads|blog-feed\.txt|sitemap\.xml|robots\.txt)(\/|$|[?#])/;
+const SITE_SECTIONS = /^(search|thanks|about|ebook|images|ingredients|board-builder|privacy|advertise|assets|pairings|dietary|holidays|boards|shop|books|gifts|around-the-world|party-planner|printables|newsletter|downloads|blog-feed\.txt|sitemap\.xml|robots\.txt)(\/|$|[?#])/;
 const linkIndex = { live: null, redirects: new Set(), held: new Map(), merged: {} };
 
 function resolveSiteLink(href = "") {
@@ -1916,7 +1916,7 @@ ${siteNav(canonical)}
         <div><p class="footer-h">Plan a board</p><a href="/blog/charcuterie-board-ideas/">Charcuterie board ideas</a><a href="/boards/">Board Library</a><a href="/holidays/">Holiday boards</a>${FOOTER_HOLIDAYS.map(([u, t]) => `<a href="${u}">${escapeHtml(t)}</a>`).join("")}<a href="/party-planner/">Party Planner</a><a href="/board-builder/">Board Builder</a><a href="/dietary/">Dietary swaps</a></div>
         <div><p class="footer-h">Best buys</p><a href="/blog/best-charcuterie-brands/">All buying guides</a><a href="/blog/best-costco-charcuterie-items/">Costco picks</a><a href="/blog/best-trader-joes-cheeses/">Trader Joe's picks</a><a href="/blog/best-aldi-charcuterie-items/">Aldi picks</a><a href="/gifts/">Gift Guide</a></div>
         <div><p class="footer-h">Learn</p><a href="/ingredients/">Ingredients</a><a href="/pairings/">Pairings</a><a href="/blog/">Blog</a><a href="/newsletter/">Free printables</a><a href="/about/">About</a></div>
-        <div><p class="footer-h">Shop</p><a href="/shop/">Shop all</a><a href="/ebook/">The Book</a><a href="/newsletter/">Free printables</a><a href="${paperbackUrl}" target="_blank" rel="noopener">Paperback on Amazon</a><a href="/privacy/">Privacy</a></div>
+        <div><p class="footer-h">Shop</p><a href="/shop/">Shop all</a><a href="/ebook/">The Book</a><a href="/newsletter/">Free printables</a><a href="${paperbackUrl}" target="_blank" rel="noopener">Paperback on Amazon</a><a href="/privacy/">Privacy</a><a href="/advertise/">Advertise with us</a></div>
       </div>
       <p class="footer-disclosure">${DISCLOSURE} Links to Amazon may earn this site a small commission at no extra cost to you. <a href="/privacy/#affiliate-links">How that works</a>.</p>
       <div class="copyright">© 2026 Charcuterie Lab. All rights reserved.</div>
@@ -2579,6 +2579,111 @@ function addInlinePromo(html, post) {
   return `${html}\n${promo}`;
 }
 
+// Advertise with us (30 Nov 2026). Quiet on purpose: linked from the footer
+// and the About page only, no nav item. Enquiries go through a Netlify form
+// (form detection must be on in the Netlify UI; notifications under Forms).
+function advertisePage({ posts = 0, ingredients = 0, boards = 0 } = {}) {
+  const n = (x) => Number(x).toLocaleString("en-US");
+  return layout({
+    title: "Advertise with Charcuterie Lab | Newsletter and Site Sponsorships",
+    canonical: "/advertise/",
+    description: "Sponsor The Lab Report newsletter or a Charcuterie Lab board. Placements for cheese, cured meat, wine, cracker, preserve and boardware brands, always labeled.",
+    head: breadcrumbSchema([["Home", "/"], ["Advertise", "/advertise/"]]),
+    body: `<main class="ebook-page adv-page">
+<!--no-offers-->
+  <section class="ebook-section">
+    <div class="ebook-section-inner">
+      <div class="legal-prose">
+        <p class="section-kicker">Advertise</p>
+        <h1>Advertise with Charcuterie Lab</h1>
+        <p>People come here while they are planning a board: deciding what to buy, how much of it, and what goes with what. If your brand makes cheese, cured meat, crackers, preserves, wine, spirits, boards or serving tools, there are a few ways to sit alongside that planning.</p>
+        <ul class="adv-facts">
+          <li><strong>${n(posts)}</strong> articles</li>
+          <li><strong>${n(ingredients)}</strong> ingredient guides</li>
+          <li><strong>${n(boards)}</strong> board plans</li>
+          <li><strong>Weekly</strong> newsletter</li>
+        </ul>
+        <p>Current traffic, newsletter subscribers and open rates come with the media kit. Ask below and I'll send it.</p>
+
+        <h2>Ways to work together</h2>
+        <div class="adv-options">
+          <div class="adv-option">
+            <h3>Newsletter sponsor</h3>
+            <p>The lead spot in The Lab Report, the weekly email. One sponsor per issue, written in the newsletter's own voice, with your link and an offer if you have one.</p>
+          </div>
+          <div class="adv-option">
+            <h3>Newsletter mention</h3>
+            <p>A short text spot further down the issue. A lighter, cheaper way to test the audience.</p>
+          </div>
+          <div class="adv-option">
+            <h3>Site placement</h3>
+            <p>A labeled spot on the section that matches what you sell: a cheesemaker on the cheese guides, a winery on the wine pairing pages, a boardmaker on the board ideas.</p>
+          </div>
+        </div>
+        <p>Package deals across the newsletter and site are available, and so are holiday dates. Christmas, New Year's Eve, the Super Bowl, Valentine's Day and Thanksgiving book first.</p>
+
+        <h2>The ground rules</h2>
+        <ul class="adv-rules">
+          <li>Everything paid is labeled as sponsored, on the site and in the newsletter.</li>
+          <li>Rankings, best-buy picks and taste-test verdicts are not for sale. A sponsorship can't buy a spot in a list or change what a review says.</li>
+          <li>I only take on products I would put on a board myself, so I may ask for a sample first.</li>
+          <li>No pop-ups, autoplay video or ads that cover the page.</li>
+        </ul>
+
+        <h2 id="enquire">Get in touch</h2>
+        <p>Tell me a little about your brand and what you have in mind. I reply to every enquiry, usually within a few business days.</p>
+        <form class="adv-form" name="advertise" method="POST" action="/advertise/thanks/" data-netlify="true" netlify-honeypot="company_url">
+          <input type="hidden" name="form-name" value="advertise">
+          <p class="adv-hp" aria-hidden="true"><label>Leave this empty <input name="company_url" tabindex="-1" autocomplete="off"></label></p>
+          <div class="adv-row">
+            <label>Your name<input name="name" type="text" autocomplete="name" required></label>
+            <label>Email<input name="email" type="email" autocomplete="email" required></label>
+          </div>
+          <div class="adv-row">
+            <label>Brand or company<input name="company" type="text" autocomplete="organization" required></label>
+            <label>Website<input name="website" type="text" inputmode="url" placeholder="example.com"></label>
+          </div>
+          <fieldset>
+            <legend>Interested in</legend>
+            <label class="adv-check"><input type="checkbox" name="interest" value="Newsletter sponsor"> Newsletter sponsor</label>
+            <label class="adv-check"><input type="checkbox" name="interest" value="Newsletter mention"> Newsletter mention</label>
+            <label class="adv-check"><input type="checkbox" name="interest" value="Site placement"> Site placement</label>
+            <label class="adv-check"><input type="checkbox" name="interest" value="Not sure yet"> Not sure yet</label>
+          </fieldset>
+          <label><span>Timing and budget <span class="adv-opt">(optional)</span></span><input name="timing" type="text" placeholder="e.g. December issues, around $500"></label>
+          <label>Anything else<textarea name="message" rows="5" placeholder="Your product, who you're trying to reach, any dates that matter"></textarea></label>
+          <button class="button primary" type="submit">Send enquiry</button>
+          <p class="adv-fine">Your details are used to reply to you and nothing else. <a href="/privacy/">Privacy</a>.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>`
+  });
+}
+
+function advertiseThanksPage() {
+  return layout({
+    title: "Thanks for Getting in Touch | Charcuterie Lab",
+    canonical: "/advertise/thanks/",
+    description: "Your advertising enquiry reached Charcuterie Lab.",
+    head: `  <meta name="robots" content="noindex, follow">`,
+    body: `<main class="ebook-page adv-page">
+<!--no-offers-->
+  <section class="ebook-section">
+    <div class="ebook-section-inner">
+      <div class="legal-prose">
+        <p class="section-kicker">Advertise</p>
+        <h1>Thanks, your enquiry is in</h1>
+        <p>It reached me, and I'll reply by email, usually within a few business days, with the media kit and current dates.</p>
+        <p><a class="button primary" href="/">Back to Charcuterie Lab</a></p>
+      </div>
+    </div>
+  </section>
+</main>`
+  });
+}
+
 function privacyPage() {
   return layout({
     title: "Privacy | Charcuterie Lab",
@@ -2686,7 +2791,7 @@ ${breadcrumbSchema([["Home", "/"], ["About", "/about/"]])}`,
         </ul>
 
         <h2>Get in touch</h2>
-        <p>Spotted a mistake, or have a board you want worked out? Reply to any issue of the Lab Report newsletter and it reaches ${AUTHOR_NAME}.</p>
+        <p>Spotted a mistake, or have a board you want worked out? Reply to any issue of the Lab Report newsletter and it reaches ${AUTHOR_NAME}. Brands interested in sponsoring the newsletter or the site can <a href="/advertise/">get in touch here</a>.</p>
       </div>
     </div>
   </section>
@@ -3165,6 +3270,7 @@ function sitemap(posts, ingredients = [], boards = [], holidays = [], extra = []
     { loc: "/newsletter/", priority: "0.8" },
     { loc: "/about/", priority: "0.5" },
     { loc: "/privacy/", priority: "0.2" },
+    { loc: "/advertise/", priority: "0.2" },
     ...(boards.length ? [{ loc: "/boards/", priority: "0.9" }] : []),
     ...(boards.some((b) => b.book === "world") ? [{ loc: "/around-the-world/", priority: "0.9" }] : []),
     ...(holidays.length ? [{ loc: "/holidays/", priority: "0.9" }, ...holidays.map((x) => ({ loc: `/holidays/${x.slug}/`, priority: "0.9" }))] : []),
@@ -3392,6 +3498,9 @@ async function build() {
   }
   await mkdir(join(dist, "privacy"), { recursive: true });
   await writeFile(join(dist, "privacy", "index.html"), privacyPage());
+  await mkdir(join(dist, "advertise", "thanks"), { recursive: true });
+  await writeFile(join(dist, "advertise", "index.html"), advertisePage({ posts: posts.length, ingredients: ingredients.length, boards: boards.length }));
+  await writeFile(join(dist, "advertise", "thanks", "index.html"), advertiseThanksPage());
   await writeFile(join(dist, "404.html"), notFoundPage());
   await mkdir(join(dist, "newsletter"), { recursive: true });
   await writeFile(join(dist, "newsletter", "index.html"), newsletterPage());

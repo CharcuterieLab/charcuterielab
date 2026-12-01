@@ -1,0 +1,23 @@
+/* Advertise with us (30 Nov 2026) */
+.adv-facts { list-style: none; display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; padding: 0; margin: 1.2rem 0; }
+.adv-facts li { padding: 12px 14px; border: 1px solid rgba(20, 17, 10, 0.12); border-radius: 10px; background: #fffcf4; font-size: 14px; }
+.adv-facts strong { display: block; font-size: 1.35rem; line-height: 1.2; }
+.adv-options { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; margin: 0 0 1.2rem; }
+.adv-option { padding: 16px 18px; border: 1px solid rgba(20, 17, 10, 0.12); border-radius: 12px; background: #fffcf4; }
+.adv-option h3 { margin: 0 0 6px; font-size: 1.05rem; }
+.adv-option p { margin: 0; font-size: 15px; line-height: 1.55; }
+.adv-rules li { margin-bottom: 8px; line-height: 1.55; }
+.adv-form { display: grid; gap: 14px; margin-top: 1rem; padding: 18px; border: 1px solid rgba(20, 17, 10, 0.12); border-radius: 14px; background: #fffcf4; }
+.adv-form label { display: grid; gap: 6px; font-weight: 700; font-size: 14px; }
+.adv-form input[type="text"], .adv-form input[type="email"], .adv-form textarea { width: 100%; box-sizing: border-box; min-height: 44px; padding: 10px 12px; border: 1px solid rgba(20, 17, 10, 0.22); border-radius: 8px; background: #fff; font: inherit; font-weight: 400; font-size: 16px; }
+.adv-form textarea { resize: vertical; }
+.adv-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; }
+.adv-form fieldset { border: 0; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 8px 18px; }
+.adv-form legend { font-weight: 700; font-size: 14px; margin-bottom: 8px; padding: 0; }
+.adv-form .adv-check { display: inline-flex; align-items: center; gap: 8px; font-weight: 400; font-size: 15px; min-height: 32px; }
+.adv-check input { width: 18px; height: 18px; }
+.adv-opt { font-weight: 400; opacity: 0.7; }
+.adv-form .button { justify-self: start; border: 0; cursor: pointer; }
+.adv-fine { margin: 0 !important; font-size: 13px; opacity: 0.8; }
+.adv-hp { position: absolute !important; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+@media (max-width: 560px) { .adv-facts { grid-template-columns: repeat(2, 1fr); } }
