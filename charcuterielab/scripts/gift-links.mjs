@@ -35,6 +35,9 @@ const G = {
   lastmin: ["last-minute", "last-minute charcuterie gifts"],
   u100: ["under-100", "gifts under $100"],
   couples: ["couples", "gifts for couples"],
+  valentine: ["valentines-day", "Valentine's Day charcuterie gifts"],
+  galentine: ["galentines-day", "Galentine's Day gifts"],
+  birthday: ["birthday", "birthday gifts for charcuterie lovers"],
   inlaws: ["in-laws", "gifts for in-laws and parents"],
   clubs: ["subscription-gifts", "charcuterie and cheese club gifts"]
 };
@@ -156,6 +159,16 @@ const EXTRA = {
   "/blog/best-charcuterie-board-accessories/": ["", ["u100"]],
   "/blog/best-salami-brands/": ["", ["u100"]]
 };
+// 1 Dec 2026: lines for the Valentine's, Galentine's and birthday guides.
+Object.assign(EXTRA, {
+  "/holidays/valentines-day/": ["Giving a gift too? See our", ["valentine", "galentine", "couples"]],
+  "/boards/valentines-day-charcuterie-board/": ["Giving a gift too? See our", ["valentine", "galentine"]],
+  "/boards/valentines-day-board-for-two/": ["Giving a gift too? See our", ["valentine", "couples"]],
+  "/boards/birthday-board-for-two/": ["Giving a birthday gift? See our", ["birthday"]],
+  "/boards/50th-birthday-charcuterie-board/": ["Giving a birthday gift? See our", ["birthday"]],
+  "/blog/charcuterie-board-birthday/": ["Giving a birthday gift? See our", ["birthday"]],
+  "/books/boards-for-two/": ["", ["valentine"]]
+});
 for (const [src, [lead, keys]] of Object.entries(EXTRA)) {
   if (MAP[src]) MAP[src][1] = [...MAP[src][1], ...keys.filter((k) => !MAP[src][1].includes(k))];
   else if (lead) MAP[src] = [lead, keys];
@@ -186,7 +199,7 @@ async function injectPostBoxes(dist) {
     const items = rows.filter(([k]) => G[k] && existsSync(join(dist, "gifts", G[k][0], "index.html")))
       .map(([k, why]) => `<li><a href="/gifts/${G[k][0]}/">${G[k][1].charAt(0).toUpperCase() + G[k][1].slice(1)}</a>: ${why}</li>`);
     if (!items.length) continue;
-    const block = `<aside class="gift-box" aria-label="Gift guides for this"><h2>Gift guides for this</h2><p>Narrower guides with ranked picks, prices and order-by dates:</p><ul>${items.join("")}</ul><p><a href="/gifts/">All 27 gift guides</a></p></aside>\n`;
+    const block = `<aside class="gift-box" aria-label="Gift guides for this"><h2>Gift guides for this</h2><p>Narrower guides with ranked picks, prices and order-by dates:</p><ul>${items.join("")}</ul><p><a href="/gifts/">All 30 gift guides</a></p></aside>\n`;
     const faq = main.search(/<h2[^>]*(id="[^"]*(faq|questions)[^"]*"|>[^<]*(FAQ|[Qq]uestions))/);
     const at = faq >= 0 ? start + faq : end;
     html = html.slice(0, at) + block + html.slice(at);
