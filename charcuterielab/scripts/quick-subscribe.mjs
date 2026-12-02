@@ -58,7 +58,9 @@ const PAIRING_PDFS = { "/downloads/meat-and-cheese-pairing-chart.pdf": "a star i
 export function barNote(fb = CHEAT) {
   const name = freeName(fb);
   const weekly = fb.weekly || PAIRING_PDFS[fb.pdf];
-  if (weekly) return `Free: ${name}, then ${weekly}.`;
+  // 2 Dec 2026: pairing pages keep their own weekly promise, but on the second
+  // line, under the same "Quick subscribe" first line as every other page.
+  if (weekly) return `Quick subscribe: free weekly newsletter w/out leaving page\nYou also get ${name} free, plus ${weekly}.`;
   // 25 Nov 2026: say plainly that this is the weekly newsletter; "Free: X +
   // a weekly board idea" read like a download with no newsletter attached.
   // Two lines (CSS pre-line): what it is and that they stay on the page, then the freebie.
