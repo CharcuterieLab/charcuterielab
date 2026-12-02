@@ -32,7 +32,7 @@ function guidePhoto(g) {
 }
 const PRICES_CHECKED = "October 2026";
 
-export const GIFT_PATHS = ["/gifts/", "/gifts/charcuterie-books/", "/gifts/under-25/", "/gifts/hostess-gifts/", "/gifts/cheese-lovers/", "/gifts/stocking-stuffers/", "/gifts/white-elephant/", "/gifts/wine-and-cheese-lovers/", "/gifts/keto-gifts/", "/gifts/vegan-foodie-gifts/", "/gifts/housewarming/", "/gifts/for-him/", "/gifts/client-gifts/", "/gifts/luxury/", "/gifts/for-her/", "/gifts/ship-well/", "/gifts/under-50/", "/gifts/teacher-coworker/", "/gifts/has-everything/", "/gifts/secret-santa/", "/gifts/hanukkah/", "/gifts/wine-advent-calendars/", "/gifts/personalized-boards/", "/gifts/last-minute/", "/gifts/under-100/", "/gifts/couples/", "/gifts/in-laws/", "/gifts/subscription-gifts/"];
+export const GIFT_PATHS = ["/gifts/", "/gifts/charcuterie-books/", "/gifts/under-25/", "/gifts/hostess-gifts/", "/gifts/cheese-lovers/", "/gifts/stocking-stuffers/", "/gifts/white-elephant/", "/gifts/wine-and-cheese-lovers/", "/gifts/keto-gifts/", "/gifts/vegan-foodie-gifts/", "/gifts/housewarming/", "/gifts/for-him/", "/gifts/client-gifts/", "/gifts/luxury/", "/gifts/for-her/", "/gifts/ship-well/", "/gifts/under-50/", "/gifts/teacher-coworker/", "/gifts/has-everything/", "/gifts/secret-santa/", "/gifts/hanukkah/", "/gifts/wine-advent-calendars/", "/gifts/personalized-boards/", "/gifts/last-minute/", "/gifts/under-100/", "/gifts/couples/", "/gifts/in-laws/", "/gifts/subscription-gifts/", "/gifts/valentines-day/", "/gifts/galentines-day/", "/gifts/birthday/"];
 
 // Seasonal: "Gifts" sits in the top menu from Nov 1 to Dec 25 (build date).
 export function giftsInNav(d = new Date()) {
@@ -417,26 +417,36 @@ const GUIDES = [
   {
     slug: "keto-gifts",
     card: "Gifts for keto friends",
-    cardLine: "10 low-carb gifts that aren't diet food",
+    cardLine: "20 low-carb gifts that aren't diet food",
     image: "/images/books/keto/board-01.webp",
-    seoTitle: "Keto Gifts 2026: 10 Low-Carb Gift Ideas (Not Diet Food)",
-    h1: "Gifts for keto friends: 10 low-carb ideas that aren't diet food",
+    seoTitle: "Keto Gifts 2026: 20 Low-Carb Gift Ideas (Not Diet Food)",
+    h1: "Gifts for keto friends: 20 low-carb ideas that aren't diet food",
     kicker: "Gift guide · Keto",
-    description: "10 keto and low-carb gifts: Parmesan crisps, a cheese plane, Castelvetrano olives, dry salami, Marcona almonds and pork rinds, plus how to build a keto gift basket.",
+    description: "20 keto and low-carb gifts: Parmesan crisps, dry salami, olives, pork rinds, a cheese plane, salami and bacon clubs, plus how to build a keto gift basket.",
     quick: "Best gift: <strong>Keto & Low-Carb Boards</strong> (ebook $9.99), 20 boards at 4–9 g net carbs each. Add-ons: a <strong>cheese plane</strong>, <strong>Parmesan crisps</strong> and <strong>Castelvetrano olives</strong>.",
     intro: "Most holiday gifts are sugar. A keto friend gets a lot of things they can't eat. Charcuterie is the exception: cheese, cured meat, olives and nuts are naturally low in carbs. Here are gifts that celebrate what they can have.",
     method: "Prices are typical ranges, checked " + PRICES_CHECKED + ". We have no paid relationship with any brand below. We wrote the Charcuterie Lab books. Nothing here is medical advice.",
     picks: [
-      { book: "keto", best: "Best keto book", why: "Twenty charcuterie boards at 4 to 9 g net carbs per serving, each with calories, fat, protein and net carbs from USDA data, and a shopping list with the net carbs of every item." },
-      { item: "cheeseCrisps", best: "Best overall" },
-      { item: "plane", best: "Best tool" },
-      { item: "olives", best: "Best jar" },
-      { item: "salami", best: "Best protein" },
-      { item: "marcona", best: "Best snack" },
-      { item: "porkRinds", best: "Best crunch" },
-      { item: "boska", best: "Best splurge tool" },
-      { item: "mustard", best: "Best zero-sugar condiment", why: "Most whole-grain mustards have little or no sugar, unlike jams and honey. It's the condiment a keto board can keep." },
-      { item: "slate", best: "Best board" }
+      { group: "Low-carb things to eat", item: "cheeseCrisps", best: "Best overall" },
+      { group: "Low-carb things to eat", item: "salami", best: "Best protein" },
+      { group: "Low-carb things to eat", item: "olives", best: "Best jar" },
+      { group: "Low-carb things to eat", item: "marcona", best: "Best snack" },
+      { group: "Low-carb things to eat", item: "porkRinds", best: "Best crunch" },
+      { group: "Low-carb things to eat", item: "mustard", best: "Best zero-sugar condiment", why: "Most whole-grain mustards have little or no sugar, unlike jams and honey. It's the condiment a keto board can keep." },
+      { group: "Tools for cheese and meat", item: "plane", best: "Best tool" },
+      { group: "Tools for cheese and meat", item: "wusthofPlane", best: "Best plane, tested" },
+      { group: "Tools for cheese and meat", item: "boska", best: "Best splurge tool" },
+      { group: "Tools for cheese and meat", item: "laguiole", best: "Best knife set to give" },
+      { group: "Tools for cheese and meat", item: "ctft", best: "Best board and knives under $30" },
+      { group: "Tools for cheese and meat", item: "slate", best: "Best board" },
+      { group: "Tools for cheese and meat", item: "dome", best: "Best for the counter" },
+      { group: "Tools for cheese and meat", item: "storage", best: "Best for keeping cheese longer" },
+      { group: "Clubs and kits", item: "opSalami", best: "Best salami club", why: "One salami a month from Oregon's first USDA-approved salumeria. Cured meat is close to zero carbs, so every box is fair game." },
+      { group: "Clubs and kits", item: "zingBacon", best: "Best bacon club", why: "A different small-batch bacon every month, starting with Nueske's Applewood Smoked. Bacon is a keto staple with almost no carbs." },
+      { group: "Clubs and kits", item: "murraysClub", best: "Best cheese club", why: "Cheeses picked by Murray's cheesemongers, shipped free every month. Most aged cheeses have under 1 g of carbs per ounce." },
+      { group: "Clubs and kits", item: "kit", best: "Best hands-on gift", why: "Make fresh mozzarella and ricotta at home in about 30 minutes. Fresh mozzarella has under 1 g of carbs per ounce." },
+      { group: "For the drink, and the book", item: "glencairn", best: "Best for a whisky drinker", why: "A pair of the glasses whisky tasters use. Straight spirits like whisky have no carbs, which makes this one of the few drink gifts that fits keto." },
+      { group: "For the drink, and the book", book: "keto", best: "Best keto book", why: "Twenty charcuterie boards at 4 to 9 g net carbs per serving, each with calories, fat, protein and net carbs from USDA data, and a shopping list with the net carbs of every item." }
     ],
     extra: {
       title: "How to build a keto gift basket",
@@ -573,25 +583,36 @@ const GUIDES = [
   {
     slug: "client-gifts",
     card: "Client and corporate charcuterie gifts",
-    cardLine: "9 gifts for clients, teams and the office",
+    cardLine: "20 gifts for clients, teams and the office",
     image: "/images/client-charcuterie-gifts.jpg",
-    seoTitle: "Client Gift Ideas 2026: 9 Meat and Cheese Gifts That Impress",
-    h1: "Charcuterie gifts for clients and employees: 9 corporate ideas",
+    seoTitle: "Client Gift Ideas 2026: 20 Meat and Cheese Gifts That Impress",
+    h1: "Charcuterie gifts for clients and employees: 20 corporate ideas",
     kicker: "Gift guide · Client gifts",
-    description: "9 corporate charcuterie gifts for clients and teams: a Harry & David box, a Boarderie board, a $20 meat and cheese box for long lists, engraved boards, plus the $25 business-gift tax rule.",
+    description: "20 corporate charcuterie gifts: Harry & David and Di Bruno boxes, a Boarderie board, $20 boxes for long lists, engraved boards and the $25 tax rule.",
     quick: "Top client: a <strong>Boarderie board</strong> ($129–139) or a <strong>Harry & David box</strong> (about $110). Long list: <strong>Around the World in 16 Boards</strong> ($16.99). Tax note: businesses can deduct only $25 per client per year.",
     intro: "A food gift is the safest client gift there is: almost everyone eats it, nobody has to find a shelf for it, and it lands well at an office where it can be shared. The trick is matching the gift to the relationship. A ready-to-serve board for the client who signs the big contract, something shelf-stable and cheap for the long list, and something with your name on it for the people you'll see all year.",
     method: "Prices are typical ranges, checked " + PRICES_CHECKED + ". We have no paid relationship with any brand below. We wrote the Charcuterie Lab books. Links to Amazon are affiliate links. This isn't tax advice; ask your accountant.",
     picks: [
-      { item: "harryDavid", best: "Best overall client gift" },
-      { item: "boarderie", best: "Best for a top client" },
-      { item: "swissColony", best: "Best for a long list" },
-      { item: "engraved", best: "Best keepsake with your name" },
-      { item: "ctft", best: "Best board and knives" },
-      { item: "laguiole", best: "Best premium tool" },
-      { book: "world", best: "Best under $25", why: "Sixteen international boards, from Spain to Korea, for $16.99: a gift that's personal, keeps for years and comes in under the $25 deduction limit. Easy to mail to a home office." },
-      { book: "main", best: "Best book for a team", why: "Fifty complete boards for every occasion, including an office party board. A thank-you that turns into the next team potluck." },
-      { item: "club", best: "Best for a key account" }
+      { group: "Boxes that impress a client", item: "harryDavid", best: "Best overall client gift" },
+      { group: "Boxes that impress a client", item: "boarderie", best: "Best for a top client" },
+      { group: "Boxes that impress a client", item: "diBrunoAbb", best: "Best Italian-style box" },
+      { group: "Boxes that impress a client", item: "manCave", best: "Best for a whole office", why: "A pound each of cheddar and pepper Jack, 3 lb of summer sausage and crackers for about $80: enough for a team to share at the next meeting." },
+      { group: "Boxes that impress a client", item: "giftBox", best: "Best ranked boxes, compared" },
+      { group: "Small thank-yous for a long list", item: "swissColony", best: "Best for a long list" },
+      { group: "Small thank-yous for a long list", item: "knives3", best: "Best under $15", why: "A 3-piece cheese knife set for $9 to $15. Easy to order in bulk for a team, and it stays under the $25 business-gift deduction limit." },
+      { group: "Small thank-yous for a long list", book: "world", best: "Best under $25", why: "Sixteen international boards, from Spain to Korea, for $16.99: a gift that's personal, keeps for years and comes in under the $25 deduction limit. Easy to mail to a home office." },
+      { group: "Small thank-yous for a long list", book: "main", best: "Best book for a team", why: "Fifty complete boards for every occasion, including an office party board. A thank-you that turns into the next team potluck." },
+      { group: "Keepsakes with your name on them", item: "engraved", best: "Best keepsake with your name" },
+      { group: "Keepsakes with your name on them", item: "ugMonogram", best: "Best with a company initial" },
+      { group: "Keepsakes with your name on them", item: "mgOak", best: "Best for a wine-drinking client" },
+      { group: "Tools for the office kitchen", item: "ctft", best: "Best board and knives" },
+      { group: "Tools for the office kitchen", item: "laguiole", best: "Best premium tool" },
+      { group: "Tools for the office kitchen", item: "boska", best: "Best everyday knives" },
+      { group: "Gifts that keep arriving", item: "club", best: "Best for a key account" },
+      { group: "Gifts that keep arriving", item: "murraysClub", best: "Best monthly cheese club" },
+      { group: "Gifts that keep arriving", item: "gourmetClub", best: "Best club under $50 a month" },
+      { group: "Gifts that keep arriving", item: "opSalami", best: "Best six-month gift" },
+      { group: "Gifts that keep arriving", item: "igtFood", best: "Best for a wine-drinking client", why: "24 single-glass bottles, each with a food to pair it with. Check the client's policy on alcohol gifts first; an adult 21+ has to sign for it." }
     ],
     extra: {
       title: "How to send charcuterie to a client list",
@@ -1048,27 +1069,36 @@ const GUIDES = [
   {
     slug: "under-100",
     card: "Charcuterie gifts under $100",
-    cardLine: "11 gifts between $50 and $100",
+    cardLine: "20 gifts from $50 to $100",
     image: "/images/charcuterie-gift-basket.jpg",
-    seoTitle: "Charcuterie Gifts Under $100: 11 Ideas for 2026",
-    h1: "Charcuterie gifts under $100: 11 gifts that feel like a splurge",
+    seoTitle: "Charcuterie Gifts Under $100: 20 Ideas for 2026",
+    h1: "Charcuterie gifts under $100: 20 gifts that feel like a splurge",
     kicker: "Gift guide · Under $100",
-    description: "11 charcuterie gifts from $50 to $100: a Laguiole cheese knife set, an engraved board, a custom map board, a Wisconsin meat and cheese box, a month of Murray's cheese club and our board books.",
+    description: "20 charcuterie gifts from $50 to $100: a Laguiole knife set, engraved and map boards, Wisconsin and Di Bruno boxes, cheese clubs and a wine advent calendar.",
     quick: "Best under $100: the <strong>Laguiole cheese knife set</strong> ($55–70). Food they'll share: the <strong>Wisconsin Cheese Company Man Cave box</strong> (about $80). Most personal: a <strong>custom map board</strong> ($55–75).",
     intro: "Between $50 and $100 is the sweet spot for a gift to a parent, a close friend or a host who has fed you all year. It buys a tool good enough to keep for decades, a personalized board, or a box of food big enough for the whole family.",
     method: "Prices are typical ranges, checked November 2026. We have no paid relationship with any brand below. We wrote the Charcuterie Lab books. Links to Amazon are affiliate links.",
     picks: [
-      { item: "laguiole", best: "Best overall" },
-      { item: "manCave", best: "Best meat and cheese box" },
-      { book: "main", best: "Best book", why: "Fifty complete boards with the shopping list, amounts and build order for each. Pair the $25.99 paperback with a board or knife set and you're still under $100." },
-      { item: "ugMap", best: "Best personalized board" },
-      { item: "murraysClub", best: "Best gift that keeps coming", why: "A month of Murray's Cheese Explorer's Club is about $70 with free shipping: cheeses picked by a Murray's cheesemonger, arriving after the holidays when everyone's tired of leftovers." },
-      { book: "guide", best: "Best for the cheese nerd", why: "76 cheeses and 249 other board ingredients in one book: how each tastes, what pairs with it and why. Give it with a cheese plane or a slate board." },
-      { item: "mgOak", best: "Best board and wine set" },
-      { item: "boska", best: "Best everyday knives" },
-      { item: "diBrunoAbb", best: "Best gourmet box" },
-      { item: "ugSwivel", best: "Best compact board" },
-      { item: "engraved", best: "Best engraved board" }
+      { group: "Knives and tools to keep", item: "laguiole", best: "Best overall" },
+      { group: "Knives and tools to keep", item: "boska", best: "Best everyday knives" },
+      { group: "Boards and keepsakes", item: "ugMap", best: "Best personalized board" },
+      { group: "Boards and keepsakes", item: "engraved", best: "Best engraved board" },
+      { group: "Boards and keepsakes", item: "ugSwivel", best: "Best compact board" },
+      { group: "Boards and keepsakes", item: "ugMonogram", best: "Best monogram board" },
+      { group: "Boards and keepsakes", item: "mgSleigh", best: "Best holiday board" },
+      { group: "Boards and keepsakes", item: "mgOak", best: "Best board and wine set" },
+      { group: "Boards and keepsakes", item: "ugRecipe", best: "Best family keepsake", why: "A family recipe, in the original handwriting, engraved into the board, for about $100. Order it early: engraving adds one to two weeks." },
+      { group: "Food boxes", item: "manCave", best: "Best meat and cheese box" },
+      { group: "Food boxes", item: "diBrunoAbb", best: "Best gourmet box" },
+      { group: "Food boxes", item: "harryDavid", best: "Best right at $100", why: "About 6 lb of sausage, salami, cheese and crackers for about $100 to $120: the classic box, at the top of this budget." },
+      { group: "Clubs and calendars", item: "murraysClub", best: "Best gift that keeps coming", why: "A month of Murray's Cheese Explorer's Club is about $70 with free shipping: cheeses picked by a Murray's cheesemonger, arriving after the holidays when everyone's tired of leftovers." },
+      { group: "Clubs and calendars", item: "formaggioClub", best: "Best charcuterie club month" },
+      { group: "Clubs and calendars", item: "igourmetClub", best: "Best butcher-block subscription month" },
+      { group: "Clubs and calendars", item: "gourmetClub", best: "Best two months of cheese", why: "From $45.95 a month, so two months fits under $100 and gives them a second box to look forward to." },
+      { group: "Clubs and calendars", item: "advent", best: "Best for December" },
+      { group: "Clubs and calendars", item: "totalWineAdvent", best: "Best wine advent calendar under $100" },
+      { group: "Books", book: "main", best: "Best book", why: "Fifty complete boards with the shopping list, amounts and build order for each. Pair the $25.99 paperback with a board or knife set and you're still under $100." },
+      { group: "Books", book: "guide", best: "Best for the cheese nerd", why: "76 cheeses and 249 other board ingredients in one book: how each tastes, what pairs with it and why. Give it with a cheese plane or a slate board." }
     ],
     set: "cheese",
     faq: [
@@ -1191,6 +1221,142 @@ const GUIDES = [
     ],
     related: [["Best cheese-of-the-month clubs, ranked", "/blog/best-cheese-of-the-month-clubs/"], ["Last-minute charcuterie gifts", "/gifts/last-minute/"], ["Gifts for someone who has everything", "/gifts/has-everything/"], ["Luxury charcuterie gifts", "/gifts/luxury/"]]
   }
+  ,
+  // Added 1 Dec 2026 (gift hub audit v2, down-the-road #1): the first guides past
+  // Christmas. Valentine's Day 2027 is Sunday, Feb 14; Galentine's Day is Sat, Feb 13.
+  {
+    slug: "valentines-day",
+    card: "Valentine's Day charcuterie gifts",
+    cardLine: "16 gifts for a night in for two",
+    image: "/images/50-boards-21-valentines-day.webp",
+    seoTitle: "Valentine's Day Charcuterie Gifts 2027: 16 Ideas for Two",
+    h1: "Valentine's Day charcuterie gifts: 16 ideas for a night in",
+    kicker: "Gift guide · Valentine's Day",
+    description: "16 Valentine's Day charcuterie gifts for 2027: a board and decanter set, a custom map board, honeycomb, dark chocolate, a salami club and Boards for Two.",
+    quick: "Best Valentine's gift: the <strong>Mark & Graham oak board and wine decanter set</strong> ($55–68). Most personal: a <strong>custom map board</strong> of where you met ($55–75; order by about Feb 1 for engraving). For the night itself: <strong>Boards for Two</strong> with <strong>wine glasses</strong> and <strong>dark chocolate</strong>.",
+    intro: "Valentine's Day 2027 falls on a Sunday, which makes it a night in more than a night out. The best charcuterie gift turns that evening into a plan: a board built for two, something to pour and something sweet. Everything here is sized for two people, and the keepsakes stay on the counter long after February 14.",
+    method: "Prices are typical ranges, checked " + PRICES_CHECKED + ". We have no paid relationship with any brand below. We wrote the Charcuterie Lab books. Links to Amazon are affiliate links.",
+    picks: [
+      { group: "Keepsakes for two", item: "mgOak", best: "Best overall" },
+      { group: "Keepsakes for two", item: "ugMap", best: "Best personalized board", why: "A map of where you met, got engaged or first lived, engraved into the board. Engraving adds one to two weeks, so order by about February 1." },
+      { group: "Keepsakes for two", item: "ugMonogram", best: "Best monogram board" },
+      { group: "Keepsakes for two", item: "dome", best: "Best keepsake under $30" },
+      { group: "Keepsakes for two", item: "laguiole", best: "Best splurge" },
+      { group: "For the night itself", item: "glasses", best: "Best under $20" },
+      { group: "For the night itself", item: "chocolate", best: "Best sweet" },
+      { group: "For the night itself", item: "honeycomb", best: "Best with cheese" },
+      { group: "For the night itself", item: "hotHoney", best: "Best for a spicy-sweet board" },
+      { group: "For the night itself", item: "marcona", best: "Best salty bite" },
+      { group: "A gift for the whole year", item: "opSalami", best: "Best gift that keeps arriving" },
+      { group: "A gift for the whole year", item: "murraysClub", best: "Best cheese club" },
+      { group: "The plan and small add-ons", book: "two", best: "Best book for a night in", why: "Twenty-five boards sized for two people, each with a short shopping list, so nothing goes to waste. It turns one Valentine's night into a standing date." },
+      { group: "The plan and small add-ons", item: "cardDeck", best: "Best printable" },
+      { group: "The plan and small add-ons", item: "aerator", best: "Best for red wine" },
+      { group: "The plan and small add-ons", item: "figSpread", best: "Best jar" }
+    ],
+    extra: {
+      title: "A Valentine's board for two in 15 minutes",
+      body: "<p>For two people, think small and generous: 3 to 4 oz of cheese in two styles (one soft, like brie, and one aged), 2 to 3 oz of one cured meat, a handful of crackers, strawberries or raspberries, a few squares of dark chocolate and a spoon of honey. Build it on a small board or a dinner plate so it looks full. For the full plan, see our <a href=\"/boards/valentines-day-board-for-two/\">Valentine's board for two</a>, the bigger <a href=\"/boards/valentines-day-charcuterie-board/\">Valentine's Day charcuterie board</a> and our <a href=\"/holidays/valentines-day/\">Valentine's Day hub</a>.</p>"
+    },
+    set: "her",
+    faq: [
+      ["What is a good Valentine's Day gift for someone who loves charcuterie?", "A night in they don't have to plan: a board-and-decanter set, a board book for two with wine glasses and dark chocolate, or a salami club that keeps arriving all year."],
+      ["When should I order a personalized board for Valentine's Day?", "By about February 1. Engraving usually adds one to two weeks, and Valentine's Day 2027 is a Sunday, so aim for delivery by Friday, February 12."],
+      ["How much charcuterie for two on Valentine's Day?", "About 3 to 4 oz of cheese and 2 to 3 oz of cured meat for a board as a snack, or double that if the board is dinner."],
+      ["What day is Valentine's Day 2027?", "Sunday, February 14, 2027. Galentine's Day is the day before, Saturday, February 13."]
+    ],
+    related: [["Gifts for couples", "/gifts/couples/"], ["Galentine's Day gifts", "/gifts/galentines-day/"], ["Charcuterie gifts for her", "/gifts/for-her/"], ["Charcuterie gifts for men", "/gifts/for-him/"]]
+  },
+  {
+    slug: "galentines-day",
+    card: "Galentine's Day gifts",
+    cardLine: "17 small gifts and party picks for your friends",
+    image: "/images/50-boards-33-cocktail-party.webp",
+    seoTitle: "Galentine's Day Gift Ideas 2027: 17 Charcuterie Picks",
+    h1: "Galentine's Day gifts: 17 charcuterie picks for your best friends",
+    kicker: "Gift guide · Galentine's Day",
+    description: "17 Galentine's Day gift ideas for 2027: small gifts for each friend, a slate board and cheese markers for the party, honeycomb, hot honey and dark chocolate.",
+    quick: "For each friend: a <strong>boxed honeycomb</strong> ($10–20) or a jar of <strong>hot honey</strong> ($9–13), with a printable <strong>pairing card deck</strong>. For the party: <strong>two slate boards with chalk</strong> ($25–32) and <strong>slate cheese markers</strong>. For the host: a <strong>glass cheese dome</strong> ($22–30).",
+    intro: "Galentine's Day is February 13, the day before Valentine's Day, and in 2027 it lands on a Saturday: brunch, a board and your best friends. These gifts work two ways. There are small things to hand each friend, and there are the pieces that make the board the star of the party.",
+    method: "Prices are typical ranges, checked " + PRICES_CHECKED + ". We have no paid relationship with any brand below. We wrote the Charcuterie Lab books. Links to Amazon are affiliate links.",
+    picks: [
+      { group: "Small gifts for each friend", item: "honeycomb", best: "Best overall" },
+      { group: "Small gifts for each friend", item: "hotHoney", best: "Best under $15" },
+      { group: "Small gifts for each friend", item: "chocolate", best: "Best sweet" },
+      { group: "Small gifts for each friend", item: "figSpread", best: "Best jar" },
+      { group: "Small gifts for each friend", item: "marcona", best: "Best salty snack" },
+      { group: "Small gifts for each friend", item: "honeyDipper", best: "Best under $10" },
+      { group: "Small gifts for each friend", item: "cardDeck", best: "Best printable" },
+      { group: "For the Galentine's board", item: "slate", best: "Best board for the party" },
+      { group: "For the Galentine's board", item: "markers", best: "Best for labeling cheeses" },
+      { group: "For the Galentine's board", item: "picks", best: "Best for strawberries and salami" },
+      { group: "For the Galentine's board", item: "ramekins", best: "Best for dips and jam" },
+      { group: "For the Galentine's board", item: "knives3", best: "Best starter knives" },
+      { group: "For the Galentine's board", item: "acacia", best: "Best serving board" },
+      { group: "For the host", item: "dome", best: "Best thank-you for the host" },
+      { group: "For the host", item: "glasses", best: "Best for a toast" },
+      { group: "For the host", item: "styling", best: "Best for a board that photographs well" },
+      { group: "For the host", book: "main", best: "Best book for the host", why: "Fifty complete boards, including a brunch board and a cocktail party board, each with its shopping list. A thank-you that plans her next party too." }
+    ],
+    extra: {
+      title: "A Galentine's board for six",
+      body: "<p>Plan about 2 oz of cheese and 2 oz of cured meat per person if there's other food: for six friends, 12 oz of cheese in three styles (a soft brie, an aged cheddar or Gouda, and a blue or goat cheese) and 12 oz of cured meat. Add crackers, a baguette, strawberries and red grapes, a jar of honey or fig spread and a bar of dark chocolate. Pink and red fruit does most of the theming for you. Label each cheese with a slate marker so nobody has to ask. More on amounts in <a href=\"/blog/how-much-charcuterie-per-person/\">how much charcuterie per person</a>, and more ideas on our <a href=\"/holidays/valentines-day/\">Valentine's Day hub</a>.</p>"
+    },
+    set: "her",
+    faq: [
+      ["When is Galentine's Day 2027?", "Saturday, February 13, 2027, the day before Valentine's Day."],
+      ["What is a good Galentine's Day gift?", "Something small for each friend, under about $15: a honeycomb, a jar of hot honey, a bar of dark chocolate or a printable pairing card deck. If you're hosting, put the budget into the board instead."],
+      ["How much charcuterie for a Galentine's party?", "About 2 oz of cheese and 2 oz of cured meat per person if there's other food, so 12 oz of each for six friends."],
+      ["What do you put on a Galentine's board?", "Three cheeses, one or two cured meats, strawberries, red grapes, dark chocolate, a honey or fig spread and crackers."]
+    ],
+    related: [["Valentine's Day charcuterie gifts", "/gifts/valentines-day/"], ["Charcuterie gifts for her", "/gifts/for-her/"], ["Charcuterie gifts under $25", "/gifts/under-25/"], ["Hostess gifts", "/gifts/hostess-gifts/"]]
+  },
+  {
+    slug: "birthday",
+    card: "Birthday gifts for charcuterie lovers",
+    cardLine: "20 birthday gifts, by budget",
+    image: "/images/charcuterie-board-birthday.webp",
+    seoTitle: "Birthday Gifts for Charcuterie Lovers: 20 Ideas by Budget",
+    h1: "Birthday gifts for charcuterie lovers: 20 ideas by budget",
+    kicker: "Gift guide · Birthdays",
+    description: "20 birthday gifts for charcuterie and cheese lovers, by budget: honeycomb and hot honey, cheese knives and boards, engraved keepsakes and food clubs.",
+    quick: "Under $20: a <strong>boxed honeycomb</strong> or a jar of <strong>hot honey</strong>. Under $75: a <strong>Boska knife set</strong> ($50–65) or a <strong>glass cheese dome</strong> with a <strong>slate board</strong>. A big birthday: a <strong>family recipe board</strong> (about $100) or a <strong>cheese club</strong> that arrives every month.",
+    intro: "A birthday gift for a charcuterie lover is easy once you pick a budget. Something to eat is never wrong, a good tool gets used for years, and a club turns one birthday into a gift every month. Here are 20, from $10 to a year-long splurge.",
+    method: "Prices are typical ranges, checked " + PRICES_CHECKED + ". We have no paid relationship with any brand below. We wrote the Charcuterie Lab books. Links to Amazon are affiliate links.",
+    picks: [
+      { group: "Under $25", item: "honeycomb", best: "Best under $20" },
+      { group: "Under $25", item: "hotHoney", best: "Best for a spicy-sweet fan" },
+      { group: "Under $25", item: "chocolate", best: "Best sweet" },
+      { group: "Under $25", item: "knives3", best: "Best first knife set" },
+      { group: "Under $25", item: "plane", best: "Best small tool" },
+      { group: "Under $25", item: "glasses", best: "Best pair of glasses" },
+      { group: "$25 to $75", item: "boska", best: "Best overall" },
+      { group: "$25 to $75", item: "slate", best: "Best board" },
+      { group: "$25 to $75", item: "dome", best: "Best for the counter" },
+      { group: "$25 to $75", item: "kit", best: "Best hands-on gift" },
+      { group: "$25 to $75", item: "laguiole", best: "Best knife set to give" },
+      { group: "$25 to $75", item: "ugMap", best: "Best personalized board" },
+      { group: "$75 and up", item: "ugRecipe", best: "Best for a milestone birthday" },
+      { group: "$75 and up", item: "harryDavid", best: "Best meat and cheese box" },
+      { group: "$75 and up", item: "boarderie", best: "Best ready-to-serve board" },
+      { group: "Clubs for a gift every month", item: "murraysClub", best: "Best cheese club" },
+      { group: "Clubs for a gift every month", item: "opSalami", best: "Best salami club" },
+      { group: "Clubs for a gift every month", item: "zingExplorer", best: "Best for a curious cook" },
+      { group: "Books", book: "main", best: "Best book", why: "Fifty complete boards with the shopping list, amounts and build order for each, including a 50th celebration board. Pair it with a honeycomb for an under-$45 gift." },
+      { group: "Books", book: "impossible", best: "Best for a showpiece birthday board" }
+    ],
+    extra: {
+      title: "A birthday board in 20 minutes",
+      body: "<p>Build it the morning of: three cheeses, two cured meats, crackers, fruit, one jar and something sweet. Start with the birthday person's favorites, then fill the gaps. Our <a href=\"/blog/charcuterie-board-birthday/\">birthday charcuterie board</a> guide has a full shopping list, and there's a <a href=\"/boards/50th-birthday-charcuterie-board/\">50th birthday board</a> for a crowd and a <a href=\"/boards/birthday-board-for-two/\">birthday board for two</a>.</p>"
+    },
+    set: "host",
+    faq: [
+      ["What is a good birthday gift for someone who loves charcuterie?", "Under $20, a honeycomb or hot honey they'd never buy for themselves. Around $50, a good cheese knife set or a glass cheese dome. For a milestone birthday, an engraved family recipe board or a cheese club."],
+      ["Is a charcuterie club a good birthday gift?", "Yes. A salami or cheese club turns one birthday into a box every month; Olympia Provisions' salami club is $105 for six months."],
+      ["What can I add to a birthday charcuterie board?", "Their favorite cheese and meat first, then fruit, a jar of honey or fig spread, and something sweet like dark chocolate."]
+    ],
+    related: [["Charcuterie gifts under $25", "/gifts/under-25/"], ["Charcuterie gifts under $50", "/gifts/under-50/"], ["Charcuterie gifts under $100", "/gifts/under-100/"], ["Gifts for someone who has everything", "/gifts/has-everything/"]]
+  }
 ];
 
 // 9 Nov 2026: other brands lead every guide, the same mix as the gift finder:
@@ -1249,11 +1415,11 @@ const SETS = {
 // dateModified). Published = the day each guide first went live; UPDATED is
 // the last full pass over every guide. Bump it when the guides are rechecked.
 const GIFTS_UPDATED = "2026-11-10";
-const GIFT_PUBLISHED = { "charcuterie-books": "2026-10-11", "under-25": "2026-10-11", "hostess-gifts": "2026-10-11", "cheese-lovers": "2026-10-11", "stocking-stuffers": "2026-10-11", "white-elephant": "2026-10-11", "wine-and-cheese-lovers": "2026-10-11", "keto-gifts": "2026-10-11", "vegan-foodie-gifts": "2026-10-11", "housewarming": "2026-10-11", "for-him": "2026-10-19", "client-gifts": "2026-10-19", "luxury": "2026-11-08", "last-minute": "2026-11-08", "for-her": "2026-11-09", "ship-well": "2026-11-09", "under-50": "2026-11-09", "teacher-coworker": "2026-11-09", "has-everything": "2026-11-09", "secret-santa": "2026-11-09", "hanukkah": "2026-11-09", "wine-advent-calendars": "2026-11-09", "personalized-boards": "2026-11-09", "under-100": "2026-11-29", "couples": "2026-11-29", "in-laws": "2026-11-29", "subscription-gifts": "2026-11-29" };
+const GIFT_PUBLISHED = { "charcuterie-books": "2026-10-11", "under-25": "2026-10-11", "hostess-gifts": "2026-10-11", "cheese-lovers": "2026-10-11", "stocking-stuffers": "2026-10-11", "white-elephant": "2026-10-11", "wine-and-cheese-lovers": "2026-10-11", "keto-gifts": "2026-10-11", "vegan-foodie-gifts": "2026-10-11", "housewarming": "2026-10-11", "for-him": "2026-10-19", "client-gifts": "2026-10-19", "luxury": "2026-11-08", "last-minute": "2026-11-08", "for-her": "2026-11-09", "ship-well": "2026-11-09", "under-50": "2026-11-09", "teacher-coworker": "2026-11-09", "has-everything": "2026-11-09", "secret-santa": "2026-11-09", "hanukkah": "2026-11-09", "wine-advent-calendars": "2026-11-09", "personalized-boards": "2026-11-09", "under-100": "2026-11-29", "couples": "2026-11-29", "in-laws": "2026-11-29", "subscription-gifts": "2026-11-29" , "valentines-day": "2026-12-01", "galentines-day": "2026-12-01", "birthday": "2026-12-01" };
 const GIFT_AUTHOR = { "@type": "Person", "@id": "https://charcuterielab.com/about/#jimmy-wilson", name: "Jimmy Wilson", url: "https://charcuterielab.com/about/" };
 const giftLongDate = (d) => new Intl.DateTimeFormat("en", { month: "long", day: "numeric", year: "numeric", timeZone: "UTC" }).format(new Date(`${d}T00:00:00Z`));
 // A guide first published after the last full pass shows its own date (29 Nov 2026).
-const GIFT_REFRESHED = { hub: "2026-12-01", "cheese-lovers": "2026-12-01", "hostess-gifts": "2026-12-01", "for-him": "2026-12-01", "for-her": "2026-12-01", "has-everything": "2026-11-30", "housewarming": "2026-11-30", "client-gifts": "2026-11-30", "vegan-foodie-gifts": "2026-11-30", "charcuterie-books": "2026-11-30", "under-25": "2026-12-01", "white-elephant": "2026-12-01", "wine-and-cheese-lovers": "2026-12-01", "keto-gifts": "2026-12-01", "couples": "2026-12-01" , "under-50": "2026-12-01", "luxury": "2026-12-01"};
+const GIFT_REFRESHED = { hub: "2026-12-01", "cheese-lovers": "2026-12-01", "hostess-gifts": "2026-12-01", "for-him": "2026-12-01", "for-her": "2026-12-01", "has-everything": "2026-11-30", "housewarming": "2026-11-30", "client-gifts": "2026-12-01", "vegan-foodie-gifts": "2026-11-30", "charcuterie-books": "2026-11-30", "under-25": "2026-12-01", "white-elephant": "2026-12-01", "wine-and-cheese-lovers": "2026-12-01", "keto-gifts": "2026-12-01", "couples": "2026-12-01" , "under-50": "2026-12-01", "luxury": "2026-12-01", "under-100": "2026-12-01"};
 const giftUpdated = (slug) => [GIFTS_UPDATED, slug && GIFT_PUBLISHED[slug], GIFT_REFRESHED[slug || "hub"]].filter(Boolean).sort().at(-1);
 const giftByline = (slug) => `<p class="gf-byline"><span class="byline">By <a href="/about/">Jimmy Wilson</a> · Updated ${giftLongDate(giftUpdated(slug))}</span></p>`;
 
@@ -1269,7 +1435,7 @@ const GIFT_OWNER = {
   "hostess-gifts": ["basket"], "in-laws": ["basket", "boxes"], "keto-gifts": ["basket"], "vegan-foodie-gifts": ["basket"], "wine-and-cheese-lovers": ["basket", "clubs"], "under-50": ["basket", "amazon"], "under-100": ["basket", "boxes"], "housewarming": ["basket"], "couples": ["basket"],
   "luxury": ["boxes", "clubs"], "client-gifts": ["boxes"], "for-him": ["boxes", "amazon"], "ship-well": ["boxes", "basket"], "last-minute": ["boxes", "clubs"],
   "under-25": ["amazon"], "secret-santa": ["amazon"], "teacher-coworker": ["amazon"], "white-elephant": ["amazon"], "for-her": ["amazon", "clubs"], "stocking-stuffers": ["amazon"],
-  "cheese-lovers": ["clubs", "boxes"], "subscription-gifts": ["clubs"], "has-everything": ["clubs"]
+  "cheese-lovers": ["clubs", "boxes"], "subscription-gifts": ["clubs"], "has-everything": ["clubs"], "valentines-day": ["clubs", "basket"], "galentines-day": ["basket"], "birthday": ["boxes", "clubs"]
 };
 const ownerLine = (slug) => {
   const posts = (GIFT_OWNER[slug] || []).map((k) => OWNER_POSTS[k]).filter(Boolean);
@@ -1302,9 +1468,9 @@ export function giftPages(h, books) {
   function matcher(campaign, compact = false) {
     const order = ["main", "impossible", "budget", "world", "guide", "plant", "keto", "two"].filter((k) => B[k]);
     if (compact) {
-      return `<section class="gf-matcher gf-matcher-compact" aria-labelledby="gf-m-h-${campaign}">
-    <h2 id="gf-m-h-${campaign}">Which Charcuterie Lab book for which person?</h2>
-    <div class="gf-mini">${order.map((k) => { const b = B[k]; return `<a href="${b.path}"><img src="${esc(h.thumb(b.cover, "s"))}" alt="" width="96" height="125" loading="lazy" decoding="async"><span class="gf-mini-who">${esc(b.who)}</span><strong>${esc(b.short)}</strong></a>`; }).join("")}</div>
+      // 1 Dec 2026: the site-wide book shelf (book-shelf.mjs) is placed inside this
+      // section, so it no longer repeats its own "which book" grid: shelf, then card.
+      return `<section class="gf-matcher gf-matcher-compact" aria-label="Charcuterie Lab books">
     <div class="gf-card-slim" id="gift-card">
       <img src="/images/gifts/gift-card-preview.webp" alt="The printable Charcuterie Lab gift card: Your first board is on me" width="560" height="362" loading="lazy" decoding="async">
       <div>
@@ -1779,14 +1945,14 @@ document.querySelectorAll(".gf-fd-opt").forEach(function(b){b.addEventListener("
     pages.push({
       path,
       html: h.layout({
-        title: "Charcuterie Gift Ideas 2026: 27 Guides by Budget and Person",
+        title: "Charcuterie Gift Ideas 2026: 30 Guides by Budget and Person",
         canonical: path,
         image: "/images/charcuterie-gift-basket.jpg",
         description: "Charcuterie gift ideas for 2026, sorted by budget ($25, $50, $100, luxury) and by person: cheese lovers, hosts, him, her, keto, vegan and clients. With order-by dates for Christmas.",
         type: "article",
         published: "2026-10-11",
         modified: giftUpdated(),
-        head: schema(guideCards.map(([t, u]) => [t, u]), [["Home", "/"], ["Gift guide", path]], faq, { headline: "Charcuterie Gift Ideas 2026: 27 Guides by Budget and Person", description: "Charcuterie gift ideas for 2026 for every board lover and every budget.", url: path, image: "/images/charcuterie-gift-basket.jpg", published: "2026-10-11" }),
+        head: schema(guideCards.map(([t, u]) => [t, u]), [["Home", "/"], ["Gift guide", path]], faq, { headline: "Charcuterie Gift Ideas 2026: 30 Guides by Budget and Person", description: "Charcuterie gift ideas for 2026 for every board lover and every budget.", url: path, image: "/images/charcuterie-gift-basket.jpg", published: "2026-10-11" }),
         body: `<main class="gf-page gf-hub">
   <section class="gf-hero">
     <div class="gf-inner">
