@@ -780,6 +780,11 @@ function markdownToHtml(markdown) {
   return html.join("\n");
 }
 
+function heroOverride(slug) {
+  for (const ext of ["webp", "jpg", "png"]) if (existsSync(join(paths.public, "images", "heroes", `${slug}.${ext}`))) return `/images/heroes/${slug}.${ext}`;
+  return null;
+}
+
 async function loadPosts() {
   const files = (await readdir(paths.blog)).filter((file) => file.endsWith(".md"));
   const posts = await Promise.all(
@@ -793,7 +798,9 @@ async function loadPosts() {
         date: data.date ?? "2026-01-01",
         // Optional: when the post was last meaningfully revised
         updated: data.updated ?? "",
-        image: data.image ?? "/images/layout-reference.jpg",
+        // Drop-in hero (2 Dec 2026): public/images/heroes/<slug>.(webp|jpg|png)
+        // replaces the frontmatter image, so a new photo goes live by saving it.
+        image: heroOverride(slugFromFile(file)) ?? data.image ?? "/images/layout-reference.jpg",
         excerpt: data.excerpt ?? "",
         description: data.description ?? "",
         // Optional meta-description override (13 Nov 2026). `description` also

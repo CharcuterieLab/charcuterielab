@@ -60,7 +60,9 @@ const STORES = [
   ["Walmart", "best-walmart-charcuterie-items"], ["Target", "best-target-charcuterie-items"], ["Whole Foods", "best-whole-foods-cheeses"],
   ["Sam's Club", "best-sams-club-charcuterie-items"], ["Kroger", "best-kroger-charcuterie-items"], ["Publix", "best-publix-charcuterie-items"],
   ["H-E-B", "best-heb-charcuterie-items"], ["Wegmans", "best-wegmans-charcuterie-items"], ["Safeway", "best-safeway-albertsons-charcuterie-items"],
-  ["Sprouts", "best-sprouts-charcuterie-items"], ["Lidl", "best-lidl-charcuterie-items"]
+  ["Sprouts", "best-sprouts-charcuterie-items"], ["Lidl", "best-lidl-charcuterie-items"],
+  ["BJ's", "best-bjs-charcuterie-items"], ["Meijer", "best-meijer-charcuterie-items"], ["Hy-Vee", "best-hy-vee-charcuterie-items"], ["ShopRite", "best-shoprite-charcuterie-items"],
+  ["The Fresh Market", "best-fresh-market-charcuterie-items"], ["Harris Teeter", "best-harris-teeter-charcuterie-items"], ["Food Lion", "best-food-lion-charcuterie-items"], ["H Mart", "best-h-mart-charcuterie-items"]
 ];
 
 // One winner for every spot on a classic board.
