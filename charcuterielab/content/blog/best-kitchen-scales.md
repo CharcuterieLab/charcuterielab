@@ -16,7 +16,7 @@ tags: "["best kitchen scale", "digital kitchen scale", "scale for curing meat", 
 > **Quick Answer:** Best overall: **OXO Good Grips 11 lb Food Scale** (ATK's longtime winner). Best value: **Ozeri Pronto** (about $10 to $15). For curing salt and cultures, add a **0.01 g pocket scale** such as the **American Weigh AC-150** (ATK's precision winner).
 
 :::html
-<div class="sk-top"><p class="sk-top-label">Our top picks</p><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best overall</p><a class="sk-top-name" href="#pick-1">OXO Good Grips 11 lb Food Scale with Pull-Out Display</a><p class="sk-top-line">ATK&#x27;s longtime winner</p></div><div class="sk-top-buy"><span class="sk-price">About $50 to $60</span><a class="button sk-buy-sm" href="https://www.oxo.com/" target="_blank" rel="noopener">See it at OXO</a></div></div><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best value</p><a class="sk-top-name" href="#pick-2">Ozeri Pronto Digital Kitchen Scale</a><p class="sk-top-line">ATK&#x27;s Best Buy; CNN&#x27;s best overall</p></div><div class="sk-top-buy"><span class="sk-price">About $10 to $15</span><a class="button sk-buy-sm" href="https://www.ozeri.com/" target="_blank" rel="noopener">See it at Ozeri</a></div></div><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Also great value</p><a class="sk-top-name" href="#pick-3">Escali Primo P115</a><p class="sk-top-line">Reviewed&#x27;s best value</p></div><div class="sk-top-buy"><span class="sk-price">About $25</span><a class="button sk-buy-sm" href="https://www.escali.com/" target="_blank" rel="noopener">See it at Escali</a></div></div><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best for percentages</p><a class="sk-top-name" href="#pick-4">My Weigh KD-8000 Baker&#x27;s Math Scale</a><p class="sk-top-line">Calculates percentages for you</p></div><div class="sk-top-buy"><span class="sk-price">About $55</span><a class="button sk-buy-sm" href="https://www.myweigh.com/" target="_blank" rel="noopener">See it at My Weigh</a></div></div></div>
+<div class="sk-top"><p class="sk-top-label">Our top picks</p><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best overall</p><a class="sk-top-name" href="#pick-1">OXO Good Grips 11 lb Food Scale with Pull-Out Display</a><p class="sk-top-line">ATK&#x27;s longtime winner</p></div><div class="sk-top-buy"><span class="sk-price">About $50 to $60</span><a class="button sk-buy-sm" href="https://www.amazon.com/dp/B079D9B82W" target="_blank" rel="noopener">Check price on Amazon</a></div></div><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best value</p><a class="sk-top-name" href="#pick-2">Ozeri Pronto Digital Kitchen Scale</a><p class="sk-top-line">ATK&#x27;s Best Buy; CNN&#x27;s best overall</p></div><div class="sk-top-buy"><span class="sk-price">About $10 to $15</span><a class="button sk-buy-sm" href="https://www.amazon.com/dp/B004101GQC" target="_blank" rel="noopener">Check price on Amazon</a></div></div><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Also great value</p><a class="sk-top-name" href="#pick-3">Escali Primo P115</a><p class="sk-top-line">Reviewed&#x27;s best value</p></div><div class="sk-top-buy"><span class="sk-price">About $25</span><a class="button sk-buy-sm" href="https://www.amazon.com/dp/B0007GAWRS" target="_blank" rel="noopener">Check price on Amazon</a></div></div><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best for percentages</p><a class="sk-top-name" href="#pick-4">My Weigh KD-8000 Baker&#x27;s Math Scale</a><p class="sk-top-line">Calculates percentages for you</p></div><div class="sk-top-buy"><span class="sk-price">About $55</span><a class="button sk-buy-sm" href="https://www.amazon.com/dp/B00VEKX35Y" target="_blank" rel="noopener">Check price on Amazon</a></div></div></div>
 <nav class="sk-jump" aria-label="On this page"><a href="#picks">All 6 picks</a><a href="#how-to-choose">Buying tips</a><a href="#kitchen-scale-questions">FAQ</a></nav>
 :::
 
@@ -31,7 +31,7 @@ Curing meat and making cheese are done by weight: salt and Cure #2 are measured 
 <dl class="sk-facts"><div><dt>Capacity</dt><dd>11 lb</dd></div><div><dt>Feature</dt><dd>Pull-out, backlit display</dd></div><div><dt>Rated</dt><dd>ATK winner; Reviewed best overall (stainless version)</dd></div></dl>
 <p class="sk-why"><strong>Why it's here:</strong> ATK calls it accurate and sturdy with responsive buttons, and the pull-out display stays readable under a big bowl or a whole pork shoulder. Reviewed also names OXO&#x27;s stainless scale its best overall.</p>
 <p class="sk-mind"><strong>Watch out:</strong> More than a basic scale costs; the Ozeri does the core job for less.</p>
-<div class="sk-actions"><a class="button primary sk-buy" href="https://www.oxo.com/" target="_blank" rel="noopener">See it at OXO</a></div>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B079D9B82W" target="_blank" rel="noopener">Check price on Amazon</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p><a href="https://www.americastestkitchen.com/equipment_reviews/1697-smart-scales" target="_blank" rel="noopener">America&#x27;s Test Kitchen: the best digital scales</a>; <a href="https://www.reviewed.com/home-outdoors/best-right-now/best-digital-kitchen-scales" target="_blank" rel="noopener">Reviewed: the best digital kitchen scales</a>.</p></details>
 </article>
 <article class="sk-card" id="pick-2">
@@ -39,7 +39,7 @@ Curing meat and making cheese are done by weight: salt and Cure #2 are measured 
 <dl class="sk-facts"><div><dt>Capacity</dt><dd>About 11 lb</dd></div><div><dt>Readability</dt><dd>1 g</dd></div><div><dt>Rated</dt><dd>ATK Best Buy; CNN Underscored best overall</dd></div></dl>
 <p class="sk-why"><strong>Why it's here:</strong> ATK says it&#x27;s accurate and much cheaper, though less sturdy and with no extras. CNN Underscored picked it as its best overall for simplicity and accuracy.</p>
 <p class="sk-mind"><strong>Watch out:</strong> Small buttons and no backlight.</p>
-<div class="sk-actions"><a class="button primary sk-buy" href="https://www.ozeri.com/" target="_blank" rel="noopener">See it at Ozeri</a></div>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B004101GQC" target="_blank" rel="noopener">Check price on Amazon</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p><a href="https://www.americastestkitchen.com/equipment_reviews/1697-smart-scales" target="_blank" rel="noopener">America&#x27;s Test Kitchen: the best digital scales</a>; <a href="https://amp.cnn.com/cnn/cnn-underscored/reviews/best-kitchen-scale" target="_blank" rel="noopener">CNN Underscored: the best kitchen scales</a>.</p></details>
 </article>
 <article class="sk-card" id="pick-3">
@@ -47,7 +47,7 @@ Curing meat and making cheese are done by weight: salt and Cure #2 are measured 
 <dl class="sk-facts"><div><dt>Capacity</dt><dd>About 11 lb</dd></div><div><dt>Readability</dt><dd>1 g</dd></div><div><dt>Rated</dt><dd>Reviewed best value</dd></div></dl>
 <p class="sk-why"><strong>Why it's here:</strong> Reviewed&#x27;s value pick, a simple sealed scale that&#x27;s easy to wipe down after raw meat.</p>
 <p class="sk-mind"><strong>Watch out:</strong> Small display.</p>
-<div class="sk-actions"><a class="button primary sk-buy" href="https://www.escali.com/" target="_blank" rel="noopener">See it at Escali</a></div>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B0007GAWRS" target="_blank" rel="noopener">Check price on Amazon</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p><a href="https://www.reviewed.com/home-outdoors/best-right-now/best-digital-kitchen-scales" target="_blank" rel="noopener">Reviewed: the best digital kitchen scales</a>.</p></details>
 </article>
 <article class="sk-card" id="pick-4">
@@ -55,7 +55,7 @@ Curing meat and making cheese are done by weight: salt and Cure #2 are measured 
 <dl class="sk-facts"><div><dt>Capacity</dt><dd>About 17 lb</dd></div><div><dt>Feature</dt><dd>Baker&#x27;s percentage mode</dd></div><div><dt>Rated</dt><dd>CNN Underscored best for bakers</dd></div></dl>
 <p class="sk-why"><strong>Why it's here:</strong> CNN&#x27;s pick for serious bakers. The percentage mode also works for curing: set the meat as 100% and it shows salt and cure as a percentage.</p>
 <p class="sk-mind"><strong>Watch out:</strong> Bulky; worth it only if you weigh by percentage often.</p>
-<div class="sk-actions"><a class="button primary sk-buy" href="https://www.myweigh.com/" target="_blank" rel="noopener">See it at My Weigh</a></div>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B00VEKX35Y" target="_blank" rel="noopener">Check price on Amazon</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p><a href="https://amp.cnn.com/cnn/cnn-underscored/reviews/best-kitchen-scale" target="_blank" rel="noopener">CNN Underscored: the best kitchen scales</a>.</p></details>
 </article>
 <article class="sk-card" id="pick-5">
@@ -71,7 +71,7 @@ Curing meat and making cheese are done by weight: salt and Cure #2 are measured 
 <dl class="sk-facts"><div><dt>Range</dt><dd>0.5 g to 1,000 g</dd></div><div><dt>Readability</dt><dd>0.1 g</dd></div><div><dt>Rated</dt><dd>ATK recommended with reservations</dd></div></dl>
 <p class="sk-why"><strong>Why it's here:</strong> ATK found it consistently accurate to 0.1 g and pocket-sized, with room for a small batch of spices and salt.</p>
 <p class="sk-mind"><strong>Watch out:</strong> Small screen and stiff buttons.</p>
-<div class="sk-actions"><a class="button primary sk-buy" href="https://www.smartweighscales.com/" target="_blank" rel="noopener">See it at Smart Weigh</a></div>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B00GS8GJGW" target="_blank" rel="noopener">Check price on Amazon</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p><a href="https://www.americastestkitchen.com/equipment-reviews/2538-the-best-precision-kitchen-scales" target="_blank" rel="noopener">America&#x27;s Test Kitchen: the best precision kitchen scales</a>.</p></details>
 </article>
 </div>

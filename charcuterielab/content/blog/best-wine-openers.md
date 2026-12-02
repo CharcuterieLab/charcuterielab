@@ -16,7 +16,7 @@ tags: "["best wine opener", "best corkscrew", "electric wine opener", "waiters c
 > **Quick Answer:** Best overall: **Pulltap's waiter's corkscrew** (ATK's and Food & Wine's pick, about $10). Easiest manual: **Le Creuset Table Model** twist corkscrew. Best electric: **Secura** (ATK's winner, about $24). Best lever: **Rabbit**. Best for a gift: **Rabbit** or **Cuisinart** electric with a wine saver.
 
 :::html
-<div class="sk-top"><p class="sk-top-label">Our top picks</p><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best overall</p><a class="sk-top-name" href="#pick-1">Pulltap&#x27;s Double-Hinged Waiter&#x27;s Corkscrew</a><p class="sk-top-line">ATK&#x27;s favorite; Food &amp; Wine&#x27;s best overall</p></div><div class="sk-top-buy"><span class="sk-price">About $10</span><a class="button sk-buy-sm" href="https://www.pulltex.com/" target="_blank" rel="noopener">See Pulltex</a></div></div><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best grip</p><a class="sk-top-name" href="#pick-2">OXO Steel Double Lever Waiter&#x27;s Corkscrew</a><p class="sk-top-line">CNN&#x27;s best waiter&#x27;s corkscrew</p></div><div class="sk-top-buy"><span class="sk-price">About $18</span><a class="button sk-buy-sm" href="https://www.oxo.com/" target="_blank" rel="noopener">See OXO</a></div></div><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Easiest manual</p><a class="sk-top-name" href="#pick-3">Le Creuset Table Model Corkpull</a><p class="sk-top-line">ATK&#x27;s twist corkscrew winner</p></div><div class="sk-top-buy"><span class="sk-price">Price varies</span><a class="button sk-buy-sm" href="https://www.lecreuset.com/" target="_blank" rel="noopener">See Le Creuset</a></div></div><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best lever</p><a class="sk-top-name" href="#pick-4">Rabbit Lever Wine Corkscrew</a><p class="sk-top-line">CNN: corks out in about 3 seconds</p></div><div class="sk-top-buy"><span class="sk-price">About $30</span><a class="button sk-buy-sm" href="https://www.target.com/s?searchTerm=rabbit+lever+corkscrew" target="_blank" rel="noopener">Search Target</a></div></div></div>
+<div class="sk-top"><p class="sk-top-label">Our top picks</p><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best overall</p><a class="sk-top-name" href="#pick-1">Pulltap&#x27;s Double-Hinged Waiter&#x27;s Corkscrew</a><p class="sk-top-line">ATK&#x27;s favorite; Food &amp; Wine&#x27;s best overall</p></div><div class="sk-top-buy"><span class="sk-price">About $10</span><a class="button sk-buy-sm" href="https://www.amazon.com/dp/B004BMN44M" target="_blank" rel="noopener">Check price on Amazon</a></div></div><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best grip</p><a class="sk-top-name" href="#pick-2">OXO Steel Double Lever Waiter&#x27;s Corkscrew</a><p class="sk-top-line">CNN&#x27;s best waiter&#x27;s corkscrew</p></div><div class="sk-top-buy"><span class="sk-price">About $18</span><a class="button sk-buy-sm" href="https://www.amazon.com/dp/B00CZA18EU" target="_blank" rel="noopener">Check price on Amazon</a></div></div><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Easiest manual</p><a class="sk-top-name" href="#pick-3">Le Creuset Table Model Corkpull</a><p class="sk-top-line">ATK&#x27;s twist corkscrew winner</p></div><div class="sk-top-buy"><span class="sk-price">Price varies</span><a class="button sk-buy-sm" href="https://www.amazon.com/dp/B07HJC2LMD" target="_blank" rel="noopener">Check price on Amazon</a></div></div><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best lever</p><a class="sk-top-name" href="#pick-4">Rabbit Lever Wine Corkscrew</a><p class="sk-top-line">CNN: corks out in about 3 seconds</p></div><div class="sk-top-buy"><span class="sk-price">About $30</span><a class="button sk-buy-sm" href="https://www.amazon.com/dp/B00004SQ0K" target="_blank" rel="noopener">Check price on Amazon</a></div></div></div>
 <nav class="sk-jump" aria-label="On this page"><a href="#picks">All 7 picks</a><a href="#how-to-choose">Buying tips</a><a href="#wine-opener-questions">FAQ</a></nav>
 :::
 
@@ -31,7 +31,7 @@ Nothing stalls a cheese night like a broken cork. The right opener depends on wh
 <dl class="sk-facts"><div><dt>Style</dt><dd>Waiter&#x27;s friend, double hinge</dd></div><div><dt>Speed</dt><dd>About 9 seconds per cork in ATK&#x27;s test</dd></div><div><dt>Rated</dt><dd>ATK favorite; Food &amp; Wine best overall</dd></div></dl>
 <p class="sk-why"><strong>Why it's here:</strong> ATK calls it the best tool for opening wine, especially older, crumbly corks, and Food &amp; Wine&#x27;s tester found it the best value after 15 openers. The double hinge lifts the cork in two easy pulls.</p>
 <p class="sk-mind"><strong>Watch out:</strong> There&#x27;s a learning curve if you&#x27;ve never used a waiter&#x27;s corkscrew.</p>
-<div class="sk-actions"><a class="button primary sk-buy" href="https://www.pulltex.com/" target="_blank" rel="noopener">See Pulltex</a></div>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B004BMN44M" target="_blank" rel="noopener">Check price on Amazon</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p><a href="https://www.americastestkitchen.com/equipment-reviews/1494-wine-openers-waiters-corkscrews" target="_blank" rel="noopener">America&#x27;s Test Kitchen: waiter&#x27;s corkscrews</a>; <a href="https://sunset.com/syndication/best-corkscrew" target="_blank" rel="noopener">Sunset (Food &amp; Wine): the best corkscrews</a>.</p></details>
 </article>
 <article class="sk-card" id="pick-2">
@@ -39,7 +39,7 @@ Nothing stalls a cheese night like a broken cork. The right opener depends on wh
 <dl class="sk-facts"><div><dt>Style</dt><dd>Waiter&#x27;s friend, double lever</dd></div><div><dt>Extras</dt><dd>Foil cutter, bottle opener</dd></div><div><dt>Rated</dt><dd>CNN Underscored winner</dd></div></dl>
 <p class="sk-why"><strong>Why it's here:</strong> CNN found its silicone grip and longer lever gave more leverage than other wine keys, beating a $59 Le Creuset version.</p>
 <p class="sk-mind"><strong>Watch out:</strong> Bulkier than a classic pocket corkscrew.</p>
-<div class="sk-actions"><a class="button primary sk-buy" href="https://www.oxo.com/" target="_blank" rel="noopener">See OXO</a></div>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B00CZA18EU" target="_blank" rel="noopener">Check price on Amazon</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p><a href="https://amp.cnn.com/cnn/cnn-underscored/reviews/best-wine-openers" target="_blank" rel="noopener">CNN Underscored: the best wine openers</a>.</p></details>
 </article>
 <article class="sk-card" id="pick-3">
@@ -47,7 +47,7 @@ Nothing stalls a cheese night like a broken cork. The right opener depends on wh
 <dl class="sk-facts"><div><dt>Style</dt><dd>Continuous-turn twist</dd></div><div><dt>Speed</dt><dd>About 12 seconds per cork</dd></div><div><dt>Worm</dt><dd>4.75 inches, nonstick coated</dd></div></dl>
 <p class="sk-why"><strong>Why it's here:</strong> ATK found continuous-turn corkscrews astonishingly easy: you keep turning and the cork climbs out. Its long coated worm handles any cork length, even brittle older ones.</p>
 <p class="sk-mind"><strong>Watch out:</strong> Taller to store than a pocket corkscrew.</p>
-<div class="sk-actions"><a class="button primary sk-buy" href="https://www.lecreuset.com/" target="_blank" rel="noopener">See Le Creuset</a></div>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B07HJC2LMD" target="_blank" rel="noopener">Check price on Amazon</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p><a href="https://www.americastestkitchen.com/equipment_reviews/1849-wine-openers-twist-corkscrew" target="_blank" rel="noopener">America&#x27;s Test Kitchen: twist corkscrews</a>.</p></details>
 </article>
 <article class="sk-card" id="pick-4">
@@ -55,7 +55,7 @@ Nothing stalls a cheese night like a broken cork. The right opener depends on wh
 <dl class="sk-facts"><div><dt>Style</dt><dd>Lever</dd></div><div><dt>Speed</dt><dd>About 3 seconds</dd></div><div><dt>Rated</dt><dd>CNN best lever corkscrew</dd></div></dl>
 <p class="sk-why"><strong>Why it's here:</strong> It clamps firmly onto the bottle neck and pulls the cork in one motion without damaging it, CNN found.</p>
 <p class="sk-mind"><strong>Watch out:</strong> Big for a drawer.</p>
-<div class="sk-actions"><a class="button primary sk-buy" href="https://www.target.com/s?searchTerm=rabbit+lever+corkscrew" target="_blank" rel="noopener">Search Target</a></div>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B00004SQ0K" target="_blank" rel="noopener">Check price on Amazon</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p><a href="https://amp.cnn.com/cnn/cnn-underscored/reviews/best-wine-openers" target="_blank" rel="noopener">CNN Underscored: the best wine openers</a>.</p></details>
 </article>
 <article class="sk-card" id="pick-5">
@@ -63,7 +63,7 @@ Nothing stalls a cheese night like a broken cork. The right opener depends on wh
 <dl class="sk-facts"><div><dt>Charge</dt><dd>30+ bottles in a row</dd></div><div><dt>Includes</dt><dd>Foil cutter</dd></div><div><dt>Rated</dt><dd>ATK winner</dd></div></dl>
 <p class="sk-why"><strong>Why it's here:</strong> ATK&#x27;s winner opened over 30 bottles in a row without losing charge, was about as fast as a corkscrew and quieter than the rest. Its sharp worm handled natural and synthetic corks.</p>
 <p class="sk-mind"><strong>Watch out:</strong> It spins a little while opening; hold the bottle steady.</p>
-<div class="sk-actions"><a class="button primary sk-buy" href="https://www.walmart.com/search?q=secura+electric+wine+opener" target="_blank" rel="noopener">Search Walmart</a></div>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B01261VEOG" target="_blank" rel="noopener">Check price on Amazon</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p><a href="https://www.americastestkitchen.com/equipment-reviews/1168-electric-wine-openers" target="_blank" rel="noopener">America&#x27;s Test Kitchen: electric wine openers</a>.</p></details>
 </article>
 <article class="sk-card" id="pick-6">
@@ -79,7 +79,7 @@ Nothing stalls a cheese night like a broken cork. The right opener depends on wh
 <dl class="sk-facts"><div><dt>Style</dt><dd>Winged</dd></div><div><dt>Speed</dt><dd>Just under 10 seconds</dd></div><div><dt>Rated</dt><dd>ATK lone standout among winged</dd></div></dl>
 <p class="sk-why"><strong>Why it's here:</strong> If you like the familiar winged style, ATK found Rabbit&#x27;s the only standout, pulling corks in under 10 seconds.</p>
 <p class="sk-mind"><strong>Watch out:</strong> It tore corks slightly in testing.</p>
-<div class="sk-actions"><a class="button primary sk-buy" href="https://www.target.com/s?searchTerm=rabbit+wing+corkscrew" target="_blank" rel="noopener">Search Target</a></div>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B0BSVM6G92" target="_blank" rel="noopener">Check price on Amazon</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p><a href="https://www.americastestkitchen.com/equipment_reviews/1849-wine-openers-twist-corkscrew" target="_blank" rel="noopener">America&#x27;s Test Kitchen: twist corkscrews</a>.</p></details>
 </article>
 </div>

@@ -16,7 +16,7 @@ tags: "["best sausage stuffer", "best meat grinder", "kitchenaid meat grinder", 
 > **Quick Answer:** Best stuffer: **Cabela's Pro Series 12 lb** (Outdoor Life's best overall, about $200). Best small stuffer: **LEM MightyBite 5 lb** (about $180). Best grinder: **LEM #8 575 W** (America's Test Kitchen's winner). Best for KitchenAid owners: **KitchenAid Metal Food Grinder** attachment. Big batches: **MEAT! 15 lb** stuffer.
 
 :::html
-<div class="sk-top"><p class="sk-top-label">Our top picks</p><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best stuffer</p><a class="sk-top-name" href="#pick-1">Cabela&#x27;s Pro Series Sausage Stuffer, 12 lb</a><p class="sk-top-line">Outdoor Life&#x27;s best overall</p></div><div class="sk-top-buy"><span class="sk-price">About $200</span><a class="button sk-buy-sm" href="https://www.cabelas.com/" target="_blank" rel="noopener">See Cabela&#x27;s</a></div></div><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best small stuffer</p><a class="sk-top-name" href="#pick-2">LEM MightyBite 5 lb Sausage Stuffer</a><p class="sk-top-line">Outdoor Life&#x27;s best small hopper</p></div><div class="sk-top-buy"><span class="sk-price">About $180</span><a class="button sk-buy-sm" href="https://www.lemproducts.com/" target="_blank" rel="noopener">See LEM</a></div></div><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best for big batches</p><a class="sk-top-name" href="#pick-3">MEAT! Your Maker 15 lb Vertical Stuffer</a><p class="sk-top-line">Outdoor Life&#x27;s best large hopper</p></div><div class="sk-top-buy"><span class="sk-price">About $300</span><a class="button sk-buy-sm" href="https://www.meatyourmaker.com/" target="_blank" rel="noopener">See MEAT!</a></div></div><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best grinder</p><a class="sk-top-name" href="#pick-4">LEM #8 575 Watt Countertop Grinder</a><p class="sk-top-line">ATK&#x27;s winner</p></div><div class="sk-top-buy"><span class="sk-price">Price varies</span><a class="button sk-buy-sm" href="https://www.lemproducts.com/" target="_blank" rel="noopener">See LEM</a></div></div></div>
+<div class="sk-top"><p class="sk-top-label">Our top picks</p><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best stuffer</p><a class="sk-top-name" href="#pick-1">Cabela&#x27;s Pro Series Sausage Stuffer, 12 lb</a><p class="sk-top-line">Outdoor Life&#x27;s best overall</p></div><div class="sk-top-buy"><span class="sk-price">About $200</span><a class="button sk-buy-sm" href="https://www.cabelas.com/" target="_blank" rel="noopener">See Cabela&#x27;s</a></div></div><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best small stuffer</p><a class="sk-top-name" href="#pick-2">LEM MightyBite 5 lb Sausage Stuffer</a><p class="sk-top-line">Outdoor Life&#x27;s best small hopper</p></div><div class="sk-top-buy"><span class="sk-price">About $180</span><a class="button sk-buy-sm" href="https://www.amazon.com/dp/B01LWZ6AEI" target="_blank" rel="noopener">Check price on Amazon</a></div></div><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best for big batches</p><a class="sk-top-name" href="#pick-3">MEAT! Your Maker 15 lb Vertical Stuffer</a><p class="sk-top-line">Outdoor Life&#x27;s best large hopper</p></div><div class="sk-top-buy"><span class="sk-price">About $300</span><a class="button sk-buy-sm" href="https://www.amazon.com/dp/B0CHLH4VSR" target="_blank" rel="noopener">Check price on Amazon</a></div></div><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best grinder</p><a class="sk-top-name" href="#pick-4">LEM #8 575 Watt Countertop Grinder</a><p class="sk-top-line">ATK&#x27;s winner</p></div><div class="sk-top-buy"><span class="sk-price">Price varies</span><a class="button sk-buy-sm" href="https://www.amazon.com/dp/B01IUWHAA2" target="_blank" rel="noopener">Check price on Amazon</a></div></div></div>
 <nav class="sk-jump" aria-label="On this page"><a href="#picks">All 7 picks</a><a href="#how-to-choose">Buying tips</a><a href="#sausage-stuffer-and-grinder-questions">FAQ</a></nav>
 :::
 
@@ -39,7 +39,7 @@ Homemade salami and fresh sausage take two machines: a grinder for an even, cold
 <dl class="sk-facts"><div><dt>Hopper</dt><dd>5 lb</dd></div><div><dt>Gears</dt><dd>Enclosed gearbox</dd></div><div><dt>Tubes</dt><dd>Labeled by size and diameter</dd></div></dl>
 <p class="sk-why"><strong>Why it's here:</strong> Easy to use with little effort, and the right size for home salami batches. Tubes are labeled, so you grab the right one for your casings.</p>
 <p class="sk-mind"><strong>Watch out:</strong> Stainless tubes hide the meat, so it&#x27;s harder to see when to start.</p>
-<div class="sk-actions"><a class="button primary sk-buy" href="https://www.lemproducts.com/" target="_blank" rel="noopener">See LEM</a></div>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B01LWZ6AEI" target="_blank" rel="noopener">Check price on Amazon</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p><a href="https://www.outdoorlife.com/gear/best-sausage-stuffers/" target="_blank" rel="noopener">Outdoor Life: the best sausage stuffers, tested</a>.</p></details>
 </article>
 <article class="sk-card" id="pick-3">
@@ -47,7 +47,7 @@ Homemade salami and fresh sausage take two machines: a grinder for an even, cold
 <dl class="sk-facts"><div><dt>Hopper</dt><dd>15 lb, easy to remove</dd></div><div><dt>Gears</dt><dd>Enclosed gearbox</dd></div><div><dt>Tubes</dt><dd>Clear plastic</dd></div></dl>
 <p class="sk-why"><strong>Why it's here:</strong> For hunters and big holiday batches: the hopper lifts out easily and the clear tubes help you control casings.</p>
 <p class="sk-mind"><strong>Watch out:</strong> The wide hopper takes more effort to crank, and the top seal slipped once in testing.</p>
-<div class="sk-actions"><a class="button primary sk-buy" href="https://www.meatyourmaker.com/" target="_blank" rel="noopener">See MEAT!</a></div>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B0CHLH4VSR" target="_blank" rel="noopener">Check price on Amazon</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p><a href="https://www.outdoorlife.com/gear/best-sausage-stuffers/" target="_blank" rel="noopener">Outdoor Life: the best sausage stuffers, tested</a>.</p></details>
 </article>
 <article class="sk-card" id="pick-4">
@@ -55,7 +55,7 @@ Homemade salami and fresh sausage take two machines: a grinder for an even, cold
 <dl class="sk-facts"><div><dt>Power</dt><dd>575 W</dd></div><div><dt>Plates</dt><dd>Multiple, plus stuffing spacer and funnel</dd></div><div><dt>Tested</dt><dd>Even grind through 10 lb of pork butt</dd></div></dl>
 <p class="sk-why"><strong>Why it's here:</strong> ATK&#x27;s winner was sturdy and easy to use, ground evenly through 10 pounds of pork butt, and tasters praised the texture of its sausage.</p>
 <p class="sk-mind"><strong>Watch out:</strong> Stuffing through a grinder is slower than a dedicated stuffer.</p>
-<div class="sk-actions"><a class="button primary sk-buy" href="https://www.lemproducts.com/" target="_blank" rel="noopener">See LEM</a></div>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B01IUWHAA2" target="_blank" rel="noopener">Check price on Amazon</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p><a href="https://www.americastestkitchen.com/equipment-reviews/1305-meat-grinders" target="_blank" rel="noopener">America&#x27;s Test Kitchen: the best meat grinders</a>.</p></details>
 </article>
 <article class="sk-card" id="pick-5">
@@ -63,7 +63,7 @@ Homemade salami and fresh sausage take two machines: a grinder for an even, cold
 <dl class="sk-facts"><div><dt>Fits</dt><dd>Any KitchenAid stand mixer</dd></div><div><dt>Plates</dt><dd>3 grinding plates, spacer, 2 stuffing funnels</dd></div><div><dt>Material</dt><dd>Metal</dd></div></dl>
 <p class="sk-why"><strong>Why it's here:</strong> It rivaled stand-alone grinders in ATK&#x27;s test, even on older mixers. Chill it in the freezer before grinding.</p>
 <p class="sk-mind"><strong>Watch out:</strong> Avoid the plastic version: ATK found it warmed up, stuck and had no sausage parts.</p>
-<div class="sk-actions"><a class="button primary sk-buy" href="https://www.target.com/s?searchTerm=kitchenaid+metal+food+grinder+attachment" target="_blank" rel="noopener">Search Target</a></div>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B07GK7XKJK" target="_blank" rel="noopener">Check price on Amazon</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p><a href="https://www.americastestkitchen.com/equipment-reviews/1305-meat-grinders" target="_blank" rel="noopener">America&#x27;s Test Kitchen: the best meat grinders</a>; <a href="https://cooksillustrated.com/equipment_reviews/1305-meat-grinders" target="_blank" rel="noopener">America&#x27;s Test Kitchen: meat grinder testing</a>.</p></details>
 </article>
 <article class="sk-card" id="pick-6">
@@ -79,7 +79,7 @@ Homemade salami and fresh sausage take two machines: a grinder for an even, cold
 <dl class="sk-facts"><div><dt>Size</dt><dd>Compact, sturdy base</dd></div><div><dt>Includes</dt><dd>Spacer plate, ½ and ¾-inch funnels</dd></div><div><dt>Rated</dt><dd>ATK recommended</dd></div></dl>
 <p class="sk-why"><strong>Why it's here:</strong> A small, sturdy grinder for occasional sausage making.</p>
 <p class="sk-mind"><strong>Watch out:</strong> A bit slower than the top models, and the head takes effort to lock.</p>
-<div class="sk-actions"><a class="button primary sk-buy" href="https://www.walmart.com/search?q=cuisinart+mg-100" target="_blank" rel="noopener">Search Walmart</a></div>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B01JCECNGS" target="_blank" rel="noopener">Check price on Amazon</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p><a href="https://www.americastestkitchen.com/equipment-reviews/1305-meat-grinders" target="_blank" rel="noopener">America&#x27;s Test Kitchen: the best meat grinders</a>.</p></details>
 </article>
 </div>

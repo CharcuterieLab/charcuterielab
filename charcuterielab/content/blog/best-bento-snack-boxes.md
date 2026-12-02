@@ -16,7 +16,7 @@ tags: "["best bento box for kids", "bento lunch box", "kids charcuterie lunch", 
 > **Quick Answer:** Best overall: **Munchkin Lunch Bento Box** (Reviewed). Best for little kids: **Bentgo Kids**. Best for cold food: **Bentgo Kids Chill**. Hot and cold: **OmieBox**. Best for snacks: **Yumbox**. For parties: the **Snackle Box**.
 
 :::html
-<div class="sk-top"><p class="sk-top-label">Our top picks</p><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best overall</p><a class="sk-top-name" href="#pick-1">Munchkin Lunch Bento Box</a><p class="sk-top-line">Reviewed&#x27;s best overall; won&#x27;t leak</p></div><div class="sk-top-buy"><span class="sk-price">Price varies</span><a class="button sk-buy-sm" href="https://www.target.com/s?searchTerm=munchkin+lunch+bento+box" target="_blank" rel="noopener">Search Target</a></div></div><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best for little kids</p><a class="sk-top-name" href="#pick-2">Bentgo Kids 5-Compartment Lunch Box</a><p class="sk-top-line">Baby Foode&#x27;s best for younger kids</p></div><div class="sk-top-buy"><span class="sk-price">About $28</span><a class="button sk-buy-sm" href="https://www.target.com/s?searchTerm=bentgo+kids+lunch+box" target="_blank" rel="noopener">Search Target</a></div></div><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best for cold food</p><a class="sk-top-name" href="#pick-3">Bentgo Kids Chill Lunch Box</a><p class="sk-top-line">Reviewed&#x27;s best for cold foods</p></div><div class="sk-top-buy"><span class="sk-price">Price varies</span><a class="button sk-buy-sm" href="https://www.target.com/s?searchTerm=bentgo+kids+chill" target="_blank" rel="noopener">Search Target</a></div></div><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Hot and cold</p><a class="sk-top-name" href="#pick-4">OmieBox</a><p class="sk-top-line">Reviewed&#x27;s best for hot foods; PureWow&#x27;s best overall</p></div><div class="sk-top-buy"><span class="sk-price">About $45</span><a class="button sk-buy-sm" href="https://www.omielife.com/" target="_blank" rel="noopener">See it at Omie</a></div></div></div>
+<div class="sk-top"><p class="sk-top-label">Our top picks</p><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best overall</p><a class="sk-top-name" href="#pick-1">Munchkin Lunch Bento Box</a><p class="sk-top-line">Reviewed&#x27;s best overall; won&#x27;t leak</p></div><div class="sk-top-buy"><span class="sk-price">Price varies</span><a class="button sk-buy-sm" href="https://www.amazon.com/dp/B081FTXL87" target="_blank" rel="noopener">Check price on Amazon</a></div></div><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best for little kids</p><a class="sk-top-name" href="#pick-2">Bentgo Kids 5-Compartment Lunch Box</a><p class="sk-top-line">Baby Foode&#x27;s best for younger kids</p></div><div class="sk-top-buy"><span class="sk-price">About $28</span><a class="button sk-buy-sm" href="https://www.target.com/s?searchTerm=bentgo+kids+lunch+box" target="_blank" rel="noopener">Search Target</a></div></div><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best for cold food</p><a class="sk-top-name" href="#pick-3">Bentgo Kids Chill Lunch Box</a><p class="sk-top-line">Reviewed&#x27;s best for cold foods</p></div><div class="sk-top-buy"><span class="sk-price">Price varies</span><a class="button sk-buy-sm" href="https://www.amazon.com/dp/B08CVT84C9" target="_blank" rel="noopener">Check price on Amazon</a></div></div><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Hot and cold</p><a class="sk-top-name" href="#pick-4">OmieBox</a><p class="sk-top-line">Reviewed&#x27;s best for hot foods; PureWow&#x27;s best overall</p></div><div class="sk-top-buy"><span class="sk-price">About $45</span><a class="button sk-buy-sm" href="https://www.amazon.com/dp/B0HBVRR65Q" target="_blank" rel="noopener">Check price on Amazon</a></div></div></div>
 <nav class="sk-jump" aria-label="On this page"><a href="#picks">All 7 picks</a><a href="#how-to-choose">Packing tips</a><a href="#bento-box-questions">FAQ</a></nav>
 :::
 
@@ -31,7 +31,7 @@ A bento box is a mini charcuterie board kids can carry: cheese cubes, salami, cr
 <dl class="sk-facts"><div><dt>Style</dt><dd>Leakproof bento</dd></div><div><dt>Rated</dt><dd>Reviewed best overall</dd></div></dl>
 <p class="sk-why"><strong>Why it's here:</strong> Reviewed&#x27;s winner after a school year of use: it didn&#x27;t leak, which matters with juicy fruit next to crackers.</p>
 <p class="sk-mind"><strong>Watch out:</strong> Limited colors.</p>
-<div class="sk-actions"><a class="button primary sk-buy" href="https://www.target.com/s?searchTerm=munchkin+lunch+bento+box" target="_blank" rel="noopener">Search Target</a></div>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B081FTXL87" target="_blank" rel="noopener">Check price on Amazon</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p><a href="https://reviewed.com/parenting/best-right-now/best-lunch-boxes-kids" target="_blank" rel="noopener">Reviewed: the best lunch boxes for kids</a>.</p></details>
 </article>
 <article class="sk-card" id="pick-2">
@@ -47,7 +47,7 @@ A bento box is a mini charcuterie board kids can carry: cheese cubes, salami, cr
 <dl class="sk-facts"><div><dt>Design</dt><dd>Built-in ice pack</dd></div><div><dt>Rated</dt><dd>Reviewed best for cold foods</dd></div></dl>
 <p class="sk-why"><strong>Why it's here:</strong> A removable ice pack keeps cheese and meat cold until lunch, Reviewed found, and it&#x27;s easy to clean.</p>
 <p class="sk-mind"><strong>Watch out:</strong> Not for hot food.</p>
-<div class="sk-actions"><a class="button primary sk-buy" href="https://www.target.com/s?searchTerm=bentgo+kids+chill" target="_blank" rel="noopener">Search Target</a></div>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B08CVT84C9" target="_blank" rel="noopener">Check price on Amazon</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p><a href="https://reviewed.com/parenting/best-right-now/best-lunch-boxes-kids" target="_blank" rel="noopener">Reviewed: the best lunch boxes for kids</a>.</p></details>
 </article>
 <article class="sk-card" id="pick-4">
@@ -55,7 +55,7 @@ A bento box is a mini charcuterie board kids can carry: cheese cubes, salami, cr
 <dl class="sk-facts"><div><dt>Design</dt><dd>Bento plus insulated food jar</dd></div><div><dt>Rated</dt><dd>Reviewed best for hot foods; PureWow and Baby Foode best overall</dd></div></dl>
 <p class="sk-why"><strong>Why it's here:</strong> The only box here that keeps one part warm and the rest cool, so soup and a snack board ride together.</p>
 <p class="sk-mind"><strong>Watch out:</strong> Pricier, and bulky for small backpacks.</p>
-<div class="sk-actions"><a class="button primary sk-buy" href="https://www.omielife.com/" target="_blank" rel="noopener">See it at Omie</a></div>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B0HBVRR65Q" target="_blank" rel="noopener">Check price on Amazon</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p><a href="https://reviewed.com/parenting/best-right-now/best-lunch-boxes-kids" target="_blank" rel="noopener">Reviewed: the best lunch boxes for kids</a>; <a href="https://www.purewow.com/family/best-kids-lunch-box" target="_blank" rel="noopener">PureWow: the best kids&#x27; lunch boxes</a>; <a href="https://babyfoode.com/blog/top-bento-boxes-for-everyone" target="_blank" rel="noopener">Baby Foode: the best lunch boxes for kids</a>.</p></details>
 </article>
 <article class="sk-card" id="pick-5">
@@ -63,7 +63,7 @@ A bento box is a mini charcuterie board kids can carry: cheese cubes, salami, cr
 <dl class="sk-facts"><div><dt>Compartments</dt><dd>6 small sections</dd></div><div><dt>Design</dt><dd>Leakproof</dd></div><div><dt>Rated</dt><dd>Feel Good Foodie best for snacks</dd></div></dl>
 <p class="sk-why"><strong>Why it's here:</strong> Small sections are perfect for a grazing-style lunch of several little things.</p>
 <p class="sk-mind"><strong>Watch out:</strong> Small sections won&#x27;t fit a sandwich.</p>
-<div class="sk-actions"><a class="button primary sk-buy" href="https://www.yumboxlunch.com/" target="_blank" rel="noopener">See it at Yumbox</a></div>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B0H1K361NM" target="_blank" rel="noopener">Check price on Amazon</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p><a href="https://feelgoodfoodie.net/best-bento-boxes-for-kids/" target="_blank" rel="noopener">Feel Good Foodie: the best bento boxes for kids</a>; <a href="https://babyfoode.com/blog/top-bento-boxes-for-everyone" target="_blank" rel="noopener">Baby Foode: the best lunch boxes for kids</a>.</p></details>
 </article>
 <article class="sk-card" id="pick-6">
@@ -79,7 +79,7 @@ A bento box is a mini charcuterie board kids can carry: cheese cubes, salami, cr
 <dl class="sk-facts"><div><dt>Compartments</dt><dd>8</dd></div><div><dt>Design</dt><dd>Clear divided box with handle</dd></div><div><dt>Rated</dt><dd>BestReviews best of the best</dd></div></dl>
 <p class="sk-why"><strong>Why it's here:</strong> BestReviews&#x27; top bento pick is the snackle box people fill like a mini charcuterie board for the beach, road trips or parties.</p>
 <p class="sk-mind"><strong>Watch out:</strong> Not leakproof between sections.</p>
-<div class="sk-actions"><a class="button primary sk-buy" href="https://www.walmart.com/search?q=cook+with+color+snackle+box" target="_blank" rel="noopener">Search Walmart</a></div>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B0H857Z6FP" target="_blank" rel="noopener">Check price on Amazon</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p><a href="https://bestreviews.com/kitchen/lunch-boxes/best-bento-boxes" target="_blank" rel="noopener">BestReviews: the best bento boxes</a>.</p></details>
 </article>
 </div>

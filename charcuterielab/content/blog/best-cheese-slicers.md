@@ -16,7 +16,7 @@ tags: "["best cheese slicer", "cheese plane", "wire cheese slicer", "cheese slic
 > **Quick Answer:** Best cheese plane: **Wüsthof Gourmet 4¾-inch** (America's Test Kitchen's winner, about $20). Cheapest good plane: **Fox Run** (about $7). Best board slicer: **Westmark Multipurpose**. Best handheld wire: **Westmark Heavy Duty** or **OXO with replaceable wires**. Prettiest: **Prodyne beechwood** or **Fox Run marble**.
 
 :::html
-<div class="sk-top"><p class="sk-top-label">Our top picks</p><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best cheese plane</p><a class="sk-top-name" href="#pick-1">Wüsthof Gourmet 4¾-inch Cheese Plane</a><p class="sk-top-line">ATK&#x27;s winner: perfect 0.08-inch slices</p></div><div class="sk-top-buy"><span class="sk-price">About $20</span><a class="button sk-buy-sm" href="https://www.wusthof.com/" target="_blank" rel="noopener">See Wüsthof</a></div></div><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best budget plane</p><a class="sk-top-name" href="#pick-2">Fox Run Cheese Plane</a><p class="sk-top-line">ATK recommended; about $7</p></div><div class="sk-top-buy"><span class="sk-price">About $7</span><a class="button sk-buy-sm" href="https://www.walmart.com/search?q=fox+run+cheese+plane" target="_blank" rel="noopener">Search Walmart</a></div></div><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best board slicer</p><a class="sk-top-name" href="#pick-3">Westmark Multipurpose Cheese and Food Slicer</a><p class="sk-top-line">Bob Vila and BestReviews&#x27; best overall</p></div><div class="sk-top-buy"><span class="sk-price">Price varies</span><a class="button sk-buy-sm" href="https://www.walmart.com/search?q=westmark+multipurpose+cheese+slicer" target="_blank" rel="noopener">Search Walmart</a></div></div><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best handheld wire</p><a class="sk-top-name" href="#pick-4">Westmark Heavy Duty Wire Cheese Slicer</a><p class="sk-top-line">Bob Vila&#x27;s best value</p></div><div class="sk-top-buy"><span class="sk-price">Price varies</span><a class="button sk-buy-sm" href="https://www.walmart.com/search?q=westmark+wire+cheese+slicer" target="_blank" rel="noopener">Search Walmart</a></div></div></div>
+<div class="sk-top"><p class="sk-top-label">Our top picks</p><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best cheese plane</p><a class="sk-top-name" href="#pick-1">Wüsthof Gourmet 4¾-inch Cheese Plane</a><p class="sk-top-line">ATK&#x27;s winner: perfect 0.08-inch slices</p></div><div class="sk-top-buy"><span class="sk-price">About $20</span><a class="button sk-buy-sm" href="https://www.amazon.com/dp/B08XK14FNK" target="_blank" rel="noopener">Check price on Amazon</a></div></div><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best budget plane</p><a class="sk-top-name" href="#pick-2">Fox Run Cheese Plane</a><p class="sk-top-line">ATK recommended; about $7</p></div><div class="sk-top-buy"><span class="sk-price">About $7</span><a class="button sk-buy-sm" href="https://www.amazon.com/dp/B003C5M4LS" target="_blank" rel="noopener">Check price on Amazon</a></div></div><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best board slicer</p><a class="sk-top-name" href="#pick-3">Westmark Multipurpose Cheese and Food Slicer</a><p class="sk-top-line">Bob Vila and BestReviews&#x27; best overall</p></div><div class="sk-top-buy"><span class="sk-price">Price varies</span><a class="button sk-buy-sm" href="https://www.amazon.com/dp/B004W7GRG8" target="_blank" rel="noopener">Check price on Amazon</a></div></div><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best handheld wire</p><a class="sk-top-name" href="#pick-4">Westmark Heavy Duty Wire Cheese Slicer</a><p class="sk-top-line">Bob Vila&#x27;s best value</p></div><div class="sk-top-buy"><span class="sk-price">Price varies</span><a class="button sk-buy-sm" href="https://www.amazon.com/dp/B000VJ81QK" target="_blank" rel="noopener">Check price on Amazon</a></div></div></div>
 <nav class="sk-jump" aria-label="On this page"><a href="#picks">All 8 picks</a><a href="#how-to-choose">Buying tips</a><a href="#cheese-slicer-questions">FAQ</a></nav>
 :::
 
@@ -31,7 +31,7 @@ A knife can slice cheese, but a plane or wire makes thin, even slices fast and k
 <dl class="sk-facts"><div><dt>Blade</dt><dd>2.25 inches</dd></div><div><dt>Head</dt><dd>0.02 inch, thin and flexible</dd></div><div><dt>Rated</dt><dd>ATK highly recommended</dd></div></dl>
 <p class="sk-why"><strong>Why it's here:</strong> It made clean-edged, even slices of ideal thickness every time in ATK&#x27;s test, with one of the thinnest, most flexible heads and a comfortable handle.</p>
 <p class="sk-mind"><strong>Watch out:</strong> Planes don&#x27;t work on soft cheeses like Brie.</p>
-<div class="sk-actions"><a class="button primary sk-buy" href="https://www.wusthof.com/" target="_blank" rel="noopener">See Wüsthof</a></div>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B08XK14FNK" target="_blank" rel="noopener">Check price on Amazon</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p><a href="https://cooksillustrated.com/equipment_reviews/1203-cheese-wire" target="_blank" rel="noopener">America&#x27;s Test Kitchen: the best cheese planes</a>; <a href="https://www.americastestkitchen.com/equipment_reviews/1823-cheese-planes" target="_blank" rel="noopener">America&#x27;s Test Kitchen: testing cheese planes</a>.</p></details>
 </article>
 <article class="sk-card" id="pick-2">
@@ -39,7 +39,7 @@ A knife can slice cheese, but a plane or wire makes thin, even slices fast and k
 <dl class="sk-facts"><div><dt>Blade</dt><dd>2.25 inches</dd></div><div><dt>Handle</dt><dd>Wood</dd></div><div><dt>Rated</dt><dd>ATK recommended</dd></div></dl>
 <p class="sk-why"><strong>Why it's here:</strong> A good-looking plane with an easy-grip wood handle for a few dollars.</p>
 <p class="sk-mind"><strong>Watch out:</strong> ATK&#x27;s testers were split on its very thin slices.</p>
-<div class="sk-actions"><a class="button primary sk-buy" href="https://www.walmart.com/search?q=fox+run+cheese+plane" target="_blank" rel="noopener">Search Walmart</a></div>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B003C5M4LS" target="_blank" rel="noopener">Check price on Amazon</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p><a href="https://cooksillustrated.com/equipment_reviews/1203-cheese-wire" target="_blank" rel="noopener">America&#x27;s Test Kitchen: the best cheese planes</a>.</p></details>
 </article>
 <article class="sk-card" id="pick-3">
@@ -47,7 +47,7 @@ A knife can slice cheese, but a plane or wire makes thin, even slices fast and k
 <dl class="sk-facts"><div><dt>Style</dt><dd>Base with wire arm</dd></div><div><dt>Thickness</dt><dd>Adjustable by dial</dd></div><div><dt>Rated</dt><dd>Bob Vila and BestReviews best overall</dd></div></dl>
 <p class="sk-why"><strong>Why it's here:</strong> Both roundups&#x27; top pick: set the thickness with a dial and slice blocks of cheese, cured sausage or vegetables evenly.</p>
 <p class="sk-mind"><strong>Watch out:</strong> Hand-wash only, and BestReviews notes there&#x27;s no lock for storage.</p>
-<div class="sk-actions"><a class="button primary sk-buy" href="https://www.walmart.com/search?q=westmark+multipurpose+cheese+slicer" target="_blank" rel="noopener">Search Walmart</a></div>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B004W7GRG8" target="_blank" rel="noopener">Check price on Amazon</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p><a href="https://www.bobvila.com/articles/best-cheese-slicer/" target="_blank" rel="noopener">Bob Vila: the best cheese slicers</a>; <a href="https://bestreviews.com/kitchen/utensils/best-cheese-slicers" target="_blank" rel="noopener">BestReviews: the best cheese slicers</a>.</p></details>
 </article>
 <article class="sk-card" id="pick-4">
@@ -55,7 +55,7 @@ A knife can slice cheese, but a plane or wire makes thin, even slices fast and k
 <dl class="sk-facts"><div><dt>Style</dt><dd>Handheld wire with roller</dd></div><div><dt>Material</dt><dd>Stainless steel</dd></div><div><dt>Rated</dt><dd>Bob Vila best bang for the buck</dd></div></dl>
 <p class="sk-why"><strong>Why it's here:</strong> A sturdy stainless wire and roller that handles hard and soft cheeses, at a low price.</p>
 <p class="sk-mind"><strong>Watch out:</strong> Thickness depends on your angle, and it&#x27;s hand-wash only.</p>
-<div class="sk-actions"><a class="button primary sk-buy" href="https://www.walmart.com/search?q=westmark+wire+cheese+slicer" target="_blank" rel="noopener">Search Walmart</a></div>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B000VJ81QK" target="_blank" rel="noopener">Check price on Amazon</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p><a href="https://www.bobvila.com/articles/best-cheese-slicer/" target="_blank" rel="noopener">Bob Vila: the best cheese slicers</a>.</p></details>
 </article>
 <article class="sk-card" id="pick-5">
@@ -63,7 +63,7 @@ A knife can slice cheese, but a plane or wire makes thin, even slices fast and k
 <dl class="sk-facts"><div><dt>Style</dt><dd>Handheld wire</dd></div><div><dt>Feature</dt><dd>Tension dial, replaceable wires</dd></div><div><dt>Care</dt><dd>Dishwasher safe</dd></div></dl>
 <p class="sk-why"><strong>Why it's here:</strong> Bob Vila&#x27;s pick for daily use, with a comfortable grip and a tension dial that keeps the wire tight; Consumer Reports featured it in its slicer coverage.</p>
 <p class="sk-mind"><strong>Watch out:</strong> Best on firm and semi-firm cheese.</p>
-<div class="sk-actions"><a class="button primary sk-buy" href="https://www.oxo.com/" target="_blank" rel="noopener">See OXO</a></div>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B000KILLY6" target="_blank" rel="noopener">Check price on Amazon</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p><a href="https://www.bobvila.com/articles/best-cheese-slicer/" target="_blank" rel="noopener">Bob Vila: the best cheese slicers</a>; <a href="https://www.consumerreports.org/appliances/best-cheese-graters-and-slicers-a6116750763/" target="_blank" rel="noopener">Consumer Reports: cheese graters and slicers</a>.</p></details>
 </article>
 <article class="sk-card" id="pick-6">
@@ -71,7 +71,7 @@ A knife can slice cheese, but a plane or wire makes thin, even slices fast and k
 <dl class="sk-facts"><div><dt>Base</dt><dd>Beechwood</dd></div><div><dt>Style</dt><dd>Board with wire arm</dd></div><div><dt>Rated</dt><dd>Bob Vila best wood</dd></div></dl>
 <p class="sk-why"><strong>Why it's here:</strong> The base doubles as a serving board, so you can slice at the table.</p>
 <p class="sk-mind"><strong>Watch out:</strong> Hand wash with mild soap; don&#x27;t soak.</p>
-<div class="sk-actions"><a class="button primary sk-buy" href="https://www.walmart.com/search?q=prodyne+beechwood+cheese+slicer" target="_blank" rel="noopener">Search Walmart</a></div>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B00004S1DU" target="_blank" rel="noopener">Check price on Amazon</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p><a href="https://www.bobvila.com/articles/best-cheese-slicer/" target="_blank" rel="noopener">Bob Vila: the best cheese slicers</a>.</p></details>
 </article>
 <article class="sk-card" id="pick-7">
@@ -79,7 +79,7 @@ A knife can slice cheese, but a plane or wire makes thin, even slices fast and k
 <dl class="sk-facts"><div><dt>Base</dt><dd>Marble</dd></div><div><dt>Includes</dt><dd>2 replacement wires</dd></div><div><dt>Rated</dt><dd>Bob Vila best marble</dd></div></dl>
 <p class="sk-why"><strong>Why it's here:</strong> Marble stays cool, which helps cheese keep its shape at the table, and it comes with spare wires.</p>
 <p class="sk-mind"><strong>Watch out:</strong> Marble is porous; rinse well so soap doesn&#x27;t flavor the cheese.</p>
-<div class="sk-actions"><a class="button primary sk-buy" href="https://www.walmart.com/search?q=fox+run+marble+cheese+slicer" target="_blank" rel="noopener">Search Walmart</a></div>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B0000VZA2W" target="_blank" rel="noopener">Check price on Amazon</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p><a href="https://www.bobvila.com/articles/best-cheese-slicer/" target="_blank" rel="noopener">Bob Vila: the best cheese slicers</a>.</p></details>
 </article>
 <article class="sk-card" id="pick-8">
@@ -87,7 +87,7 @@ A knife can slice cheese, but a plane or wire makes thin, even slices fast and k
 <dl class="sk-facts"><div><dt>Style</dt><dd>Plane</dd></div><div><dt>Care</dt><dd>Dishwasher safe</dd></div><div><dt>Rated</dt><dd>Bob Vila best for hard cheeses</dd></div></dl>
 <p class="sk-why"><strong>Why it's here:</strong> Bob Vila&#x27;s pick for aged cheeses, with a wrist-friendly handle from Dutch cheese-tool maker Boska.</p>
 <p class="sk-mind"><strong>Watch out:</strong> Not for Brie or Camembert.</p>
-<div class="sk-actions"><a class="button primary sk-buy" href="https://www.boska.com/" target="_blank" rel="noopener">See Boska</a></div>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B074PY3X5V" target="_blank" rel="noopener">Check price on Amazon</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p><a href="https://www.bobvila.com/articles/best-cheese-slicer/" target="_blank" rel="noopener">Bob Vila: the best cheese slicers</a>.</p></details>
 </article>
 </div>

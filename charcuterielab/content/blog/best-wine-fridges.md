@@ -16,7 +16,7 @@ tags: "["best wine fridge", "wine cooler", "countertop wine fridge", "dual zone 
 > **Quick Answer:** Best overall: **Wine Enthusiast 32-Bottle Dual Zone MAX**. Best value: **Magic Chef 44-Bottle Dual-Zone**. Quietest: **Ivation 18-Bottle Thermoelectric**. Best countertop: **Ivation 8-Bottle** or **Wine Enthusiast 6-Bottle**. Narrow spot: **NewAir 15-inch 29-Bottle**.
 
 :::html
-<div class="sk-top"><p class="sk-top-label">Our top picks</p><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best overall</p><a class="sk-top-name" href="#pick-1">Wine Enthusiast 32-Bottle Dual Zone MAX</a><p class="sk-top-line">Best overall at Bob Vila and Food Network</p></div><div class="sk-top-buy"><span class="sk-price">Price varies</span><a class="button sk-buy-sm" href="https://www.wineenthusiast.com/" target="_blank" rel="noopener">See it at Wine Enthusiast</a></div></div><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best value</p><a class="sk-top-name" href="#pick-2">Magic Chef 44-Bottle Dual-Zone (HMWC44DZ)</a><p class="sk-top-line">A Reviewed favorite; Bob Vila&#x27;s best value</p></div><div class="sk-top-buy"><span class="sk-price">About $700</span><a class="button sk-buy-sm" href="https://www.homedepot.com/s/magic%20chef%20HMWC44DZ" target="_blank" rel="noopener">Search Home Depot</a></div></div><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Quietest</p><a class="sk-top-name" href="#pick-3">Ivation 18-Bottle Thermoelectric (IV-FWCT181B)</a><p class="sk-top-line">Business Insider&#x27;s top pick</p></div><div class="sk-top-buy"><span class="sk-price">Price varies</span><a class="button sk-buy-sm" href="https://www.walmart.com/search?q=ivation+18+bottle+thermoelectric+wine+cooler" target="_blank" rel="noopener">Search Walmart</a></div></div><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best small</p><a class="sk-top-name" href="#pick-4">Ivation 8-Bottle Thermoelectric</a><p class="sk-top-line">Bob Vila&#x27;s best small</p></div><div class="sk-top-buy"><span class="sk-price">Price varies</span><a class="button sk-buy-sm" href="https://www.walmart.com/search?q=ivation+8+bottle+wine+cooler" target="_blank" rel="noopener">Search Walmart</a></div></div></div>
+<div class="sk-top"><p class="sk-top-label">Our top picks</p><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best overall</p><a class="sk-top-name" href="#pick-1">Wine Enthusiast 32-Bottle Dual Zone MAX</a><p class="sk-top-line">Best overall at Bob Vila and Food Network</p></div><div class="sk-top-buy"><span class="sk-price">Price varies</span><a class="button sk-buy-sm" href="https://www.amazon.com/dp/B08JCDCTTG" target="_blank" rel="noopener">Check price on Amazon</a></div></div><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best value</p><a class="sk-top-name" href="#pick-2">Magic Chef 44-Bottle Dual-Zone (HMWC44DZ)</a><p class="sk-top-line">A Reviewed favorite; Bob Vila&#x27;s best value</p></div><div class="sk-top-buy"><span class="sk-price">About $700</span><a class="button sk-buy-sm" href="https://www.homedepot.com/s/magic%20chef%20HMWC44DZ" target="_blank" rel="noopener">Search Home Depot</a></div></div><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Quietest</p><a class="sk-top-name" href="#pick-3">Ivation 18-Bottle Thermoelectric (IV-FWCT181B)</a><p class="sk-top-line">Business Insider&#x27;s top pick</p></div><div class="sk-top-buy"><span class="sk-price">Price varies</span><a class="button sk-buy-sm" href="https://www.walmart.com/search?q=ivation+18+bottle+thermoelectric+wine+cooler" target="_blank" rel="noopener">Search Walmart</a></div></div><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best small</p><a class="sk-top-name" href="#pick-4">Ivation 8-Bottle Thermoelectric</a><p class="sk-top-line">Bob Vila&#x27;s best small</p></div><div class="sk-top-buy"><span class="sk-price">Price varies</span><a class="button sk-buy-sm" href="https://www.amazon.com/dp/B07CTTKSJJ" target="_blank" rel="noopener">Check price on Amazon</a></div></div></div>
 <nav class="sk-jump" aria-label="On this page"><a href="#picks">All 7 picks</a><a href="#how-to-choose">Buying tips</a><a href="#wine-fridge-questions">FAQ</a></nav>
 :::
 
@@ -31,7 +31,7 @@ A wine fridge keeps bottles at cellar temperature, so a red is ready for the che
 <dl class="sk-facts"><div><dt>Capacity</dt><dd>32 bottles, two zones</dd></div><div><dt>Cooling</dt><dd>Compressor</dd></div><div><dt>Rated</dt><dd>Bob Vila and Food Network best overall; TIME most energy-efficient</dd></div></dl>
 <p class="sk-why"><strong>Why it's here:</strong> The pick more roundups agree on than any other: Bob Vila and Food Network name it best overall, and TIME picks it as the most energy-efficient. Two zones keep reds and whites at different temperatures.</p>
 <p class="sk-mind"><strong>Watch out:</strong> Freestanding only; leave room at the back for airflow.</p>
-<div class="sk-actions"><a class="button primary sk-buy" href="https://www.wineenthusiast.com/" target="_blank" rel="noopener">See it at Wine Enthusiast</a></div>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B08JCDCTTG" target="_blank" rel="noopener">Check price on Amazon</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p><a href="https://bobvila.com/articles/best-wine-fridges" target="_blank" rel="noopener">Bob Vila: the best wine fridges</a>; <a href="https://foodnetwork.com/how-to/packages/shopping/product-reviews/best-wine-fridges" target="_blank" rel="noopener">Food Network: the best wine fridges</a>; <a href="https://time.com/shopping/article/best-wine-fridge" target="_blank" rel="noopener">TIME Stamped: the best wine fridges</a>.</p></details>
 </article>
 <article class="sk-card" id="pick-2">
@@ -55,7 +55,7 @@ A wine fridge keeps bottles at cellar temperature, so a red is ready for the che
 <dl class="sk-facts"><div><dt>Capacity</dt><dd>8 bottles</dd></div><div><dt>Cooling</dt><dd>Thermoelectric</dd></div><div><dt>Rated</dt><dd>Bob Vila best small</dd></div></dl>
 <p class="sk-why"><strong>Why it's here:</strong> Bob Vila&#x27;s small pick: enough for a week of bottles on a counter, and quiet.</p>
 <p class="sk-mind"><strong>Watch out:</strong> Too small for a collection.</p>
-<div class="sk-actions"><a class="button primary sk-buy" href="https://www.walmart.com/search?q=ivation+8+bottle+wine+cooler" target="_blank" rel="noopener">Search Walmart</a></div>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B07CTTKSJJ" target="_blank" rel="noopener">Check price on Amazon</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p><a href="https://bobvila.com/articles/best-wine-fridges" target="_blank" rel="noopener">Bob Vila: the best wine fridges</a>.</p></details>
 </article>
 <article class="sk-card" id="pick-5">
@@ -63,7 +63,7 @@ A wine fridge keeps bottles at cellar temperature, so a red is ready for the che
 <dl class="sk-facts"><div><dt>Capacity</dt><dd>6 bottles</dd></div><div><dt>Display</dt><dd>LED temperature panel</dd></div><div><dt>Rated</dt><dd>Tasting Table: high marks from buyers</dd></div></dl>
 <p class="sk-why"><strong>Why it's here:</strong> Tasting Table found buyers rate it highly and say it reaches its set temperature easily. Small enough for the end of a counter or a bar cart.</p>
 <p class="sk-mind"><strong>Watch out:</strong> Six bottles fill fast during the holidays.</p>
-<div class="sk-actions"><a class="button primary sk-buy" href="https://www.wineenthusiast.com/" target="_blank" rel="noopener">See it at Wine Enthusiast</a></div>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B08MY9X6ZV" target="_blank" rel="noopener">Check price on Amazon</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p><a href="https://www.tastingtable.com/1735621/best-wine-fridges-ranked-reviews" target="_blank" rel="noopener">Tasting Table: the best wine fridges, according to reviews</a>.</p></details>
 </article>
 <article class="sk-card" id="pick-6">
@@ -71,7 +71,7 @@ A wine fridge keeps bottles at cellar temperature, so a red is ready for the che
 <dl class="sk-facts"><div><dt>Capacity</dt><dd>29 bottles, two zones</dd></div><div><dt>Width</dt><dd>15 inches</dd></div><div><dt>Rated</dt><dd>Bob Vila best slim design</dd></div></dl>
 <p class="sk-why"><strong>Why it's here:</strong> A 15-inch width fits where a dishwasher-sized fridge won&#x27;t, and it still has two zones.</p>
 <p class="sk-mind"><strong>Watch out:</strong> Narrow shelves; check that wider bottles fit.</p>
-<div class="sk-actions"><a class="button primary sk-buy" href="https://www.newair.com/" target="_blank" rel="noopener">See it at NewAir</a></div>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B07WNSLKCW" target="_blank" rel="noopener">Check price on Amazon</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p><a href="https://bobvila.com/articles/best-wine-fridges" target="_blank" rel="noopener">Bob Vila: the best wine fridges</a>.</p></details>
 </article>
 <article class="sk-card" id="pick-7">
@@ -79,7 +79,7 @@ A wine fridge keeps bottles at cellar temperature, so a red is ready for the che
 <dl class="sk-facts"><div><dt>Capacity</dt><dd>52 bottles</dd></div><div><dt>Tested</dt><dd>Set to 55°F, held about 59–62°F</dd></div><div><dt>Rated</dt><dd>Reviewed favorite</dd></div></dl>
 <p class="sk-why"><strong>Why it's here:</strong> Reviewed liked how consistent it was. Room for a real collection.</p>
 <p class="sk-mind"><strong>Watch out:</strong> It ran several degrees warm; set it a few degrees lower than your target.</p>
-<div class="sk-actions"><a class="button primary sk-buy" href="https://www.homedepot.com/s/frigidaire%20FGWC5233TS" target="_blank" rel="noopener">Search Home Depot</a></div>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B0H2FFP2KS" target="_blank" rel="noopener">Check price on Amazon</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p><a href="https://reviewed.com/refrigerators/best-right-now/best-wine-fridges" target="_blank" rel="noopener">Reviewed: the best wine fridges</a>.</p></details>
 </article>
 </div>

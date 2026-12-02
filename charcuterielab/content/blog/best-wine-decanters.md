@@ -16,7 +16,7 @@ tags: "["best wine decanter", "wine aerator", "riedel decanter", "vinturi", "win
 > **Quick Answer:** Best overall decanter: **Riedel Merlot** (Food Network's sommelier pick, about $35 to $55). Best for bold reds: **Crate and Barrel Swoon**. Best value classic: **Le Chateau** (about $60). Best show: **Wine Enthusiast Art Series spiral set**. Best aerator: **Vinturi On-Bottle** or **Haley's Corker** (under $25).
 
 :::html
-<div class="sk-top"><p class="sk-top-label">Our top picks</p><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best overall</p><a class="sk-top-name" href="#pick-1">Riedel Merlot Wine Decanter</a><p class="sk-top-line">Food Network&#x27;s sommelier pick</p></div><div class="sk-top-buy"><span class="sk-price">About $35 to $55</span><a class="button sk-buy-sm" href="https://www.williams-sonoma.com/search/results.html?words=riedel+merlot+decanter" target="_blank" rel="noopener">Search Williams Sonoma</a></div></div><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best entry-level</p><a class="sk-top-name" href="#pick-2">Riedel Cabernet Decanter</a><p class="sk-top-line">Recommended by two sommeliers on TODAY</p></div><div class="sk-top-buy"><span class="sk-price">About $65</span><a class="button sk-buy-sm" href="https://www.surlatable.com/search?q=riedel+cabernet+decanter" target="_blank" rel="noopener">Search Sur La Table</a></div></div><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best value classic</p><a class="sk-top-name" href="#pick-3">Le Chateau Red Wine Decanter</a><p class="sk-top-line">Reviewed: pours without spilling, holds sediment</p></div><div class="sk-top-buy"><span class="sk-price">About $60</span><a class="button sk-buy-sm" href="https://www.walmart.com/search?q=le+chateau+wine+decanter" target="_blank" rel="noopener">Search Walmart</a></div></div><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best for bold reds</p><a class="sk-top-name" href="#pick-4">Crate and Barrel Swoon Wine Decanter</a><p class="sk-top-line">Wide base for maximum air</p></div><div class="sk-top-buy"><span class="sk-price">About $50</span><a class="button sk-buy-sm" href="https://www.crateandbarrel.com/" target="_blank" rel="noopener">See Crate and Barrel</a></div></div></div>
+<div class="sk-top"><p class="sk-top-label">Our top picks</p><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best overall</p><a class="sk-top-name" href="#pick-1">Riedel Merlot Wine Decanter</a><p class="sk-top-line">Food Network&#x27;s sommelier pick</p></div><div class="sk-top-buy"><span class="sk-price">About $35 to $55</span><a class="button sk-buy-sm" href="https://www.amazon.com/dp/B001D1Z730" target="_blank" rel="noopener">Check price on Amazon</a></div></div><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best entry-level</p><a class="sk-top-name" href="#pick-2">Riedel Cabernet Decanter</a><p class="sk-top-line">Recommended by two sommeliers on TODAY</p></div><div class="sk-top-buy"><span class="sk-price">About $65</span><a class="button sk-buy-sm" href="https://www.amazon.com/dp/B0000DC0XG" target="_blank" rel="noopener">Check price on Amazon</a></div></div><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best value classic</p><a class="sk-top-name" href="#pick-3">Le Chateau Red Wine Decanter</a><p class="sk-top-line">Reviewed: pours without spilling, holds sediment</p></div><div class="sk-top-buy"><span class="sk-price">About $60</span><a class="button sk-buy-sm" href="https://www.amazon.com/dp/B01AVTQ1D4" target="_blank" rel="noopener">Check price on Amazon</a></div></div><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best for bold reds</p><a class="sk-top-name" href="#pick-4">Crate and Barrel Swoon Wine Decanter</a><p class="sk-top-line">Wide base for maximum air</p></div><div class="sk-top-buy"><span class="sk-price">About $50</span><a class="button sk-buy-sm" href="https://www.crateandbarrel.com/" target="_blank" rel="noopener">See Crate and Barrel</a></div></div></div>
 <nav class="sk-jump" aria-label="On this page"><a href="#picks">All 7 picks</a><a href="#how-to-choose">Buying tips</a><a href="#decanter-and-aerator-questions">FAQ</a></nav>
 :::
 
@@ -31,7 +31,7 @@ A decanter does two jobs: it gives a young red air so its tannins soften and its
 <dl class="sk-facts"><div><dt>Style</dt><dd>Classic wide base</dd></div><div><dt>Works with</dt><dd>Reds, whites and sparkling</dd></div><div><dt>Rated</dt><dd>Food Network best overall</dd></div></dl>
 <p class="sk-why"><strong>Why it's here:</strong> Simple, attractive and affordable from the glassmaker founded in 1756, and the sommelier says it works with every kind of wine.</p>
 <p class="sk-mind"><strong>Watch out:</strong> Hand washing is safest for thin glass.</p>
-<div class="sk-actions"><a class="button primary sk-buy" href="https://www.williams-sonoma.com/search/results.html?words=riedel+merlot+decanter" target="_blank" rel="noopener">Search Williams Sonoma</a></div>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B001D1Z730" target="_blank" rel="noopener">Check price on Amazon</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p><a href="https://www.foodnetwork.com/how-to/packages/shopping/best-wine-decanters" target="_blank" rel="noopener">Food Network: the best wine decanters, according to a sommelier</a>.</p></details>
 </article>
 <article class="sk-card" id="pick-2">
@@ -39,7 +39,7 @@ A decanter does two jobs: it gives a young red air so its tannins soften and its
 <dl class="sk-facts"><div><dt>Capacity</dt><dd>About 37 oz</dd></div><div><dt>Care</dt><dd>Dishwasher safe</dd></div><div><dt>Rated</dt><dd>TODAY sommelier pick</dd></div></dl>
 <p class="sk-why"><strong>Why it's here:</strong> Two sommeliers chose it as their entry-level pick; its low profile fits any table.</p>
 <p class="sk-mind"><strong>Watch out:</strong> Pricier than the Merlot decanter.</p>
-<div class="sk-actions"><a class="button primary sk-buy" href="https://www.surlatable.com/search?q=riedel+cabernet+decanter" target="_blank" rel="noopener">Search Sur La Table</a></div>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B0000DC0XG" target="_blank" rel="noopener">Check price on Amazon</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p><a href="https://www.today.com/shop/best-wine-decanters-rcna610050" target="_blank" rel="noopener">TODAY: the best wine decanters, according to sommeliers</a>.</p></details>
 </article>
 <article class="sk-card" id="pick-3">
@@ -47,7 +47,7 @@ A decanter does two jobs: it gives a young red air so its tannins soften and its
 <dl class="sk-facts"><div><dt>Capacity</dt><dd>About 32 oz</dd></div><div><dt>Material</dt><dd>Lead-free glass</dd></div><div><dt>Rated</dt><dd>Reviewed pick</dd></div></dl>
 <p class="sk-why"><strong>Why it's here:</strong> Reviewed liked its classic style, drip-free pour and how well it holds back sediment, and it&#x27;s one of the best-selling decanters online.</p>
 <p class="sk-mind"><strong>Watch out:</strong> Fragile; use a drying stand.</p>
-<div class="sk-actions"><a class="button primary sk-buy" href="https://www.walmart.com/search?q=le+chateau+wine+decanter" target="_blank" rel="noopener">Search Walmart</a></div>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B01AVTQ1D4" target="_blank" rel="noopener">Check price on Amazon</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p><a href="https://reviewed.com/cooking/best-right-now/best-decanters" target="_blank" rel="noopener">Reviewed: the best decanters</a>.</p></details>
 </article>
 <article class="sk-card" id="pick-4">
@@ -71,7 +71,7 @@ A decanter does two jobs: it gives a young red air so its tannins soften and its
 <dl class="sk-facts"><div><dt>Style</dt><dd>Fits in the bottle</dd></div><div><dt>Rated</dt><dd>NBC Select best on-bottle</dd></div><div><dt>Also</dt><dd>Vinturi handheld, about $35 to $45</dd></div></dl>
 <p class="sk-why"><strong>Why it's here:</strong> Two wine pros NBC Select interviewed recommend Vinturi. The on-bottle version aerates as you pour, no decanter needed.</p>
 <p class="sk-mind"><strong>Watch out:</strong> Aerates every pour, even wine that doesn&#x27;t need it.</p>
-<div class="sk-actions"><a class="button primary sk-buy" href="https://www.walmart.com/search?q=vinturi+on+bottle+aerator" target="_blank" rel="noopener">Search Walmart</a></div>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B0752ZY519" target="_blank" rel="noopener">Check price on Amazon</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p><a href="https://www.nbcnews.com/select/shopping/best-wine-aerators-rcna140064" target="_blank" rel="noopener">NBC Select: the best wine aerators</a>.</p></details>
 </article>
 <article class="sk-card" id="pick-7">
@@ -79,7 +79,7 @@ A decanter does two jobs: it gives a young red air so its tannins soften and its
 <dl class="sk-facts"><div><dt>Functions</dt><dd>Aerator, filter, pour spout, stopper, re-corker</dd></div><div><dt>Rated</dt><dd>NBC Select easiest to use</dd></div></dl>
 <p class="sk-why"><strong>Why it's here:</strong> A tasting-room owner uses it every day; it aerates, filters, pours cleanly and reseals the bottle.</p>
 <p class="sk-mind"><strong>Watch out:</strong> Plastic; it doesn&#x27;t look like a gift.</p>
-<div class="sk-actions"><a class="button primary sk-buy" href="https://www.walmart.com/search?q=haleys+corker" target="_blank" rel="noopener">Search Walmart</a></div>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B07WXNQX7G" target="_blank" rel="noopener">Check price on Amazon</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p><a href="https://www.nbcnews.com/select/shopping/best-wine-aerators-rcna140064" target="_blank" rel="noopener">NBC Select: the best wine aerators</a>.</p></details>
 </article>
 </div>
