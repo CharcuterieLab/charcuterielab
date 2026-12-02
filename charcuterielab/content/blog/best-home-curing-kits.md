@@ -40,6 +40,7 @@ Curing your own charcuterie used to mean building a humidity-controlled curing c
 <dl class="sk-facts"><div><dt>Casing</dt><dd>Breathable, 50 or 70 mm</dd></div><div><dt>Needs</dt><dd>Grinder, cure #2, starter culture</dd></div><div><dt>Makes</dt><dd>Salami, soppressata, chorizo</dd></div></dl>
 <p class="sk-why"><strong>Why it&#x27;s here:</strong> UMAi&#x27;s breathable sausage casings let salami dry in the fridge too. Home cooks report good first batches of soppressata and venison salami.</p>
 <p class="sk-mind"><strong>Watch out:</strong> Check which version you&#x27;re buying: some spice packets don&#x27;t include the salt, Instacure #2 or starter culture you also need.</p>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B00P71Z39A" target="_blank" rel="noopener">Check price on Amazon</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p>A home cook's UMAi soppressata thread lists what the spice blend does and doesn't include (<a href="https://www.smokingmeatforums.com/threads/umai-soppressata.256426/post-1647308" target="_blank" rel="noopener">Smoking Meat Forums</a>); verified buyer reviews of the salami kits (<a href="https://app.ravecapture.com/store/UMAi-Dry?page=6" target="_blank" rel="noopener">UMAi Dry reviews</a>).</p></details>
 </article>
 <article class="sk-card" id="pick-3">
@@ -55,6 +56,7 @@ Curing your own charcuterie used to mean building a humidity-controlled curing c
 <dl class="sk-facts"><div><dt>#1</dt><dd>Nitrite: bacon, cooked sausage</dd></div><div><dt>#2</dt><dd>Nitrite plus nitrate: long dry cures</dd></div><div><dt>Color</dt><dd>Dyed pink so it isn&#x27;t mistaken for salt</dd></div></dl>
 <p class="sk-why"><strong>Why it&#x27;s here:</strong> Curing salt is the ingredient that protects slow-dried meat from botulism. Cure #2 releases nitrite slowly over weeks, which is why salami and long dry cures use it.</p>
 <p class="sk-mind"><strong>Watch out:</strong> Use exactly what a tested recipe says, weighed on a gram scale. Never substitute table salt or guess.</p>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B019EHK3IS" target="_blank" rel="noopener">Check price on Amazon</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p>Composition and use of Prague Powder #1 and #2 (<a href="https://www.smokingmeatforums.com/threads/umai-soppressata.256426/post-1647308" target="_blank" rel="noopener">Smoking Meat Forums</a>). Our explainer: why cured meat doesn't spoil.</p></details>
 </article>
 </div>

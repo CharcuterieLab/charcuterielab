@@ -17,7 +17,7 @@ tags: "["small bowls for charcuterie board", "ramekins", "pinch bowls", "le creu
 > **Quick Answer:** For looks: **Le Creuset's 2-oz pinch bowls** (about $30 for six). For the classic white ramekin: **HIC's 6-oz fluted ramekin**, America's Test Kitchen's winner. For cheap and see-through: **Anchor Hocking glass custard cups**. For travel: **RSVP stainless bowls with lids**.
 
 :::html
-<div class="sk-top"><p class="sk-top-label">Our top picks</p><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best overall</p><a class="sk-top-name" href="#pick-1">Le Creuset Pinch Bowls, Set of 6</a><p class="sk-top-line">2 oz stoneware in a gift box</p></div><div class="sk-top-buy"><span class="sk-price">About $30 to $42</span><a class="button sk-buy-sm" href="https://www.surlatable.com/product/le-creuset-pinch-bowls-set-of-6/9483348" target="_blank" rel="noopener">See it at Sur La Table</a></div></div><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best ramekin</p><a class="sk-top-name" href="#pick-2">HIC Kitchen Fluted Souffle Ramekin, 6 oz</a><p class="sk-top-line">America&#x27;s Test Kitchen&#x27;s winner</p></div><div class="sk-top-buy"><span class="sk-price">Price varies</span></div></div><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best budget</p><a class="sk-top-name" href="#pick-3">Anchor Hocking Glass Custard Cups</a><p class="sk-top-line">Clear, sturdy and cheap</p></div><div class="sk-top-buy"><span class="sk-price">Price varies</span></div></div></div>
+<div class="sk-top"><p class="sk-top-label">Our top picks</p><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best overall</p><a class="sk-top-name" href="#pick-1">Le Creuset Pinch Bowls, Set of 6</a><p class="sk-top-line">2 oz stoneware in a gift box</p></div><div class="sk-top-buy"><span class="sk-price">About $30 to $42</span><a class="button sk-buy-sm" href="https://www.amazon.com/dp/B09417XFDN" target="_blank" rel="noopener">Check price on Amazon</a></div></div><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best ramekin</p><a class="sk-top-name" href="#pick-2">HIC Kitchen Fluted Souffle Ramekin, 6 oz</a><p class="sk-top-line">America&#x27;s Test Kitchen&#x27;s winner</p></div><div class="sk-top-buy"><span class="sk-price">Price varies</span></div></div><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best budget</p><a class="sk-top-name" href="#pick-3">Anchor Hocking Glass Custard Cups</a><p class="sk-top-line">Clear, sturdy and cheap</p></div><div class="sk-top-buy"><span class="sk-price">Price varies</span></div></div></div>
 <nav class="sk-jump" aria-label="On this page"><a href="#picks">All 4 picks</a><a href="#how-to-choose">What size to buy</a><a href="#small-bowl-questions">FAQ</a></nav>
 :::
 
@@ -32,7 +32,7 @@ Small bowls are what make a board look abundant and keep it tidy: they corral ol
 <dl class="sk-facts"><div><dt>Size</dt><dd>2 fl oz each</dd></div><div><dt>Material</dt><dd>Glazed stoneware</dd></div><div><dt>Safe for</dt><dd>Oven, dishwasher, freezer</dd></div></dl>
 <p class="sk-why"><strong>Why it&#x27;s here:</strong> The right size for mustard, honey, jam and flaky salt, in colors that make a board pop. The glaze resists chips and stains, and the gift box makes them an easy present.</p>
 <p class="sk-mind"><strong>Watch out:</strong> Two ounces is small; get something bigger for olives or dips.</p>
-<div class="sk-actions"><a class="button primary sk-buy" href="https://www.surlatable.com/product/le-creuset-pinch-bowls-set-of-6/9483348" target="_blank" rel="noopener">See it at Sur La Table</a></div>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B09417XFDN" target="_blank" rel="noopener">Check price on Amazon</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p>Sur La Table lists $29.95 (<a href="https://www.surlatable.com/product/le-creuset-pinch-bowls-set-of-6/9483348" target="_blank" rel="noopener">Sur La Table</a>); Le Creuset lists the Vancouver set reduced from $45 to $29.99, 2 oz each, safe from -9°F to 500°F (<a href="https://www.lecreuset.com/vancouver-pinch-bowls-set-of-6-pastel-multicolor-2-fl-oz/ST00968000S476001.html" target="_blank" rel="noopener">Le Creuset</a>).</p></details>
 </article>
 <article class="sk-card" id="pick-2">
@@ -40,6 +40,7 @@ Small bowls are what make a board look abundant and keep it tidy: they corral ol
 <dl class="sk-facts"><div><dt>Size</dt><dd>6 oz</dd></div><div><dt>Material</dt><dd>White porcelain</dd></div><div><dt>Shape</dt><dd>Classic fluted</dd></div></dl>
 <p class="sk-why"><strong>Why it&#x27;s here:</strong> The white fluted ramekin that won America&#x27;s Test Kitchen&#x27;s ramekin test. A good size for olives, dips, whipped feta and pickles, and it matches everything.</p>
 <p class="sk-mind"><strong>Watch out:</strong> Buy several; they&#x27;re sold singly or in small sets.</p>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B000BI8NAK" target="_blank" rel="noopener">Check price on Amazon</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p>America's Test Kitchen named it the winner of its ramekin test (<a href="https://www.americastestkitchen.com/cooksillustrated/equipment_reviews/1853-ramekins" target="_blank" rel="noopener">America's Test Kitchen</a>).</p></details>
 </article>
 <article class="sk-card" id="pick-3">
@@ -47,6 +48,7 @@ Small bowls are what make a board look abundant and keep it tidy: they corral ol
 <dl class="sk-facts"><div><dt>Material</dt><dd>Tempered glass</dd></div><div><dt>Look</dt><dd>Clear, shows the food</dd></div><div><dt>Use</dt><dd>Dips, olives, nuts</dd></div></dl>
 <p class="sk-why"><strong>Why it&#x27;s here:</strong> America&#x27;s Test Kitchen&#x27;s top mini prep bowl after its previous winner was discontinued. Clear glass lets colorful olives, cornichons and jams show through.</p>
 <p class="sk-mind"><strong>Watch out:</strong> Plain and functional rather than decorative.</p>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B01BNFLU6S" target="_blank" rel="noopener">Check price on Amazon</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p>America's Test Kitchen's mini prep bowl review (<a href="https://www.cooksillustrated.com/equipment_reviews/1189-mini-prep-bowls" target="_blank" rel="noopener">Cook's Illustrated</a>).</p></details>
 </article>
 <article class="sk-card" id="pick-4">

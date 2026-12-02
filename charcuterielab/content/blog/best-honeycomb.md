@@ -56,7 +56,7 @@ A slab of honeycomb is the fastest way to make a cheese board look special. It's
 <dl class="sk-facts"><div><dt>Honey</dt><dd>Acacia, light and slow to crystallize</dd></div><div><dt>Style</dt><dd>Chunk honey in a jar</dd></div><div><dt>Use</dt><dd>Drizzle and spoon</dd></div></dl>
 <p class="sk-why"><strong>Why it&#x27;s here:</strong> A jar of light acacia honey with a piece of comb inside, so you can drizzle and serve comb from one jar. NBC Select&#x27;s experts recommended it.</p>
 <p class="sk-mind"><strong>Watch out:</strong> One chunk of comb per jar; buy the slab for a big board.</p>
-<div class="sk-actions"><a class="button primary sk-buy" href="https://www.nbcnews.com/select/shopping/best-honey-brands-ncna1300487" target="_blank" rel="noopener">See NBC Select&#x27;s pick</a></div>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B01MS41TC8" target="_blank" rel="noopener">Check price on Amazon</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p>NBC Select on Savannah Bee's acacia honeycomb (<a href="https://www.nbcnews.com/select/shopping/best-honey-brands-ncna1300487" target="_blank" rel="noopener">NBC Select</a>).</p></details>
 </article>
 <article class="sk-card" id="pick-5">

@@ -48,7 +48,7 @@ Marrons glacés are whole chestnuts candied over days in vanilla syrup until the
 <dl class="sk-facts"><div><dt>From</dt><dd>Cuneo, Piedmont, Italy</dd></div><div><dt>Style</dt><dd>Whole chestnuts in syrup</dd></div><div><dt>Use</dt><dd>Over gelato, panna cotta, cheese</dd></div></dl>
 <p class="sk-why"><strong>Why it's here:</strong> Starchy, sweet Piedmont chestnuts poached in Bourbon vanilla syrup by Italy&#x27;s best-known maker, a cheaper way to serve candied chestnuts.</p>
 <p class="sk-mind"><strong>Watch out:</strong> In syrup, not glazed and wrapped, so it&#x27;s a spoon-and-serve treat.</p>
-<div class="sk-actions"><a class="button primary sk-buy" href="https://www.markethallfoods.com/products/candied-chestnuts-in-syrup-from-agrimontana" target="_blank" rel="noopener">See it at Market Hall Foods</a></div>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B00NLOQ8E4" target="_blank" rel="noopener">Check price on Amazon</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p>Market Hall Foods lists $29.95 for 14.8 oz (<a href="https://www.markethallfoods.com/products/candied-chestnuts-in-syrup-from-agrimontana" target="_blank" rel="noopener">Market Hall Foods</a>); Gambero Rosso on Agrimontana (<a href="https://www.gamberorossointernational.com/news/food-news/history-origins-and-production-of-marrons-glaces/" target="_blank" rel="noopener">Gambero Rosso</a>).</p></details>
 </article>
 <article class="sk-card" id="pick-4">
