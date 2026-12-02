@@ -105,6 +105,8 @@ Each guide gives you a top pick, a budget pick and a splurge.
 | [Best Tortilla Chips for a Game Day Board](/blog/best-tortilla-chips/) | On The Border Café Style | 4.7/5 |
 | [Best Breadsticks (Grissini) for a Charcuterie Board](/blog/best-breadsticks/) | Alessi Sesame Breadsticks | Buyer's guide (unscored) |
 | [Best Fruit and Nut Crisps (Raincoast and Dupes)](/blog/best-fruit-and-nut-crisps/) | Raincoast Crisps Rosemary Raisin Pecan | Buyer's guide (unscored) |
+| [Best Store-Bought Baguettes](/blog/best-store-bought-baguettes/) | La Brea Bakery French Baguette | Buyer's guide (unscored) |
+| [Best Pork Rinds for a Keto Board](/blog/best-pork-rinds/) | Rib Rack Pork Rinds | Buyer's guide (unscored) |
 
 ## Spreads, dips, sauces, honey, mustard and glaze
 
@@ -152,6 +154,7 @@ Each guide gives you a top pick, a budget pick and a splurge.
 | [Best Cornichons for a Charcuterie Board](/blog/best-cornichons/) | Maille Original Cornichons | Buyer's guide (unscored) |
 | [Best Jarred Marinated Artichoke Hearts](/blog/best-marinated-artichoke-hearts/) | Napoleon Marinated Grilled Artichokes | Buyer's guide (Sporked test) |
 | [Best Jarred Peppers for a Charcuterie Board](/blog/best-jarred-peppers/) | Peppadew Mild Whole Piquanté Peppers | Buyer's guide (unscored) |
+| [Best Smoked and Flavored Almonds](/blog/best-smoked-almonds/) | Blue Diamond Smokehouse | Buyer's guide (unscored) |
 
 ## Sweets
 
@@ -173,6 +176,10 @@ Each guide gives you a top pick, a budget pick and a splurge.
 | [Best Medjool Dates for a Charcuterie Board](/blog/best-medjool-dates/) | Costco Medjool Dates (value) | Buyer's guide (unscored) |
 | [Best Chocolate-Covered Strawberry Delivery](/blog/best-chocolate-covered-strawberries/) | Gourmet Gift Baskets Triple Chocolate | Buyer's guide (unscored) |
 | [Best Chocolate Truffles to Give](/blog/best-chocolate-truffles/) | Neuhaus Classic Truffles | Buyer's guide (unscored) |
+| [Best Chocolate-Covered Pretzels](/blog/best-chocolate-covered-pretzels/) | Flipz Milk Chocolate | Buyer's guide (unscored) |
+| [Best Store-Bought Macarons](/blog/best-store-bought-macarons/) | Trader Joe's Macarons | Buyer's guide (unscored) |
+| [Best Chocolate Hazelnut Spreads](/blog/best-chocolate-hazelnut-spread/) | Nocciolata | Buyer's guide (unscored) |
+| [Best Store-Bought Biscotti](/blog/best-biscotti/) | Nonni's Originali Almond | Buyer's guide (unscored) |
 
 ## Party food and appetizers
 
@@ -199,6 +206,7 @@ Each guide gives you a top pick, a budget pick and a splurge.
 | [Best Non-Alcoholic Wine for a Cheese Board](/blog/best-non-alcoholic-wine/) | Giesen 0% Sauvignon Blanc | Buyer's guide (unscored) |
 | [Best Non-Alcoholic Beer for a Charcuterie Board](/blog/best-non-alcoholic-beer/) | Athletic Brewing Run Wild IPA | Buyer's guide (unscored) |
 | [Best Rosé Under $20 for a Charcuterie Board](/blog/best-rose-under-20/) | Willamette Valley Vineyards Whole Cluster Rosé | Buyer's guide (unscored) |
+| [Best Cava Under $20](/blog/best-cava-under-20/) | Segura Viudas Brut Reserva | Buyer's guide (unscored) |
 
 ## Gifts
 
@@ -230,6 +238,16 @@ Each guide gives you a top pick, a budget pick and a splurge.
 | [Best Bento Boxes for Kid Snack Boards](/blog/best-bento-snack-boxes/) | Munchkin Lunch Bento Box | Buyer's guide (unscored) |
 | [Best Charcuterie Boxes With Lids](/blog/best-charcuterie-boxes/) | 5-inch kraft boxes with clear lids | Buyer's guide (unscored) |
 | [Best Cheese Markers and Labels](/blog/best-cheese-markers/) | Norpro Stainless Steel Cheese Markers | Buyer's guide (unscored) |
+| [Best Raclette Grills](/blog/best-raclette-grills/) | Swissmar Classic 8-Person | Buyer's guide (unscored) |
+| [Best Salami and Charcuterie of the Month Clubs](/blog/best-salami-of-the-month-clubs/) | Olympia Provisions Salami of the Month | Buyer's guide (unscored) |
+| [Best Cheese Slicers and Cheese Planes](/blog/best-cheese-slicers/) | Wüsthof Gourmet Cheese Plane | Buyer's guide (unscored) |
+| [Best Wine Openers](/blog/best-wine-openers/) | Pulltap's Double-Hinged Corkscrew | Buyer's guide (unscored) |
+| [Best Wine Decanters and Aerators](/blog/best-wine-decanters/) | Riedel Merlot Decanter | Buyer's guide (unscored) |
+| [Best Smoke Infusers and Cocktail Smokers](/blog/best-smoke-infusers/) | Breville Smoking Gun Pro | Buyer's guide (unscored) |
+| [Best Vacuum Sealers for Cheese and Cured Meat](/blog/best-vacuum-sealers/) | Nesco Deluxe | Buyer's guide (unscored) |
+| [Best Curing Chamber Setup](/blog/best-curing-chamber-setup/) | Inkbird ITC-308 and IHC-200 | Buyer's guide (unscored) |
+| [Best Sausage Stuffers and Meat Grinders](/blog/best-sausage-stuffers/) | Cabela's Pro Series stuffer | Buyer's guide (unscored) |
+| [Best Cheese Making Kits](/blog/best-cheese-making-kits/) | Standing Stone Farms Ultimate | Buyer's guide (unscored) |
 
 ## Store guides
 
@@ -258,6 +276,9 @@ Shopping at one store? These rank the best charcuterie picks at each, and the ra
 | [Best Hy-Vee Charcuterie Board Items](/blog/best-hy-vee-charcuterie-items/) | Columbus Charcuterie Sampler | Buyer's guide (unscored) |
 | [Best Fresh Market Charcuterie Board Items](/blog/best-fresh-market-charcuterie-items/) | The Fresh Market cheese counter pairings | Buyer's guide (unscored) |
 | [Best ShopRite Charcuterie Board Items](/blog/best-shoprite-charcuterie-items/) | Boar's Head Charcuterie Trio | Buyer's guide (unscored) |
+| [Best Harris Teeter Charcuterie Board Items](/blog/best-harris-teeter-charcuterie-items/) | Boar's Head Charcuterie and Cheese Tray | Buyer's guide (unscored) |
+| [Best Food Lion Charcuterie Board Items](/blog/best-food-lion-charcuterie-items/) | Dietz and Watson Hard Salame | Buyer's guide (unscored) |
+| [Best H Mart Items for a Korean Fusion Board](/blog/best-h-mart-charcuterie-items/) | Korean pears and HBAF almonds | Buyer's guide (unscored) |
 | [Trader Joe's Holiday Charcuterie Items 2026](/blog/trader-joes-holiday-charcuterie-items/) | Creamy Toscano Dusted with Cinnamon | Seasonal guide |
 | [Costco Holiday Cheese and Charcuterie 2026](/blog/costco-holiday-charcuterie/) | Fratelli Beretta Charcuterie Kit | Seasonal guide |
 | [Aldi Holiday Charcuterie Items 2026](/blog/aldi-holiday-charcuterie-items/) | Winter Wonderland Cheese Advent Calendar | Seasonal guide |
