@@ -40,7 +40,7 @@ Pecorino Romano is the salty, sheep's-milk grating cheese of Rome. On a board it
 <dl class="sk-facts"><div><dt>Milk</dt><dd>Sheep</dd></div><div><dt>Aged</dt><dd>9+ months</dd></div><div><dt>Seal</dt><dd>DOP</dd></div></dl>
 <p class="sk-why"><strong>Why it's here:</strong> Locatelli is a brand, not a style: imported Sardinian Pecorino Romano that ATK&#x27;s tasters found briny, robust and almost meaty.</p>
 <p class="sk-mind"><strong>Watch out:</strong> Very salty; serve thin shards, not cubes.</p>
-<div class="sk-actions"><a class="button primary sk-buy" href="https://www.instacart.com/store/s?k=locatelli+pecorino+romano" target="_blank" rel="noopener">Find it on Instacart</a></div>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B0B4BF7ZXY" target="_blank" rel="noopener">Check price on Amazon</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p>ATK tasted it among its recommended imports (<a href="https://www.americastestkitchen.com/taste_tests/1863-pecorino-romano-cheese" target="_blank" rel="noopener">America’s Test Kitchen</a>).</p></details>
 </article>
 <article class="sk-card" id="pick-3">

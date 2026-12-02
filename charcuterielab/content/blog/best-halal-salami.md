@@ -48,7 +48,7 @@ A halal board starts with certified meat, not just pork-free meat. The good news
 <dl class="sk-facts"><div><dt>Style</dt><dd>Italian-style, with pistachios</dd></div><div><dt>Size</dt><dd>16 oz</dd></div><div><dt>Made in</dt><dd>USA</dd></div></dl>
 <p class="sk-why"><strong>Why it&#x27;s here:</strong> A halal take on Bologna&#x27;s mortadella, studded with pistachios. Fold it into loose ruffles and it fills a board beautifully.</p>
 <p class="sk-mind"><strong>Watch out:</strong> Sold mainly through Middle Eastern grocers and their online stores.</p>
-<div class="sk-actions"><a class="button primary sk-buy" href="https://www.albasha.store/products/nema-halal-mortadella-with-pistachios-16-oz-premium-italian-style" target="_blank" rel="noopener">See it at Al Basha</a></div>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B006ZYS4GC" target="_blank" rel="noopener">Check price on Amazon</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p>Al Basha lists the 16 oz, made in the USA (<a href="https://www.albasha.store/products/nema-halal-mortadella-with-pistachios-16-oz-premium-italian-style" target="_blank" rel="noopener">Al Basha</a>).</p></details>
 </article>
 <article class="sk-card" id="pick-4">
