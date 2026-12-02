@@ -37,3 +37,10 @@
 .gf-spoke-fig figcaption { font-size: 14px; color: var(--muted); line-height: 1.45; }
 .gf-spoke-fig figcaption a { color: inherit; }
 @media (max-width: 560px) { .gf-spoke-fig .gf-hero-img { aspect-ratio: 16 / 9; } }
+
+/* 1 Dec 2026: printable gift card folded into the compact book box (one book section, not two) */
+.gf-card-slim { display: grid; grid-template-columns: 180px 1fr; gap: 18px; align-items: center; margin-top: 18px; padding-top: 16px; border-top: 1px solid rgba(169, 87, 43, 0.18); }
+.gf-card-slim img { width: 100%; height: auto; border-radius: 8px; box-shadow: 0 6px 16px rgba(55, 35, 25, 0.1); }
+.gf-card-slim p { margin: 0 0 10px; font-size: 15.5px; line-height: 1.5; }
+.gf-card-slim .gf-fine { margin: 8px 0 0; font-size: 13px; }
+@media (max-width: 600px) { .gf-card-slim { grid-template-columns: 1fr; } .gf-card-slim img { max-width: 260px; } }

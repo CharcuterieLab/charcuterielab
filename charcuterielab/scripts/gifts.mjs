@@ -1305,6 +1305,14 @@ export function giftPages(h, books) {
       return `<section class="gf-matcher gf-matcher-compact" aria-labelledby="gf-m-h-${campaign}">
     <h2 id="gf-m-h-${campaign}">Which Charcuterie Lab book for which person?</h2>
     <div class="gf-mini">${order.map((k) => { const b = B[k]; return `<a href="${b.path}"><img src="${esc(h.thumb(b.cover, "s"))}" alt="" width="96" height="125" loading="lazy" decoding="async"><span class="gf-mini-who">${esc(b.who)}</span><strong>${esc(b.short)}</strong></a>`; }).join("")}</div>
+    <div class="gf-card-slim" id="gift-card">
+      <img src="/images/gifts/gift-card-preview.webp" alt="The printable Charcuterie Lab gift card: Your first board is on me" width="560" height="362" loading="lazy" decoding="async">
+      <div>
+        <p><strong>Free printable gift card to tuck inside:</strong> "Your first board is on me", with space to write which board you'll make together. Two cards per page.</p>
+        ${h.bhForm(`gift-card-form-${campaign}`, "gifts_card", { label: "Download the gift card (PDF)", pdf: "/downloads/charcuterie-gift-card.pdf" })}
+        <p class="gf-fine">The download appears on the next page. You'll also get the Lab Report newsletter; unsubscribe any time.</p>
+      </div>
+    </div>
   </section>`;
     }
     return `<section class="gf-matcher" id="matcher" aria-labelledby="gf-m-h">
@@ -1423,6 +1431,8 @@ export function giftPages(h, books) {
     return it.priceLabel || (it.price ? range(it.price) : it.tier);
   }
 
+  // 1 Dec 2026: no longer placed on pages; the gift card sits inside the compact
+  // book box (matcher) so the hub and guides end with one book section, not two.
   const giftCard = `<section class="gf-card" id="gift-card" aria-labelledby="gf-card-h">
     <div class="gf-card-inner">
       <img src="/images/gifts/gift-card-preview.webp" alt="The printable Charcuterie Lab gift card: Your first board is on me" width="560" height="362" loading="lazy" decoding="async">
@@ -1722,7 +1732,6 @@ document.querySelectorAll(".gf-fd-opt").forEach(function(b){b.addEventListener("
       <ul>${[...g.related, ["All gift ideas", "/gifts/"]].map(([t, u]) => `<li><a href="${u}">${esc(t)}</a></li>`).join("")}</ul>
     </section>
   </div>
-  ${giftCard}
 </main>`
       })
     });
@@ -1840,7 +1849,6 @@ document.querySelectorAll(".gf-fd-opt").forEach(function(b){b.addEventListener("
     ${fold("food-safety", "How to ship and receive cheese and cured meat safely", "Hard salami and aged cheese ship without ice; soft cheese and sliced meat need cold packs.", safetySection)}
     <script>(function(){function o(){var h=location.hash.slice(1);if(!h)return;var d=document.getElementById(h);if(d&&d.tagName==="DETAILS")d.open=true}o();addEventListener("hashchange",o);document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener("click",function(){var d=document.getElementById(a.getAttribute("href").slice(1));if(d&&d.tagName==="DETAILS")d.open=true})})})();</script>
   </div>
-  ${giftCard}
   ${faqBlock(faq, "Charcuterie gift questions")}
 </main>`
       })

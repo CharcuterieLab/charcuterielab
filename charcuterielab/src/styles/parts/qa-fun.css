@@ -1,9 +1,29 @@
-/* Best Buys quick answer as playful bullets (scripts/qa-fun.mjs); it replaces "Our top picks" */
-.post-body blockquote.qa-fun ul.qa-list { list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 14px; }
-.post-body blockquote.qa-fun ul.qa-list li { display: flex; gap: 10px; align-items: baseline; margin: 0; }
-.post-body blockquote.qa-fun .qa-ico { flex: none; width: 1.4em; text-align: center; }
-.post-body blockquote.qa-fun .qa-body { display: grid; gap: 6px; min-width: 0; }
-.post-body blockquote.qa-fun .qa-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; font-size: .92em; color: var(--muted); }
-.post-body blockquote.qa-fun .qa-score { color: var(--accent, #a0522d); font-weight: 700; }
-.post-body blockquote.qa-fun .qa-buy { margin: 0; font-size: .82rem; padding: 6px 12px; min-height: 0; }
-.post-body blockquote.qa-fun .qa-score, .post-body blockquote.qa-fun .qa-price { white-space: nowrap; }
+/* Buying-guide quick answer (scripts/qa-fun.mjs; it replaces "Our top picks").
+   1 Dec 2026: a card that stands out: one row per pick with its emoji, label and buy button. */
+.post-body blockquote.qa-card { margin: 26px 0 24px; padding: 0; border: 2px solid #1f3d2b; border-radius: 14px; background: #fffaf0; overflow: hidden; font-family: var(--sans, "Source Sans 3", system-ui, sans-serif); font-size: 16px; line-height: 1.45; box-shadow: 0 10px 24px rgba(55, 35, 25, 0.06); }
+.post-body blockquote.qa-card::before { content: none; }
+.post-body blockquote.qa-card p.qa-head { margin: 0; padding: 12px 18px; background: #1f3d2b; color: #fff; font-size: 14px; }
+.post-body blockquote.qa-card p.qa-head strong { margin-right: 6px; letter-spacing: .08em; text-transform: uppercase; font-size: 13px; }
+.post-body blockquote.qa-card p.qa-head strong { color: #f3d98b; font-weight: 700; }
+.post-body blockquote.qa-card p.qa-head span { font-family: var(--serif, Lora, Georgia, serif); font-style: italic; font-size: 16px; }
+.post-body blockquote.qa-card ul.qa-list { list-style: none; margin: 0; padding: 0; display: block; border: 0; background: none; }
+.post-body blockquote.qa-card li.qa-row { display: grid; grid-template-columns: 40px minmax(0, 1fr) 200px; gap: 8px 18px; align-items: center; margin: 0; padding: 14px 18px; border-top: 1px solid rgba(169, 87, 43, 0.14); }
+.post-body blockquote.qa-card li.qa-row:first-child { border-top: 0; }
+.post-body blockquote.qa-card .qa-ico { width: 40px; height: 40px; display: grid; place-items: center; font-size: 22px; line-height: 1; border-radius: 50%; background: #f6ecd6; }
+.post-body blockquote.qa-card .qa-main { display: grid; gap: 3px; min-width: 0; }
+.post-body blockquote.qa-card .qa-pill { justify-self: start; font-size: 12px; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; color: var(--gold-dark, #7a5c22); }
+.post-body blockquote.qa-card .qa-name { font-family: var(--serif, Lora, Georgia, serif); font-size: 19px; font-weight: 600; line-height: 1.25; color: var(--ink, #17130e); text-decoration: none; }
+.post-body blockquote.qa-card .qa-name:hover { color: var(--green, #a9572b); text-decoration: underline; }
+.post-body blockquote.qa-card .qa-why { font-size: 15px; color: var(--muted, #5e5547); }
+.post-body blockquote.qa-card .qa-side { display: grid; justify-items: stretch; gap: 6px; text-align: center; }
+.post-body blockquote.qa-card .qa-facts { display: flex; justify-content: center; gap: 10px; font-size: 14px; color: var(--muted, #5e5547); white-space: nowrap; }
+.post-body blockquote.qa-card .qa-score { color: var(--green, #a9572b); font-weight: 700; }
+.post-body blockquote.qa-card .qa-buy { display: block; width: 100%; box-sizing: border-box; text-align: center; margin: 0; padding: 9px 12px; min-height: 0; font-size: 13px; white-space: nowrap; background: var(--green, #a9572b); color: #fff; border-color: var(--green, #a9572b); }
+.post-body blockquote.qa-card .qa-buy:hover { filter: brightness(1.08); }
+.post-body blockquote.qa-card .qa-more { font-size: 14px; font-weight: 600; color: var(--green, #a9572b); white-space: nowrap; }
+@media (max-width: 600px) {
+  .post-body blockquote.qa-card li.qa-row { grid-template-columns: 36px minmax(0, 1fr); padding: 14px 16px; }
+  .post-body blockquote.qa-card .qa-ico { width: 36px; height: 36px; font-size: 19px; }
+  .post-body blockquote.qa-card .qa-side { grid-column: 2; justify-items: start; text-align: left; grid-auto-flow: column; align-items: center; justify-content: space-between; }
+  .post-body blockquote.qa-card .qa-buy { width: auto; }
+}
