@@ -5552,6 +5552,10 @@
 1024,
 572
 ],
+"/images/pairings/pairings-bite-asiago.webp": [
+1376,
+768
+],
 "/images/pairings/pairings-bite-brie.webp": [
 1024,
 572
@@ -5575,6 +5579,10 @@
 "/images/pairings/pairings-bite-dark-chocolate.webp": [
 1024,
 572
+],
+"/images/pairings/pairings-bite-dubliner.webp": [
+1376,
+768
 ],
 "/images/pairings/pairings-bite-feta.webp": [
 1024,
@@ -5608,6 +5616,10 @@
 1024,
 572
 ],
+"/images/pairings/pairings-bite-hard-salami.webp": [
+1376,
+768
+],
 "/images/pairings/pairings-bite-havarti.webp": [
 1024,
 572
@@ -5619,6 +5631,10 @@
 "/images/pairings/pairings-bite-honeycomb.webp": [
 1024,
 572
+],
+"/images/pairings/pairings-bite-hot-honey.webp": [
+1376,
+768
 ],
 "/images/pairings/pairings-bite-hummus.webp": [
 1024,
@@ -5632,6 +5648,10 @@
 1024,
 572
 ],
+"/images/pairings/pairings-bite-marcona-almonds.webp": [
+1376,
+768
+],
 "/images/pairings/pairings-bite-medjool-dates.webp": [
 1024,
 572
@@ -5640,6 +5660,10 @@
 1024,
 572
 ],
+"/images/pairings/pairings-bite-mixed-marinated-olives.webp": [
+1376,
+768
+],
 "/images/pairings/pairings-bite-mortadella.webp": [
 1024,
 572
@@ -5647,6 +5671,10 @@
 "/images/pairings/pairings-bite-parmigiano-reggiano.webp": [
 1024,
 572
+],
+"/images/pairings/pairings-bite-pate-de-campagne.webp": [
+1376,
+768
 ],
 "/images/pairings/pairings-bite-pears.webp": [
 1024,
@@ -5663,6 +5691,10 @@
 "/images/pairings/pairings-bite-pepperoni.webp": [
 1024,
 572
+],
+"/images/pairings/pairings-bite-piave.webp": [
+1376,
+768
 ],
 "/images/pairings/pairings-bite-pomegranate.webp": [
 1024,
@@ -5688,6 +5720,10 @@
 1024,
 572
 ],
+"/images/pairings/pairings-bite-strawberries.webp": [
+1376,
+768
+],
 "/images/pairings/pairings-bite-summer-sausage.webp": [
 1024,
 572
@@ -5695,6 +5731,10 @@
 "/images/pairings/pairings-bite-taleggio.webp": [
 1024,
 572
+],
+"/images/pairings/pairings-bite-tete-de-moine.webp": [
+1376,
+768
 ],
 "/images/pairings/pairings-bite-triple-creme.webp": [
 1024,
@@ -17980,6 +18020,18 @@
 240,
 134
 ],
+"/images/thumbs/pairings__pairings-bite-asiago-webp-l.webp": [
+1100,
+614
+],
+"/images/thumbs/pairings__pairings-bite-asiago-webp-m.webp": [
+640,
+357
+],
+"/images/thumbs/pairings__pairings-bite-asiago-webp-s.webp": [
+240,
+134
+],
 "/images/thumbs/pairings__pairings-bite-brie-webp-m.webp": [
 640,
 358
@@ -18025,6 +18077,18 @@
 358
 ],
 "/images/thumbs/pairings__pairings-bite-dark-chocolate-webp-s.webp": [
+240,
+134
+],
+"/images/thumbs/pairings__pairings-bite-dubliner-webp-l.webp": [
+1100,
+614
+],
+"/images/thumbs/pairings__pairings-bite-dubliner-webp-m.webp": [
+640,
+357
+],
+"/images/thumbs/pairings__pairings-bite-dubliner-webp-s.webp": [
 240,
 134
 ],
@@ -18092,6 +18156,18 @@
 240,
 134
 ],
+"/images/thumbs/pairings__pairings-bite-hard-salami-webp-l.webp": [
+1100,
+614
+],
+"/images/thumbs/pairings__pairings-bite-hard-salami-webp-m.webp": [
+640,
+357
+],
+"/images/thumbs/pairings__pairings-bite-hard-salami-webp-s.webp": [
+240,
+134
+],
 "/images/thumbs/pairings__pairings-bite-havarti-webp-m.webp": [
 640,
 358
@@ -18113,6 +18189,18 @@
 358
 ],
 "/images/thumbs/pairings__pairings-bite-honeycomb-webp-s.webp": [
+240,
+134
+],
+"/images/thumbs/pairings__pairings-bite-hot-honey-webp-l.webp": [
+1100,
+614
+],
+"/images/thumbs/pairings__pairings-bite-hot-honey-webp-m.webp": [
+640,
+357
+],
+"/images/thumbs/pairings__pairings-bite-hot-honey-webp-s.webp": [
 240,
 134
 ],
@@ -18140,6 +18228,18 @@
 240,
 134
 ],
+"/images/thumbs/pairings__pairings-bite-marcona-almonds-webp-l.webp": [
+1100,
+614
+],
+"/images/thumbs/pairings__pairings-bite-marcona-almonds-webp-m.webp": [
+640,
+357
+],
+"/images/thumbs/pairings__pairings-bite-marcona-almonds-webp-s.webp": [
+240,
+134
+],
 "/images/thumbs/pairings__pairings-bite-medjool-dates-webp-m.webp": [
 640,
 358
@@ -18156,6 +18256,18 @@
 240,
 134
 ],
+"/images/thumbs/pairings__pairings-bite-mixed-marinated-olives-webp-l.webp": [
+1100,
+614
+],
+"/images/thumbs/pairings__pairings-bite-mixed-marinated-olives-webp-m.webp": [
+640,
+357
+],
+"/images/thumbs/pairings__pairings-bite-mixed-marinated-olives-webp-s.webp": [
+240,
+134
+],
 "/images/thumbs/pairings__pairings-bite-mortadella-webp-m.webp": [
 640,
 358
@@ -18169,6 +18281,18 @@
 358
 ],
 "/images/thumbs/pairings__pairings-bite-parmigiano-reggiano-webp-s.webp": [
+240,
+134
+],
+"/images/thumbs/pairings__pairings-bite-pate-de-campagne-webp-l.webp": [
+1100,
+614
+],
+"/images/thumbs/pairings__pairings-bite-pate-de-campagne-webp-m.webp": [
+640,
+357
+],
+"/images/thumbs/pairings__pairings-bite-pate-de-campagne-webp-s.webp": [
 240,
 134
 ],
@@ -18201,6 +18325,18 @@
 358
 ],
 "/images/thumbs/pairings__pairings-bite-pepperoni-webp-s.webp": [
+240,
+134
+],
+"/images/thumbs/pairings__pairings-bite-piave-webp-l.webp": [
+1100,
+614
+],
+"/images/thumbs/pairings__pairings-bite-piave-webp-m.webp": [
+640,
+357
+],
+"/images/thumbs/pairings__pairings-bite-piave-webp-s.webp": [
 240,
 134
 ],
@@ -18252,6 +18388,18 @@
 240,
 134
 ],
+"/images/thumbs/pairings__pairings-bite-strawberries-webp-l.webp": [
+1100,
+614
+],
+"/images/thumbs/pairings__pairings-bite-strawberries-webp-m.webp": [
+640,
+357
+],
+"/images/thumbs/pairings__pairings-bite-strawberries-webp-s.webp": [
+240,
+134
+],
 "/images/thumbs/pairings__pairings-bite-summer-sausage-webp-m.webp": [
 640,
 358
@@ -18265,6 +18413,18 @@
 358
 ],
 "/images/thumbs/pairings__pairings-bite-taleggio-webp-s.webp": [
+240,
+134
+],
+"/images/thumbs/pairings__pairings-bite-tete-de-moine-webp-l.webp": [
+1100,
+614
+],
+"/images/thumbs/pairings__pairings-bite-tete-de-moine-webp-m.webp": [
+640,
+357
+],
+"/images/thumbs/pairings__pairings-bite-tete-de-moine-webp-s.webp": [
 240,
 134
 ],
@@ -27112,6 +27272,11 @@
 "m": "/images/thumbs/pairings__pairings-bite-apples-webp-m.webp",
 "s": "/images/thumbs/pairings__pairings-bite-apples-webp-s.webp"
 },
+"/images/pairings/pairings-bite-asiago.webp": {
+"l": "/images/thumbs/pairings__pairings-bite-asiago-webp-l.webp",
+"m": "/images/thumbs/pairings__pairings-bite-asiago-webp-m.webp",
+"s": "/images/thumbs/pairings__pairings-bite-asiago-webp-s.webp"
+},
 "/images/pairings/pairings-bite-brie.webp": {
 "m": "/images/thumbs/pairings__pairings-bite-brie-webp-m.webp",
 "s": "/images/thumbs/pairings__pairings-bite-brie-webp-s.webp"
@@ -27135,6 +27300,11 @@
 "/images/pairings/pairings-bite-dark-chocolate.webp": {
 "m": "/images/thumbs/pairings__pairings-bite-dark-chocolate-webp-m.webp",
 "s": "/images/thumbs/pairings__pairings-bite-dark-chocolate-webp-s.webp"
+},
+"/images/pairings/pairings-bite-dubliner.webp": {
+"l": "/images/thumbs/pairings__pairings-bite-dubliner-webp-l.webp",
+"m": "/images/thumbs/pairings__pairings-bite-dubliner-webp-m.webp",
+"s": "/images/thumbs/pairings__pairings-bite-dubliner-webp-s.webp"
 },
 "/images/pairings/pairings-bite-feta.webp": {
 "m": "/images/thumbs/pairings__pairings-bite-feta-webp-m.webp",
@@ -27168,6 +27338,11 @@
 "m": "/images/thumbs/pairings__pairings-bite-grapes-webp-m.webp",
 "s": "/images/thumbs/pairings__pairings-bite-grapes-webp-s.webp"
 },
+"/images/pairings/pairings-bite-hard-salami.webp": {
+"l": "/images/thumbs/pairings__pairings-bite-hard-salami-webp-l.webp",
+"m": "/images/thumbs/pairings__pairings-bite-hard-salami-webp-m.webp",
+"s": "/images/thumbs/pairings__pairings-bite-hard-salami-webp-s.webp"
+},
 "/images/pairings/pairings-bite-havarti.webp": {
 "m": "/images/thumbs/pairings__pairings-bite-havarti-webp-m.webp",
 "s": "/images/thumbs/pairings__pairings-bite-havarti-webp-s.webp"
@@ -27179,6 +27354,11 @@
 "/images/pairings/pairings-bite-honeycomb.webp": {
 "m": "/images/thumbs/pairings__pairings-bite-honeycomb-webp-m.webp",
 "s": "/images/thumbs/pairings__pairings-bite-honeycomb-webp-s.webp"
+},
+"/images/pairings/pairings-bite-hot-honey.webp": {
+"l": "/images/thumbs/pairings__pairings-bite-hot-honey-webp-l.webp",
+"m": "/images/thumbs/pairings__pairings-bite-hot-honey-webp-m.webp",
+"s": "/images/thumbs/pairings__pairings-bite-hot-honey-webp-s.webp"
 },
 "/images/pairings/pairings-bite-hummus.webp": {
 "m": "/images/thumbs/pairings__pairings-bite-hummus-webp-m.webp",
@@ -27192,6 +27372,11 @@
 "m": "/images/thumbs/pairings__pairings-bite-manchego-webp-m.webp",
 "s": "/images/thumbs/pairings__pairings-bite-manchego-webp-s.webp"
 },
+"/images/pairings/pairings-bite-marcona-almonds.webp": {
+"l": "/images/thumbs/pairings__pairings-bite-marcona-almonds-webp-l.webp",
+"m": "/images/thumbs/pairings__pairings-bite-marcona-almonds-webp-m.webp",
+"s": "/images/thumbs/pairings__pairings-bite-marcona-almonds-webp-s.webp"
+},
 "/images/pairings/pairings-bite-medjool-dates.webp": {
 "m": "/images/thumbs/pairings__pairings-bite-medjool-dates-webp-m.webp",
 "s": "/images/thumbs/pairings__pairings-bite-medjool-dates-webp-s.webp"
@@ -27200,6 +27385,11 @@
 "m": "/images/thumbs/pairings__pairings-bite-membrillo-webp-m.webp",
 "s": "/images/thumbs/pairings__pairings-bite-membrillo-webp-s.webp"
 },
+"/images/pairings/pairings-bite-mixed-marinated-olives.webp": {
+"l": "/images/thumbs/pairings__pairings-bite-mixed-marinated-olives-webp-l.webp",
+"m": "/images/thumbs/pairings__pairings-bite-mixed-marinated-olives-webp-m.webp",
+"s": "/images/thumbs/pairings__pairings-bite-mixed-marinated-olives-webp-s.webp"
+},
 "/images/pairings/pairings-bite-mortadella.webp": {
 "m": "/images/thumbs/pairings__pairings-bite-mortadella-webp-m.webp",
 "s": "/images/thumbs/pairings__pairings-bite-mortadella-webp-s.webp"
@@ -27207,6 +27397,11 @@
 "/images/pairings/pairings-bite-parmigiano-reggiano.webp": {
 "m": "/images/thumbs/pairings__pairings-bite-parmigiano-reggiano-webp-m.webp",
 "s": "/images/thumbs/pairings__pairings-bite-parmigiano-reggiano-webp-s.webp"
+},
+"/images/pairings/pairings-bite-pate-de-campagne.webp": {
+"l": "/images/thumbs/pairings__pairings-bite-pate-de-campagne-webp-l.webp",
+"m": "/images/thumbs/pairings__pairings-bite-pate-de-campagne-webp-m.webp",
+"s": "/images/thumbs/pairings__pairings-bite-pate-de-campagne-webp-s.webp"
 },
 "/images/pairings/pairings-bite-pears.webp": {
 "m": "/images/thumbs/pairings__pairings-bite-pears-webp-m.webp",
@@ -27223,6 +27418,11 @@
 "/images/pairings/pairings-bite-pepperoni.webp": {
 "m": "/images/thumbs/pairings__pairings-bite-pepperoni-webp-m.webp",
 "s": "/images/thumbs/pairings__pairings-bite-pepperoni-webp-s.webp"
+},
+"/images/pairings/pairings-bite-piave.webp": {
+"l": "/images/thumbs/pairings__pairings-bite-piave-webp-l.webp",
+"m": "/images/thumbs/pairings__pairings-bite-piave-webp-m.webp",
+"s": "/images/thumbs/pairings__pairings-bite-piave-webp-s.webp"
 },
 "/images/pairings/pairings-bite-pomegranate.webp": {
 "m": "/images/thumbs/pairings__pairings-bite-pomegranate-webp-m.webp",
@@ -27248,6 +27448,11 @@
 "m": "/images/thumbs/pairings__pairings-bite-stilton-webp-m.webp",
 "s": "/images/thumbs/pairings__pairings-bite-stilton-webp-s.webp"
 },
+"/images/pairings/pairings-bite-strawberries.webp": {
+"l": "/images/thumbs/pairings__pairings-bite-strawberries-webp-l.webp",
+"m": "/images/thumbs/pairings__pairings-bite-strawberries-webp-m.webp",
+"s": "/images/thumbs/pairings__pairings-bite-strawberries-webp-s.webp"
+},
 "/images/pairings/pairings-bite-summer-sausage.webp": {
 "m": "/images/thumbs/pairings__pairings-bite-summer-sausage-webp-m.webp",
 "s": "/images/thumbs/pairings__pairings-bite-summer-sausage-webp-s.webp"
@@ -27255,6 +27460,11 @@
 "/images/pairings/pairings-bite-taleggio.webp": {
 "m": "/images/thumbs/pairings__pairings-bite-taleggio-webp-m.webp",
 "s": "/images/thumbs/pairings__pairings-bite-taleggio-webp-s.webp"
+},
+"/images/pairings/pairings-bite-tete-de-moine.webp": {
+"l": "/images/thumbs/pairings__pairings-bite-tete-de-moine-webp-l.webp",
+"m": "/images/thumbs/pairings__pairings-bite-tete-de-moine-webp-m.webp",
+"s": "/images/thumbs/pairings__pairings-bite-tete-de-moine-webp-s.webp"
 },
 "/images/pairings/pairings-bite-triple-creme.webp": {
 "m": "/images/thumbs/pairings__pairings-bite-triple-creme-webp-m.webp",
