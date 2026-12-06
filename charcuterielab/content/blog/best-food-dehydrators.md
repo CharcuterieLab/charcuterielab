@@ -16,7 +16,7 @@ tags: "["best food dehydrator", "best dehydrator for jerky", "food dehydrator", 
 > **Quick Answer:** Best overall: **Excalibur** (America's Test Kitchen's winner). Best mid-size: **Cosori 6-Tray** (Taste of Home's best overall). Best stackable: **Nesco Gardenmaster** (CNN Underscored's pick of 11). Best for jerky: **LEM 1152** (Your Best Digs' winner). Budget: **Presto Dehydro** (ATK's Best Buy).
 
 :::html
-<div class="sk-top"><p class="sk-top-label">Our top picks</p><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best overall</p><a class="sk-top-name" href="#pick-1">Excalibur Food Dehydrator</a><p class="sk-top-line">America&#x27;s Test Kitchen&#x27;s winner</p></div><div class="sk-top-buy"><span class="sk-price">About $200 to $330</span><a class="button sk-buy-sm" href="https://www.excaliburdehydrator.com/" target="_blank" rel="noopener">See Excalibur</a></div></div><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best mid-size</p><a class="sk-top-name" href="#pick-2">Cosori Premium 6-Tray Food Dehydrator</a><p class="sk-top-line">Taste of Home&#x27;s best overall</p></div><div class="sk-top-buy"><span class="sk-price">About $130 to $160</span><a class="button sk-buy-sm" href="https://www.cosori.com/" target="_blank" rel="noopener">See Cosori</a></div></div><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best stackable</p><a class="sk-top-name" href="#pick-3">Nesco FD-1018A Gardenmaster</a><p class="sk-top-line">CNN Underscored&#x27;s pick of 11</p></div><div class="sk-top-buy"><span class="sk-price">About $130 to $170</span><a class="button sk-buy-sm" href="https://www.walmart.com/search?q=nesco+gardenmaster+fd-1018a" target="_blank" rel="noopener">Search Walmart</a></div></div><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best for jerky</p><a class="sk-top-name" href="#pick-4">LEM Products 1152 Dehydrator</a><p class="sk-top-line">Your Best Digs&#x27; winner</p></div><div class="sk-top-buy"><span class="sk-price">Price varies</span><a class="button sk-buy-sm" href="https://www.lemproducts.com/" target="_blank" rel="noopener">See LEM</a></div></div></div>
+<div class="sk-top"><p class="sk-top-label">Our top picks</p><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best overall</p><a class="sk-top-name" href="#pick-1">Excalibur Food Dehydrator</a><p class="sk-top-line">America&#x27;s Test Kitchen&#x27;s winner</p></div><div class="sk-top-buy"><span class="sk-price">About $200 to $330</span><a class="button sk-buy-sm" href="https://www.amazon.com/dp/B0DFF216PC" target="_blank" rel="noopener">Check price on Amazon</a></div></div><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best mid-size</p><a class="sk-top-name" href="#pick-2">Cosori Premium 6-Tray Food Dehydrator</a><p class="sk-top-line">Taste of Home&#x27;s best overall</p></div><div class="sk-top-buy"><span class="sk-price">About $130 to $160</span><a class="button sk-buy-sm" href="https://www.amazon.com/dp/B07PY5M579" target="_blank" rel="noopener">Check price on Amazon</a></div></div><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best stackable</p><a class="sk-top-name" href="#pick-3">Nesco FD-1018A Gardenmaster</a><p class="sk-top-line">CNN Underscored&#x27;s pick of 11</p></div><div class="sk-top-buy"><span class="sk-price">About $130 to $170</span><a class="button sk-buy-sm" href="https://www.amazon.com/dp/B00GN7O1PO" target="_blank" rel="noopener">Check price on Amazon</a></div></div><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best for jerky</p><a class="sk-top-name" href="#pick-4">LEM Products 1152 Dehydrator</a><p class="sk-top-line">Your Best Digs&#x27; winner</p></div><div class="sk-top-buy"><span class="sk-price">Price varies</span><a class="button sk-buy-sm" href="https://www.amazon.com/dp/B014IK804K" target="_blank" rel="noopener">Check price on Amazon</a></div></div></div>
 <nav class="sk-jump" aria-label="On this page"><a href="#picks">All 7 picks</a><a href="#how-to-choose">Buying tips</a><a href="#food-dehydrator-questions">FAQ</a></nav>
 :::
 
@@ -31,7 +31,7 @@ A dehydrator turns cheap cuts of beef into jerky, and apples, pears and persimmo
 <dl class="sk-facts"><div><dt>Won</dt><dd>America&#x27;s Test Kitchen</dd></div><div><dt>Style</dt><dd>Box, sliding shelves, rear fan</dd></div><div><dt>Best for</dt><dd>Big batches, even drying</dd></div></dl>
 <p class="sk-why"><strong>Why it's here:</strong> ATK made jerky, apple chips, kale chips and fruit leather, and the sliding-shelf Excalibur was the clear winner: the food they liked most and the easiest to use. Your Best Digs named an Excalibur its runner-up.</p>
 <p class="sk-mind"><strong>Watch out:</strong> Big and expensive; it needs a permanent spot.</p>
-<div class="sk-actions"><a class="button primary sk-buy" href="https://www.excaliburdehydrator.com/" target="_blank" rel="noopener">See Excalibur</a></div>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B0DFF216PC" target="_blank" rel="noopener">Check price on Amazon</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p><a href="https://www.americastestkitchen.com/equipment_reviews/1709-food-dehydrators" target="_blank" rel="noopener">America&#x27;s Test Kitchen: food dehydrators</a>; <a href="https://www.yourbestdigs.com/reviews/best-food-dehydrator/" target="_blank" rel="noopener">Your Best Digs: the best food dehydrators</a>.</p></details>
 </article>
 <article class="sk-card" id="pick-2">
@@ -39,7 +39,7 @@ A dehydrator turns cheap cuts of beef into jerky, and apples, pears and persimmo
 <dl class="sk-facts"><div><dt>Won</dt><dd>Taste of Home&#x27;s Test Kitchen</dd></div><div><dt>Trays</dt><dd>6 stainless steel</dd></div><div><dt>Timer</dt><dd>Up to 48 hours</dd></div></dl>
 <p class="sk-why"><strong>Why it's here:</strong> Taste of Home&#x27;s favorite: the right size to get a lot done without hogging a shelf, with a window to watch the food and a 48-hour timer so you can walk away.</p>
 <p class="sk-mind"><strong>Watch out:</strong> Smaller capacity than the Excalibur.</p>
-<div class="sk-actions"><a class="button primary sk-buy" href="https://www.cosori.com/" target="_blank" rel="noopener">See Cosori</a></div>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B07PY5M579" target="_blank" rel="noopener">Check price on Amazon</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p><a href="https://www.tasteofhome.com/collection/best-food-dehydrators/" target="_blank" rel="noopener">Taste of Home: best food dehydrators, tested</a>.</p></details>
 </article>
 <article class="sk-card" id="pick-3">
@@ -47,7 +47,7 @@ A dehydrator turns cheap cuts of beef into jerky, and apples, pears and persimmo
 <dl class="sk-facts"><div><dt>Won</dt><dd>CNN Underscored, 11 tested</dd></div><div><dt>Style</dt><dd>Round, stackable</dd></div><div><dt>Expands</dt><dd>Add trays as you go</dd></div></dl>
 <p class="sk-why"><strong>Why it's here:</strong> CNN Underscored tested 11 dehydrators and chose the Gardenmaster for the best balance of simple operation and consistent drying.</p>
 <p class="sk-mind"><strong>Watch out:</strong> Round trays fit long jerky strips less neatly than square shelves.</p>
-<div class="sk-actions"><a class="button primary sk-buy" href="https://www.walmart.com/search?q=nesco+gardenmaster+fd-1018a" target="_blank" rel="noopener">Search Walmart</a></div>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B00GN7O1PO" target="_blank" rel="noopener">Check price on Amazon</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p><a href="https://www.cnn.com/cnn-underscored/reviews/best-food-dehydrator" target="_blank" rel="noopener">CNN Underscored: best food dehydrator (11 tested)</a>.</p></details>
 </article>
 <article class="sk-card" id="pick-4">
@@ -55,7 +55,7 @@ A dehydrator turns cheap cuts of beef into jerky, and apples, pears and persimmo
 <dl class="sk-facts"><div><dt>Won</dt><dd>Your Best Digs</dd></div><div><dt>Style</dt><dd>Box, horizontal airflow</dd></div><div><dt>Maker</dt><dd>Meat-processing brand since 1991</dd></div></dl>
 <p class="sk-why"><strong>Why it's here:</strong> Your Best Digs picked it over Excalibur for its sliding trays, even drying and accurate thermostat. LEM makes gear for hunters, so it&#x27;s built with jerky in mind.</p>
 <p class="sk-mind"><strong>Watch out:</strong> Fewer bells and whistles than the newest digital models.</p>
-<div class="sk-actions"><a class="button primary sk-buy" href="https://www.lemproducts.com/" target="_blank" rel="noopener">See LEM</a></div>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B014IK804K" target="_blank" rel="noopener">Check price on Amazon</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p><a href="https://www.yourbestdigs.com/reviews/best-food-dehydrator/" target="_blank" rel="noopener">Your Best Digs: the best food dehydrators</a>.</p></details>
 </article>
 <article class="sk-card" id="pick-5">
@@ -63,7 +63,7 @@ A dehydrator turns cheap cuts of beef into jerky, and apples, pears and persimmo
 <dl class="sk-facts"><div><dt>Rated</dt><dd>ATK Best Buy</dd></div><div><dt>Style</dt><dd>Stackable, collapsible</dd></div><div><dt>Taste of Home</dt><dd>Best fast</dd></div></dl>
 <p class="sk-why"><strong>Why it's here:</strong> ATK&#x27;s Best Buy produced very good dried food, and Taste of Home liked how fast and storable it is.</p>
 <p class="sk-mind"><strong>Watch out:</strong> Basic controls; rotate trays for even drying.</p>
-<div class="sk-actions"><a class="button primary sk-buy" href="https://www.walmart.com/search?q=presto+dehydro+food+dehydrator" target="_blank" rel="noopener">Search Walmart</a></div>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B008H2OELY" target="_blank" rel="noopener">Check price on Amazon</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p><a href="https://www.americastestkitchen.com/equipment_reviews/1709-food-dehydrators" target="_blank" rel="noopener">America&#x27;s Test Kitchen: food dehydrators</a>; <a href="https://www.tasteofhome.com/collection/best-food-dehydrators/" target="_blank" rel="noopener">Taste of Home: best food dehydrators, tested</a>.</p></details>
 </article>
 <article class="sk-card" id="pick-6">
@@ -71,7 +71,7 @@ A dehydrator turns cheap cuts of beef into jerky, and apples, pears and persimmo
 <dl class="sk-facts"><div><dt>Picked by</dt><dd>Your Best Digs, BestReviews</dd></div><div><dt>Timer</dt><dd>48-hour, auto shutoff</dd></div><div><dt>Trays</dt><dd>5</dd></div></dl>
 <p class="sk-why"><strong>Why it's here:</strong> A digital timer and thermostat at a budget price: Your Best Digs&#x27; budget pick and BestReviews&#x27; best of the best.</p>
 <p class="sk-mind"><strong>Watch out:</strong> BestReviews notes a learning curve.</p>
-<div class="sk-actions"><a class="button primary sk-buy" href="https://www.walmart.com/search?q=hamilton+beach+32100a+dehydrator" target="_blank" rel="noopener">Search Walmart</a></div>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B012CG8N26" target="_blank" rel="noopener">Check price on Amazon</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p><a href="https://www.yourbestdigs.com/reviews/best-food-dehydrator/" target="_blank" rel="noopener">Your Best Digs: the best food dehydrators</a>; <a href="https://bestreviews.com/kitchen/specialty/best-dehydrators" target="_blank" rel="noopener">BestReviews: best dehydrators</a>.</p></details>
 </article>
 <article class="sk-card" id="pick-7">

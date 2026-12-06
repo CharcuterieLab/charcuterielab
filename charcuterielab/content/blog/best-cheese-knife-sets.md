@@ -103,7 +103,7 @@ A good set does three jobs: slices soft cheese without sticking, lifts semi-hard
 <dl class="sk-facts"><div><dt>Picked by</dt><dd>BestReviews, best of the best</dd></div><div><dt>Pieces</dt><dd>4 knives, fork, spreader</dd></div><div><dt>Build</dt><dd>One-piece stainless, dishwasher safe</dd></div></dl>
 <p class="sk-why"><strong>Why it's here:</strong> BestReviews&#x27; top cheese knife set: six all-stainless pieces that cover soft, semi-hard and hard cheese plus a fork and spreader, in gift-ready packaging.</p>
 <p class="sk-mind"><strong>Watch out:</strong> Small blades; for a big wheel of Parmesan, add a dedicated almond knife.</p>
-<div class="sk-actions"><a class="button primary sk-buy" href="https://www.target.com/s?searchTerm=icosa+living+lunar+cheese+knife+set" target="_blank" rel="noopener">Search Target</a></div>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B01HS7MW0I" target="_blank" rel="noopener">Check price on Amazon</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p><a href="https://bestreviews.com/kitchen/knives/best-cheese-knife-sets" target="_blank" rel="noopener">BestReviews: best cheese knife sets</a>.</p></details>
 </article>
 <article class="sk-card" id="pick-10">

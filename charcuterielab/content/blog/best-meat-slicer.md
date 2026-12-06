@@ -77,7 +77,7 @@ A slicer pays for itself fast if you buy whole salami, soppressata, prosciutto e
 <dl class="sk-facts"><div><dt>Blade</dt><dd>7.5 in</dd></div><div><dt>Body</dt><dd>Die-cast aluminum</dd></div><div><dt>Picked by</dt><dd>SmokedBBQSource, BestReviews, Parade</dd></div></dl>
 <p class="sk-why"><strong>Why it's here:</strong> The budget slicer three roundups agree on: SmokedBBQSource&#x27;s best budget pick, BestReviews&#x27; budget model and Parade&#x27;s best all-around on Amazon.</p>
 <p class="sk-mind"><strong>Watch out:</strong> SmokedBBQSource calls it slow and loud.</p>
-<div class="sk-actions"><a class="button primary sk-buy" href="https://www.walmart.com/search?q=elite+gourmet+emt-625b+meat+slicer" target="_blank" rel="noopener">Search Walmart</a></div>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B07D7TFTVN" target="_blank" rel="noopener">Check price on Amazon</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p><a href="https://www.smokedbbqsource.com/the-best-meat-slicers-for-home-use/" target="_blank" rel="noopener">SmokedBBQSource: the best meat slicers for home use</a>; <a href="https://bestreviews.com/kitchen/utensils/best-meat-slicers" target="_blank" rel="noopener">BestReviews: best meat slicers</a>; <a href="https://www.yahoo.com/lifestyle/best-meat-slicers-amazon-according-213626202.html" target="_blank" rel="noopener">Parade (via Yahoo): the best meat slicers on Amazon</a>.</p></details>
 </article>
 <article class="sk-card" id="pick-7">
@@ -85,7 +85,7 @@ A slicer pays for itself fast if you buy whole salami, soppressata, prosciutto e
 <dl class="sk-facts"><div><dt>Blade</dt><dd>10 in</dd></div><div><dt>Bonus</dt><dd>Built-in whetstones</dd></div><div><dt>Weight</dt><dd>Almost 50 lb</dd></div></dl>
 <p class="sk-why"><strong>Why it's here:</strong> The Grilling Dad&#x27;s top pick, and SmokedBBQSource liked its built-in sharpening stones. A commercial-style machine for whole hams and big batches at a fraction of deli-slicer prices.</p>
 <p class="sk-mind"><strong>Watch out:</strong> Almost 50 pounds; it needs a permanent home.</p>
-<div class="sk-actions"><a class="button primary sk-buy" href="https://www.walmart.com/search?q=vevor+10+inch+commercial+meat+slicer" target="_blank" rel="noopener">Search Walmart</a></div>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B08R7JJF3R" target="_blank" rel="noopener">Check price on Amazon</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p><a href="https://thegrillingdad.com/grilling-tools-accessories/best-meat-slicers-for-home-use/" target="_blank" rel="noopener">The Grilling Dad: best meat slicers for home use</a>; <a href="https://www.smokedbbqsource.com/the-best-meat-slicers-for-home-use/" target="_blank" rel="noopener">SmokedBBQSource: the best meat slicers for home use</a>.</p></details>
 </article>
 <article class="sk-card" id="pick-8">
@@ -93,7 +93,7 @@ A slicer pays for itself fast if you buy whole salami, soppressata, prosciutto e
 <dl class="sk-facts"><div><dt>Motor</dt><dd>180W</dd></div><div><dt>Blade</dt><dd>8.7 in serrated</dd></div><div><dt>Picked by</dt><dd>SmokedBBQSource</dd></div></dl>
 <p class="sk-why"><strong>Why it's here:</strong> SmokedBBQSource includes it as a powerful option for its size, good for bread, roasts and firm salami.</p>
 <p class="sk-mind"><strong>Watch out:</strong> Serrated blade only, so it&#x27;s not the cleanest on paper-thin deli cuts.</p>
-<div class="sk-actions"><a class="button primary sk-buy" href="https://www.walmart.com/search?q=nesco+fs-250+food+slicer" target="_blank" rel="noopener">Search Walmart</a></div>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B00L07TNSM" target="_blank" rel="noopener">Check price on Amazon</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p><a href="https://www.smokedbbqsource.com/the-best-meat-slicers-for-home-use/" target="_blank" rel="noopener">SmokedBBQSource: the best meat slicers for home use</a>.</p></details>
 </article>
 </div>

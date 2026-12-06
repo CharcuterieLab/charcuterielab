@@ -16,7 +16,7 @@ tags: "["best budget meat slicer", "meat slicer under 150", "cheap meat slicer",
 > **Quick Answer:** Best overall: **Cuisinart Kitchen Pro FS-75** (Your Best Digs' test winner, often under $130). Best value: **Elite Gourmet EMT-625B** (SmokedBBQSource's best budget pick, around $77). Cheapest: **Chefman Die-Cast** (about $62). Sturdiest for the money: **VEVOR 7.5-inch**.
 
 :::html
-<div class="sk-top"><p class="sk-top-label">Our top picks</p><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best overall</p><a class="sk-top-name" href="#pick-1">Cuisinart Kitchen Pro FS-75</a><p class="sk-top-line">Your Best Digs&#x27; winner: thinnest, safest</p></div><div class="sk-top-buy"><span class="sk-price">About $70 to $130</span><a class="button sk-buy-sm" href="https://www.amazon.com/dp/B01IW22Z6E" target="_blank" rel="noopener">Check price on Amazon</a></div></div><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best value</p><a class="sk-top-name" href="#pick-2">Elite Gourmet EMT-625B</a><p class="sk-top-line">SmokedBBQSource&#x27;s best budget slicer</p></div><div class="sk-top-buy"><span class="sk-price">About $77</span><a class="button sk-buy-sm" href="https://www.walmart.com/search?q=elite+gourmet+emt-625b+meat+slicer" target="_blank" rel="noopener">Search Walmart</a></div></div><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Cheapest</p><a class="sk-top-name" href="#pick-3">Chefman Die-Cast Electric Deli Slicer</a><p class="sk-top-line">Parade&#x27;s and The Manual&#x27;s budget pick</p></div><div class="sk-top-buy"><span class="sk-price">About $62</span><a class="button sk-buy-sm" href="https://www.walmart.com/search?q=chefman+die-cast+electric+deli+slicer" target="_blank" rel="noopener">Search Walmart</a></div></div><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Sturdiest for the money</p><a class="sk-top-name" href="#pick-4">VEVOR 7.5-Inch Meat Slicer</a><p class="sk-top-line">The Grilling Dad&#x27;s budget pick</p></div><div class="sk-top-buy"><span class="sk-price">About $75</span><a class="button sk-buy-sm" href="https://www.walmart.com/search?q=vevor+7.5+inch+meat+slicer" target="_blank" rel="noopener">Search Walmart</a></div></div></div>
+<div class="sk-top"><p class="sk-top-label">Our top picks</p><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best overall</p><a class="sk-top-name" href="#pick-1">Cuisinart Kitchen Pro FS-75</a><p class="sk-top-line">Your Best Digs&#x27; winner: thinnest, safest</p></div><div class="sk-top-buy"><span class="sk-price">About $70 to $130</span><a class="button sk-buy-sm" href="https://www.amazon.com/dp/B01IW22Z6E" target="_blank" rel="noopener">Check price on Amazon</a></div></div><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best value</p><a class="sk-top-name" href="#pick-2">Elite Gourmet EMT-625B</a><p class="sk-top-line">SmokedBBQSource&#x27;s best budget slicer</p></div><div class="sk-top-buy"><span class="sk-price">About $77</span><a class="button sk-buy-sm" href="https://www.amazon.com/dp/B07D7TFTVN" target="_blank" rel="noopener">Check price on Amazon</a></div></div><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Cheapest</p><a class="sk-top-name" href="#pick-3">Chefman Die-Cast Electric Deli Slicer</a><p class="sk-top-line">Parade&#x27;s and The Manual&#x27;s budget pick</p></div><div class="sk-top-buy"><span class="sk-price">About $62</span><a class="button sk-buy-sm" href="https://www.walmart.com/search?q=chefman+die-cast+electric+deli+slicer" target="_blank" rel="noopener">Search Walmart</a></div></div><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Sturdiest for the money</p><a class="sk-top-name" href="#pick-4">VEVOR 7.5-Inch Meat Slicer</a><p class="sk-top-line">The Grilling Dad&#x27;s budget pick</p></div><div class="sk-top-buy"><span class="sk-price">About $75</span><a class="button sk-buy-sm" href="https://www.amazon.com/dp/B0G2BV3529" target="_blank" rel="noopener">Check price on Amazon</a></div></div></div>
 <nav class="sk-jump" aria-label="On this page"><a href="#picks">All 6 picks</a><a href="#how-to-choose">What to know</a><a href="#budget-meat-slicer-questions">FAQ</a></nav>
 :::
 
@@ -39,7 +39,7 @@ You don't need a $400 deli slicer to slice salami, soppressata, cheese and a hol
 <dl class="sk-facts"><div><dt>Blade</dt><dd>7.5 in</dd></div><div><dt>Body</dt><dd>Die-cast aluminum</dd></div><div><dt>Picked by</dt><dd>SmokedBBQSource, BestReviews, Parade</dd></div></dl>
 <p class="sk-why"><strong>Why it's here:</strong> The budget pick that keeps showing up: SmokedBBQSource&#x27;s best budget slicer, BestReviews&#x27; versatile budget model and Parade&#x27;s best all-around on Amazon. The die-cast body keeps it steady.</p>
 <p class="sk-mind"><strong>Watch out:</strong> SmokedBBQSource calls it slow and loud.</p>
-<div class="sk-actions"><a class="button primary sk-buy" href="https://www.walmart.com/search?q=elite+gourmet+emt-625b+meat+slicer" target="_blank" rel="noopener">Search Walmart</a></div>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B07D7TFTVN" target="_blank" rel="noopener">Check price on Amazon</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p><a href="https://www.smokedbbqsource.com/the-best-meat-slicers-for-home-use/" target="_blank" rel="noopener">SmokedBBQSource: the best meat slicers for home use</a>; <a href="https://bestreviews.com/kitchen/utensils/best-meat-slicers" target="_blank" rel="noopener">BestReviews: best meat slicers</a>; <a href="https://www.yahoo.com/lifestyle/best-meat-slicers-amazon-according-213626202.html" target="_blank" rel="noopener">Parade (via Yahoo): the best meat slicers on Amazon</a>.</p></details>
 </article>
 <article class="sk-card" id="pick-3">
@@ -55,15 +55,15 @@ You don't need a $400 deli slicer to slice salami, soppressata, cheese and a hol
 <dl class="sk-facts"><div><dt>Blade</dt><dd>7.5 in</dd></div><div><dt>Motor</dt><dd>200W</dd></div><div><dt>Build</dt><dd>Heavier, commercial-style</dd></div></dl>
 <p class="sk-why"><strong>Why it's here:</strong> The Grilling Dad calls it the most bang for your buck: durable and powerful for a compact home slicer.</p>
 <p class="sk-mind"><strong>Watch out:</strong> Heavier and plainer-looking than kitchen-brand slicers.</p>
-<div class="sk-actions"><a class="button primary sk-buy" href="https://www.walmart.com/search?q=vevor+7.5+inch+meat+slicer" target="_blank" rel="noopener">Search Walmart</a></div>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B0G2BV3529" target="_blank" rel="noopener">Check price on Amazon</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p><a href="https://thegrillingdad.com/grilling-tools-accessories/best-meat-slicers-for-home-use/" target="_blank" rel="noopener">The Grilling Dad: best meat slicers for home use</a>.</p></details>
 </article>
 <article class="sk-card" id="pick-5">
 <div class="sk-card-head"><span class="sk-num" aria-hidden="true">5</span><div><p class="sk-pill">Widest thickness range</p><h3>CUSIMAX Food Slicer</h3></div></div>
-<dl class="sk-facts"><div><dt>Blade</dt><dd>7.5 in</dd></div><div><dt>Thickness</dt><dd>Paper-thin to about 3/4 in</dd></div><div><dt>Care</dt><dd>Removable parts</dd></div></dl>
+<dl class="sk-facts"><div><dt>Blade</dt><dd>8.7 in</dd></div><div><dt>Thickness</dt><dd>Paper-thin to about 3/4 in</dd></div><div><dt>Care</dt><dd>Removable parts</dd></div></dl>
 <p class="sk-why"><strong>Why it's here:</strong> Parade&#x27;s runner-up, with a wide thickness range that goes from deli-thin salami to thick-cut ham steaks.</p>
 <p class="sk-mind"><strong>Watch out:</strong> Mostly reviewed by roundups rather than lab tests.</p>
-<div class="sk-actions"><a class="button primary sk-buy" href="https://www.walmart.com/search?q=cusimax+meat+slicer" target="_blank" rel="noopener">Search Walmart</a></div>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B0C4YKDMDM" target="_blank" rel="noopener">Check price on Amazon</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p><a href="https://www.yahoo.com/lifestyle/best-meat-slicers-amazon-according-213626202.html" target="_blank" rel="noopener">Parade (via Yahoo): the best meat slicers on Amazon</a>.</p></details>
 </article>
 <article class="sk-card" id="pick-6">
@@ -85,7 +85,7 @@ You don't need a $400 deli slicer to slice salami, soppressata, cheese and a hol
 | Elite Gourmet EMT-625B | 7.5 in | $77 | Value |
 | Chefman Die-Cast | 7.5 in | $62 | Occasional use |
 | VEVOR 7.5-inch | 7.5 in | $75 | Heavier jobs |
-| CUSIMAX | 7.5 in | $110 | Thick and thin |
+| CUSIMAX | 8.7 in | $110 | Thick and thin |
 | OSTBA 200W | 7.5 in | $110 | Two blades |
 
 :::html
