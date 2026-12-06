@@ -1,24 +1,24 @@
 ---
 title: "The Best Cheese Knife Sets for a Charcuterie Board (and to Give as a Gift)"
-seo_title: "Best Cheese Knives & Knife Sets for Charcuterie (2026)"
+seo_title: "Best Cheese Knife Sets (2026): 10 Picks for Charcuterie"
 date: "2026-10-19"
-updated: "2026-11-09"
+updated: "2026-12-06"
 image: "/images/best-cheese-knife-sets.jpg"
-excerpt: "The best cheese knife sets for a charcuterie board: Boska Copenhagen is our everyday pick, Laguiole by Jean Dubost the splurge, and the Wüsthof cheese plane won America's Test Kitchen's test. Which knives you need and what to skip."
-description: "The best cheese knife sets for a charcuterie board: Boska Copenhagen is our everyday pick, Laguiole by Jean Dubost the splurge, and the Wüsthof cheese plane won America's Test Kitchen's test. Which knives you need and what to skip."
-meta_description: "The best cheese knife sets for a charcuterie board: Boska Copenhagen is our everyday pick, Laguiole by Jean Dubost the splurge."
-faq: "[{"question": "What is the best cheese knife set?", "answer": "The Boska Copenhagen set: three dishwasher-safe knives for soft, semi-hard and hard cheese, about $20 to $30. For a gift, the Laguiole by Jean Dubost 3-piece set."}, {"question": "What cheese knives do I need for a charcuterie board?", "answer": "Three: a soft-cheese knife for brie, a fork-tipped knife for cheddar and Gouda, and a short pointed knife for Parmesan."}, {"question": "Is a cheese knife set a good gift?", "answer": "Yes. Most kitchens don't have one, and a good set costs $20 to $100. Add a board or a board book."}, {"question": "Can cheese knives go in the dishwasher?", "answer": "All-stainless sets can. Wood-handled sets should be hand washed."}, {"question": "What is the best cheese plane?", "answer": "The Wüsthof Gourmet 4¾-inch plane won America's Test Kitchen's test of nine. The OXO Good Grips plane is the cheaper runner-up."}]"
+excerpt: "The best cheese knife sets for a charcuterie board: Boska Copenhagen is our everyday pick, Icosa Living Lunar is BestReviews' best of the best, Laguiole by Jean Dubost is the gift, Zwilling for quality and Freehawk on a budget, plus the cheese planes America's Test Kitchen rates best and which knife goes with which cheese."
+description: "The best cheese knife sets for a charcuterie board: Boska Copenhagen is our everyday pick, Icosa Living Lunar is BestReviews' best of the best, Laguiole by Jean Dubost is the gift, Zwilling for quality and Freehawk on a budget, plus the cheese planes America's Test Kitchen rates best and which knife goes with which cheese."
+meta_description: "The best cheese knife sets for a charcuterie board: Boska Copenhagen, Icosa Living Lunar (BestReviews' top set), Laguiole, Zwilling and Freehawk for value."
+faq: "[{"question": "What is the best cheese knife set?", "answer": "The Boska Copenhagen set: three dishwasher-safe knives for soft, semi-hard and hard cheese, about $20 to $30. For a gift, the Laguiole by Jean Dubost 3-piece set."}, {"question": "What cheese knives do I need for a charcuterie board?", "answer": "Three: a soft-cheese knife for brie, a fork-tipped knife for cheddar and Gouda, and a short pointed knife for Parmesan."}, {"question": "Is a cheese knife set a good gift?", "answer": "Yes. Most kitchens don't have one, and a good set costs $20 to $100. Add a board or a board book."}, {"question": "Can cheese knives go in the dishwasher?", "answer": "All-stainless sets can. Wood-handled sets should be hand washed."}, {"question": "What is the best cheese plane?", "answer": "The Wüsthof Gourmet 4¾-inch plane won America's Test Kitchen's test of nine. The OXO Good Grips plane is the cheaper runner-up."}, {"question": "What is the best cheese knife set on a budget?", "answer": "The Freehawk 4-Piece, BestReviews' best value set, usually under $15."}, {"question": "How many pieces should a cheese knife set have?", "answer": "Three covers soft, semi-hard and hard cheese; six adds a fork, spreader and second knife."}]"
 slug: "best-cheese-knife-sets"
 tags: "["best cheese knife set", "cheese knives", "cheese knife set gift", "charcuterie knife set", "cheese plane", "cheese knife set for charcuterie board"]"
 ---
 
 # The Best Cheese Knife Sets for a Charcuterie Board (and to Give as a Gift)
 
-> **Quick Answer:** Buy the **Boska Copenhagen Cheese Knife Set** (about $20–30): three dishwasher-safe knives for soft, semi-hard and hard cheese. For a gift, **Laguiole by Jean Dubost** (about $60 to $100). For thin slices, the **Wüsthof cheese plane**, which won America's Test Kitchen's test.
+> **Quick Answer:** Buy the **Boska Copenhagen Cheese Knife Set** (about $29–35): three dishwasher-safe knives for soft, semi-hard and hard cheese. Most complete: **Icosa Living Lunar 6-Piece** (BestReviews' best of the best). For a gift: **Laguiole by Jean Dubost**. Cheapest: **Freehawk 4-Piece**. For thin slices of Gouda, add a cheese plane.
 
 :::html
 <div class="sk-top"><p class="sk-top-label">Our top picks</p><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best overall</p><a class="sk-top-name" href="#pick-1">Boska Copenhagen Cheese Knife Set</a><p class="sk-top-line">3 knives, dishwasher safe, lifetime guarantee</p></div><div class="sk-top-buy"><span class="sk-price">$</span><a class="button sk-buy-sm" href="https://www.amazon.com/dp/B07B5Q337D" target="_blank" rel="noopener">Check price on Amazon</a></div></div><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Splurge</p><a class="sk-top-name" href="#pick-3">Laguiole by Jean Dubost 3-Piece Cheese Set</a><p class="sk-top-line">The boxed French set people leave out</p></div><div class="sk-top-buy"><span class="sk-price">$$$</span><a class="button sk-buy-sm" href="https://www.amazon.com/dp/B01N3P0S37" target="_blank" rel="noopener">Check price on Amazon</a></div></div><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best cheese plane</p><a class="sk-top-name" href="#pick-5">Wüsthof Gourmet 4¾-Inch Cheese Plane</a><p class="sk-top-line">Won America&#x27;s Test Kitchen&#x27;s test of 9 planes</p></div><div class="sk-top-buy"><span class="sk-price">$$</span><a class="button sk-buy-sm" href="https://www.amazon.com/dp/B08XK14FNK" target="_blank" rel="noopener">Check price on Amazon</a></div></div></div>
-<nav class="sk-jump" aria-label="On this page"><a href="#picks">All 8 picks</a><a href="#which-knives">Which knives you need</a><a href="#how-to-choose">How to choose</a><a href="#cheese-knife-questions">FAQ</a></nav>
+<nav class="sk-jump" aria-label="On this page"><a href="#picks">All 10 picks</a><a href="#which-knives">Which knives you need</a><a href="#how-to-choose">How to choose</a><a href="#cheese-knife-questions">FAQ</a></nav>
 :::
 
 A good set does three jobs: slices soft cheese without sticking, lifts semi-hard slices, and breaks hard cheese into chunks. Here's what to buy for each budget.
@@ -31,7 +31,7 @@ A good set does three jobs: slices soft cheese without sticking, lifts semi-hard
 :::
 
 :::html
-<h2 id="picks">All 8 picks</h2>
+<h2 id="picks">All 10 picks</h2>
 <p class="sk-lede">Sets first, then planes and single knives. Prices are typical, checked October 2026.</p>
 <div class="sk-cards">
 <article class="sk-card" id="pick-1">
@@ -98,6 +98,22 @@ A good set does three jobs: slices soft cheese without sticking, lifts semi-hard
 <div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B08HFLNS6T" target="_blank" rel="noopener">Check price on Amazon</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p>The same design as the CTFT board and knife set that NBC Select&#x27;s editors chose (<a href="https://www.nbcnews.com/select/amp/rcna124654" target="_blank" rel="noopener">NBC Select</a>): a bamboo board with a drawer of four cheese knives. The CTFT set now sells on Amazon for about $80, mostly through other sellers, so we point to this one at about $25. No editor has tested this exact board.</p></details>
 </article>
+<article class="sk-card" id="pick-9">
+<div class="sk-card-head"><span class="sk-num" aria-hidden="true">9</span><div><p class="sk-pill">Most complete set</p><h3>Icosa Living Lunar 6-Piece Cheese Knife Set</h3></div></div>
+<dl class="sk-facts"><div><dt>Picked by</dt><dd>BestReviews, best of the best</dd></div><div><dt>Pieces</dt><dd>4 knives, fork, spreader</dd></div><div><dt>Build</dt><dd>One-piece stainless, dishwasher safe</dd></div></dl>
+<p class="sk-why"><strong>Why it's here:</strong> BestReviews&#x27; top cheese knife set: six all-stainless pieces that cover soft, semi-hard and hard cheese plus a fork and spreader, in gift-ready packaging.</p>
+<p class="sk-mind"><strong>Watch out:</strong> Small blades; for a big wheel of Parmesan, add a dedicated almond knife.</p>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.target.com/s?searchTerm=icosa+living+lunar+cheese+knife+set" target="_blank" rel="noopener">Search Target</a></div>
+<details class="sk-more"><summary>Why we picked it (sources)</summary><p><a href="https://bestreviews.com/kitchen/knives/best-cheese-knife-sets" target="_blank" rel="noopener">BestReviews: best cheese knife sets</a>.</p></details>
+</article>
+<article class="sk-card" id="pick-10">
+<div class="sk-card-head"><span class="sk-num" aria-hidden="true">10</span><div><p class="sk-pill">Best cheap set</p><h3>Freehawk 4-Piece Cheese Knife Set</h3></div></div>
+<dl class="sk-facts"><div><dt>Picked by</dt><dd>BestReviews, best bang for the buck</dd></div><div><dt>Pieces</dt><dd>4</dd></div><div><dt>Use</dt><dd>Everyday boards, stocking stuffers</dd></div></dl>
+<p class="sk-why"><strong>Why it's here:</strong> BestReviews&#x27; value pick: a simple, stylish set with just the essentials for a weeknight board.</p>
+<p class="sk-mind"><strong>Watch out:</strong> Fewer pieces and lighter build than Boska or Icosa.</p>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.target.com/s?searchTerm=freehawk+cheese+knife+set" target="_blank" rel="noopener">Search Target</a></div>
+<details class="sk-more"><summary>Why we picked it (sources)</summary><p><a href="https://bestreviews.com/kitchen/knives/best-cheese-knife-sets" target="_blank" rel="noopener">BestReviews: best cheese knife sets</a>.</p></details>
+</article>
 </div>
 :::
 
@@ -105,6 +121,28 @@ A good set does three jobs: slices soft cheese without sticking, lifts semi-hard
 <h2 id="how-to-choose">How to choose</h2>
 <ul class="sk-checks"><li><strong>Want the dishwasher?</strong> Buy all-stainless. Wood handles crack in the wash.</li><li><strong>Check for a pointed hard-cheese knife.</strong> Cheap sets often swap it for a second spreader.</li><li><strong>Skip big sets of tiny knives.</strong> Six or more thin knives look generous but bend on hard cheese.</li><li><strong>Giving it as a gift?</strong> Pick a boxed set, and add a <a href="/blog/best-charcuterie-boards/">serving board</a> or a <a href="/gifts/">board book</a>.</li></ul>
 :::
+
+## Cheese knife sets compared
+
+| Set | About | Pieces | Dishwasher | Best for |
+|---|---|---|---|---|
+| Boska Copenhagen | $29 to $35 | 3 | Yes | Everyday boards |
+| Icosa Living Lunar | $23 to $30 | 6 | Yes | The most complete set |
+| Boska Monaco+ | About €45 | 3 | Hand wash advised | A nicer gift |
+| Laguiole by Jean Dubost | $100 | 3 | Hand wash | Gifts |
+| Zwilling 3-piece | $100 | 3 | Check the listing | Quality steel |
+| Freehawk 4-piece | Under $15 | 4 | Check the listing | Budget |
+| RoyalHouse bamboo set | Varies | Board plus 4 knives | No | A new host |
+
+## Which knife for which cheese
+
+| Cheese | Knife |
+|---|---|
+| Brie, Camembert, triple-crème | Holed soft-cheese knife |
+| Goat cheese, Boursin | Spreader or wire |
+| Cheddar, Gouda, Manchego | Two-handled or forked knife, or a plane |
+| Parmigiano, aged Gouda | Pointed almond knife or chisel |
+| Blue cheese | Narrow knife or wire |
 
 ## Cheese knife questions
 
@@ -128,8 +166,16 @@ All-stainless sets can. Wood-handled sets should be hand washed.
 
 The Wüsthof Gourmet 4¾-inch plane won America's Test Kitchen's test of nine. The OXO Good Grips plane is the cheaper runner-up.
 
+**What is the best cheese knife set on a budget?**
+
+The Freehawk 4-Piece, BestReviews' best value set, usually under $15.
+
+**How many pieces should a cheese knife set have?**
+
+Three covers soft, semi-hard and hard cheese; six adds a fork, spreader and second knife.
+
 :::html
-<details class="sk-method"><summary>How we picked these, and sources</summary><p>No major outlet has published a side-by-side test of cheese knife sets, so this guide isn&#x27;t scored with stars. We picked from maker specs, the one hands-on test we found (<a href="https://www.americastestkitchen.com/equipment_reviews/1823-cheese-planes" target="_blank" rel="noopener">America&#x27;s Test Kitchen&#x27;s cheese plane test</a>) and editors&#x27; picks. Our method is on the <a href="/blog/best-charcuterie-brands/#how-we-rank">buying guides hub</a>. Prices and stock checked October 2026. Links to Amazon are affiliate links.</p><ul class="sk-src"><li><a href="https://www.americastestkitchen.com/equipment_reviews/1823-cheese-planes" target="_blank" rel="noopener">America&#x27;s Test Kitchen: The Best Cheese Planes (2017)</a></li><li><a href="https://www.americastestkitchen.com/cooksillustrated/articles/525-testing-cheese-planes" target="_blank" rel="noopener">Cook&#x27;s Illustrated: Testing Cheese Planes (2017)</a></li><li><a href="https://www.boska.com/en/products/cheese-knife-set-copenhagen" target="_blank" rel="noopener">Boska: Cheese Knife Set Copenhagen</a></li><li><a href="https://www.boska.com/en/collections/cheese-knives" target="_blank" rel="noopener">Boska: Cheese knives collection</a></li><li><a href="https://www.knivesandtools.co.uk/en/pt/-boska-monaco--307095-cheese-knife-set.htm" target="_blank" rel="noopener">Knivesandtools: Boska Monaco+ Cheese Knife Set</a></li><li><a href="https://www.zwilling.com/us/zwilling-accessories-3-pc-cheese-knife-set/39432-000.html" target="_blank" rel="noopener">Zwilling: 3-pc Stainless Steel Cheese Knife Set</a></li><li><a href="https://cookswarehouse.com/products/jean-dubost-3-piece-cheese-set-in-box-stainless-steel" target="_blank" rel="noopener">Cook&#x27;s Warehouse: Jean Dubost 3-Piece Cheese Set</a></li><li><a href="https://www.bustle.com/life/best-cheese-knives" target="_blank" rel="noopener">Bustle: The 10 Best Cheese Knives (2021)</a></li><li><a href="https://www.nbcnews.com/select/amp/rcna124654" target="_blank" rel="noopener">NBC Select: The best charcuterie boards (updated Dec 2025)</a></li><li><a href="https://www.tasteofhome.com/collection/guide-to-cheese-knives/" target="_blank" rel="noopener">Taste of Home: A guide to cheese knives (2024)</a></li></ul><img src="/images/best-cheese-knife-sets-ranking.webp" alt="The best cheese knife sets for a charcuterie board, ranked list" width="1000" height="1500" loading="lazy" decoding="async" class="sk-pin"></details>
+<details class="sk-method"><summary>How we picked these, and sources</summary><p>No major outlet has published a side-by-side test of cheese knife sets, so this guide isn&#x27;t scored with stars. We picked from maker specs, the one hands-on test we found (<a href="https://www.americastestkitchen.com/equipment_reviews/1823-cheese-planes" target="_blank" rel="noopener">America&#x27;s Test Kitchen&#x27;s cheese plane test</a>) and editors&#x27; picks. Our method is on the <a href="/blog/best-charcuterie-brands/#how-we-rank">buying guides hub</a>. Prices and stock checked October 2026. Links to Amazon are affiliate links.</p><ul class="sk-src"><li><a href="https://www.americastestkitchen.com/equipment_reviews/1823-cheese-planes" target="_blank" rel="noopener">America&#x27;s Test Kitchen: The Best Cheese Planes (2017)</a></li><li><a href="https://www.americastestkitchen.com/cooksillustrated/articles/525-testing-cheese-planes" target="_blank" rel="noopener">Cook&#x27;s Illustrated: Testing Cheese Planes (2017)</a></li><li><a href="https://www.boska.com/en/products/cheese-knife-set-copenhagen" target="_blank" rel="noopener">Boska: Cheese Knife Set Copenhagen</a></li><li><a href="https://www.boska.com/en/collections/cheese-knives" target="_blank" rel="noopener">Boska: Cheese knives collection</a></li><li><a href="https://www.knivesandtools.co.uk/en/pt/-boska-monaco--307095-cheese-knife-set.htm" target="_blank" rel="noopener">Knivesandtools: Boska Monaco+ Cheese Knife Set</a></li><li><a href="https://www.zwilling.com/us/zwilling-accessories-3-pc-cheese-knife-set/39432-000.html" target="_blank" rel="noopener">Zwilling: 3-pc Stainless Steel Cheese Knife Set</a></li><li><a href="https://cookswarehouse.com/products/jean-dubost-3-piece-cheese-set-in-box-stainless-steel" target="_blank" rel="noopener">Cook&#x27;s Warehouse: Jean Dubost 3-Piece Cheese Set</a></li><li><a href="https://www.bustle.com/life/best-cheese-knives" target="_blank" rel="noopener">Bustle: The 10 Best Cheese Knives (2021)</a></li><li><a href="https://www.nbcnews.com/select/amp/rcna124654" target="_blank" rel="noopener">NBC Select: The best charcuterie boards (updated Dec 2025)</a></li><li><a href="https://www.tasteofhome.com/collection/guide-to-cheese-knives/" target="_blank" rel="noopener">Taste of Home: A guide to cheese knives (2024)</a></li><li><a href="https://bestreviews.com/kitchen/knives/best-cheese-knife-sets" target="_blank" rel="noopener">BestReviews: best cheese knife sets</a></li></ul><img src="/images/best-cheese-knife-sets-ranking.webp" alt="The best cheese knife sets for a charcuterie board, ranked list" width="1000" height="1500" loading="lazy" decoding="async" class="sk-pin"></details>
 :::
 
 More gear: [the best charcuterie boards to buy](/blog/best-charcuterie-boards/). Every buying guide: [charcuterie buying guides](/blog/best-charcuterie-brands/).
