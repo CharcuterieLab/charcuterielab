@@ -31,6 +31,7 @@ import { upPairHub } from "./pair-up.mjs";
 import { phoneMenu, realIssue } from "./nav-news.mjs";
 import { ingHubTiles } from "./ing-hub-up.mjs";
 import { foodPairUp } from "./food-pair-up.mjs";
+import { r7Fixes } from "./r7-fixes.mjs";
 import { join } from "node:path";
 
 const esc = (s = "") => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
@@ -168,6 +169,7 @@ export async function calmHubs(dist) {
       { const r = upBook(html, path, dist); if (r.n) { html = r.html; n.book = r.n; } }
       { const r = upPairHub(html, path); if (r.n) { html = r.html; n.pairHub = r.n; } }
       { const r = foodPairUp(html, path, dist); if (r.n) { html = r.html; n.foodPair = (n.foodPair || 0) + 1; } }
+      { const r = r7Fixes(html, path); if (r.n || r.html !== html) { html = r.html; n.r7 = (n.r7 || 0) + 1; } }
       { const r = phoneMenu(html); if (r.n) { html = r.html; n.menu = (n.menu || 0) + 1; } }
       if (path === "/newsletter/") { const r = realIssue(html); html = r.html; n.issue = r.n; }
       if (path === "/ingredients/") { const r = ingHubTiles(html, path); html = r.html; n.ingTiles = r.n; }

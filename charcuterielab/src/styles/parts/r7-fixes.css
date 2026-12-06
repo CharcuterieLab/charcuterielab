@@ -1,0 +1,22 @@
+/* Visitor review round 7 fixes (6 Dec 2026) */
+/* Gift guides: the breadcrumb sat indented and ran straight into the kicker */
+.gf-hero .ing-crumb { max-width: none; margin: 0; padding: 0 0 12px; }
+/* Combination Lab: link rows under each card were 21px tall */
+.pr-combo-links > a, .pr-combo-links > button { display: inline-flex; align-items: center; min-height: 34px; }
+/* Board ideas page on phones: compact cards (photo left, name and facts right).
+   The hook and ingredient line stay in the HTML and show on wider screens. */
+@media (max-width: 560px) {
+  .post-body ul.bi-grid { grid-template-columns: minmax(0, 1fr); gap: 8px; }
+  .post-body .bi-card { flex-direction: row; align-items: stretch; border-radius: 12px; }
+  .post-body .bi-card-img { flex: 0 0 104px; width: 104px; aspect-ratio: auto; min-height: 96px; }
+  .post-body .bi-card-img img { position: absolute; inset: 0; }
+  .post-body .bi-card-body { padding: 8px 10px; min-width: 0; justify-content: center; }
+  .post-body .bi-card .bi-label { margin: 0 0 2px; }
+  .post-body .bi-card h3 { font-size: 16px; margin: 0 0 3px; }
+  .post-body .bi-card .bi-hook, .post-body .bi-card .bi-on { display: none; }
+  .post-body .bi-plan { display: none; }
+}
+/* ...and 6 cards per folded section on phones instead of 8 (Show all brings the rest) */
+@media (max-width: 560px) {
+  .post-body .bi-finder.is-live .bi-sec.is-capped:not(#holiday):not(.is-open):not(.is-filtered) .bi-grid > li:nth-child(n+7) { display: none; }
+}
