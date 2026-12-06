@@ -54,10 +54,10 @@ Bottled mulled wine, or Glühwein, is the German Christmas-market drink in a bot
 </article>
 <article class="sk-card" id="pick-4">
 <div class="sk-card-head"><span class="sk-num" aria-hidden="true">4</span><div><p class="sk-pill">Best do-it-yourself</p><h3>A fruity red + mulling spices</h3></div></div>
-<dl class="sk-facts"><div><dt>Wine</dt><dd>Inexpensive, medium-bodied, fruity red</dd></div><div><dt>Simmer</dt><dd>Up to 1 hour, never boil</dd></div><div><dt>Finish</dt><dd>A splash of brandy, sugar to taste</dd></div></dl>
+<dl class="sk-facts"><div><dt>Wine</dt><dd>Inexpensive, medium-bodied, fruity red</dd></div><div><dt>Simmer</dt><dd>Up to 1 hour, never boil</dd></div><div><dt>Finish</dt><dd>A splash of brandy, sugar to taste</dd></div><div><dt>Spices</dt><dd>A ready mulling blend (Frontier Co-op) saves buying five jars</dd></div></dl>
 <p class="sk-why"><strong>Why it's here:</strong> America&#x27;s Test Kitchen found that a cheap red turns into great mulled wine with spices, orange zest and a gentle simmer, and that light wines taste thin under the spices.</p>
 <p class="sk-mind"><strong>Watch out:</strong> Past an hour on the heat, the flavor goes downhill. Strain out the spices once it tastes right.</p>
-<div class="sk-actions"><a class="button primary sk-buy" href="https://www.americastestkitchen.com/articles/6522-how-to-make-mulled-red-wine" target="_blank" rel="noopener">See the method</a></div>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B001VNGKXQ" target="_blank" rel="noopener">Mulling spices on Amazon</a> <a class="button sk-buy" href="https://www.americastestkitchen.com/articles/6522-how-to-make-mulled-red-wine" target="_blank" rel="noopener">See the method</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p><a href="https://www.americastestkitchen.com/articles/6522-how-to-make-mulled-red-wine" target="_blank" rel="noopener">America&#x27;s Test Kitchen</a>.</p></details>
 </article>
 <article class="sk-card" id="pick-5">
@@ -74,6 +74,7 @@ Bottled mulled wine, or Glühwein, is the German Christmas-market drink in a bot
 :::html
 <h2 id="how-to-choose">How to heat and serve mulled wine</h2>
 <ul class="sk-checks"><li><strong>Warm, never boil.</strong> Heat it in a pot or slow cooker until steaming. Boiling cooks off the alcohol and makes the spices bitter.</li><li><strong>Microwave a single mug</strong> for about a minute if you're not making a batch.</li><li><strong>How much:</strong> a 1-liter bottle fills about six 6-ounce mugs.</li><li><strong>Garnish</strong> with an orange slice and a cinnamon stick.</li><li><strong>Next to it,</strong> set out a winter board: aged cheddar, Stilton, gingerbread, spiced nuts, clementines and dark chocolate.</li><li><strong>Label it</strong> so kids and non-drinkers know which pot is which.</li></ul>
+<p class="sk-note"><strong>To keep a batch warm:</strong> a slow cooker on its Warm setting holds mulled wine at steaming without boiling it, so you can strain out the spices and leave it out for the party. A simple one that fits a few bottles: the Crock-Pot 7-Quart Manual (SCV700SS). <a class="button sk-buy-sm" href="https://www.amazon.com/dp/B003OAJGJO" target="_blank" rel="noopener">Check price on Amazon</a></p>
 <p class="sk-note">Build the board: our <a href="/blog/winter-charcuterie-board/">winter charcuterie board</a>, <a href="/blog/best-store-bought-christmas-cookies/">the best store-bought Christmas cookies</a> and <a href="/blog/best-eggnog/">the best eggnog</a>.</p>
 :::
 
