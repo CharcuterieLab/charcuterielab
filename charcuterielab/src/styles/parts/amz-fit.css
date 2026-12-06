@@ -1,0 +1,24 @@
+/* Amazon picks where they fit (6 Dec 2026) */
+.amz-fit-btn { display: inline-flex; align-items: center; min-height: 36px; padding: 6px 14px; border-radius: 999px; background: var(--gold); color: var(--ink); font-weight: 700; font-size: 14.5px; text-decoration: none; white-space: nowrap; }
+.amz-fit-btn:hover, .amz-fit-btn:focus-visible { background: #b8923f; color: var(--ink); }
+main a.amz-fit-btn, main a.amz-fit-btn:visited { color: var(--ink); text-decoration: none; }
+/* board plans: Gear for this board */
+.bl-gear-lede { color: var(--muted); margin: 0 0 14px; }
+.bl-gear-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.bl-gear-list > li { min-width: 0; background: var(--paper); border: 1px solid rgba(169, 87, 43, .18); border-radius: 12px; padding: 14px 16px; display: flex; flex-direction: column; gap: 4px; }
+.bl-gear-list p { margin: 0; }
+.bl-gear-k { font-size: 12.5px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--green-deep); }
+.bl-gear-name { font-family: var(--serif); font-size: 17.5px; line-height: 1.3; color: var(--ink); }
+.bl-gear-note { font-size: 14.5px; color: var(--muted); }
+.bl-gear-act { margin-top: auto !important; padding-top: 8px; display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; font-size: 14.5px; }
+@media (max-width: 760px) {
+  .bl-gear-list { grid-template-columns: minmax(0, 1fr); gap: 8px; }
+  .bl-gear-list > li { padding: 12px 14px; }
+}
+/* ingredient pages: button beside The one to buy */
+.ing-glance .ing-amz { margin: 6px 0 2px; }
+.ing-glance dd .ing-amz { display: flex; width: max-content; max-width: 100%; }
+/* wine pages: Pour it in */
+.amz-fit-glass { font-size: 15.5px; }
+.amz-fit-glass .amz-fit-btn { margin: 6px 12px 0 0; vertical-align: middle; }
+.amz-fit-glass strong { color: var(--green-deep); }
