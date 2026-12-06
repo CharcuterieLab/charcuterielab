@@ -15,7 +15,7 @@ serving_per_person: "3 berries"
 prep_time: "5 minutes"
 allergens: []
 tags: ["fruit", "berries", "strawberries", "summer", "valentines"]
-pairs_with: ["brie", "triple-creme", "fresh-chevre", "burrata", "mascarpone", "dark-chocolate", "balsamic-glaze", "prosciutto-di-parma", "fresh-basil", "fresh-mint", "honey", "french-macarons"]
+pairs_with: ["brie", "triple-creme", "fresh-chevre", "burrata", "mascarpone", "dark-chocolate", "balsamic-glaze", "prosciutto-di-parma", "fresh-basil", "fresh-mint", "honey", "french-macarons", "shortbread"]
 avoid_with: ["smoked-cheddar", "dill-pickles"]
 faq: "[{"question": "How many strawberries per person on a charcuterie board?", "answer": "About 3 berries per person when they are one of several fruits, or 5 to 6 if strawberries are the main fruit."}, {"question": "Should you wash strawberries before putting them on a board?", "answer": "Yes, but only just before serving, and dry them well. Wet berries go soft and slippery."}, {"question": "Should you remove strawberry tops?", "answer": "Leave the green tops on for color and a handle. Halve large berries from top to tip so each half keeps a bit of green."}, {"question": "What cheese goes with strawberries?", "answer": "Creamy, mild cheese: Brie, triple-crème, fresh goat cheese, burrata and mascarpone."}]"
 ---
@@ -49,6 +49,7 @@ Their acid and sweetness reset the palate between salty meat and rich cheese.
 | **Balsamic glaze and basil** | An Italian twist: sweet, sour, herbal. |
 | **Prosciutto** | Salty ham, sweet fruit. |
 | **Mascarpone and honey** | A dessert-board spread. |
+| **Shortbread** | Buttery, crumbly crunch, the strawberry shortcake bite. |
 
 **Skip it with:** smoked cheese and pickles.
 

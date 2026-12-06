@@ -13,7 +13,7 @@ serving_per_person: "1.5 oz"
 prep_time: "10 minutes"
 allergens: []
 tags: ["cured meat", "american", "budget", "crowd-pleaser", "beginner"]
-pairs_with: ["provolone", "colby-jack", "banana-peppers", "spicy-brown-mustard", "genoa-salami", "butter-crackers"]
+pairs_with: ["provolone", "colby-jack", "banana-peppers", "spicy-brown-mustard", "genoa-salami", "butter-crackers", "aged-cheddar", "pepper-jack", "castelvetrano-olives", "dill-pickles", "grapes", "giardiniera"]
 avoid_with: ["delicate-fresh-cheese"]
 faq: "[{"question": "What is hard salami?", "answer": "An American deli salami that's dried until firm. It's usually pork and beef, often smoked, and milder than Genoa."}, {"question": "What's the difference between hard salami and Genoa salami?", "answer": "Genoa is softer, usually all pork, with garlic and wine. Hard salami is drier and firmer, often pork and beef, and milder."}, {"question": "Is hard salami good for a salami rose?", "answer": "Yes. Its firm, round slices hold a fold well. Ask the deli for slices a little thicker than sandwich-thin."}, {"question": "Do you need to cook hard salami?", "answer": "No. It's cured and ready to eat, either fermented and dried or fully cooked depending on the brand."}, {"question": "How much hard salami per person?", "answer": "About 1.5 oz as one of two meats, or 2 oz if it's the only meat."}]"
 ---
@@ -50,6 +50,12 @@ an all-pork salami.
 | **Banana peppers** | Tangy, mild heat cuts the fat. |
 | **Spicy brown mustard** | Sharp heat and salt, like a deli sandwich. |
 | **Butter crackers** | A soft, buttery base for a firm slice. |
+| **Aged Cheddar** | Sharp cheddar stands up to a firm, salty slice. A classic deli pair. |
+| **Pepper Jack** | Creamy cheese with a little heat matches the garlic and pepper. |
+| **Castelvetrano Olives** | Buttery, mild olives cut the fat without fighting the spice. |
+| **Dill Pickles** | Sour crunch resets your palate between fatty bites. |
+| **Grapes** | Cool, juicy sweetness balances the salt. |
+| **Giardiniera** | Tangy pickled vegetables with a little heat, Italian-deli style. |
 | **Lager, Chianti or a fruity red** | Acidic or crisp drinks rinse the salt. |
 
 **Skip it with:** delicate fresh cheeses like burrata. Firm, salty salami

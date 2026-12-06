@@ -51,8 +51,8 @@
   "bite": {
    "salty": "duck-prosciutto"
   },
-  "seo_title": "What Goes With Brie? The Perfect Bite, Wine & What to Skip",
-  "seo_description": "Brie's perfect bite: fig jam, walnuts and Pinot Noir. The top 5 partners, the wines that work, the 2 crackers to skip and a free printable chart.",
+  "seo_title": "What Goes With Brie? Fruit, Meat, Crackers & Wine",
+  "seo_description": "Brie goes best with fig jam, pears, honey, walnuts and prosciutto. The best fruit, meat and crackers for brie, the wines that work, and the 2 crackers to skip.",
   "updated": "2026-11-23"
  },
  {
@@ -114,8 +114,8 @@
   "bite": {
    "salty": "cornichons"
   },
-  "seo_title": "What Goes With Camembert? Best Bite, Cider & What to Skip",
-  "seo_description": "Camembert's perfect bite: crisp apple on baguette with a cornichon and Chardonnay or cider. Top 5 partners, how it differs from brie, and what to skip.",
+  "seo_title": "What Goes With Camembert? Fruit, Meat & Wine Pairings",
+  "seo_description": "Camembert goes best with baguette, apples, pears, prosciutto and dry cider. The best fruit, meat and wine for Camembert, and how it differs from brie.",
   "updated": "2026-11-23"
  },
  {
@@ -392,8 +392,8 @@
     "a": "Prosecco, dry rosé, Pinot Noir or Chianti."
    }
   ],
-  "seo_title": "What Goes With Prosciutto? Best Cheese, Wine & What to Skip",
-  "seo_description": "Prosciutto's best partners: melon, figs, burrata and Parmigiano, with Prosecco to pour. The perfect bite with grissini and olives, and the cheese to skip.",
+  "seo_title": "What Cheese Goes With Prosciutto? Best Pairings & Wine",
+  "seo_description": "Prosciutto goes best with burrata, Parmigiano, brie and mozzarella, plus melon and figs. The best cheese and fruit for it, Prosecco to pour, and what to skip.",
   "qa": [
    {
     "k": "wine",
@@ -2171,5 +2171,479 @@
    }
   ],
   "updated": "2026-11-29"
+ },
+ {
+  "slug": "hard-salami",
+  "bite": {"sweet": "grapes", "crunch": "butter-crackers", "salty": "castelvetrano-olives"},
+  "display_name": "Salami",
+  "top": [
+   "provolone",
+   "aged-cheddar",
+   "castelvetrano-olives"
+  ],
+  "seo_title": "What Goes With Salami? Cheese, Crackers & Wine Pairings",
+  "seo_description": "Salami goes best with provolone, sharp cheddar, olives, pickles, grapes and butter crackers. What cheese, fruit and wine to serve with it, and how much to buy.",
+  "answer": "Salami goes best with provolone, sharp cheddar, olives, pickles, grapes and butter crackers. Firm, salty, garlicky salami wants a mild or sharp cheese and something sour or sweet to cut the fat.",
+  "qa": [
+   {
+    "k": "wine",
+    "a": [
+     "Best match: a juicy, medium-bodied Italian red like [Chianti](/pairings/wine/chianti-sangiovese/)",
+     "Also good: [Zinfandel](/pairings/wine/zinfandel/), [Malbec](/pairings/wine/malbec/) or a dry [ros\u00e9](/pairings/wine/rose/)",
+     "Beer: a crisp [lager](/pairings/beer/lager-pilsner/) rinses the salt",
+     "Sparkling: [Prosecco](/pairings/wine/champagne-prosecco/) cuts the fat"
+    ]
+   },
+   {
+    "q": "How do you serve salami on a charcuterie board?",
+    "a": [
+     "Slice it thin and fold the rounds in half, then in half again",
+     "Line the folds up in a row or a 'salami river' beside the cheese",
+     "Plan about 2 ounces of cured meat per guest in total, so one 4 oz pack covers 3 to 4 people beside a second meat",
+     "Put a sour partner next to it: olives, cornichons or giardiniera",
+     "More: [types of salami](/blog/types-of-salami/), [Genoa vs hard salami](/blog/genoa-salami-vs-hard-salami/) and [the best salami brands](/blog/best-salami-brands/)"
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is hard salami the same as Genoa salami?",
+    "a": "No. Hard salami is drier and firmer and is often made with pork and beef. Genoa is softer, fattier and more garlicky, and is usually all pork."
+   },
+   {
+    "q": "Can salami sit out on a charcuterie board?",
+    "a": "Yes, for about two hours once it's sliced. A whole dry-cured salami keeps longer, but sliced meat should go back in the fridge after the party."
+   },
+   {
+    "q": "What crackers go with salami?",
+    "a": "Buttery crackers, water crackers and pretzel crisps. Plain, mild crackers let the garlic and pepper come through."
+   }
+  ],
+  "updated": "2026-12-06"
+ },
+ {
+  "slug": "mixed-marinated-olives",
+  "bite": {"sweet": "medjool-dates", "crunch": "marcona-almonds", "salty": "chorizo"},
+  "display_name": "Olives",
+  "top": [
+   "manchego",
+   "feta",
+   "marcona-almonds"
+  ],
+  "seo_title": "What Goes With Olives? Cheese, Meat & Wine Pairings",
+  "seo_description": "Olives go best with Manchego, feta, chorizo, salami, Marcona almonds and crusty bread. Which olives to buy for a board, how many per guest, and what to drink.",
+  "answer": "Olives go best with Manchego, feta, chorizo, salami, Marcona almonds and crusty bread. Briny, oily olives cut through rich cheese and cured meat, and they love Spanish and Mediterranean partners.",
+  "qa": [
+   {
+    "k": "wine",
+    "a": [
+     "Best match: dry [fino sherry](/pairings/wine/sherry/), the Spanish tapas classic",
+     "Also good: a dry [ros\u00e9](/pairings/wine/rose/), [Sauvignon Blanc](/pairings/wine/sauvignon-blanc/) or [cava or Prosecco](/pairings/wine/champagne-prosecco/)",
+     "Beer: a cold [lager](/pairings/beer/lager-pilsner/)",
+     "Skip: big, oaky reds, which turn metallic next to brine"
+    ]
+   },
+   {
+    "q": "How do you serve olives on a charcuterie board?",
+    "a": [
+     "Drain them and serve in a small bowl so the brine doesn't run into the crackers",
+     "Plan 4 to 6 olives per guest",
+     "Add a second small bowl for pits, or buy pitted olives",
+     "Mix colors: green Castelvetrano, purple Kalamata and black oil-cured",
+     "More: [olives for a charcuterie board](/blog/charcuterie-board-olives/), [marinated olives](/blog/marinated-olives-recipe/) and [the best olives to buy](/blog/best-olives-for-charcuterie/)"
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Which olives are best for a charcuterie board?",
+    "a": "Castelvetrano for a mild, buttery green olive, Kalamata for a rich, fruity one, and Cerignola for size. A jar of mixed marinated olives covers all three."
+   },
+   {
+    "q": "Should olives be pitted for a board?",
+    "a": "Pitted olives are easier for guests. Unpitted olives keep a firmer texture and more flavor; just set out a small bowl for the pits."
+   },
+   {
+    "q": "Do olives go with cheese?",
+    "a": "Yes. Salty, briny olives are best with firm sheep and goat cheeses like Manchego, feta and Pecorino, and with creamy fresh mozzarella."
+   }
+  ],
+  "updated": "2026-12-06"
+ },
+ {
+  "slug": "strawberries",
+  "bite": {"sweet": "balsamic-glaze", "crunch": "shortbread", "salty": "prosciutto-di-parma"},
+  "display_name": "Strawberries",
+  "top": [
+   "brie",
+   "fresh-chevre",
+   "dark-chocolate"
+  ],
+  "seo_title": "What Goes With Strawberries? Cheese & Board Pairings",
+  "seo_description": "Strawberries go best with brie, triple-cr\u00e8me, goat cheese, burrata, mascarpone, dark chocolate and balsamic. The best cheese for strawberries and what to pour.",
+  "answer": "Strawberries go best with brie, triple-cr\u00e8me, fresh goat cheese, burrata, mascarpone, dark chocolate and balsamic glaze. Sweet-tart berries brighten rich, creamy cheese and cut the fat.",
+  "qa": [
+   {
+    "k": "wine",
+    "a": [
+     "Best match: [Champagne or Prosecco](/pairings/wine/champagne-prosecco/)",
+     "Also good: a dry [ros\u00e9](/pairings/wine/rose/) or a lightly sweet [Moscato](/pairings/wine/moscato/)",
+     "With dark chocolate: a ruby [port](/pairings/wine/port/)",
+     "Skip: big, tannic reds, which make the berries taste sour"
+    ]
+   },
+   {
+    "q": "How do you serve strawberries on a charcuterie board?",
+    "a": [
+     "Wash and dry them just before serving; wet berries soften fast",
+     "Leave the green tops on, and halve large berries so the red inside shows",
+     "Set them beside the brie or goat cheese, with a little balsamic glaze or honey to drizzle",
+     "Plan 3 to 4 berries per guest",
+     "More: [strawberries for a board](/ingredients/strawberries/) and [the best chocolate-covered strawberries](/blog/best-chocolate-covered-strawberries/)"
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Do strawberries and balsamic go together?",
+    "a": "Yes. A drizzle of aged balsamic or balsamic glaze is a classic Italian match: its tang makes the berries taste sweeter."
+   },
+   {
+    "q": "Can you put strawberries on a meat and cheese board?",
+    "a": "Yes. They're best near the soft cheeses, and they're good wrapped in prosciutto. Keep them away from smoked cheese and dill pickles."
+   },
+   {
+    "q": "How long do strawberries last on a board?",
+    "a": "About two to three hours at room temperature. Cut berries soften faster, so slice them last."
+   }
+  ],
+  "updated": "2026-12-06"
+ },
+ {
+  "slug": "piave",
+  "display_name": "Piave",
+  "top": [
+   "honey",
+   "pears",
+   "prosciutto-di-parma"
+  ],
+  "seo_title": "What Goes With Piave Cheese? Best Pairings & Wine",
+  "seo_description": "Piave goes best with honey, fig jam, pears, prosciutto, soppressata and walnuts. What Piave is, how it compares to Parmesan, and the wine to pour with it.",
+  "answer": "Piave goes best with honey, fig jam, pears, prosciutto, soppressata and walnuts. This sweet, nutty Italian cow's-milk cheese, a cousin of Parmesan, wants sweet fruit and salty cured pork.",
+  "qa": [
+   {
+    "k": "wine",
+    "a": [
+     "Best match: [Prosecco](/pairings/wine/champagne-prosecco/), from the same corner of Italy",
+     "Also good: [Merlot](/pairings/wine/merlot/), [Chianti](/pairings/wine/chianti-sangiovese/) or [Pinot Grigio](/pairings/wine/pinot-grigio/)",
+     "Beer: an amber [lager](/pairings/beer/lager-pilsner/)"
+    ]
+   },
+   {
+    "q": "How do you serve Piave on a charcuterie board?",
+    "a": [
+     "Break aged Piave into rough chunks with a short knife, like Parmesan",
+     "Serve younger, softer Piave in thin slices",
+     "Drizzle honey over it, or set fig jam and pears beside it",
+     "More: [the Piave ingredient guide](/ingredients/piave/) and [the best Parmesan and hard Italian cheeses](/blog/best-parmesan-brands/)"
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "What is Piave cheese?",
+    "a": "A firm cow's-milk cheese from the Piave river valley in Italy's Veneto region. It's sold at several ages; the older versions are hard, crystalline and nutty."
+   },
+   {
+    "q": "Is Piave like Parmesan?",
+    "a": "Similar, but sweeter and less salty, with a smoother texture. It's an easy swap for Parmesan on a board and is milder for guests."
+   },
+   {
+    "q": "Can you eat the rind on Piave?",
+    "a": "The rind is hard and dry, so most people cut it off. Save it for soup or sauce, like a Parmesan rind."
+   }
+  ],
+  "updated": "2026-12-06"
+ },
+ {
+  "slug": "dubliner",
+  "display_name": "Dubliner",
+  "top": [
+   "apples",
+   "fig-jam",
+   "whole-grain-mustard"
+  ],
+  "seo_title": "What Goes With Dubliner Cheese? Pairings, Beer & Wine",
+  "seo_description": "Dubliner goes best with apples, pears, fig jam, whole-grain mustard, ham and walnuts. What Dubliner tastes like, and the stout, cider and wine to pour with it.",
+  "answer": "Dubliner goes best with apples, pears, fig jam, whole-grain mustard, ham and walnuts. Kerrygold's sweet, nutty Irish cheese tastes like cheddar crossed with Parmesan, so it loves fruit and tangy mustard.",
+  "qa": [
+   {
+    "k": "wine",
+    "a": [
+     "Best match: an Irish-style [stout](/pairings/beer/stout-porter/)",
+     "Also good: dry [hard cider](/pairings/beer/hard-cider/), [Cabernet Sauvignon](/pairings/wine/cabernet-sauvignon/) or [Zinfandel](/pairings/wine/zinfandel/)",
+     "Spirits: a smooth Irish [whiskey](/blog/whiskey-and-cheese-pairing/)"
+    ]
+   },
+   {
+    "q": "How do you serve Dubliner on a charcuterie board?",
+    "a": [
+     "Cut it into thick slices or small cubes; it's firm and slices cleanly",
+     "Set it out 30 minutes early so the sweet, nutty flavor opens up",
+     "Pair it with apple slices and a small bowl of whole-grain mustard",
+     "More: [the Dubliner ingredient guide](/ingredients/dubliner/) and [the best cheddar brands](/blog/best-cheddar-brands/)"
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "What is Dubliner cheese?",
+    "a": "An aged Irish cow's-milk cheese made by Kerrygold. It's firm like cheddar, with a sweet, nutty flavor and small crunchy crystals."
+   },
+   {
+    "q": "Is Dubliner a cheddar?",
+    "a": "Not exactly. It's made in a cheddar style, but it tastes sweeter and nuttier, closer to a cross between cheddar, Swiss and Parmesan."
+   },
+   {
+    "q": "What meat goes with Dubliner?",
+    "a": "Ham, pastrami, summer sausage and corned beef. Smoky, salty meats balance its sweetness."
+   }
+  ],
+  "updated": "2026-12-06"
+ },
+ {
+  "slug": "tete-de-moine",
+  "display_name": "T\u00eate de Moine",
+  "top": [
+   "grapes",
+   "pears",
+   "walnuts"
+  ],
+  "seo_title": "What Goes With T\u00eate de Moine? Pairings & How to Serve",
+  "seo_description": "T\u00eate de Moine goes best with grapes, pears, walnuts, dried figs, speck and rye crispbread. How to shave rosettes with or without a girolle, and what to pour.",
+  "answer": "T\u00eate de Moine goes best with grapes, pears, walnuts, dried figs, speck and rye crispbread. Shave this strong, nutty Swiss cheese into rosettes and pair it with sweet fruit and Alpine ham.",
+  "qa": [
+   {
+    "k": "wine",
+    "a": [
+     "Best match: a crisp, dry white, such as a Swiss Chasselas or a [Pinot Grigio](/pairings/wine/pinot-grigio/)",
+     "Also good: a dry [Riesling](/pairings/wine/riesling/) or a light [Pinot Noir](/pairings/wine/pinot-noir/)",
+     "Beer: a malty [lager](/pairings/beer/lager-pilsner/)"
+    ]
+   },
+   {
+    "q": "How do you serve T\u00eate de Moine on a board?",
+    "a": [
+     "Shave it into rosettes with a girolle, the round scraper made for it",
+     "No girolle? Use a cheese plane or a sharp vegetable peeler for thin curls",
+     "Shave it just before serving; rosettes dry out within an hour",
+     "Pile the rosettes in the middle of the board with grapes and walnuts around them",
+     "More: [how to serve T\u00eate de Moine](/ingredients/tete-de-moine/) and [the best cheese planes](/blog/best-cheese-slicers/)"
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is T\u00eate de Moine strong?",
+    "a": "The rind smells strong, and the cheese is full-flavored and nutty. Shaving it thin softens the taste, which is why it's served as rosettes."
+   },
+   {
+    "q": "Can you serve T\u00eate de Moine without a girolle?",
+    "a": "Yes. A cheese plane or a sharp peeler makes thin curls. They won't be perfect rosettes, but the taste and texture are close."
+   },
+   {
+    "q": "Do you eat the rind on T\u00eate de Moine?",
+    "a": "No. Cut the rind off the top before you start shaving, and leave the side rind on the wheel."
+   }
+  ],
+  "updated": "2026-12-06"
+ },
+ {
+  "slug": "pate-de-campagne",
+  "bite": {"sweet": "fig-jam", "crunch": "baguette", "salty": "cornichons"},
+  "display_name": "P\u00e2t\u00e9",
+  "top": [
+   "cornichons",
+   "dijon-mustard",
+   "baguette"
+  ],
+  "seo_title": "What Goes With P\u00e2t\u00e9? Mustard, Cornichons & Wine",
+  "seo_description": "P\u00e2t\u00e9 goes best with cornichons, Dijon mustard, baguette, fig jam and radishes. What to serve with country p\u00e2t\u00e9 and chicken liver p\u00e2t\u00e9, and the wine to pour.",
+  "answer": "P\u00e2t\u00e9 goes best with cornichons, Dijon mustard, baguette, fig jam or cherry preserves, and radishes. Rich, savory p\u00e2t\u00e9 needs sour pickles, sharp mustard and a little sweetness to cut it.",
+  "qa": [
+   {
+    "k": "wine",
+    "a": [
+     "Best match: a light, fruity red like [Beaujolais](/pairings/wine/beaujolais/) or [Pinot Noir](/pairings/wine/pinot-noir/)",
+     "Also good: an off-dry [Riesling](/pairings/wine/riesling/) or [Champagne](/pairings/wine/champagne-prosecco/)",
+     "With chicken liver p\u00e2t\u00e9: a glass of [amontillado sherry](/pairings/wine/sherry/) or tawny [port](/pairings/wine/port/)"
+    ]
+   },
+   {
+    "q": "How do you serve p\u00e2t\u00e9 on a charcuterie board?",
+    "a": [
+     "Serve it cold, straight from the fridge, and set it out last",
+     "Slice a country p\u00e2t\u00e9 about 1/2 inch thick; spoon a smooth liver p\u00e2t\u00e9 into a small dish",
+     "Put toasted baguette, cornichons and a pot of Dijon right beside it",
+     "Plan about 1 to 1.5 ounces per guest",
+     "More: [the best p\u00e2t\u00e9 to buy](/blog/best-pate/)"
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "What is the difference between p\u00e2t\u00e9 and terrine?",
+    "a": "A terrine is cooked and served in a loaf-shaped dish and is usually coarse. P\u00e2t\u00e9 is the wider word and includes smooth spreads like chicken liver p\u00e2t\u00e9. P\u00e2t\u00e9 de campagne is a coarse country terrine."
+   },
+   {
+    "q": "How long can p\u00e2t\u00e9 sit out?",
+    "a": "No more than two hours. It's a cooked meat, so keep it cold until guests arrive and put leftovers back in the fridge."
+   },
+   {
+    "q": "What crackers go with p\u00e2t\u00e9?",
+    "a": "Toasted baguette slices, melba toast and plain water crackers. Thin and crisp works best against a soft, rich spread."
+   }
+  ],
+  "updated": "2026-12-06"
+ },
+ {
+  "slug": "marcona-almonds",
+  "display_name": "Marcona Almonds",
+  "top": [
+   "manchego",
+   "jamon-serrano",
+   "membrillo"
+  ],
+  "seo_title": "What Goes With Marcona Almonds? Cheese, Ham & Wine",
+  "seo_description": "Marcona almonds go best with Manchego, jam\u00f3n serrano, membrillo, chorizo, olives and dried apricots. What makes them different, and what to drink with them.",
+  "answer": "Marcona almonds go best with Manchego, jam\u00f3n serrano, membrillo, chorizo, olives and dried apricots. Spain's buttery, salted almond belongs on a tapas-style board.",
+  "qa": [
+   {
+    "k": "wine",
+    "a": [
+     "Best match: dry [fino or manzanilla sherry](/pairings/wine/sherry/)",
+     "Also good: [cava](/pairings/wine/champagne-prosecco/) or a dry [ros\u00e9](/pairings/wine/rose/)",
+     "Beer: a crisp [lager](/pairings/beer/lager-pilsner/)"
+    ]
+   },
+   {
+    "q": "How do you serve Marcona almonds on a board?",
+    "a": [
+     "Pour them into a small bowl, or scatter them into the gaps between cheese and meat",
+     "Plan about a small handful, 1 ounce, per guest",
+     "Put them next to the Manchego and membrillo for the classic Spanish bite",
+     "More: [the Marcona almond guide](/ingredients/marcona-almonds/) and [the best Marcona almonds to buy](/blog/best-marcona-almonds/)"
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "What are Marcona almonds?",
+    "a": "A Spanish almond variety that's rounder, softer and sweeter than the California almonds most stores sell. They're usually fried in oil and salted."
+   },
+   {
+    "q": "Are Marcona almonds worth it for a board?",
+    "a": "For a Spanish or upscale board, yes. Their buttery texture is closer to a macadamia, and a little goes a long way."
+   },
+   {
+    "q": "How do you store Marcona almonds?",
+    "a": "In an airtight container in a cool, dark place. Because they're fried in oil, they go stale faster than raw almonds; refrigerate an opened bag if you won't finish it soon."
+   }
+  ],
+  "updated": "2026-12-06"
+ },
+ {
+  "slug": "hot-honey",
+  "bite": {"sweet": "figs", "crunch": "cheddar-crisps", "salty": "soppressata"},
+  "display_name": "Hot Honey",
+  "top": [
+   "burrata",
+   "soppressata",
+   "aged-cheddar"
+  ],
+  "seo_title": "What Goes With Hot Honey? Best Cheese & Meat Pairings",
+  "seo_description": "Hot honey goes best with burrata, aged cheddar, brie, feta, soppressata, pepperoni and prosciutto. How to serve it on a board and what to drink with the heat.",
+  "answer": "Hot honey goes best with burrata, aged cheddar, brie, feta, soppressata, pepperoni and prosciutto. Sweet heat flatters creamy or salty cheese and spicy cured meat.",
+  "qa": [
+   {
+    "k": "wine",
+    "a": [
+     "Best match: an off-dry [Riesling](/pairings/wine/riesling/); a little sweetness tames the heat",
+     "Also good: [Prosecco](/pairings/wine/champagne-prosecco/) or a dry [ros\u00e9](/pairings/wine/rose/)",
+     "Beer: a crisp [lager](/pairings/beer/lager-pilsner/)",
+     "Skip: high-alcohol, tannic reds, which make the chili burn hotter"
+    ]
+   },
+   {
+    "q": "How do you serve hot honey on a charcuterie board?",
+    "a": [
+     "Pour it into a small jar with a honey dipper or a spoon",
+     "Drizzle it over burrata or a wedge of feta just before serving",
+     "Put it near the spicy salami and the sharp cheddar",
+     "More: [what goes with regular honey](/pairings/food/honey/) and [the best hot honey to buy](/blog/best-hot-honey/)"
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is hot honey very spicy?",
+    "a": "Most brands are mild to medium: sweet first, with heat that builds slowly. Taste it before drizzling it over a whole dish."
+   },
+   {
+    "q": "Is hot honey the same as regular honey with chili?",
+    "a": "Basically, yes. It's honey infused with chili peppers, often with a splash of vinegar. You can make it by warming honey with chili flakes and straining it."
+   },
+   {
+    "q": "What pizza goes with hot honey?",
+    "a": "Pepperoni and soppressata pizza are the classics. The sweet heat balances the salty, crispy pepperoni cups."
+   }
+  ],
+  "updated": "2026-12-06"
+ },
+ {
+  "slug": "asiago",
+  "display_name": "Asiago",
+  "top": [
+   "prosciutto-di-parma",
+   "pears",
+   "fig-jam"
+  ],
+  "seo_title": "What Goes With Asiago Cheese? Best Pairings & Wine",
+  "seo_description": "Asiago goes best with prosciutto, soppressata, pears, apples, fig jam, honey and walnuts. Fresh vs aged Asiago, how to serve it, and the wine to pour.",
+  "answer": "Asiago goes best with prosciutto, soppressata, pears, apples, fig jam, honey and walnuts, on grissini or taralli. Nutty, salty Italian cheese loves sweet fruit and cured pork.",
+  "qa": [
+   {
+    "k": "wine",
+    "a": [
+     "Best match: [Prosecco](/pairings/wine/champagne-prosecco/), from the same region of Italy",
+     "Also good: [Merlot](/pairings/wine/merlot/), [Chianti](/pairings/wine/chianti-sangiovese/) or [Pinot Grigio](/pairings/wine/pinot-grigio/)",
+     "Beer: an amber [lager](/pairings/beer/lager-pilsner/)"
+    ]
+   },
+   {
+    "q": "How do you serve Asiago on a charcuterie board?",
+    "a": [
+     "Break aged Asiago into small chunks; slice a younger, softer one",
+     "Let it sit out 30 minutes so the nutty flavor comes through",
+     "Put prosciutto, pears and a small bowl of fig jam beside it",
+     "More: [the Asiago ingredient guide](/ingredients/asiago/) and [the best Asiago brands](/blog/best-asiago-brands/)"
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "What is the difference between fresh and aged Asiago?",
+    "a": "Fresh Asiago (Asiago Pressato) is soft, mild and milky. Aged Asiago (Asiago d'Allevo) is firm and sharp, and gets nutty and crumbly as it ages. Most US grocery Asiago is the firmer, aged style."
+   },
+   {
+    "q": "Is Asiago like Parmesan?",
+    "a": "Aged Asiago is similar but softer, a little sweeter and less salty. It works as a milder Parmesan on a board."
+   },
+   {
+    "q": "What fruit goes with Asiago?",
+    "a": "Pears and apples first, then figs and grapes. Crisp, sweet fruit balances its salt."
+   }
+  ],
+  "updated": "2026-12-06"
  }
 ]

@@ -13,7 +13,7 @@ serving_per_person: "1 oz"
 prep_time: "10 minutes"
 allergens: []
 tags: ["olives", "mediterranean", "beginner", "crowd-pleaser", "make-ahead"]
-pairs_with: ["manchego", "prosciutto-di-parma", "feta", "marcona-almonds", "baguette"]
+pairs_with: ["manchego", "prosciutto-di-parma", "feta", "marcona-almonds", "baguette", "chorizo", "fresh-mozzarella", "aged-gouda", "soppressata", "genoa-salami", "medjool-dates"]
 avoid_with: []
 faq: "[{"question": "What olives should I mix for a board?", "answer": "Castelvetrano for mild and green, Kalamata for winey and dark, Cerignola for size, and an oil-cured black for intensity."}, {"question": "How do I marinate olives?", "answer": "Drain them, then toss with olive oil, citrus zest, smashed garlic, herbs and chilli flakes. Leave an hour at room temperature."}, {"question": "Should olives be served cold?", "answer": "No — room temperature. Cold olives taste of much less."}, {"question": "Can I make them ahead?", "answer": "Yes, up to a week in the fridge. Bring them back to room temperature before serving."}, {"question": "How much per person?", "answer": "About an ounce, or four to five olives."}]"
 ---
@@ -49,6 +49,12 @@ marinade is what makes four different olives read as one dish.
 | **Feta** | Same table, same flavors; the marinade's herbs tie them together. |
 | **Marcona almonds** | The full Mediterranean bar snack. |
 | **Baguette and crusty bread** | The oil at the bottom of the bowl is the reason to have bread. |
+| **Chorizo** | Smoky paprika pork and briny olives, a tapas classic. |
+| **Fresh Mozzarella** | Mild, milky cheese soaks up the herby marinade. |
+| **Aged Gouda** | Caramel sweetness offsets the brine. |
+| **Soppressata** | Peppery salami and briny olives, the antipasto plate. |
+| **Genoa Salami** | Mild, garlicky salami beside tangy olives, the easy antipasto bite. |
+| **Medjool Dates** | Sticky-sweet dates against salty brine, a Mediterranean mezze pair. |
 | **Vermouth, sherry, dry white wine** | The drinks these belong beside. |
 
 **Skip it with:** nothing — a mixed bowl always contains something that fits.

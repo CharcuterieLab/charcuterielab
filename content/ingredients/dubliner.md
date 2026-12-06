@@ -15,7 +15,7 @@ serving_per_person: "1 oz"
 prep_time: "30 min to temper"
 allergens: ["dairy"]
 tags: ["cheese", "irish", "kerrygold", "st patricks day", "aged"]
-pairs_with: ["apples", "pears", "whole-grain-mustard", "honey-ham", "oatcakes", "fig-jam", "walnuts", "pickled-red-onions", "dark-chocolate", "pastrami"]
+pairs_with: ["apples", "pears", "whole-grain-mustard", "honey-ham", "oatcakes", "fig-jam", "walnuts", "pickled-red-onions", "dark-chocolate", "pastrami", "summer-sausage", "grapes", "butter-crackers"]
 avoid_with: ["caviar", "fresh-mozzarella"]
 faq: "[{"question": "What kind of cheese is Dubliner?", "answer": "A firm Irish cow's-milk cheese made by Kerrygold, aged about 12 months. It tastes like a mix of sharp cheddar, Swiss and Parmesan."}, {"question": "Is Dubliner a cheddar?", "answer": "Not quite. It is made with a culture used for Swiss-style cheeses, which gives it a sweeter, nuttier taste than cheddar."}, {"question": "What goes with Dubliner cheese?", "answer": "Apples, pears, whole-grain mustard, ham or corned beef, oatcakes and Irish stout or cider."}, {"question": "Where is Dubliner cheese made?", "answer": "In County Cork, Ireland, not Dublin. It is made from grass-fed Irish cow's milk and sold by Ornua, Kerrygold's parent company."}]"
 ---
@@ -51,6 +51,9 @@ mustard, ham, chocolate.
 | **Oatcakes and brown bread** | Plain, oaty bases that let it shine. |
 | **Fig jam and walnuts** | Sweet and tannic partners for aged cheese. |
 | **Dark chocolate** | Sweet-nutty cheese and bitter cocoa. |
+| **Summer Sausage** | Smoky, tangy sausage with a sweet, sharp cheese: a hearty pair. |
+| **Grapes** | Juicy fruit balances its sweet-sharp bite. |
+| **Butter Crackers** | A mild, buttery base that lets the nutty sweetness show. |
 
 **Drinks:** Irish stout, red ale, cider, or a smooth Irish whiskey.
 

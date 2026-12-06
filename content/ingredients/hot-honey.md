@@ -14,7 +14,7 @@ serving_per_person: "0.5 oz"
 prep_time: "5 minutes"
 allergens: []
 tags: ["spread", "honey", "spicy", "crowd-pleaser", "trending"]
-pairs_with: ["burrata", "soppressata", "aged-cheddar", "brie", "prosciutto-di-parma"]
+pairs_with: ["burrata", "soppressata", "aged-cheddar", "brie", "prosciutto-di-parma", "figs"]
 avoid_with: []
 faq: "[{"question": "What is hot honey?", "answer": "Honey infused with chilli peppers, usually with a little vinegar. Sweet first, then heat."}, {"question": "What goes best with hot honey?", "answer": "Burrata and fresh mozzarella, spicy salami, aged cheddar, and anything fried or crispy."}, {"question": "Can I make hot honey at home?", "answer": "Yes — warm a cup of honey with two teaspoons of chilli flakes and a tablespoon of cider vinegar for twenty minutes over low heat."}, {"question": "How spicy is it?", "answer": "Mike's Hot Honey and supermarket versions are mild to moderate. Habanero versions are genuinely hot — warn guests."}, {"question": "Does it replace regular honey on a board?", "answer": "It can, but if you have a delicate aged cheese, put out plain honey too."}]"
 ---
@@ -52,6 +52,7 @@ ingredients.
 | **Brie** | Soft fat needs sweetness; the chilli stops it being just dessert. |
 | **Prosciutto** | Salt, fat, sugar, heat. Four things in one bite. |
 | **Fried and crispy things** | Cheese crisps, fried chicken, anything with a crust. Its native habitat. |
+| **Figs** | Ripe figs under a drizzle of sweet heat, best with goat cheese. |
 
 **Skip it with:** delicate aged cheeses you paid a lot for. The heat will bury
 them.
