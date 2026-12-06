@@ -52,7 +52,7 @@ Buy by the ounces in this table, not by the number of packs. Costco pack sizes c
 | Kirkland Signature Brie | 14 oz | $9.99 |
 | Kirkland Goat Cheese logs (2 × 10.5 oz) | 10 oz (one log) | $8.29 to about $9 |
 
-That's five cheeses for 66 oz: a firm Spanish sheep's milk cheese, a caramel-sweet gouda, a sharp Irish cheddar-style cheese, a soft brie and a tangy goat cheese. Sartori Bellavitano ($9.59) is a good swap for the Dubliner. Read more about [Manchego](/ingredients/manchego/), [aged gouda](/ingredients/aged-gouda/), [brie](/ingredients/brie/) and [fresh chevre](/ingredients/fresh-chevre/).
+That's five cheeses for 66 oz: a firm Spanish sheep's milk cheese, a caramel-sweet gouda, a sharp Irish cheddar-style cheese, a soft brie and a tangy goat cheese. Sartori Bellavitano ($9.59) is a good swap for the Dubliner. Read more about [Manchego](/ingredients/manchego/), [aged gouda](/ingredients/aged-gouda/), [Dubliner](/ingredients/dubliner/), [brie](/ingredients/brie/) and [fresh chevre](/ingredients/fresh-chevre/).
 
 :::html
 <h2 id="meat">The Costco cart: meat (66 oz)</h2>

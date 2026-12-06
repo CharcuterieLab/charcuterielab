@@ -14,6 +14,8 @@ slug: "best-parmesan-brands"
 
 > **Quick Answer:** Our top pick for Parmesan on a charcuterie board is Boar's Head Parmigiano-Reggiano (4.5 out of 5). Best value: Kirkland Signature Parmigiano-Reggiano.
 
+**Want something sweeter and cheaper for a board?** Try [Piave](/ingredients/piave/), an Italian cheese from the Dolomites that tastes like a younger, fruitier Parmesan and breaks into chunks just as well.
+
 :::html
 <div class="sk-top"><p class="sk-top-label">Our top picks</p><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best overall</p><a class="sk-top-name" href="#pick-1">Boar&#x27;s Head Parmigiano-Reggiano</a><p class="sk-top-line">Test-kitchen winner. Sold at many deli counters.</p></div><div class="sk-top-buy"><span class="sk-price">Our score 4.5/5 · about $13 / 7 oz</span><a class="button sk-buy-sm" href="#pick-1">Where to buy</a></div></div><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best value</p><a class="sk-top-name" href="#pick-3">Kirkland Signature Parmigiano-Reggiano</a><p class="sk-top-line">Real DOP, very good price. 36-month version available.</p></div><div class="sk-top-buy"><span class="sk-price">Our score 4.2/5 · about $18 / lb</span><a class="button sk-buy-sm" href="#pick-3">Where to buy</a></div></div></div>
 <nav class="sk-jump" aria-label="On this page"><a href="#picks">All 6, ranked</a><a href="#what-to-look-for">What to look for</a><a href="#faq">FAQ</a></nav>

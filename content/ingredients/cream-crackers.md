@@ -1,7 +1,7 @@
 ---
 title: "Cream Crackers"
-meta_description: "Cream crackers are Britain's plain, flaky cheese cracker, with no cream in them. What they are made of, and how they differ from water crackers."
-seo_title: "Cream Crackers: What They Are, Why No Cream, What to Buy"
+meta_description: "Cream crackers are Britain's plain, flaky cheese cracker, with no cream in them. How they differ from water crackers, and where to buy Jacob's in the US."
+seo_title: "Cream Crackers: Why There's No Cream + Best Brands to Buy"
 slug: "cream-crackers"
 section: "ingredients"
 category: "Crackers & Breads"

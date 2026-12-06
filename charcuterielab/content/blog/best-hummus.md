@@ -15,6 +15,8 @@ tags: "["best hummus", "best store bought hummus", "hummus brands", "hummus for 
 
 > **Quick Answer:** Our top pick for hummus on a charcuterie board is Cedar's Classic Original Hummus (4.6 out of 5). Splurge: Little Sesame Classic Hummus.
 
+**Hosting Hanukkah?** Hummus works on a dairy or a meat Hanukkah board, since it's neither. Board ideas and timing are on the [Hanukkah page](/holidays/hanukkah/).
+
 :::html
 <div class="sk-top"><p class="sk-top-label">Our top picks</p><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best overall</p><a class="sk-top-name" href="#pick-1">Cedar&#x27;s Classic Original Hummus</a><p class="sk-top-line">Ranked high in two tests, with a clean ingredient list and a low price.</p></div><div class="sk-top-buy"><span class="sk-price">Our score 4.6/5 · $</span><a class="button sk-buy-sm" href="#pick-1">Where to buy</a></div></div><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best splurge</p><a class="sk-top-name" href="#pick-4">Little Sesame Classic Hummus</a><p class="sk-top-line">Bright and creamy, with a short ingredient list.</p></div><div class="sk-top-buy"><span class="sk-price">Our score 4.2/5 · $$</span><a class="button sk-buy-sm" href="#pick-4">Where to buy</a></div></div></div>
 <nav class="sk-jump" aria-label="On this page"><a href="#picks">All 7, ranked</a><a href="#what-to-look-for">What to look for</a><a href="#faq">FAQ</a></nav>

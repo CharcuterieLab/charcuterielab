@@ -1,5 +1,7 @@
 ---
 title: "Tête de Moine"
+meta_description: "A Swiss monastery cheese scraped with a girolle into ruffled rosettes, never sliced. How it tastes, how to serve it and where to buy ready-made rosettes."
+seo_title: "Tête de Moine: How to Serve the Swiss Rosette Cheese"
 slug: "tete-de-moine"
 section: "ingredients"
 category: "Cheese"
@@ -13,7 +15,7 @@ serving_per_person: "3–4 rosettes"
 prep_time: "10 minutes"
 allergens: ["dairy"]
 tags: ["cheese", "unique", "showpiece", "swiss", "styling"]
-pairs_with: ["grapes", "pears", "walnuts", "rye-crispbread", "dried-figs"]
+pairs_with: ["grapes", "pears", "walnuts", "rye-crispbread", "dried-figs", "speck", "apples", "dried-apricots", "hazelnuts", "prosciutto-di-parma"]
 avoid_with: ["blue-cheese"]
 faq: "[{"question": "What is a girolle?", "answer": "A round board with a center spike and a rotating blade. The cheese sits on the spike and the blade scrapes thin rosettes off the top as you turn it."}, {"question": "Can I buy Tête de Moine already shaved?", "answer": "Yes. Costco and many cheese counters sell packs of ready-made rosettes. They're less fresh-looking but save buying a girolle."}, {"question": "Why is it shaved instead of sliced?", "answer": "Shaving exposes much more surface to the air, which releases more aroma and makes a strong cheese taste lighter and nuttier."}, {"question": "What does the name mean?", "answer": "Monk's head. It was first made by monks at Bellelay Abbey in the Swiss Jura."}, {"question": "Do you eat the rind?", "answer": "No. Trim the rind off the top before shaving and leave the sides on to hold the cheese together."}]"
 ---
@@ -51,6 +53,11 @@ center, so the blade drags unevenly and the shaving wrinkles as it curls.
 | **Walnuts** | Tannin and crunch echo the nutty notes. |
 | **Rye crispbread** | Earthy and crisp, an Alpine-style base. |
 | **Dried figs** | Dense fruit sugar to balance the salt. |
+| **Speck** | Smoky Alpine ham beside a nutty Alpine cheese. |
+| **Apples** | Crisp, tart fruit cuts the rich, fruity rosettes. |
+| **Dried Apricots** | Chewy sweetness balances the strong, salty edge. |
+| **Hazelnuts** | Toasted nuts echo the cheese's nutty flavor. |
+| **Prosciutto di Parma** | Silky, salty ham draped beside delicate rosettes. |
 | **Dry white wine like Chasselas or a Pinot Gris** | Crisp acid cleans up after butterfat. |
 
 **Skip it with:** blue cheese next to it. Both are aromatic and they fight.

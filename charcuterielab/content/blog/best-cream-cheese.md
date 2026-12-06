@@ -15,6 +15,8 @@ tags: "["best cream cheese", "best cream cheese brand", "cream cheese brands", "
 
 > **Quick Answer:** Our top pick for cream cheese on a charcuterie board is Philadelphia Original Cream Cheese (4.7 out of 5). Value: Great Value Cream Cheese.
 
+**Hosting Hanukkah?** A good cream cheese anchors a dairy Hanukkah board, next to [smoked salmon](/blog/best-smoked-salmon/). Board ideas and timing are on the [Hanukkah page](/holidays/hanukkah/).
+
 :::html
 <div class="sk-top"><p class="sk-top-label">Our top picks</p><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best overall</p><a class="sk-top-name" href="#pick-1">Philadelphia Original Cream Cheese</a><p class="sk-top-line">Tangy, holds its shape as a block, and sold everywhere.</p></div><div class="sk-top-buy"><span class="sk-price">Our score 4.7/5 · $</span><a class="button sk-buy-sm" href="#pick-1">Where to buy</a></div></div><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best value</p><a class="sk-top-name" href="#pick-2">Great Value Cream Cheese</a><p class="sk-top-line">Dense enough to hold pepper jelly, at a low price.</p></div><div class="sk-top-buy"><span class="sk-price">Our score 4.2/5 · $</span><a class="button sk-buy-sm" href="#pick-2">Where to buy</a></div></div></div>
 <nav class="sk-jump" aria-label="On this page"><a href="#picks">All 6, ranked</a><a href="#what-to-look-for">What to look for</a><a href="#faq">FAQ</a></nav>
