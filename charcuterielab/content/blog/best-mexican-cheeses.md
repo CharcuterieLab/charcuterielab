@@ -115,6 +115,7 @@ Mexican cheeses fall into three camps: fresh and crumbly (queso fresco, panela),
 :::html
 <h2 id="how-to-choose">How to choose Mexican cheese</h2>
 <ul class="sk-checks"><li><strong>Know crumbling from melting.</strong> Queso fresco, panela and cotija soften but don&#x27;t melt; Oaxaca and Chihuahua melt.</li><li><strong>Buy cotija in a block.</strong> Grate or crumble it yourself for the best texture.</li><li><strong>Check dates on fresh cheese.</strong> Queso fresco is unaged and has a short shelf life once opened.</li><li><strong>Mind the salt.</strong> Cotija is salty, so pair it with sweet fruit like mango or pineapple.</li><li><strong>Shop where the cheese turns over.</strong> Stores with a big Hispanic dairy section have fresher queso fresco.</li></ul>
+<p class="sk-note"><strong>Pregnant?</strong> The FDA and CDC say to avoid queso fresco-type cheeses unless heated to 165°F, even when pasteurized. See <a href="/blog/can-you-eat-charcuterie-while-pregnant/">which board foods are safe in pregnancy</a>.</p>
 <p class="sk-note">Building the board? See the <a href="/boards/plant-based-mexican-fiesta-board/">Mexican fiesta board</a>, or learn more about <a href="/ingredients/cotija/">cotija</a>, <a href="/ingredients/queso-fresco/">queso fresco</a> and <a href="/ingredients/oaxaca/">Oaxaca cheese</a>. For dips, see <a href="/blog/best-queso/">the best store-bought queso</a>.</p>
 :::
 

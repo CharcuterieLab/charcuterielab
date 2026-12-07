@@ -77,7 +77,7 @@ Like pâté? Try [liverwurst](/ingredients/liverwurst/), its sliceable German co
 
 - **How much to buy:** about 1 oz per guest. A 5 oz piece serves 6 to 8 people as one item on a board.
 - **How to serve it:** take it out of the fridge about 15 minutes before serving, and slice country pâté with a warm knife.
-- **Pregnant guests:** refrigerated pâté is on the FDA's avoid list during pregnancy. Canned or shelf-stable pâté is fine.
+- **Pregnant guests:** refrigerated pâté is on the FDA and CDC avoid lists during pregnancy. Canned or shelf-stable pâté is fine. Every board food is checked in [can you eat charcuterie while pregnant?](/blog/can-you-eat-charcuterie-while-pregnant/)
 
 **More:** [Pâté: pairings and serving tips](/ingredients/pate-de-campagne/) · [All buying guides](/blog/best-charcuterie-brands/)
 

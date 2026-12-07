@@ -1,100 +1,154 @@
 ---
-title: "Which Cheeses Are Safe During Pregnancy? A List for Your Cheese Board"
-seo_title: "Pregnancy-Safe Cheeses: String Cheese, Boursin + 28 More"
+title: "Which Cheeses Are Safe During Pregnancy? 40 Cheeses Checked"
+seo_title: "Pregnancy-Safe Cheese List: Boursin, Brie + 38 More"
 date: "2026-10-19"
-updated: "2026-11-01"
+updated: "2026-12-06"
 image: "/images/cheese-safe-during-pregnancy.jpg"
-excerpt: "Most cheese made with pasteurized milk is safe in pregnancy, including cheddar, Parmesan, Gouda, mozzarella, feta and cream cheese. Avoid raw-milk cheese and queso fresco unless heated. A cheese-by-cheese list, plus what UK advice says about brie and blue cheese."
-description: "Can you eat Boursin, havarti, brie or string cheese while pregnant? 30 cheeses checked against CDC, FDA and NHS advice, and the one label word to look for."
-faq: "[{"question": "What cheeses are safe during pregnancy?", "answer": "In the US, cheese made with pasteurized milk is generally considered safe, including cheddar, Parmesan, Swiss, Gouda, mozzarella, feta, cream cheese, cottage cheese and string cheese. The exception is queso fresco-type cheese, which should be heated until steaming hot."}, {"question": "Can I eat brie while pregnant?", "answer": "US agencies treat pasteurized brie like other pasteurized cheese. UK advice is stricter: eat brie, Camembert and other white-rind cheeses only cooked until steaming hot, like baked brie. Ask your doctor which advice to follow."}, {"question": "Is blue cheese safe during pregnancy?", "answer": "Pasteurized blue cheese falls under the US pasteurized-cheese guidance. The UK says soft blue cheeses such as gorgonzola and Danish blue should be cooked until steaming hot."}, {"question": "Is Parmesan safe during pregnancy?", "answer": "Yes. Hard cheeses like Parmesan are considered safe. The CDC lists pasteurized hard cheeses as a safer choice, and the UK's NHS says hard cheese is fine even when made from unpasteurized milk. Real Parmigiano-Reggiano is always made with raw milk, so if you follow US advice, pick a parmesan labeled pasteurized."}, {"question": "Why is queso fresco a problem even when pasteurized?", "answer": "Both the FDA and CDC say to avoid unheated queso fresco-type cheeses even when they're made with pasteurized milk. These fresh, moist cheeses can pick up Listeria during cheesemaking after the milk is pasteurized, so heat them until steaming hot."}]"
+excerpt: "Most cheese made with pasteurized milk is fine in pregnancy, including cheddar, string cheese, mozzarella, feta and Boursin. Brie and blue need baking, and raw-milk and queso fresco-type cheeses need heating. 40 cheeses checked, two sources each."
+description: "Most cheese made with pasteurized milk is fine in pregnancy, including cheddar, string cheese, mozzarella, feta and Boursin. Brie and blue need baking, and raw-milk and queso fresco-type cheeses need heating. 40 cheeses checked, two sources each."
+meta_description: "Can you eat Boursin, string cheese, Brie or Grana Padano while pregnant? 40 cheeses checked against CDC, FDA and NHS advice, with two sources each."
+faq: "[{"question": "Can I eat Boursin while pregnant?", "answer": "Generally yes. Boursin says its main flavors are made with pasteurized milk, and FDA rates pasteurized cheese lower risk. Check that the label says pasteurized; Boursin also suggests checking with your doctor or midwife."}, {"question": "Can you eat string cheese while pregnant?", "answer": "Yes, if it's pasteurized. The CDC and FoodSafety.gov both name string cheese made with pasteurized milk as a safer choice."}, {"question": "Can you eat Asiago while pregnant?", "answer": "Yes, if it's pasteurized. FoodSafety.gov names pasteurized Asiago among safe hard cheeses, and the CDC lists pasteurized hard cheeses as safer choices."}, {"question": "Is Grana Padano safe during pregnancy?", "answer": "Not cold under US advice. Grana Padano is always made with raw milk, and US agencies say to avoid raw-milk cheese unless it's heated until steaming hot. UK advice allows hard cheeses cold."}, {"question": "Is Brie safe during pregnancy?", "answer": "Bake it first. The CDC says pasteurized soft cheeses like Brie should be heated to 165°F or until steaming hot, and the NHS says to cook Brie until steaming. Baked Brie fits both."}, {"question": "Is Parmesan safe during pregnancy?", "answer": "Pasteurized parmesan is on the CDC and FoodSafety.gov safer lists. Real Parmigiano-Reggiano is always raw milk, so under US advice heat it, such as grated over hot pasta."}, {"question": "Why is queso fresco a problem even when pasteurized?", "answer": "The FDA and CDC both say to avoid unheated queso fresco-type cheeses even when they're made with pasteurized milk. Heat them to 165°F or until steaming hot."}, {"question": "Is feta safe during pregnancy?", "answer": "Yes, if it's pasteurized. The CDC and FoodSafety.gov both name pasteurized feta as a safer choice."}]"
 slug: "cheese-safe-during-pregnancy"
-tags: "["cheese safe during pregnancy", "pregnancy safe cheese", "can you eat brie while pregnant", "pasteurized cheese pregnancy", "pregnancy cheese list", "pregnancy safe charcuterie board"]"
+tags: "["cheese safe during pregnancy", "pregnancy safe cheese", "can i eat boursin while pregnant", "string cheese pregnancy", "can you eat brie while pregnant", "grana padano pregnancy", "pasteurized cheese pregnancy"]"
 ---
 
-# Which Cheeses Are Safe During Pregnancy? A List for Your Cheese Board
+# Which Cheeses Are Safe During Pregnancy? 40 Cheeses Checked
 
-> **Quick Answer:** In the US, **pasteurized cheese is generally safe**: cheddar, Parmesan, Swiss, mozzarella, feta and cream cheese. **Avoid raw-milk cheese and queso fresco** unless heated until steaming. **String cheese, Boursin and cream cheese are made with pasteurized milk, so they are generally considered safe.** Check labels and ask your doctor if unsure.
+> **Quick Answer:** Cheese made with **pasteurized milk** is generally safe cold: cheddar, Parmesan, Asiago, Swiss, mozzarella, **string cheese**, feta, cream cheese and **Boursin**. **Bake Brie, Camembert and soft blue cheese** until steaming. **Heat raw-milk cheese** (including Parmigiano-Reggiano and Grana Padano) and **queso fresco** to 165°F.
 
-*This is general food-safety information from US and UK health agencies, not medical advice. Your doctor or midwife knows your situation.*
+*This is food-safety information from US and UK health agencies, not medical advice. Your doctor or midwife knows your pregnancy. Last reviewed December 6, 2026; every verdict cites two sources where two exist.*
 
-## Why cheese matters in pregnancy: Listeria
+## The most-asked cheeses
 
-The concern is *Listeria*, a bacterium that's rare but more dangerous in pregnancy. Pasteurizing milk kills it, which is why the rules center on pasteurized versus raw milk. ([FDA](https://www.fda.gov/food/health-educators/listeria-food-safety-moms-be))
+- **Boursin:** generally safe. Boursin says its main flavors use pasteurized milk, and FDA rates pasteurized cheese lower risk. Boursin also suggests checking with your doctor. ([Boursin](https://www.boursin.co.uk/?p=5), [FDA](https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-know-about-preventing-listeria-infections))
+- **String cheese:** safe if pasteurized. Both agencies name it. ([CDC](https://www.cdc.gov/listeria/prevention/index.html), [FoodSafety.gov](https://www.foodsafety.gov/people-at-risk/pregnant-women))
+- **Asiago:** safe if pasteurized. ([FoodSafety.gov](https://www.foodsafety.gov/people-at-risk/pregnant-women), [CDC](https://www.cdc.gov/listeria/prevention/index.html))
+- **Feta and mozzarella:** safe if pasteurized. ([CDC](https://www.cdc.gov/listeria/prevention/index.html), [FoodSafety.gov](https://www.foodsafety.gov/people-at-risk/pregnant-women))
+- **Brie and Camembert:** bake them first. ([CDC](https://www.cdc.gov/listeria/pdf/protect-your-pregnancy-h.pdf), [NHS](https://www.nhs.uk/pregnancy/keeping-well/foods-to-avoid/))
+- **Parmigiano-Reggiano and Grana Padano:** always raw milk, so heat them under US advice. ([Parmigiano Reggiano Consortium](https://www.parmigianoreggiano.com/news/parmesan-has-nothing-to-share-with-the-traceability-of-the-king-of-cheeses-parmigiano-reggiano-pdo), [Grana Padano Consortium](https://www.granapadano.it/en-en/the-art-of-craftsmanship/the-pdo/how-is-grana-padano-cheese-produced/))
+- **Queso fresco:** heat it even when pasteurized. ([FDA](https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-know-about-preventing-listeria-infections), [CDC](https://www.cdc.gov/listeria/prevention/index.html))
 
-## What US health agencies say
+## Why cheese matters in pregnancy
 
-- **Choose:** cheese made with pasteurized milk, including hard cheeses like Asiago, cheddar, Parmesan and Swiss, and soft cheeses like cottage cheese, cream cheese, string cheese, feta and mozzarella. ([CDC](https://www.cdc.gov/listeria/prevention/index.html))
-- **Avoid:** any cheese made with raw milk, and queso fresco, queso blanco and requesón, even when made with pasteurized milk, unless heated until steaming hot. ([FDA](https://www.fda.gov/food/health-educators/listeria-food-safety-moms-be), [CDC](https://www.cdc.gov/listeria/prevention/index.html))
+The concern is *Listeria*. The FDA says pregnant women are about 10 times more likely than other healthy adults to get listeriosis, which can cause miscarriage or stillbirth. Pasteurizing milk kills it, so the rules center on pasteurized versus raw milk. ([FDA](https://www.fda.gov/food/health-educators/listeria-food-safety-moms-be), [CDC](https://www.cdc.gov/listeria/prevention/index.html))
 
-## What UK advice says (stricter on soft cheese)
+## Every cheese, checked
 
-The NHS agrees that hard cheeses are fine, even unpasteurized ones, and that pasteurized soft cheeses like mozzarella, feta, cream cheese, ricotta, halloumi and goat's cheese without a white rind are fine. But it says **mold-ripened soft cheeses with a white rind** (brie, Camembert, rinded goat's cheese) and **soft blue cheeses** (gorgonzola, Danish blue, Roquefort) should be eaten **only when cooked until steaming hot**, pasteurized or not. ([NHS](https://www.nhs.uk/pregnancy/keeping-well/foods-to-avoid/))
+The full chart of meats, seafood and spreads is in [can you eat charcuterie while pregnant?](/blog/can-you-eat-charcuterie-while-pregnant/)
 
-If you want the most cautious approach, follow the UK advice for brie and blue cheese.
-
-## Cheese-by-cheese list for a board
-
-| Cheese | US guidance (pasteurized) | UK guidance | Notes |
+| Cheese | Verdict | What to do | Sources |
 |---|---|---|---|
-| Cheddar | Safe | Safe | Aged cheddar is a great board anchor |
-| Parmesan (US, pasteurized) | Safe | Safe | Check the label says pasteurized |
-| Parmigiano-Reggiano, Grana Padano | Avoid unless heated (always raw milk) | Safe (hard cheese) | US advice is stricter here |
-| Gouda, aged Gouda | Safe | Safe | |
-| Swiss (pasteurized) | Safe | Safe | Hard cheese |
-| Comté, traditional Gruyère | Avoid unless heated (raw milk) | Safe (hard cheese) | US advice is stricter here |
-| Manchego | Safe if pasteurized | Safe | Some Manchego is raw milk; the NHS still counts it as hard cheese |
-| Provolone, Havarti, Monterey Jack, pepper jack | Safe | Safe | |
-| Fresh mozzarella, burrata | Safe | Safe | Check the label says pasteurized |
-| Feta | Safe | Safe | |
-| Fresh goat cheese (no rind) | Safe | Safe | |
-| Cream cheese, Boursin, ricotta, cottage cheese | Safe | Safe | |
-| Brie, Camembert, triple-crème | Safe if pasteurized | Cook until steaming hot | Baked brie fits both |
-| Soft blue: gorgonzola, Roquefort, Danish blue | Safe if pasteurized | Cook until steaming hot | Roquefort is traditionally raw milk |
-| Queso fresco, queso blanco, panela-style | Heat until steaming hot | Not covered the same way | Agencies say heat it even when pasteurized |
-| Any raw-milk cheese (except hard cheese in the UK) | Avoid unless heated | Cook soft ones | Read the label |
+| [Cheddar, aged cheddar](/ingredients/aged-cheddar/) | **Safe if pasteurized** | Hard cheese. Fine cold when the label says pasteurized. | [CDC](https://www.cdc.gov/listeria/prevention/index.html), [FoodSafety.gov](https://www.foodsafety.gov/people-at-risk/pregnant-women) |
+| Parmesan (pasteurized, US-style) | **Safe if pasteurized** | Fine when the label says pasteurized. Real Parmigiano-Reggiano is different: see below. | [CDC](https://www.cdc.gov/listeria/prevention/index.html), [FoodSafety.gov](https://www.foodsafety.gov/people-at-risk/pregnant-women) |
+| [Asiago](/ingredients/asiago/) | **Safe if pasteurized** | Hard cheese. Check the label for pasteurized milk. | [FoodSafety.gov](https://www.foodsafety.gov/people-at-risk/pregnant-women), [CDC](https://www.cdc.gov/listeria/prevention/index.html) |
+| [Swiss, Emmental](/ingredients/swiss-cheese/) | **Safe if pasteurized** | Hard cheese. Check the label for pasteurized milk. | [FoodSafety.gov](https://www.foodsafety.gov/people-at-risk/pregnant-women), [CDC](https://www.cdc.gov/listeria/prevention/index.html) |
+| [Gouda, aged Gouda](/ingredients/aged-gouda/) | **Safe if pasteurized** | Hard cheese. Check the label for pasteurized milk. | [CDC](https://www.cdc.gov/listeria/prevention/index.html), [FoodSafety.gov](https://www.foodsafety.gov/people-at-risk/pregnant-women) |
+| [Manchego](/ingredients/manchego/) | **Safe if pasteurized** | Sold both raw and pasteurized, so read the label. Raw-milk Manchego: heat it first. | [CDC](https://www.cdc.gov/listeria/prevention/index.html), [FoodSafety.gov](https://www.foodsafety.gov/people-at-risk/pregnant-women) |
+| [Mozzarella, fresh mozzarella](/ingredients/fresh-mozzarella/) | **Safe if pasteurized** | Named as a safer choice when pasteurized. | [CDC](https://www.cdc.gov/listeria/prevention/index.html), [FoodSafety.gov](https://www.foodsafety.gov/people-at-risk/pregnant-women) |
+| String cheese | **Safe if pasteurized** | Named as a safer choice when pasteurized. | [CDC](https://www.cdc.gov/listeria/prevention/index.html), [FoodSafety.gov](https://www.foodsafety.gov/people-at-risk/pregnant-women) |
+| [Feta](/ingredients/feta/) | **Safe if pasteurized** | Named as a safer choice when pasteurized. | [CDC](https://www.cdc.gov/listeria/prevention/index.html), [FoodSafety.gov](https://www.foodsafety.gov/people-at-risk/pregnant-women) |
+| Cream cheese | **Safe if pasteurized** | Named as a safer choice when pasteurized. | [CDC](https://www.cdc.gov/listeria/prevention/index.html), [FoodSafety.gov](https://www.foodsafety.gov/people-at-risk/pregnant-women) |
+| Cottage cheese | **Safe if pasteurized** | Named as a safer choice when pasteurized. | [CDC](https://www.cdc.gov/listeria/prevention/index.html), [FoodSafety.gov](https://www.foodsafety.gov/people-at-risk/pregnant-women) |
+| [Ricotta](/ingredients/ricotta/) | **Safe if pasteurized** | FDA's pasteurized-cheese rule covers it; the NHS lists pasteurized ricotta as safe. | [FDA](https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-know-about-preventing-listeria-infections), [NHS](https://www.nhs.uk/pregnancy/keeping-well/foods-to-avoid/) |
+| [Fresh goat cheese (no rind)](/ingredients/fresh-chevre/) | **Safe if pasteurized** | FDA's pasteurized rule covers it; the NHS lists goat cheese without a white rind as safe. | [FDA](https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-know-about-preventing-listeria-infections), [NHS](https://www.nhs.uk/pregnancy/keeping-well/foods-to-avoid/) |
+| [Halloumi](/ingredients/halloumi/) | **Safe if pasteurized** | FDA's pasteurized rule covers it; the NHS lists pasteurized halloumi as safe. Searing it is even better. | [FDA](https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-know-about-preventing-listeria-infections), [NHS](https://www.nhs.uk/pregnancy/keeping-well/foods-to-avoid/) |
+| Boursin | **Safe if pasteurized** | Boursin says its main flavors use pasteurized milk; FDA rates pasteurized cheese lower risk. Boursin also tells pregnant buyers to check with their doctor. | [Boursin](https://www.boursin.co.uk/?p=5), [FDA](https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-know-about-preventing-listeria-infections) |
+| [Burrata](/ingredients/burrata/) | **Safe if pasteurized** | Fresh mozzarella filled with cream. FDA's pasteurized rule covers it, and the NHS lists pasteurized burrata as safe. | [FDA](https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-know-about-preventing-listeria-infections), [NHS](https://www.nhs.uk/pregnancy/keeping-well/foods-to-avoid/) |
+| [Mascarpone](/ingredients/mascarpone/) | **Safe if pasteurized** | FDA's pasteurized rule covers it, and the NHS lists pasteurized mascarpone as safe. | [FDA](https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-know-about-preventing-listeria-infections), [NHS](https://www.nhs.uk/pregnancy/keeping-well/foods-to-avoid/) |
+| Havarti, Monterey Jack, pepper jack, provolone, Colby, fontina | **Safe if pasteurized** | Semi-soft cheeses. Fall under FDA's pasteurized rule; CDC's list doesn't name them. | [FDA](https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-know-about-preventing-listeria-infections), [FDA](https://www.fda.gov/food/health-educators/listeria-food-safety-moms-be) |
+| Brie, Camembert, triple-crème | **Heat it first** | Bake until steaming hot, like baked Brie. CDC says heat pasteurized soft cheeses like Brie; the NHS says cook them. | [CDC](https://www.cdc.gov/listeria/pdf/protect-your-pregnancy-h.pdf), [NHS](https://www.nhs.uk/pregnancy/keeping-well/foods-to-avoid/) |
+| Goat cheese with a white rind | **Heat it first** | Cook until steaming hot. | [NHS](https://www.nhs.uk/pregnancy/keeping-well/foods-to-avoid/), [CDC](https://www.cdc.gov/listeria/pdf/protect-your-pregnancy-h.pdf) |
+| [Soft blue cheese (Gorgonzola, Danish blue)](/ingredients/gorgonzola/) | **Heat it first** | Cook until steaming hot, such as melted into a sauce. | [NHS](https://www.nhs.uk/pregnancy/keeping-well/foods-to-avoid/), [CDC](https://www.cdc.gov/listeria/pdf/protect-your-pregnancy-h.pdf) |
+| [Parmigiano-Reggiano](/ingredients/parmigiano-reggiano/) | **Heat it first** | Always made with raw milk, so US advice says heat it (grated on hot pasta works). UK advice allows hard cheese cold. | [Parmigiano Reggiano Consortium](https://www.parmigianoreggiano.com/news/parmesan-has-nothing-to-share-with-the-traceability-of-the-king-of-cheeses-parmigiano-reggiano-pdo), [CDC](https://www.cdc.gov/listeria/prevention/index.html) |
+| [Grana Padano](/ingredients/grana-padano/) | **Heat it first** | Always made with raw milk. Heat it, or swap in a pasteurized parmesan. | [Grana Padano Consortium](https://www.granapadano.it/en-en/the-art-of-craftsmanship/the-pdo/how-is-grana-padano-cheese-produced/), [CDC](https://www.cdc.gov/listeria/prevention/index.html) |
+| [Gruyère AOP (Swiss)](/ingredients/gruyere/) | **Heat it first** | Made only with raw milk. Melt it (fondue, gratin) or buy a pasteurized Gruyère-style cheese. | [Interprofession du Gruyère](https://gruyere.com/en/characteristics), [FoodSafety.gov](https://www.foodsafety.gov/people-at-risk/pregnant-women) |
+| [Comté](/ingredients/comte/) | **Heat it first** | Made only with raw milk. Melt it or choose a pasteurized alpine cheese. | [INAO](https://inao.gouv.fr/node/5003/printable/pdf), [FoodSafety.gov](https://www.foodsafety.gov/people-at-risk/pregnant-women) |
+| [Roquefort](/ingredients/roquefort/) | **Heat it first** | Made only with raw sheep's milk. Cook it into something hot or skip it. | [INAO](https://www.inao.gouv.fr/node/38427/printable/pdf), [FDA](https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-know-about-preventing-listeria-infections) |
+| Any cheese labeled raw milk or lait cru | **Heat it first** | Avoid cold. Fine heated to 165°F or steaming hot. | [CDC](https://www.cdc.gov/listeria/prevention/index.html), [FDA](https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-know-about-preventing-listeria-infections) |
+| Cheese sliced at the deli counter | **Heat it first** | Heat to 165°F or steaming hot, or buy sealed packages instead. | [CDC](https://www.cdc.gov/listeria/pdf/protect-your-pregnancy-h.pdf), [Minnesota Dept. of Health](https://www.web.health.state.mn.us/diseases/listeriosis/listeria.pdf) |
+| [Queso fresco, queso blanco, requesón](/ingredients/queso-fresco/) | **Heat it first** | Avoid cold even when pasteurized. Fine heated to 165°F or steaming hot. | [FDA](https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-know-about-preventing-listeria-infections), [CDC](https://www.cdc.gov/listeria/prevention/index.html) |
+| Panela | **Heat it first** | A fresh, unaged cheese similar to queso fresco, which agencies say to heat even when pasteurized. | [FoodSafety.gov](https://www.foodsafety.gov/people-at-risk/pregnant-women), [FDA](https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-know-about-preventing-listeria-infections) |
+| [Cotija](/ingredients/cotija/) | **Heat it first** | Not on FDA's queso fresco list by name, but linked to a 2024 Listeria outbreak with queso fresco. Heat it to be cautious. | [CDC](https://www.cdc.gov/listeria/outbreaks/cheese-02-24/index.html), [FDA](https://www.fda.gov/food/outbreaks-foodborne-illness/outbreak-investigation-listeria-monocytogenes-queso-fresco-and-cotija-cheese-february-2024) |
+
+The semi-soft group (Havarti, Monterey Jack, pepper jack, provolone, Colby, fontina) is covered by FDA's rule that pasteurized cheese is lower risk. The CDC's list doesn't name them, so we cite two FDA pages there.
+
+## Where US and UK advice differ
+
+| Cheese | US (CDC, FDA, FoodSafety.gov) | UK (NHS) | Our verdict |
+|---|---|---|---|
+| Raw-milk hard cheese (Parmigiano-Reggiano, Comté) | Avoid unless heated | Safe cold | Heat it first |
+| Pasteurized Brie, Camembert | FDA: lower risk. CDC: heat it | Cook until steaming | Heat it first |
+| Soft blue (Gorgonzola) | Heat soft cheeses (CDC) | Cook until steaming | Heat it first |
+
+When the agencies disagree, we use the stricter advice. If your provider follows UK guidance, hard cheeses are fine cold. ([NHS](https://www.nhs.uk/pregnancy/keeping-well/foods-to-avoid/), [CDC](https://www.cdc.gov/listeria/prevention/index.html))
 
 ## How to read a cheese label
 
-- Look for **"made with pasteurized milk"** on the label or ask at the cheese counter.
-- **"Raw milk"** or **"lait cru"** means unpasteurized.
-- Imported specialty cheeses are more likely to be raw milk, so check them carefully.
+- Look for **"made with pasteurized milk."**
+- **"Raw milk," "unpasteurized"** or **"lait cru"** means it isn't pasteurized.
+- Some famous cheeses are raw milk by law: Parmigiano-Reggiano, Grana Padano, Swiss Gruyère AOP, Comté and Roquefort. ([Parmigiano Reggiano Consortium](https://www.parmigianoreggiano.com/news/parmesan-has-nothing-to-share-with-the-traceability-of-the-king-of-cheeses-parmigiano-reggiano-pdo), [Grana Padano Consortium](https://www.granapadano.it/en-en/the-art-of-craftsmanship/the-pdo/how-is-grana-padano-cheese-produced/), [Interprofession du Gruyère](https://gruyere.com/en/characteristics), [INAO](https://inao.gouv.fr/node/5003/printable/pdf), [INAO](https://www.inao.gouv.fr/node/38427/printable/pdf))
+- Buy sealed packages over cheese sliced at the deli counter, or heat deli-sliced cheese. ([CDC](https://www.cdc.gov/listeria/pdf/protect-your-pregnancy-h.pdf), [Minnesota Dept. of Health](https://www.web.health.state.mn.us/diseases/listeriosis/listeria.pdf))
 
 ## Putting these cheeses on a board
 
-Build it around hard cheese and pasteurized soft cheese: an aged cheddar, a pasteurized parmesan, a Gouda and a log of fresh goat cheese. For a soft, gooey centerpiece that fits both US and UK advice, serve [baked brie](/blog/baked-brie-recipe/) hot from the oven. This page covers cheese only. For the whole board, meats included, see [can you eat charcuterie while pregnant](/blog/pregnancy-safe-charcuterie-board/): it covers prosciutto crisps, the other swaps and a full board for 8, and [can you eat prosciutto while pregnant](/blog/can-you-eat-prosciutto-while-pregnant/) explains the meat side.
+Build the cold side around pasteurized hard cheese and pasteurized soft cheese: an aged cheddar, a pasteurized parmesan, a Gouda and fresh mozzarella or whipped feta. For a soft, gooey centerpiece that fits US and UK advice, serve [baked Brie](/blog/baked-brie-recipe/) hot from the oven. The full plan, meats included, is in our [pregnancy-safe charcuterie board](/blog/pregnancy-safe-charcuterie-board/).
 
 ## Related Reading
 
+- [Can You Eat Charcuterie While Pregnant? (all 51 foods)](/blog/can-you-eat-charcuterie-while-pregnant/)
 - [Pregnancy-Safe Charcuterie Board](/blog/pregnancy-safe-charcuterie-board/)
-- [Can You Eat Brie Rind?](/blog/can-you-eat-brie-rind/)
+- [Can You Eat Prosciutto While Pregnant?](/blog/can-you-eat-prosciutto-while-pregnant/)
+- [Baby Shower Charcuterie Board](/blog/charcuterie-board-baby-shower/)
 - [Burrata vs. Mozzarella](/blog/burrata-vs-mozzarella/)
-- [Charcuterie Board for a Baby Shower](/blog/charcuterie-board-baby-shower/)
-- [Cheeses From Mild to Strong](/blog/cheeses-from-mild-to-strong/)
 
 ## Sources
 
-- [FDA: Listeria and Food Safety for Moms-to-Be](https://www.fda.gov/food/health-educators/listeria-food-safety-moms-be)
 - [CDC: Preventing Listeria infection](https://www.cdc.gov/listeria/prevention/index.html)
+- [CDC: Protect your pregnancy from Listeria (PDF)](https://www.cdc.gov/listeria/pdf/protect-your-pregnancy-h.pdf)
+- [FDA: Preventing Listeria infections](https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-know-about-preventing-listeria-infections)
+- [FDA: Listeria and food safety for moms-to-be](https://www.fda.gov/food/health-educators/listeria-food-safety-moms-be)
+- [FoodSafety.gov: Pregnant women](https://www.foodsafety.gov/people-at-risk/pregnant-women)
 - [NHS: Foods to avoid in pregnancy](https://www.nhs.uk/pregnancy/keeping-well/foods-to-avoid/)
+- [Minnesota Dept. of Health: Listeria fact sheet (PDF)](https://www.web.health.state.mn.us/diseases/listeriosis/listeria.pdf)
+- [Parmigiano Reggiano Consortium: production rules](https://www.parmigianoreggiano.com/news/parmesan-has-nothing-to-share-with-the-traceability-of-the-king-of-cheeses-parmigiano-reggiano-pdo)
+- [Grana Padano Consortium: how it's made](https://www.granapadano.it/en-en/the-art-of-craftsmanship/the-pdo/how-is-grana-padano-cheese-produced/)
+- [Interprofession du Gruyère: characteristics](https://gruyere.com/en/characteristics)
+- [INAO: Comté AOP](https://inao.gouv.fr/node/5003/printable/pdf)
+- [INAO: Roquefort AOP](https://www.inao.gouv.fr/node/38427/printable/pdf)
+- [Boursin: FAQ (pasteurized milk)](https://www.boursin.co.uk/?p=5)
+- [CDC: Listeria outbreak, queso fresco and cotija (2024)](https://www.cdc.gov/listeria/outbreaks/cheese-02-24/index.html)
+- [FDA: Outbreak investigation, queso fresco and cotija (2024)](https://www.fda.gov/food/outbreaks-foodborne-illness/outbreak-investigation-listeria-monocytogenes-queso-fresco-and-cotija-cheese-february-2024)
 
 ## FAQ
 
-**What cheeses are safe during pregnancy?**
+**Can I eat Boursin while pregnant?**
 
-In the US, cheese made with pasteurized milk is generally considered safe, including cheddar, Parmesan, Swiss, Gouda, mozzarella, feta, cream cheese, cottage cheese and string cheese. The exception is queso fresco-type cheese, which should be heated until steaming hot.
+Generally yes. Boursin says its main flavors are made with pasteurized milk, and FDA rates pasteurized cheese lower risk. Check that the label says pasteurized; Boursin also suggests checking with your doctor or midwife.
 
-**Can I eat brie while pregnant?**
+**Can you eat string cheese while pregnant?**
 
-US agencies treat pasteurized brie like other pasteurized cheese. UK advice is stricter: eat brie, Camembert and other white-rind cheeses only cooked until steaming hot, like baked brie. Ask your doctor which advice to follow.
+Yes, if it's pasteurized. The CDC and FoodSafety.gov both name string cheese made with pasteurized milk as a safer choice.
 
-**Is blue cheese safe during pregnancy?**
+**Can you eat Asiago while pregnant?**
 
-Pasteurized blue cheese falls under the US pasteurized-cheese guidance. The UK says soft blue cheeses such as gorgonzola and Danish blue should be cooked until steaming hot.
+Yes, if it's pasteurized. FoodSafety.gov names pasteurized Asiago among safe hard cheeses, and the CDC lists pasteurized hard cheeses as safer choices.
+
+**Is Grana Padano safe during pregnancy?**
+
+Not cold under US advice. Grana Padano is always made with raw milk, and US agencies say to avoid raw-milk cheese unless it's heated until steaming hot. UK advice allows hard cheeses cold.
+
+**Is Brie safe during pregnancy?**
+
+Bake it first. The CDC says pasteurized soft cheeses like Brie should be heated to 165°F or until steaming hot, and the NHS says to cook Brie until steaming. Baked Brie fits both.
 
 **Is Parmesan safe during pregnancy?**
 
-Yes. Hard cheeses like Parmesan are considered safe. The CDC lists pasteurized hard cheeses as a safer choice, and the UK's NHS says hard cheese is fine even when made from unpasteurized milk. Real Parmigiano-Reggiano is always made with raw milk, so if you follow US advice, pick a parmesan labeled pasteurized.
+Pasteurized parmesan is on the CDC and FoodSafety.gov safer lists. Real Parmigiano-Reggiano is always raw milk, so under US advice heat it, such as grated over hot pasta.
 
 **Why is queso fresco a problem even when pasteurized?**
 
-Both the FDA and CDC say to avoid unheated queso fresco-type cheeses even when they're made with pasteurized milk. These fresh, moist cheeses can pick up Listeria during cheesemaking after the milk is pasteurized, so heat them until steaming hot.
+The FDA and CDC both say to avoid unheated queso fresco-type cheeses even when they're made with pasteurized milk. Heat them to 165°F or until steaming hot.
+
+**Is feta safe during pregnancy?**
+
+Yes, if it's pasteurized. The CDC and FoodSafety.gov both name pasteurized feta as a safer choice.

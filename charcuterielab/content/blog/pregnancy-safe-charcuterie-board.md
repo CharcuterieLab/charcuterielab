@@ -1,167 +1,136 @@
 ---
-title: "Can You Eat Charcuterie While Pregnant? A Pregnancy-Safe Board Guide"
-seo_title: "Can You Eat Charcuterie While Pregnant? A Safe Board for 8"
+title: "Pregnancy-Safe Charcuterie Board: What to Buy, What to Heat, Boards for 4, 8 and 12"
+seo_title: "Pregnancy-Safe Charcuterie Board: Shopping List for 4, 8, 12"
 date: "2026-10-08"
+updated: "2026-12-06"
 image: "/images/pregnancy-safe-charcuterie-board.jpg"
-excerpt: "What the CDC and the NHS say about salami, prosciutto, brie, blue cheese, smoked salmon and pâté during pregnancy, which cheeses are made with raw milk, and how to build a charcuterie board a pregnant guest can eat all of."
-description: "Cold cured meat is on the CDC list, but you don't have to skip the board. What's safe, what to heat, 4 crispy swaps and a full pregnancy-safe board for 8."
-faq: "[{"question": "Can you eat salami while pregnant?", "answer": "Not cold. The CDC advises pregnant people to avoid unheated deli meats and fermented or dry sausages such as salami and pepperoni, and to eat them only reheated to 165°F or until steaming hot. Baked pepperoni chips and pan-crisped salami are easy ways to keep them on the board."}, {"question": "Is prosciutto safe to eat when pregnant?", "answer": "Cold prosciutto is a cured, ready-to-eat meat, so US and UK guidance both say to heat it until steaming hot first. Baking slices into prosciutto crisps at 400°F for 10 to 12 minutes is the simplest way to serve it."}, {"question": "Can pregnant women eat brie?", "answer": "Guidance differs. The CDC focuses on avoiding cheese made with raw milk and queso fresco-type cheeses, and pasteurized brie is widely sold in the US. The NHS says brie, camembert and other white-rind cheeses should be cooked thoroughly. Baked brie served steaming hot meets both, and it is worth asking your own doctor or midwife."}, {"question": "What cheeses are safe during pregnancy?", "answer": "Pasteurized hard and semi-firm cheeses such as cheddar and gouda, and pasteurized cream cheese, mozzarella, feta, string cheese and cottage cheese. Check the label for made with pasteurized milk, because Parmigiano-Reggiano, Comté, traditional Gruyère and some Manchego are made with raw milk."}, {"question": "What can a pregnant person eat on a charcuterie board?", "answer": "Pasteurized cheddar, gouda, mozzarella and whipped feta, prosciutto crisps and pepperoni chips cooked until hot, baked brie, washed fruit, crackers, nuts, honey, olives, pickles, hummus and dark chocolate. Keep any cold cured meat on a separate plate with its own utensils."}]"
+excerpt: "A charcuterie board a pregnant guest can eat all of: pasteurized cheeses, cured meats turned into hot crisps and chips, baked Brie, and shopping lists for 4, 8 and 12. Every rule cites the CDC, FDA or NHS."
+description: "A charcuterie board a pregnant guest can eat all of: pasteurized cheeses, cured meats turned into hot crisps and chips, baked Brie, and shopping lists for 4, 8 and 12. Every rule cites the CDC, FDA or NHS."
+meta_description: "A pregnancy-safe charcuterie board: pasteurized cheese, prosciutto crisps, pepperoni chips and baked Brie, with shopping lists for 4, 8 and 12 guests."
+faq: "[{"question": "What can a pregnant woman eat on a charcuterie board?", "answer": "Pasteurized cheeses like cheddar, Gouda, mozzarella and feta; cured meats heated until steaming hot, such as prosciutto crisps and pepperoni chips; baked Brie; and crackers, washed fruit, nuts and other extras."}, {"question": "Can you eat salami while pregnant?", "answer": "Not cold. US agencies say fermented or dry sausages like salami should be reheated to 165°F or until steaming hot. Pan-crisped salami works on a board."}, {"question": "Can a pregnant guest eat from a regular charcuterie board?", "answer": "It's safer to make her a separate plate. Shared knives and cold meat touching cheese can move bacteria between foods."}, {"question": "How long can a pregnancy-safe board sit out?", "answer": "No more than 2 hours, or 1 hour above 90°F, the standard limit for perishable food. The CDC gives cut melon the same limit."}, {"question": "Is a charcuterie board safe for a baby shower?", "answer": "Yes, if you follow the same swaps: pasteurized cheese, heated meats, baked Brie, and no refrigerated pâté or cold smoked salmon."}]"
 slug: "pregnancy-safe-charcuterie-board"
-updated: "2026-10-20"
-tags: "["charcuterie while pregnant", "pregnancy safe charcuterie", "pregnancy safe cheese", "baby shower food", "food safety"]"
+tags: "["pregnancy safe charcuterie board", "charcuterie board for pregnant guest", "baby shower charcuterie", "pregnant charcuterie", "prosciutto crisps", "pepperoni chips"]"
 ---
 
-# Can You Eat Charcuterie While Pregnant? A Pregnancy-Safe Board Guide
+# Pregnancy-Safe Charcuterie Board: What to Buy, What to Heat, Boards for 4, 8 and 12
 
-> **Quick Answer:** Not as usually served. Skip **cold cured meat** (unless heated until steaming), **raw-milk cheese**, **refrigerated pâté** and **smoked salmon**. Swap in **prosciutto crisps, pepperoni chips and baked brie**, and use **pasteurized** cheese.
+> **Quick Answer:** Use **pasteurized cheese**, turn cured meats into **hot crisps and chips** (prosciutto crisps, pepperoni chips, pan-crisped salami), serve **baked Brie**, and leave off refrigerated pâté and cold smoked salmon. Shopping lists for 4, 8 and 12 are below.
 
 :::html
-<div class="sk-top"><p class="sk-top-label">The short version</p>
-<div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Fine as is</p><span class="sk-top-name">Pasteurized cheese, fruit and extras</span><p class="sk-top-line">Pasteurized cheddar, gouda, mozzarella and feta; washed fruit, crackers, nuts, honey, olives, pickles, hummus, dark chocolate.</p></div><div class="sk-top-buy"><span class="sk-price">Check "pasteurized"</span></div></div>
-<div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Heat first</p><span class="sk-top-name">Cured meats and brie</span><p class="sk-top-line">Salami, pepperoni, prosciutto and chorizo until steaming hot (165°F): crisps, chips or pan-crisped. Brie baked and served hot.</p></div><div class="sk-top-buy"><span class="sk-price"><a href="#swaps">See the swaps</a></span></div></div>
-<div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Skip</p><span class="sk-top-name">Raw-milk cheese and cold spreads</span><p class="sk-top-line">Raw-milk cheese, refrigerated pâté and refrigerated smoked salmon. In the US, queso fresco-style cheeses unless heated.</p></div><div class="sk-top-buy"><span class="sk-price"><a href="#raw-milk">Which cheeses</a></span></div></div>
-</div>
-<nav class="sk-jump" aria-label="On this page"><a href="#safe">Safe or swap: the table</a><a href="#raw-milk">Raw-milk cheeses</a><a href="#swaps">The swaps</a><a href="#board-for-8">A board for 8</a><a href="#hosting">Hosting tips</a><a href="#faq">FAQ</a></nav>
+<nav class="sk-jump" aria-label="On this page"><a href="#rules">The 3 rules</a><a href="#swaps">The warm swaps</a><a href="#shopping">Shopping lists</a><a href="#hosting">Hosting tips</a><a href="#faq">FAQ</a></nav>
 :::
 
-Most of a board is already fine, and the rest has easy swaps. Here's what the CDC and NHS say.
+*This is food-safety information from US and UK health agencies, not medical advice. Your doctor or midwife knows your pregnancy. Last reviewed December 6, 2026; every verdict cites two sources where two exist.*
 
-*This is general food-safety information, not medical advice. Guidance differs by country and changes over time, so check with your own doctor or midwife.*
-
-## Why charcuterie is on the pregnancy list
-
-There are two concerns, and both are about bacteria or parasites in food that isn't cooked:
-
-- **Listeria.** It can grow at fridge temperature and is found in ready-to-eat foods such as deli meats, refrigerated pâté, refrigerated smoked fish and some soft cheeses. Pregnant people are much more likely to get sick from it, and it can cause miscarriage or stillbirth. This is the main reason behind the [CDC's guidance](https://www.cdc.gov/listeria/prevention/index.html).
-- **Toxoplasmosis.** The [NHS](https://www.nhs.uk/pregnancy/keeping-well/foods-to-avoid/) also notes that cold cured meats carry a small risk of toxoplasmosis, a parasite that can harm a baby.
-
-Heat kills both. That's why the rule for meat is "steaming hot," not "never."
+Most of a board is already fine, and the rest has easy swaps. For any single food, search the chart in [can you eat charcuterie while pregnant?](/blog/can-you-eat-charcuterie-while-pregnant/)
 
 :::html
-<h2 id="safe">What's safe and what to swap</h2>
+<h2 id="rules">The 3 rules</h2>
 :::
 
-| Food | US (CDC) | UK (NHS) | Pregnancy-safe swap |
-|---|---|---|---|
-| Salami, pepperoni, chorizo and other dry sausages | Avoid unless heated to 165°F or steaming hot | Cook until steaming hot | Pepperoni chips, pan-crisped salami or chorizo |
-| Prosciutto, coppa, ham and other cured or deli meats | Avoid unless heated to 165°F or steaming hot | Cook until steaming hot | Prosciutto crisps |
-| Refrigerated pâté or meat spreads | Avoid; shelf-stable cans and jars are fine | Listed as a be-careful food | Shelf-stable pâté, or skip it |
-| Refrigerated smoked salmon | Avoid unless cooked; shelf-stable is fine | Cook until steaming hot | Shelf-stable smoked fish, or a hot smoked-salmon dip |
-| Hard cheeses (cheddar, gouda, parmesan) | Fine if pasteurized; avoid raw-milk cheese | Fine, pasteurized or not | Pasteurized cheddar and gouda |
-| Brie, camembert and white-rind goat cheese | Not named; avoid if made with raw milk | Cook thoroughly | Baked brie, served hot |
-| Soft blue cheese (gorgonzola, Roquefort) | Avoid if made with raw milk | Cook thoroughly | Skip it, or bake it into something hot |
-| Queso fresco, panela and similar fresh cheeses | Avoid unless heated, even if pasteurized | Fine if pasteurized | Skip on a cold board |
-| Mozzarella, feta, cream cheese, cottage cheese | Fine if pasteurized | Fine if pasteurized | Fresh mozzarella, whipped feta, Boursin |
+1. **Cheese: pasteurized.** Pasteurized hard cheeses and pasteurized mozzarella, feta, string cheese and cream cheese are safer choices. Bake Brie and Camembert. Heat raw-milk cheese and queso fresco. ([CDC](https://www.cdc.gov/listeria/prevention/index.html), [FoodSafety.gov](https://www.foodsafety.gov/people-at-risk/pregnant-women))
+2. **Meat: steaming hot.** Salami, pepperoni, prosciutto and other deli or cured meats should be heated to 165°F or until steaming hot. ([CDC](https://www.cdc.gov/listeria/prevention/index.html), [NHS](https://www.nhs.uk/pregnancy/keeping-well/foods-to-avoid/))
+3. **Skip the cold spreads and fish.** No refrigerated pâté or cold smoked salmon; canned or shelf-stable versions are fine. ([FDA](https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-know-about-preventing-listeria-infections), [CDC](https://www.cdc.gov/listeria/prevention/index.html))
 
-Where the two disagree, the safest board follows whichever rule is stricter. That means pasteurized cheese, cooked meat, and soft white-rind or blue cheese only when it's baked.
+Why: *Listeria* grows in the fridge in ready-to-eat foods, and pregnant women are about 10 times more likely than other healthy adults to get sick from it. ([FDA](https://www.fda.gov/food/health-educators/listeria-food-safety-moms-be), [CDC](https://www.cdc.gov/listeria/prevention/index.html))
 
 :::html
-<h2 id="raw-milk">Check the label: raw-milk cheeses</h2>
-:::
-
-US guidance says to avoid any cheese made with raw (unpasteurized) milk, and a few of the most popular board cheeses are made that way by tradition. Look for **"made with pasteurized milk"** on the label.
-
-- **[Parmigiano-Reggiano](/ingredients/parmigiano-reggiano/)** is always made with raw milk. [Grana Padano](/ingredients/grana-padano/) is also raw-milk; a pasteurized American parmesan is the swap.
-- **[Comté](/ingredients/comte/)** and traditional **[Gruyère](/ingredients/gruyere/)** are made with raw milk.
-- **[Manchego](/ingredients/manchego/)** comes both ways, so read the label.
-- **[Roquefort](/ingredients/roquefort/)** is made with raw sheep's milk.
-
-Most supermarket cheddar, gouda, mozzarella, feta, cream cheese and Boursin in the US are pasteurized, but checking takes two seconds. For every common board cheese, one by one, see [which cheeses are safe during pregnancy](/blog/cheese-safe-during-pregnancy/).
-
-:::html
-<h2 id="swaps">The swaps that make it still feel like charcuterie</h2>
+<h2 id="swaps">The warm swaps that keep it feeling like charcuterie</h2>
 :::
 
 ![Prosciutto crisps, crisp pepperoni chips and a small baked brie with honey on a parchment-lined baking sheet](/images/pregnancy-safe-swaps.jpg)
 
 ### Prosciutto crisps
 
-Lay [prosciutto](/ingredients/prosciutto-di-parma/) slices flat on a parchment-lined baking sheet and bake at **400°F for 10 to 12 minutes**, until they shrink and turn deep red and crisp. They firm up more as they cool. Break them into shards and stand them in a small glass or crumble them over whipped feta.
+Lay [prosciutto](/ingredients/prosciutto-di-parma/) flat on a parchment-lined sheet and bake at **400°F for 10 to 12 minutes**, until it shrinks, darkens and turns crisp. Break into shards and stand them in a small glass. More ways in [can you eat prosciutto while pregnant?](/blog/can-you-eat-prosciutto-while-pregnant/)
 
 ### Pepperoni chips
 
-Spread [pepperoni](/ingredients/pepperoni/) slices on a parchment-lined sheet and bake at **400°F for 6 to 8 minutes**, or microwave them between paper towels for 45 to 60 seconds, until they're sizzling and crisp. Blot off the fat. They eat like a salty chip and go fast.
+Spread [pepperoni](/ingredients/pepperoni/) on a parchment-lined sheet and bake at **400°F for 6 to 8 minutes**, or microwave between paper towels for 45 to 60 seconds, until sizzling and crisp. Blot the fat.
 
 ### Pan-crisped salami or chorizo
 
-Cook thin slices of [Genoa salami](/ingredients/genoa-salami/) or sliced [chorizo](/ingredients/chorizo/) in a dry pan over medium heat for a minute or two per side until they sizzle and curl. Serve them warm.
+Cook thin slices of [Genoa salami](/ingredients/genoa-salami/) or [chorizo](/ingredients/chorizo/) in a dry pan over medium heat for a minute or two per side, until they sizzle and curl. Serve warm.
 
-### Baked brie
+### Baked Brie
 
-Score the top of a small pasteurized [brie](/ingredients/brie/), bake it at **350°F for 10 to 15 minutes** until the center is soft and steaming, and top it with [honey](/ingredients/honey/) or [fig jam](/ingredients/fig-jam/) and walnuts. Put it on the board hot. It's the centerpiece most guests go for first.
+Score the top of a small pasteurized [Brie](/ingredients/brie/), bake at **350°F for 10 to 15 minutes** until the center is soft and steaming, then top with honey or [fig jam](/ingredients/fig-jam/) and walnuts. See our [baked Brie recipe](/blog/baked-brie-recipe/).
 
-A note on cooked meat: once it's cooked, treat it like any other board food. Make it the same day and keep it out **no more than 2 hours, or 1 hour above 90°F**.
+A thermometer takes the guessing out: aim for **165°F (74°C)** in meat and soft cheese. ([FDA](https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-know-about-preventing-listeria-infections), [FoodSafety.gov](https://www.foodsafety.gov/people-at-risk/pregnant-women))
 
 :::html
-<h2 id="board-for-8">A pregnancy-safe board for 8</h2>
+<h2 id="shopping">Shopping lists for 4, 8 and 12</h2>
 :::
 
-This is a starter board before a meal, using the Lab standard of about 2 oz of cheese and 2 oz of meat per guest.
+A starter board before a meal, at about 2 oz of cheese and 2 oz of meat per guest. Check every cheese label for "made with pasteurized milk."
 
 ![A pregnancy-safe charcuterie board for 8 with pasteurized cheddar and gouda, baked brie, prosciutto crisps, pepperoni chips, fruit and crackers](/images/pregnancy-safe-board-for-8.jpg)
 
-| Group | What to buy | Amount |
-|---|---|---|
-| Cheese | Pasteurized [aged cheddar](/ingredients/aged-cheddar/) | 6 oz |
-| | Pasteurized [aged gouda](/ingredients/aged-gouda/) | 4 oz |
-| | Small pasteurized brie, baked | 1 wheel (8 oz) |
-| | [Fresh mozzarella](/ingredients/fresh-mozzarella/) pearls or [whipped feta](/ingredients/whipped-feta/) | 4 oz |
-| Cooked meat | Prosciutto, baked into crisps | 4 oz |
-| | Pepperoni, baked into chips | 6 oz |
-| | Salami, pan-crisped | 4 oz |
-| Crunch | Crackers and a sliced baguette | 50 to 60 pieces |
-| Fruit | Grapes, apple and pear slices, berries, washed | 2 lb |
-| Extras | [Marcona almonds](/ingredients/marcona-almonds/), honey, olives, cornichons, hummus, [dark chocolate](/ingredients/dark-chocolate/) | Small bowls of each |
+| Group | What to buy | For 4 | For 8 | For 12 |
+|---|---|---|---|---|
+| Cheese | Pasteurized [aged cheddar](/ingredients/aged-cheddar/) | 3 oz | 6 oz | 9 oz |
+|  | Pasteurized [aged Gouda](/ingredients/aged-gouda/) | 2 oz | 4 oz | 6 oz |
+|  | Small pasteurized Brie, baked | 4 oz | 8 oz | 12 oz |
+|  | Pasteurized [fresh mozzarella](/ingredients/fresh-mozzarella/) pearls or whipped feta | 2 oz | 4 oz | 6 oz |
+| Cooked meat | Prosciutto, baked into crisps | 2 oz | 4 oz | 6 oz |
+|  | Pepperoni, baked into chips | 3 oz | 6 oz | 9 oz |
+|  | Salami, pan-crisped | 2 oz | 4 oz | 6 oz |
+| Crunch | Crackers and sliced baguette | 25 to 30 pieces | 50 to 60 | 75 to 90 |
+| Fruit | Grapes, apple and pear slices, berries, washed | 1 lb | 2 lb | 3 lb |
+| Extras | [Marcona almonds](/ingredients/marcona-almonds/), honey, olives, cornichons, [dark chocolate](/ingredients/dark-chocolate/) | 1 small bowl each | 2 small bowls each | 3 small bowls each |
 
-Wash all fruit well, including grapes and berries, before it goes on the board.
+Wash all fruit, including grapes and berries, before it goes on the board.
+
+**Skip or swap:** refrigerated pâté (use a shelf-stable one), cold smoked salmon (use canned smoked fish or a hot smoked-salmon dip), and premade deli salads. ([FDA](https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-know-about-preventing-listeria-infections), [FoodSafety.gov](https://www.foodsafety.gov/people-at-risk/pregnant-women))
 
 :::html
 <h2 id="hosting">Hosting a pregnant guest</h2>
 :::
 
-- **Make a separate small plate** if the main board has cold cured meat on it. Shared knives and meat touching cheese can carry bacteria from one food to another.
-- **Label the board.** A small card that says "all cheeses pasteurized, all meat cooked" saves the guest from having to ask.
-- **Skip the wine pairing for her.** Sparkling apple cider, black iced tea and kombucha follow the same pairing rules. See [zero-proof pairings](/pairings/zero-proof/).
-- **Planning a whole shower?** The [baby shower charcuterie board](/blog/charcuterie-board-baby-shower/) has a full menu and amounts for a crowd.
+- **Make her a separate plate** if the main board has cold cured meat. Shared knives and meat touching cheese can move bacteria between foods.
+- **Label it.** A small card that says "all cheeses pasteurized, all meat cooked" saves her from asking.
+- **Mind the clock.** The usual limit for perishable food is 2 hours out, or 1 hour above 90°F. The CDC gives cut melon the same limit. ([CDC](https://www.cdc.gov/listeria/prevention/index.html), [Minnesota Dept. of Health](https://www.health.state.mn.us/diseases/listeriosis/basics.html))
+- **Drinks:** sparkling apple cider, iced tea and kombucha follow the same pairing rules. See [zero-proof pairings](/pairings/zero-proof/).
+- **A whole shower?** The [baby shower charcuterie board](/blog/charcuterie-board-baby-shower/) has a crowd menu.
 
 ## Related Reading
 
+- [Can You Eat Charcuterie While Pregnant? (all 51 foods)](/blog/can-you-eat-charcuterie-while-pregnant/)
 - [Which Cheeses Are Safe During Pregnancy?](/blog/cheese-safe-during-pregnancy/)
+- [Can You Eat Prosciutto While Pregnant?](/blog/can-you-eat-prosciutto-while-pregnant/)
 - [Baby Shower Charcuterie Board](/blog/charcuterie-board-baby-shower/)
 - [How Long Can a Charcuterie Board Sit Out?](/blog/how-long-charcuterie-board-last/)
-- [Cheese and Meat Temperature Guide](/blog/temperature-guide/)
-- [What Goes on a Charcuterie Board](/blog/what-goes-on-charcuterie-board/)
-- [Can You Eat Prosciutto While Pregnant?](/blog/can-you-eat-prosciutto-while-pregnant/)
 
 ## Sources
 
-- CDC, [Preventing Listeria Infection](https://www.cdc.gov/listeria/prevention/index.html)
-- NHS, [Foods to avoid in pregnancy](https://www.nhs.uk/pregnancy/keeping-well/foods-to-avoid/)
+- [CDC: Preventing Listeria infection](https://www.cdc.gov/listeria/prevention/index.html)
+- [CDC: Protect your pregnancy from Listeria (PDF)](https://www.cdc.gov/listeria/pdf/protect-your-pregnancy-h.pdf)
+- [FDA: Preventing Listeria infections](https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-know-about-preventing-listeria-infections)
+- [FDA: Listeria and food safety for moms-to-be](https://www.fda.gov/food/health-educators/listeria-food-safety-moms-be)
+- [FoodSafety.gov: Pregnant women](https://www.foodsafety.gov/people-at-risk/pregnant-women)
+- [NHS: Foods to avoid in pregnancy](https://www.nhs.uk/pregnancy/keeping-well/foods-to-avoid/)
+- [Minnesota Dept. of Health: Listeriosis](https://www.health.state.mn.us/diseases/listeriosis/basics.html)
 
 :::html
 <h2 id="faq">FAQ</h2>
 :::
 
+**What can a pregnant woman eat on a charcuterie board?**
+
+Pasteurized cheeses like cheddar, Gouda, mozzarella and feta; cured meats heated until steaming hot, such as prosciutto crisps and pepperoni chips; baked Brie; and crackers, washed fruit, nuts and other extras.
+
 **Can you eat salami while pregnant?**
 
-Not cold. The CDC advises pregnant people to avoid unheated deli meats and fermented or dry sausages such as salami and pepperoni, and to eat them only reheated to 165°F or until steaming hot. Baked pepperoni chips and pan-crisped salami are easy ways to keep them on the board.
+Not cold. US agencies say fermented or dry sausages like salami should be reheated to 165°F or until steaming hot. Pan-crisped salami works on a board.
 
-**Is prosciutto safe to eat when pregnant?**
+**Can a pregnant guest eat from a regular charcuterie board?**
 
-Cold prosciutto is a cured, ready-to-eat meat, so US and UK guidance both say to heat it until steaming hot first. Baking slices into prosciutto crisps at 400°F for 10 to 12 minutes is the simplest way to serve it.
+It's safer to make her a separate plate. Shared knives and cold meat touching cheese can move bacteria between foods.
 
-**Can pregnant women eat brie?**
+**How long can a pregnancy-safe board sit out?**
 
-Guidance differs. The CDC focuses on avoiding cheese made with raw milk and queso fresco-type cheeses, and pasteurized brie is widely sold in the US. The NHS says brie, camembert and other white-rind cheeses should be cooked thoroughly. Baked brie served steaming hot meets both, and it is worth asking your own doctor or midwife.
+No more than 2 hours, or 1 hour above 90°F, the standard limit for perishable food. The CDC gives cut melon the same limit.
 
-**What cheeses are safe during pregnancy?**
+**Is a charcuterie board safe for a baby shower?**
 
-Pasteurized hard and semi-firm cheeses such as cheddar and gouda, and pasteurized cream cheese, mozzarella, feta, string cheese and cottage cheese. Check the label for made with pasteurized milk, because Parmigiano-Reggiano, Comté, traditional Gruyère and some Manchego are made with raw milk.
-
-**What can a pregnant person eat on a charcuterie board?**
-- **Cheese:** pasteurized cheddar, Gouda, mozzarella and whipped feta, plus baked brie
-- **Meat:** prosciutto crisps and pepperoni chips, cooked until hot
-- **Everything else:** washed fruit, crackers, nuts, honey, olives, pickles, hummus and dark chocolate
-
-Keep any cold cured meat on a separate plate with its own utensils.
-
+Yes, if you follow the same swaps: pasteurized cheese, heated meats, baked Brie, and no refrigerated pâté or cold smoked salmon.

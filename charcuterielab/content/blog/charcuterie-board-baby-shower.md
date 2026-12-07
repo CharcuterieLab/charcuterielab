@@ -34,7 +34,7 @@ The simplest way to handle it:
 - **Offer a warm option** if the guest of honor wants meat: crisped prosciutto or pepperoni chips baked until sizzling are a hit with everyone.
 - **Ask ahead.** A quick text about allergies and restrictions saves guessing.
 
-The full guide, with a CDC and NHS comparison table and a board for 8, is in [can you eat charcuterie while pregnant](/blog/pregnancy-safe-charcuterie-board/).
+Check any food in our searchable chart, [can you eat charcuterie while pregnant?](/blog/can-you-eat-charcuterie-while-pregnant/), and get shopping lists for 4, 8 and 12 in the [pregnancy-safe charcuterie board](/blog/pregnancy-safe-charcuterie-board/) guide.
 
 :::html
 <h2 id="what">What to Put on the Board</h2>
