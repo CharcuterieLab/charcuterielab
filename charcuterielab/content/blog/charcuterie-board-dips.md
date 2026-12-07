@@ -82,6 +82,8 @@ Every dip on your board should earn its place by serving a specific pairing func
 
 ## Related Reading
 
+- [Whipped Feta With Honey](/blog/whipped-feta-recipe/)
+- [Bacon Jam Recipe](/blog/bacon-jam-recipe/)
 - [The Best Store-Bought Tzatziki](/blog/best-tzatziki/)
 - [The Best Store-Bought Buffalo Chicken Dip](/blog/best-buffalo-chicken-dip/)
 - [The Best Store-Bought Dill Pickle Dip](/blog/best-pickle-dip/)

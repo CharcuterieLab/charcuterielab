@@ -67,6 +67,8 @@ It's the easiest way to add something creamy and mild to a board full of salty m
 
 ## Related Reading
 
+- [All Charcuterie Recipes](/blog/charcuterie-recipes/)
+- [Whipped Feta With Honey](/blog/whipped-feta-recipe/)
 - [Crostini Recipe](/blog/crostini-recipe/)
 - [The Best Hot Honey](/blog/best-hot-honey/)
 - [Charcuterie Board Dips](/blog/charcuterie-board-dips/)

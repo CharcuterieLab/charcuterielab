@@ -15,6 +15,8 @@ tags: "["best mulled wine", "gluhwein", "bottled mulled wine", "aldi gluhwein", 
 
 > **Quick Answer:** Best overall: **Gerstacker Nürnberger Glühwein** (about $11 a liter), the German Christmas-market style. Best value: **Aldi's Winterliebe Glühwein** (about $6 a liter). Easiest to find: **Trader Joe's Hark & Holly Glühwein**. Heat it gently and never let it boil.
 
+**Rather make your own?** Try our [easy mulled wine recipe](/blog/mulled-wine-recipe/), stovetop or slow cooker.
+
 **Planning Christmas?** Round it out with our picks for [cheese balls](/blog/best-store-bought-cheese-balls/), [Christmas cookies](/blog/best-store-bought-christmas-cookies/) and [panettone](/blog/best-panettone/), then build a [Christmas wreath board](/blog/christmas-wreath-charcuterie-board/). Everything else is on the [Christmas page](/holidays/christmas/).
 
 :::html
