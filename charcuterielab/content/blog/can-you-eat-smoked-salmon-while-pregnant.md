@@ -40,7 +40,7 @@ Look for "keep refrigerated" (skip cold) versus shelf-stable cans and pouches (f
 ## Safe swaps for a board
 
 - Hot smoked-salmon dip
-- Canned salmon on crackers
+- Canned smoked fish on crackers, such as Cole's ([check price on Amazon](https://www.amazon.com/dp/B0D2S24NXF))
 - Shrimp cooked and served hot
 
 The full board, with shopping lists, is in our [pregnancy-safe charcuterie board](/blog/pregnancy-safe-charcuterie-board/).

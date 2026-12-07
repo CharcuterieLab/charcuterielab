@@ -32,7 +32,7 @@ Mortadella is a cooked Italian pork sausage studded with fat and often pistachio
 - **In a hot sandwich:** pressed until steaming.
 - **Microwave:** covered, until steaming; check 165°F.
 
-Aim for 165°F (74°C) with a food thermometer; times and methods are in [how to heat deli meat and cheese to 165°F](/blog/how-to-heat-deli-meat-while-pregnant/).
+Aim for 165°F (74°C) with a food thermometer, such as the budget ThermoPro TP19H ([check price on Amazon](https://www.amazon.com/dp/B07XXSYLL8)). Times and methods are in [how to heat deli meat and cheese to 165°F](/blog/how-to-heat-deli-meat-while-pregnant/).
 
 ## Read the label
 

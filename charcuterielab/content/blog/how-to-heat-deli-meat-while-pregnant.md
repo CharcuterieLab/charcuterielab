@@ -43,6 +43,8 @@ Times are starting points; ovens and microwaves vary. Finish with the thermomete
 - A digital instant-read thermometer reads in a few seconds; a dial instant-read takes about 15 to 20. [USDA FSIS](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/kitchen-thermometers)
 - Check accuracy in ice water: it should read 32°F. [USDA FSIS](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/kitchen-thermometers)
 
+Any digital instant-read thermometer works. A budget pick is the ThermoPro TP19H ([check price on Amazon](https://www.amazon.com/dp/B07XXSYLL8)).
+
 ## Heating cheese
 
 Some cheeses need the same treatment: Brie, Camembert and soft blue cheese, queso fresco-type cheese, raw-milk cheese and cheese sliced at the deli counter. Heat them to 165°F or until steaming hot. ([CDC](https://www.cdc.gov/listeria/pdf/protect-your-pregnancy-h.pdf), [FoodSafety.gov](https://www.foodsafety.gov/people-at-risk/pregnant-women))

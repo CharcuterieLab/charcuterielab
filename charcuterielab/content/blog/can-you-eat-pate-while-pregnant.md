@@ -39,7 +39,7 @@ Pâté is a spread of ground meat, liver and fat. The deli-case and refrigerated
 
 ## Safe swaps for a board
 
-- Shelf-stable pâté
+- Shelf-stable pâté, such as canned Hénaff ([check price on Amazon](https://www.amazon.com/dp/B07R4PQPPC))
 - Whipped feta (pasteurized)
 - Hummus or white bean dip
 

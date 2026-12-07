@@ -31,7 +31,7 @@ Pasteurizing milk kills *Listeria*, which is why cheese advice turns on the labe
 - **Melted:** into a sauce, on a burger or a steak until bubbling.
 - **Baked:** in a tart or stuffed dates until hot through.
 
-Aim for 165°F (74°C) with a food thermometer; times and methods are in [how to heat deli meat and cheese to 165°F](/blog/how-to-heat-deli-meat-while-pregnant/).
+Aim for 165°F (74°C) with a food thermometer, such as the budget ThermoPro TP19H ([check price on Amazon](https://www.amazon.com/dp/B07XXSYLL8)). Times and methods are in [how to heat deli meat and cheese to 165°F](/blog/how-to-heat-deli-meat-while-pregnant/).
 
 ## Read the label
 

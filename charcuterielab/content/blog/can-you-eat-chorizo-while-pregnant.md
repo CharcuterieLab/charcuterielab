@@ -34,7 +34,7 @@ Cured meats also carry a small risk of toxoplasmosis, a parasite; heat kills it 
 - **In a hot dish:** cooked into eggs, potatoes or queso until steaming.
 - **Mexican chorizo:** cooked through like any raw sausage.
 
-Aim for 165°F (74°C) with a food thermometer; times and methods are in [how to heat deli meat and cheese to 165°F](/blog/how-to-heat-deli-meat-while-pregnant/).
+Aim for 165°F (74°C) with a food thermometer, such as the budget ThermoPro TP19H ([check price on Amazon](https://www.amazon.com/dp/B07XXSYLL8)). Times and methods are in [how to heat deli meat and cheese to 165°F](/blog/how-to-heat-deli-meat-while-pregnant/).
 
 ## Read the label
 

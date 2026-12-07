@@ -31,7 +31,7 @@ Pasteurizing milk kills *Listeria*, which is why cheese advice turns on the labe
 - **Baked in its box:** remove the plastic, bake at 350°F for 15 to 20 minutes until molten and steaming.
 - **Melted:** on toast or in a sandwich until bubbling.
 
-Aim for 165°F (74°C) with a food thermometer; times and methods are in [how to heat deli meat and cheese to 165°F](/blog/how-to-heat-deli-meat-while-pregnant/).
+Aim for 165°F (74°C) with a food thermometer, such as the budget ThermoPro TP19H ([check price on Amazon](https://www.amazon.com/dp/B07XXSYLL8)). Times and methods are in [how to heat deli meat and cheese to 165°F](/blog/how-to-heat-deli-meat-while-pregnant/).
 
 ## Read the label
 
