@@ -22,7 +22,7 @@ Bubbles are the most useful thing you can pour with a board. Carbonation and aci
 | Sparkling drink | Best with | Why it works |
 |---|---|---|
 | **Champagne, Cava, Crémant** (dry, *Brut*) | Almost everything: [brie](/pairings/food/brie/), aged cheese, [prosciutto](/pairings/food/prosciutto-di-parma/), fried and salty snacks | High acid and fine bubbles; toasty flavors suit aged cheese. |
-| **Prosecco** | [Prosciutto](/pairings/food/prosciutto-di-parma/), mild cheese, fruit, [burrata](/pairings/food/burrata/) | Softer and fruitier; less good with strong, aged cheese. |
+| **Prosecco** | [Prosciutto](/pairings/food/prosciutto-di-parma/), mild cheese, fruit, [burrata](/ingredients/burrata/) | Softer and fruitier; less good with strong, aged cheese. |
 | **Dry Lambrusco** (red, *secco*) | [Salami](/pairings/food/genoa-salami/), [mortadella](/pairings/food/mortadella/), [Parmigiano](/pairings/food/parmigiano-reggiano/) | Fizzy red with a little tannin: the local wine with Emilia's meats and cheese. |
 | **Sparkling rosé** | Mixed boards, [goat cheese](/pairings/food/fresh-chevre/), salami | Red-fruit flavor with white-wine freshness. |
 | **[Moscato d'Asti](/pairings/wine/moscato/)** | [Blue cheese](/pairings/food/blue-cheese/), fruit, dessert boards | Sweet, lightly fizzy, about 5.5% alcohol. |

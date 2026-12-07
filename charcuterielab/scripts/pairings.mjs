@@ -14,6 +14,10 @@ import { join } from "node:path";
 import { HOLIDAY_CALENDAR } from "./holidays.mjs";
 import { pickFits } from "./boards.mjs";
 
+// Pairing pages folded into their ingredient pages on Nov 1, 2026 (301s in netlify.toml).
+// 6 Dec 2026: link these straight to /ingredients/{slug}/ instead of through the redirect.
+export const FOLDED_FOODS = new Set(["chorizo", "gruyere", "fig-jam", "burrata"]);
+
 // The bottle to buy for a drink page, from the Best Buys wine guides (8 Nov 2026).
 // Names and prices are copied from those posts; update them together.
 const BOTTLES = {
@@ -173,8 +177,9 @@ export function pairingsIndex(data, ingredients, { blogSlugs = new Set() } = {})
   for (const d of drinks) for (const m of d.matches) reasons.set(key(`drink:${d.slug}`, m.s), m.why);
 
   // foods.json display_name (13 Nov 2026) renames the food on its own guide, e.g. "Gouda" for the ingredient titled "Gouda (Young)".
-  const foods = data.foods.map((f) => ({ ...f, item: f.display_name && bySlug.get(f.slug) ? { ...bySlug.get(f.slug), title: f.display_name } : bySlug.get(f.slug), url: `/pairings/food/${f.slug}/` }));
-  const foodPage = new Map(foods.map((f) => [f.slug, f]));
+  const foods = data.foods.map((f) => ({ ...f, item: f.display_name && bySlug.get(f.slug) ? { ...bySlug.get(f.slug), title: f.display_name } : bySlug.get(f.slug), url: FOLDED_FOODS.has(f.slug) ? `/ingredients/${f.slug}/` : `/pairings/food/${f.slug}/` }));
+  // Folded foods keep their data but get no page: links go straight to the ingredient page (no 301 hop).
+  const foodPage = new Map(foods.filter((f) => !FOLDED_FOODS.has(f.slug)).map((f) => [f.slug, f]));
   const combos = COMBO_KINDS.flatMap((k) => data.combos[k.key].map((c) => ({ ...c, kind: k.key, kindLabel: k.label, id: c.foods.join("-") })));
   // two-food combos explain their own pair when an ingredient page doesn't
   // (15 Nov 2026: pairs only, since a trio's line talks about all three foods)
@@ -1203,7 +1208,7 @@ ${featured("pairs", 4).map((c) => comboCard(h, idx, art, c)).join("\n")}
     ${h.printCard ? h.printCard(it.category === "Cheese" ? "cheese-board-field-guide" : "pairing-card-deck", `pairings_print_food_${f.slug}`, { item: it }) : ""}`
     });
   };
-  for (const f of idx.foods) add(`pairings/food/${f.slug}/index.html`, foodPageHtml(f));
+  for (const f of idx.foods) if (!FOLDED_FOODS.has(f.slug)) add(`pairings/food/${f.slug}/index.html`, foodPageHtml(f));
 
   add("pairings/food/index.html", page(h, {
     url: "/pairings/food/",
@@ -1406,7 +1411,10 @@ function zeroFor(idx, name) {
 
 function labCard(h, idx, art, c) {
   const B = (t) => h.escapeHtml(t);
-  const post = c.post && idx.blogSlugs.has(c.post) ? c.post : "";
+  // 6 Dec 2026: the rule name is plain text and the rules' own science posts are linked once
+  // in the "Why they work" key above the cards, not on all ~150 cards. Specific pairing posts stay.
+  const rulePosts = new Set(idx.rules.flatMap((r) => r.posts || []));
+  const post = c.post && idx.blogSlugs.has(c.post) && !rulePosts.has(c.post) ? c.post : "";
   const rule = idx.ruleById.get(c.rule);
   const diets = comboDiets(idx, c);
   const price = comboPrice(idx, c);
@@ -1424,7 +1432,7 @@ function labCard(h, idx, art, c) {
   const checks = diets.filter((d) => d.check).map((d) => d.label.toLowerCase());
   return `<li class="pr-combo lab-card" id="c-${labId(c)}" data-kind="${c.kind}" data-season="${(c.season || []).join(" ")}" data-occ="${(c.occasion || []).join(" ")}" data-diet="${diets.map((d) => d.key).join(" ")}" data-price="${B(price)}" data-rule="${c.rule}" data-level="${c.level || ""}"${c.featured ? ' data-featured="1"' : ""} data-search="${B(search)}">
     ${photoRow(h, idx, art, c.foods)}
-    <p class="pr-combo-kind">${B(kindWord)}${rule ? ` · <a href="/pairings/how-pairing-works/#${rule.id}">${B(rule.name)}</a>` : ""}</p>
+    <p class="pr-combo-kind">${B(kindWord)}${rule ? ` · ${B(rule.name)}` : ""}</p>
     <h3>${B(c.name)}</h3>
     <p class="pr-combo-why">${B(c.why)}</p>
     <p class="pr-combo-items">${c.foods.map((s) => pairLink(h, idx, s)).join(" + ")}</p>
@@ -1591,6 +1599,7 @@ ${idx.ladders.slice(9).map((l) => ladderRow(h, idx, l)).join("\n")}
         ${sel("lab-level", "Effort", Object.entries(LEVELS))}
       </div>
       <p class="lab-bar"><span id="lab-count" aria-live="polite">Showing all ${all.length}</span> <button type="button" class="pr-chip pr-chip-surprise" id="lab-surprise">Surprise me</button> <button type="button" class="pr-chip" id="lab-reset">Reset</button> <button type="button" class="pr-chip" id="lab-print-all">Print the cards shown</button></p>
+      <p class="bl-note lab-rulekey"><strong>Why they work:</strong> every card follows one of six rules. ${idx.rules.map((r) => { const p = (r.posts || []).find((s) => idx.blogSlugs.has(s)); return `<a href="/pairings/how-pairing-works/#${r.id}">${B(r.name)}</a>${p ? ` (<a href="/blog/${p}/">in depth</a>)` : ""}`; }).join(" · ")}.</p>
       <p class="bl-note lab-dietnote">Diet tags follow our ingredient diet guide: a food marked "check labels" (like cheese rennet for vegetarians) still counts, and the card says what to check.</p>
     </section>
 

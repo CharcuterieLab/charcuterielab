@@ -190,12 +190,7 @@
 
 [[redirects]]
   from = "/texture-contrast"
-  to = "/blog/what-goes-on-charcuterie-board/"
-  status = 301
-
-[[redirects]]
-  from = "/blog/texture-contrast"
-  to = "/blog/what-goes-on-charcuterie-board/"
+  to = "/blog/texture-contrast/"
   status = 301
 
 [[redirects]]

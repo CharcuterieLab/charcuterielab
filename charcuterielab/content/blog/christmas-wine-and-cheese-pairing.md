@@ -24,7 +24,7 @@ Christmas boards are richer than the rest of the year: blue cheese, baked brie, 
 | [Stilton](/pairings/food/stilton/) and other [blue cheese](/pairings/food/blue-cheese/) | [Port](/pairings/wine/port/) | The British Christmas classic: sweet wine against salty blue. |
 | [Brie](/pairings/food/brie/), baked brie, [Camembert](/pairings/food/camembert/) | [Champagne or Cava](/pairings/wine/champagne-prosecco/) | Bubbles and acid cut the butterfat. |
 | [Aged cheddar](/pairings/food/aged-cheddar/) | [Zinfandel](/pairings/wine/zinfandel/) or [Cabernet](/pairings/wine/cabernet-sauvignon/) | Sharp, crunchy cheese stands up to a big red. |
-| [Gruyère](/pairings/food/gruyere/) and [Comté](/pairings/food/comte/) | [Pinot Noir](/pairings/wine/pinot-noir/) or [Chardonnay](/pairings/wine/chardonnay/) | Nutty Alpine cheese and a soft, savory wine. |
+| [Gruyère](/ingredients/gruyere/) and [Comté](/pairings/food/comte/) | [Pinot Noir](/pairings/wine/pinot-noir/) or [Chardonnay](/pairings/wine/chardonnay/) | Nutty Alpine cheese and a soft, savory wine. |
 | [Aged Gouda](/pairings/food/aged-gouda/) | [Tawny port](/pairings/wine/port/) or [bourbon](/pairings/spirits/bourbon/) | Butterscotch cheese, caramel drink. |
 | Wensleydale with cranberries, [cranberry](/pairings/food/dried-cranberries/) goat cheese | Off-dry [Riesling](/pairings/wine/riesling/) or [Beaujolais](/pairings/wine/beaujolais/) | Tart fruit wants fruity, bright wine. |
 | Glazed ham, [honey ham](/pairings/food/honey-ham/) | [Zinfandel](/pairings/wine/zinfandel/) or [Riesling](/pairings/wine/riesling/) | Sweet glaze, salty meat, fruity wine. |

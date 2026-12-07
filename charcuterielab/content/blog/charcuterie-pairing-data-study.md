@@ -112,7 +112,7 @@ Not one of our 35 fruits pairs with any of our 32 pickles and olives. Sweet, jui
 | Cured meat and seafood | [Prosciutto](/pairings/food/prosciutto-di-parma/) (80) | [Smoked salmon](/pairings/food/smoked-salmon/) (41) | [Genoa salami](/pairings/food/genoa-salami/) (31) |
 | Fruit | [Apples](/pairings/food/apples/) (67) | [Pears](/pairings/food/pears/) (59) | [Figs](/pairings/food/figs/) (46) |
 | Nuts | [Walnuts](/ingredients/walnuts/) (73) | [Marcona almonds](/ingredients/marcona-almonds/) (36) | [Almonds](/ingredients/almonds/) (20) |
-| Spreads and honey | [Honey](/pairings/food/honey/) (98) | [Fig jam](/pairings/food/fig-jam/) (37) | [Hummus](/pairings/food/hummus/) (27) |
+| Spreads and honey | [Honey](/pairings/food/honey/) (98) | [Fig jam](/ingredients/fig-jam/) (37) | [Hummus](/pairings/food/hummus/) (27) |
 | Crackers and bread | [Baguette](/ingredients/baguette/) (47) | [Water crackers](/ingredients/water-crackers/) (40) | [Olive oil crackers](/ingredients/olive-oil-crackers/) (36) |
 | Pickles and olives | [Cornichons](/ingredients/cornichons/) (40) | [Roasted red peppers](/ingredients/roasted-red-peppers/) (20) | [Dill pickles](/ingredients/dill-pickles/) (16) |
 | Finishing touches | [Olive oil](/ingredients/olive-oil/) (38) | [Dark chocolate](/pairings/food/dark-chocolate/) (37) | [Cracked black pepper](/ingredients/cracked-black-pepper/) (12) |

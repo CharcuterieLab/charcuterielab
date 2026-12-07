@@ -76,7 +76,7 @@ The two columns with the most stars are **sparkling** and **light red**. That's 
 | **[Jamón](/pairings/food/jamon-serrano/)** (Serrano, Ibérico) | Fino or manzanilla sherry | Cava, Albariño, dry rosé | Big, oaky reds |
 | **Mild salami** ([Genoa](/pairings/food/genoa-salami/), finocchiona) | Chianti or Beaujolais | Pinot Noir, Barbera, Merlot | Oaked Chardonnay |
 | **Bold salami** ([soppressata](/pairings/food/soppressata/), cacciatore) | Chianti or Barbera | Malbec, Zinfandel | Delicate whites |
-| **Spicy** ([chorizo](/pairings/food/chorizo/), [pepperoni](/pairings/food/pepperoni/), 'nduja) | Dry rosé | Off-dry Riesling, Malbec, Garnacha | High-alcohol, very tannic reds (alcohol makes heat burn) |
+| **Spicy** ([chorizo](/ingredients/chorizo/), [pepperoni](/pairings/food/pepperoni/), 'nduja) | Dry rosé | Off-dry Riesling, Malbec, Garnacha | High-alcohol, very tannic reds (alcohol makes heat burn) |
 | **[Coppa / capicola](/pairings/food/coppa/)** | Merlot or Barbera | Pinot Noir, Nebbiolo with aged coppa | Very sweet wine |
 | **Bresaola** | Pinot Noir | Nebbiolo, Malbec, Cabernet | Off-dry Riesling |
 | **[Mortadella](/pairings/food/mortadella/)** | Lambrusco (sparkling red) or Prosecco | Chianti, dry rosé | Big, tannic reds |
@@ -91,7 +91,7 @@ The two columns with the most stars are **sparkling** and **light red**. That's 
 |---|---|---|---|
 | **Fresh and goat** (burrata, mozzarella, [chèvre](/pairings/food/fresh-chevre/)) | Sauvignon Blanc | Dry rosé, Prosecco, Pinot Grigio | Tannic reds; they taste metallic |
 | **Brie and soft** ([brie](/pairings/food/brie/), [camembert](/pairings/food/camembert/), triple-crème) | Champagne or Crémant | Chardonnay, Pinot Noir, Beaujolais | Cabernet, Malbec |
-| **Alpine** ([Gruyère](/pairings/food/gruyere/), [Comté](/pairings/food/comte/)) | Chardonnay or Pinot Noir | Champagne, dry Riesling | Nothing much; they're the most wine-friendly cheeses |
+| **Alpine** ([Gruyère](/ingredients/gruyere/), [Comté](/pairings/food/comte/)) | Chardonnay or Pinot Noir | Champagne, dry Riesling | Nothing much; they're the most wine-friendly cheeses |
 | **Aged hard** ([aged cheddar](/pairings/food/aged-cheddar/), [Manchego](/pairings/food/manchego/), Parmesan) | Cabernet, Rioja or Chianti | Malbec, Merlot, tawny port | Delicate whites taste thin |
 | **Blue** ([Stilton](/pairings/food/stilton/), [Gorgonzola](/pairings/food/gorgonzola/)) | Port or Sauternes | Late-harvest Riesling | Crisp whites and light reds |
 

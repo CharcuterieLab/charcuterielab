@@ -29,7 +29,7 @@ A second effect works across the whole board. **Sensory-specific satiety** is th
 
 | Texture | Examples | Best partner |
 |---|---|---|
-| **Creamy** | [Brie](/pairings/food/brie/), [burrata](/pairings/food/burrata/), [mascarpone](/pairings/food/mascarpone/), pâté | Crunchy |
+| **Creamy** | [Brie](/pairings/food/brie/), [burrata](/ingredients/burrata/), [mascarpone](/pairings/food/mascarpone/), pâté | Crunchy |
 | **Silky** | [Prosciutto](/pairings/food/prosciutto-di-parma/), [bresaola](/pairings/food/bresaola/), smoked salmon | Crunchy or crisp |
 | **Chewy** | Salami, dried figs, [Medjool dates](/pairings/food/medjool-dates/) | Crisp or creamy |
 | **Crunchy** | Crackers, nuts, [apples](/pairings/food/apples/), honeycomb, pretzels | Creamy |

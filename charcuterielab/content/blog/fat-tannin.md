@@ -48,11 +48,11 @@ Protein helps too. Tannins bind to the protein in cheese and meat as well as in 
 | Wine (tannin level) | Best fatty partners | Why |
 |---|---|---|
 | [Cabernet Sauvignon](/pairings/wine/cabernet-sauvignon/) (high) | [Aged cheddar](/pairings/food/aged-cheddar/), [aged Gouda](/pairings/food/aged-gouda/), [Parmigiano-Reggiano](/pairings/food/parmigiano-reggiano/) | Firm, fatty, protein-rich cheese takes the most grip. |
-| [Malbec](/pairings/wine/malbec/) (high) | [Manchego](/pairings/food/manchego/), [chorizo](/pairings/food/chorizo/), smoked meats | Fat plus smoke and spice. |
+| [Malbec](/pairings/wine/malbec/) (high) | [Manchego](/pairings/food/manchego/), [chorizo](/ingredients/chorizo/), smoked meats | Fat plus smoke and spice. |
 | [Chianti / Sangiovese](/pairings/wine/chianti-sangiovese/) (medium-high) | [Soppressata](/pairings/food/soppressata/), [salami](/pairings/food/genoa-salami/), [Pecorino Romano](/pairings/food/pecorino-romano/) | Fatty salumi and salty sheep's cheese. |
 | [Zinfandel](/pairings/wine/zinfandel/) (medium) | [Smoked Gouda](/pairings/food/smoked-gouda/), [pepperoni](/pairings/food/pepperoni/) | Ripe fruit plus fat and spice. |
-| [Merlot](/pairings/wine/merlot/) (medium) | [Gouda](/pairings/food/gouda/), [Gruyère](/pairings/food/gruyere/), ham | Softer tannin, softer cheese. |
-| [Pinot Noir](/pairings/wine/pinot-noir/) (low) | [Comté](/pairings/food/comte/), [Gruyère](/pairings/food/gruyere/), duck | Little tannin, so lighter partners. |
+| [Merlot](/pairings/wine/merlot/) (medium) | [Gouda](/pairings/food/gouda/), [Gruyère](/ingredients/gruyere/), ham | Softer tannin, softer cheese. |
+| [Pinot Noir](/pairings/wine/pinot-noir/) (low) | [Comté](/pairings/food/comte/), [Gruyère](/ingredients/gruyere/), duck | Little tannin, so lighter partners. |
 
 ### Ten board pairings that use the rule
 

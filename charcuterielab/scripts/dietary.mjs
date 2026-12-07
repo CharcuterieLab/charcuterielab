@@ -20,7 +20,7 @@ import { join } from "node:path";
 
 export const DIET_ORDER = ["gluten-free", "nut-free", "vegetarian", "vegan", "dairy-free"];
 const LABEL = { "gluten-free": "Gluten-free", "nut-free": "Nut-free", vegetarian: "Vegetarian", vegan: "Vegan", "dairy-free": "Dairy-free" };
-const PAGE = { "gluten-free": "/dietary/gluten-free/", "nut-free": "/dietary/nut-free/", vegetarian: "/dietary/vegetarian/", vegan: "/dietary/vegan/", "dairy-free": "/dietary/vegan/" };
+const PAGE = { "gluten-free": "/dietary/gluten-free/", "nut-free": "/dietary/nut-free/", vegetarian: "/dietary/vegetarian/", vegan: "/dietary/vegan/", "dairy-free": "/dietary/vegan/#list" };
 const VERDICT = {
   safe: { code: 0, label: "Safe", cls: "dt-safe" },
   check: { code: 1, label: "Check the label", cls: "dt-check" },

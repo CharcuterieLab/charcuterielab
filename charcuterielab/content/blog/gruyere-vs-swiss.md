@@ -102,7 +102,7 @@ Gruyère keeps for weeks, so you can buy it a week or more ahead. Buy deli-slice
 - **For sandwiches and Reubens:** Swiss.
 - **For kids or a budget party board:** Baby Swiss.
 
-Our [best Gruyère brands](/blog/best-gruyere-brands/) and [best Swiss cheese](/blog/best-swiss-cheese/) guides rank the ones to buy, and [Gruyère vs. Comté](/blog/gruyere-vs-comte/) covers Gruyère's French cousin. Ranked pairings: [Gruyère](/pairings/food/gruyere/) and [Swiss cheese](/pairings/food/swiss-cheese/).
+Our [best Gruyère brands](/blog/best-gruyere-brands/) and [best Swiss cheese](/blog/best-swiss-cheese/) guides rank the ones to buy, and [Gruyère vs. Comté](/blog/gruyere-vs-comte/) covers Gruyère's French cousin. Ranked pairings: [Gruyère](/ingredients/gruyere/) and [Swiss cheese](/pairings/food/swiss-cheese/).
 
 ## Related Reading
 

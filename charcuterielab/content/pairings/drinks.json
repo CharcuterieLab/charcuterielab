@@ -149,7 +149,7 @@
        [
         "Oregon (Willamette Valley)",
         "Bright red fruit, a little earth, high acid",
-        "[Gruyère](/pairings/food/gruyere/), [brie](/pairings/food/brie/)",
+        "[Gruyère](/ingredients/gruyere/), [brie](/pairings/food/brie/)",
         "[Prosciutto](/pairings/food/prosciutto-di-parma/), dried cherries"
        ],
        [
@@ -788,7 +788,7 @@
        [
         "Lightly oaked (white Burgundy)",
         "Citrus, hazelnut, a touch of cream",
-        "[Comté](/pairings/food/comte/), [Gruyère](/pairings/food/gruyere/), [brie](/pairings/food/brie/)",
+        "[Comté](/pairings/food/comte/), [Gruyère](/ingredients/gruyere/), [brie](/pairings/food/brie/)",
         "Prosciutto cotto, Marcona almonds, pears"
        ],
        [
@@ -961,7 +961,7 @@
         "Deeper, fruitier (Spanish rosado, Tavel)",
         "Riper berry, fuller body, a touch of tannin",
         "[Manchego](/pairings/food/manchego/), young pecorino",
-        "[Chorizo](/pairings/food/chorizo/), [jamón serrano](/pairings/food/jamon-serrano/), almonds"
+        "[Chorizo](/ingredients/chorizo/), [jamón serrano](/pairings/food/jamon-serrano/), almonds"
        ],
        [
         "Sparkling rosé",
@@ -1097,7 +1097,7 @@
        [
         "Dry",
         "\"Trocken\", Alsace, Clare Valley; usually 12% alcohol or more",
-        "[Gruyère](/pairings/food/gruyere/), [fresh goat cheese](/pairings/food/fresh-chevre/), young Comté",
+        "[Gruyère](/ingredients/gruyere/), [fresh goat cheese](/pairings/food/fresh-chevre/), young Comté",
         "Smoked trout, prosciutto, apples"
        ],
        [
@@ -1268,7 +1268,7 @@
        ],
        [
         "Best cheeses",
-        "[Gouda](/pairings/food/gouda/), medium cheddar, [Gruyère](/pairings/food/gruyere/), [Havarti](/pairings/food/havarti/)",
+        "[Gouda](/pairings/food/gouda/), medium cheddar, [Gruyère](/ingredients/gruyere/), [Havarti](/pairings/food/havarti/)",
         "[Aged cheddar](/pairings/food/aged-cheddar/), [aged Gouda](/pairings/food/aged-gouda/), Parmigiano"
        ],
        [
@@ -1419,7 +1419,7 @@
         "Argentine (Mendoza)",
         "Plush plum and blackberry, soft tannin, a little cocoa",
         "[Smoked Gouda](/ingredients/smoked-gouda/), [aged cheddar](/pairings/food/aged-cheddar/), [Manchego](/pairings/food/manchego/)",
-        "[Chorizo](/pairings/food/chorizo/), [pepperoni](/pairings/food/pepperoni/), smoked almonds"
+        "[Chorizo](/ingredients/chorizo/), [pepperoni](/pairings/food/pepperoni/), smoked almonds"
        ],
        [
         "French (Cahors)",
@@ -1750,7 +1750,7 @@
        [
         "10-year tawny",
         "Caramel, toffee, dried fruit and nuts",
-        "[Aged Gouda](/pairings/food/aged-gouda/), [Comté](/pairings/food/comte/), [Gruyère](/pairings/food/gruyere/), a creamy blue",
+        "[Aged Gouda](/pairings/food/aged-gouda/), [Comté](/pairings/food/comte/), [Gruyère](/ingredients/gruyere/), a creamy blue",
         "Walnuts, pecans, dried figs"
        ],
        [
@@ -2084,7 +2084,7 @@
        [
         "Sonoma and Dry Creek Valley",
         "More balanced: bramble fruit, black pepper, brighter acid",
-        "Country ham, [chorizo](/pairings/food/chorizo/), [Manchego](/pairings/food/manchego/)",
+        "Country ham, [chorizo](/ingredients/chorizo/), [Manchego](/pairings/food/manchego/)",
         "60–62°F"
        ],
        [
@@ -2231,7 +2231,7 @@
        [
         "Italian Pinot Grigio (Veneto, Friuli, Alto Adige)",
         "Light, crisp, lemon and green apple",
-        "[Fresh mozzarella](/pairings/food/fresh-mozzarella/), [burrata](/pairings/food/burrata/), prosciutto and melon",
+        "[Fresh mozzarella](/pairings/food/fresh-mozzarella/), [burrata](/ingredients/burrata/), prosciutto and melon",
         "45°F"
        ],
        [
@@ -3005,12 +3005,12 @@
         "Light and Mexican lager",
         "Very light and clean",
         "Monterey Jack, pepper jack, queso fresco",
-        "[Chorizo](/pairings/food/chorizo/), salsa, tortilla chips"
+        "[Chorizo](/ingredients/chorizo/), salsa, tortilla chips"
        ],
        [
         "Märzen, Oktoberfest and amber lager",
         "Toasty malt, a little caramel",
-        "[Gruyère](/pairings/food/gruyere/), [smoked Gouda](/pairings/food/smoked-gouda/)",
+        "[Gruyère](/ingredients/gruyere/), [smoked Gouda](/pairings/food/smoked-gouda/)",
         "Kielbasa, soft pretzels, honey-roasted peanuts"
        ]
       ]
@@ -3433,7 +3433,7 @@
        [
         "Saison",
         "Dry, peppery and very fizzy",
-        "[Gruyère](/pairings/food/gruyere/), aged [Manchego](/pairings/food/manchego/)",
+        "[Gruyère](/ingredients/gruyere/), aged [Manchego](/pairings/food/manchego/)",
         "[Prosciutto](/pairings/food/prosciutto-di-parma/), pâté de campagne"
        ],
        [
@@ -3583,7 +3583,7 @@
        [
         "Off-dry and semi-sweet",
         "Rounder and fruitier",
-        "[Brie](/pairings/food/brie/), [Gruyère](/pairings/food/gruyere/)",
+        "[Brie](/pairings/food/brie/), [Gruyère](/ingredients/gruyere/)",
         "Apple butter, walnuts, oatcakes"
        ],
        [
