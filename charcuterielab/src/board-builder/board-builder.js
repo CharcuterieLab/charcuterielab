@@ -334,10 +334,32 @@ function boardSection() {
     </div>
     ${list.length ? `<div class="bb-board-art">${boardSvg(list)}</div>` : ""}
     ${list.length
-      ? `<ul class="bb-groups">${groups}</ul>`
+      ? `<ul class="bb-groups">${groups}</ul>${nextPicks(list)}`
       : `<div class="bb-empty"><p>Nothing on it yet. Tap an "Add" button below, or start with one of these:</p>
          <div class="bb-quick">${starters.map((i) => `<button type="button" class="bb-chip" data-toggle-quick="${h(i.s)}">+ ${h(i.t)}</button>`).join("")}</div></div>`}
   </section>`;
+}
+
+// Keep the board moving until it has about 4 things on it: the best pick
+// from each core category still missing, then the top board-wide ideas.
+const NEXT_UNTIL = 4;
+function nextPicks(list) {
+  if (!list.length || list.length >= NEXT_UNTIL) return "";
+  const have = new Set(list.map((p) => catOf(p).key));
+  const out = [];
+  ["cheese", "meat", "crackers", "fruit", "spreads"].forEach((key) => {
+    if (have.has(key)) return;
+    const idx = B.cats.findIndex((c) => c.key === key);
+    const top = idx === -1 ? null : B.rank(list, { category: idx, diets: state.diets })[0];
+    if (top) out.push(top);
+  });
+  B.recommendations(list, { diets: state.diets }).forEach((i) => { if (out.length < 6 && !out.some((o) => o.s === i.s)) out.push(i); });
+  if (!out.length) return "";
+  const left = NEXT_UNTIL - list.length;
+  return `<div class="bb-next">
+    <p><strong>Good next picks for this board.</strong> ${left === 1 ? "One more and you have a full board." : `Add ${left} more for a full board.`}</p>
+    <div class="bb-quick">${out.slice(0, 6).map((i) => `<button type="button" class="bb-chip" data-toggle-quick="${h(i.s)}">+ ${h(i.t)}</button>`).join("")}</div>
+  </div>`;
 }
 
 function addSection() {
@@ -465,10 +487,35 @@ function unlockCard() {
 }
 
 // What's behind the unlock: the reader's own items with the amounts blurred.
-function lockedPreview() {
+// The first store sections with real amounts, shown above the unlock box.
+function peekGroups(groups) {
+  let n = 0;
+  let items = 0;
+  while (n < groups.length && n < 2 && items < 3) { items += groups[n].items.length; n += 1; }
+  return n >= groups.length && groups.length > 1 ? groups.length - 1 : n;
+}
+
+function peekHtml() {
   const groups = B.shoppingList(picks(), state.guests, state.mode);
+  const n = peekGroups(groups);
+  const shown = groups.slice(0, n);
+  const rest = groups.slice(n).reduce((sum, g) => sum + g.items.length, 0);
+  return `<section class="bb-peek" aria-labelledby="bb-peek-title">
+    <h3 class="bb-sec-title" id="bb-peek-title"><span>1</span>A peek at your list</h3>
+    <div class="bb-shop">${shown.map((g) => `<div class="bb-shop-group">
+      <h4>${h(g.section)}</h4>
+      <ul>${g.items.map((i) => `<li><label><input type="checkbox"><span class="bb-shop-name">${h(i.name)}<small>${h(i.role)}</small></span><span class="bb-shop-amt">${h(i.amount)}${i.note ? `<small>${h(i.note)}</small>` : ""}</span></label></li>`).join("")}</ul>
+    </div>`).join("")}</div>
+    <p class="bb-peek-more">${rest ? `+ ${rest} more ${rest === 1 ? "item" : "items"} with amounts, ` : ""}prep for each one, board size and layout: free below.</p>
+  </section>`;
+}
+
+function lockedPreview() {
+  const all = B.shoppingList(picks(), state.guests, state.mode);
+  const groups = all.slice(peekGroups(all));
+  if (!groups.length) return "";
   return `<div class="bb-locked" aria-hidden="true" inert>
-    <h3 class="bb-sec-title"><span>1</span>Shopping list</h3>
+    <h3 class="bb-sec-title"><span>1</span>The rest of your list</h3>
     <div class="bb-shop">${groups.map((g) => `<div class="bb-shop-group">
       <h4>${h(g.section)}</h4>
       <ul>${g.items.map((i) => `<li><label><input type="checkbox" disabled><span class="bb-shop-name">${h(i.name)}</span><span class="bb-shop-amt bb-blur">${h(i.amount)}</span></label></li>`).join("")}</ul>
@@ -501,6 +548,32 @@ function newsCard(where) {
     </form>
     <p class="bb-news-fine">Confirm in the tab that opens. No spam, unsubscribe any time. <a href="/privacy/">Privacy</a></p>
   </aside>`;
+}
+
+// Gear for the finished board: the same three Best Buys picks as the board
+// plans (amz-fit.mjs), with notes that fit this board.
+function gearSection(list) {
+  const tag = root.dataset.amzTag || "charcuteriela-20";
+  const count = (keys) => list.filter((p) => keys.indexOf(catOf(p).key) !== -1).length;
+  const cheeses = count(["cheese"]);
+  const bowls = count(["spreads", "briny"]);
+  const two = state.guests >= 14;
+  const gear = [
+    { k: two ? "Boards (get two)" : "The board", name: "Royal Craft Wood Large Bamboo Cheese Board", note: two ? `For ${state.guests} people, set two side by side. Each is 15.5 × 10 in, about $22.` : "15.5 × 10 in with handles, about $22. Fits a board for up to about 12.", asin: "B0723B35QQ", guide: "/blog/best-charcuterie-boards/", more: "All board picks" },
+    { k: "Cheese knives", name: "Boska Copenhagen Cheese Knife Set", note: cheeses > 1 ? `Soft, semi-hard and hard blades, so each of your ${cheeses} cheeses gets its own knife.` : "Soft, semi-hard and hard: every cheese on a board.", asin: "B07B5Q337D", guide: "/blog/best-cheese-knife-sets/", more: "All knife picks" },
+    { k: "Small bowls", name: "DOWAN 4 oz Ceramic Ramekins, set of 6", note: bowls ? `For your ${bowls} ${bowls === 1 ? "spread or briny pick" : "spreads and briny picks"}, so nothing runs into the crackers.` : "Keep olives, jam and honey off the crackers.", asin: "B081N5DSF4", guide: "/blog/best-small-bowls-for-charcuterie/", more: "All bowl picks" }
+  ];
+  return `<section class="bb-sec bb-gear" aria-labelledby="bb-gear-title">
+    <h3 class="bb-sec-title" id="bb-gear-title">Gear for this board</h3>
+    <p class="bb-gear-lede">Already have a board and knives? Skip this. If not, these are the picks from our buying guides.</p>
+    <ul class="bb-gear-list">${gear.map((g) => `<li>
+      <p class="bb-gear-k">${h(g.k)}</p>
+      <p class="bb-gear-name">${h(g.name)}</p>
+      <p class="bb-gear-note">${h(g.note)}</p>
+      <p class="bb-gear-act"><a class="bb-btn" href="https://www.amazon.com/dp/${g.asin}?tag=${h(tag)}" target="_blank" rel="noopener sponsored nofollow">Check price on Amazon</a> <a class="bb-gear-more" href="${g.guide}">${h(g.more)}</a></p>
+    </li>`).join("")}</ul>
+    <p class="bb-fine">As an Amazon Associate we earn from qualifying purchases, at no cost to you.</p>
+  </section>`;
 }
 
 function shareUrl() {
@@ -541,6 +614,12 @@ function shareSection() {
       <a class="bb-btn" href="${h(fb)}" target="_blank" rel="noopener">Facebook</a>
       <a class="bb-btn" href="${h(pin)}" target="_blank" rel="noopener">Pinterest</a>
       <button type="button" class="bb-btn" data-share="copy">Copy link</button>
+    </div>
+    <div class="bb-pin" id="bb-pin">
+      <h4 class="bb-pin-title">Pin your board</h4>
+      <p>Get a tall Pinterest image of your board, with the drawing and everything on it. Save it and pin it, or post it to Instagram stories.</p>
+      <button type="button" class="bb-btn primary" data-pin>Make my board image</button>
+      <div class="bb-pin-out" hidden></div>
     </div>
   </section>`;
 }
@@ -605,6 +684,8 @@ function resultsHtml() {
       <ul class="bb-whys">${whys.map((w) => `<li><strong>${h(w.a)} + ${h(w.b)}</strong><span>${h(w.text || "A pairing our ingredient pages recommend.")}</span></li>`).join("")}</ul>
     </section>` : ""}
 
+    ${gearSection(list)}
+
     ${bookCard()}
     ${newsCard("bottom")}
     ${shareSection()}
@@ -627,6 +708,7 @@ function lockedHtml() {
       </div>
       <div class="bb-board-art bb-results-art">${boardSvg(picks())}</div>
     </div>
+    ${peekHtml()}
     ${unlockCard()}
     ${lockedPreview()}`;
 }
@@ -978,6 +1060,139 @@ function onUnlock(form, e) {
     });
 }
 
+// ------------------------------------------------------------------ pin image
+// A 1000 x 1500 image (Pinterest's 2:3) drawn in the browser: title, the
+// board drawing, every ingredient by category, and where to build one.
+let pinFile = null;
+let pinUrl = "";
+
+function loadSvg(svg) {
+  return new Promise((resolve, reject) => {
+    const img = new Image();
+    const src = svg.replace("<svg ", '<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="840" ');
+    img.onload = () => resolve(img);
+    img.onerror = reject;
+    img.src = "data:image/svg+xml;charset=utf-8," + encodeURIComponent(src);
+  });
+}
+
+function fitText(ctx, text, max) {
+  if (ctx.measureText(text).width <= max) return text;
+  let t = text;
+  while (t.length > 1 && ctx.measureText(t + "…").width > max) t = t.slice(0, -1);
+  return t + "…";
+}
+
+async function drawPin() {
+  const W = 1000;
+  const H = 1500;
+  const list = picks();
+  const c = document.createElement("canvas");
+  c.width = W;
+  c.height = H;
+  const ctx = c.getContext("2d");
+  try { if (document.fonts) await document.fonts.ready; } catch (e) { /* fallback fonts */ }
+  const serif = '"Lora", Georgia, serif';
+  const sans = '"Source Sans 3", Arial, sans-serif';
+
+  ctx.fillStyle = "#fffcf4";
+  ctx.fillRect(0, 0, W, H);
+  const top = ctx.createLinearGradient(0, 0, W, 300);
+  top.addColorStop(0, "#8f4422");
+  top.addColorStop(0.62, "#9a4b22");
+  top.addColorStop(1, "#241912");
+  ctx.fillStyle = top;
+  ctx.fillRect(0, 0, W, 300);
+  ["#b8322a", "#d9a441", "#2f6b3a"].forEach((col, i) => { ctx.fillStyle = col; for (let x = i * 24; x < W; x += 72) ctx.fillRect(x, 300, 24, 8); });
+
+  ctx.textAlign = "center";
+  ctx.fillStyle = "#f6df9d";
+  ctx.font = `800 26px ${sans}`;
+  ctx.fillText("C H A R C U T E R I E   L A B", W / 2, 78);
+  ctx.fillStyle = "#fff9eb";
+  ctx.font = `600 62px ${serif}`;
+  ctx.fillText("My charcuterie board", W / 2, 165);
+  ctx.font = `400 40px ${serif}`;
+  ctx.fillText(`for ${peopleText(state.guests)} · ${list.length} ingredients`, W / 2, 230);
+
+  const img = await loadSvg(boardSvg(list));
+  ctx.drawImage(img, 30, 336, 940, 617);
+
+  // ingredients by category, two columns
+  const groups = B.cats.map((cat, idx) => ({ label: cat.label, items: list.filter((p) => p.c === idx).map((p) => p.t) })).filter((g) => g.items.length);
+  const lines = [];
+  groups.forEach((g) => { lines.push({ head: true, t: g.label.toUpperCase() }); g.items.forEach((t) => lines.push({ t })); });
+  // split at a category start near the middle, so no heading ends a column
+  let split = Math.ceil(lines.length / 2);
+  const heads = lines.map((l, n) => (l.head ? n : -1)).filter((n) => n > 0);
+  if (heads.length) split = heads.reduce((a, b) => (Math.abs(b - lines.length / 2) < Math.abs(a - lines.length / 2) ? b : a));
+  let cols = [lines.slice(0, split), lines.slice(split)];
+  const rowH = Math.max(30, Math.min(46, Math.floor(360 / Math.max(cols[0].length, cols[1].length))));
+  const room = Math.floor(360 / rowH);
+  cols = cols.map((col) => {
+    if (col.length <= room) return col;
+    const cut = col.slice(0, room - 1);
+    if (cut[cut.length - 1].head) cut.pop();
+    return cut.concat([{ t: `+ ${col.length - cut.length} more` }]);
+  });
+  const k = rowH / 34;
+  ctx.textAlign = "left";
+  cols.forEach((col, ci) => col.forEach((l, n) => {
+    const x = 70 + ci * 450;
+    const y = 1000 + n * rowH;
+    ctx.fillStyle = l.head ? "#a9572b" : "#2a1d14";
+    ctx.font = l.head ? `800 ${Math.round(20 * k)}px ${sans}` : `400 ${Math.round(27 * k)}px ${serif}`;
+    ctx.fillText(fitText(ctx, l.head ? l.t : "· " + l.t, 400), x, y);
+  }));
+
+  ctx.fillStyle = "#2a1d14";
+  ctx.fillRect(0, H - 120, W, 120);
+  ctx.textAlign = "center";
+  ctx.fillStyle = "#f6df9d";
+  ctx.font = `700 26px ${sans}`;
+  ctx.fillText("Build yours free, with the shopping list:", W / 2, H - 70);
+  ctx.fillStyle = "#fff9eb";
+  ctx.font = `600 34px ${serif}`;
+  ctx.fillText("charcuterielab.com/board-builder", W / 2, H - 28);
+
+  return new Promise((resolve) => c.toBlob(resolve, "image/png"));
+}
+
+async function makePin(btn) {
+  const box = document.querySelector("#bb-pin .bb-pin-out");
+  if (!box) return;
+  btn.disabled = true;
+  btn.textContent = "Drawing your board…";
+  try {
+    const blob = await drawPin();
+    if (!blob) throw new Error("no image");
+    if (pinUrl) URL.revokeObjectURL(pinUrl);
+    pinUrl = URL.createObjectURL(blob);
+    const name = `charcuterie-board-for-${state.guests}.png`;
+    pinFile = typeof File === "function" ? new File([blob], name, { type: "image/png" }) : null;
+    const canFiles = pinFile && navigator.canShare && navigator.canShare({ files: [pinFile] });
+    box.innerHTML = `<img src="${pinUrl}" alt="Your board as a tall Pinterest image" width="1000" height="1500">
+      <div class="bb-share-row">
+        ${canFiles ? `<button type="button" class="bb-btn primary" data-pin-share>Share image…</button>` : ""}
+        <a class="bb-btn${canFiles ? "" : " primary"}" href="${pinUrl}" download="${name}">Save image</a>
+      </div>
+      <p class="bb-fine">${canFiles ? "On your phone, Share → Pinterest pins it straight away." : "Saved images can be pinned from pinterest.com: Create → Pin, then upload it."} When you pin it, add the link charcuterielab.com/board-builder so friends can build their own.</p>`;
+    box.hidden = false;
+    btn.textContent = "Remake image";
+  } catch (e) {
+    btn.textContent = "Make my board image";
+    toast("Couldn't draw the image", "Your browser blocked it. The share link above still works.");
+  }
+  btn.disabled = false;
+}
+
+async function sharePin() {
+  if (!pinFile) return;
+  try {
+    await navigator.share({ files: [pinFile], title: "My charcuterie board", text: `The board I built for ${peopleText(state.guests)}. Build yours: https://charcuterielab.com/board-builder/` });
+  } catch (e) { /* canceled */ }
+}
+
 async function share(kind) {
   const url = shareUrl();
   if (kind === "native") {
@@ -1033,6 +1248,8 @@ function onClick(e) {
   else if (d.guests) setGuests(state.guests + Number(d.guests));
   else if (d.guestsSet) setGuests(d.guestsSet);
   else if (d.share) share(d.share);
+  else if (d.pin !== undefined) makePin(t);
+  else if (d.pinShare !== undefined) sharePin();
   else if (d.print !== undefined) window.print();
   else if (d.mode) {
     state.mode = d.mode;

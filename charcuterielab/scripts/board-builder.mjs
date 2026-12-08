@@ -19,6 +19,7 @@
 // Output: /assets/board-builder-data.json (loaded first) and
 //         /assets/board-builder-prep.json (loaded when the list opens)
 
+import { AMAZON_TAG } from "./affiliate.mjs";
 import { createHash } from "node:crypto";
 
 // Categories in the order a board is shopped for. `category` must match the
@@ -246,7 +247,7 @@ export function boardBuilderPage({ breadcrumbSchema, layout, escapeHtml, bookBar
     mainEntity: FAQ.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } }))
   }).replaceAll("<", "\\u003c")}</script>
 ${breadcrumbSchema([["Home", "/"], ["Board Builder", "/board-builder/"]])}`,
-    body: `<main class="bb-main" id="bb" data-src="/assets/board-builder-data.json?v=${dataVersion}" data-prep="/assets/board-builder-prep.json?v=${prepVersion}" data-newsletter="${escapeHtml(newsletterUrl)}" data-ebook="${escapeHtml(book.ebookUrl)}" data-ebook-price="${escapeHtml(book.ebookPrice)}" data-paperback="${escapeHtml(book.paperbackUrl)}" data-paperback-price="${escapeHtml(book.paperbackPrice)}">
+    body: `<main class="bb-main" id="bb" data-src="/assets/board-builder-data.json?v=${dataVersion}" data-prep="/assets/board-builder-prep.json?v=${prepVersion}" data-newsletter="${escapeHtml(newsletterUrl)}" data-ebook="${escapeHtml(book.ebookUrl)}" data-ebook-price="${escapeHtml(book.ebookPrice)}" data-paperback="${escapeHtml(book.paperbackUrl)}" data-paperback-price="${escapeHtml(book.paperbackPrice)}" data-amz-tag="${AMAZON_TAG}">
   ${bookBar("board_builder_top", "Want 50 boards already planned?")}
   <section class="bb-intro">
     <div class="bb-wrap">

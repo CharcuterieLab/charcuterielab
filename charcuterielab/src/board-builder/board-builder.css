@@ -1635,6 +1635,7 @@
   .bb-done-note,
   .bb-book,
   .bb-share,
+  .bb-gear,
   .bb-results-actions,
   .bb-end-actions,
   .bb-picker {
@@ -1795,4 +1796,135 @@
 .bb-main.is-building .bb-how,
 .bb-main.is-building .bb-faq {
   display: none;
+}
+
+/* ---- 7 Dec 2026: next picks, list peek, gear, pin image ---- */
+
+.bb-next {
+  grid-column: 1 / -1;
+  margin-top: 14px;
+  padding: 14px 16px;
+  border: 1px dashed rgba(143, 109, 46, 0.5);
+  border-radius: 12px;
+  background: linear-gradient(135deg, #f6ecd9, #efe0c4);
+}
+
+.bb-next p {
+  margin: 0 0 10px;
+  color: var(--muted, #5e5547);
+  line-height: 1.45;
+}
+
+.bb-next strong {
+  color: var(--ink, #2a1d14);
+}
+
+.bb-peek {
+  margin: 0 0 18px;
+  padding: 20px;
+  border: 1px solid var(--bb-line);
+  border-radius: 12px;
+  background: var(--bb-card);
+}
+
+.bb-peek-more {
+  margin: 12px 0 0;
+  color: var(--muted, #5e5547);
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.bb-gear-lede {
+  margin: 0 0 14px;
+  color: var(--muted, #5e5547);
+  line-height: 1.5;
+}
+
+.bb-gear-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 12px;
+  margin: 0 0 10px;
+  padding: 0;
+  list-style: none;
+}
+
+.bb-gear-list li {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: 16px;
+  border: 1px solid var(--bb-line);
+  border-radius: 12px;
+  background: var(--bb-card);
+}
+
+.bb-gear-list p {
+  margin: 0;
+}
+
+.bb-gear-k {
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--bb-tip);
+}
+
+.bb-gear-name {
+  margin-top: 4px !important;
+  font-family: var(--serif);
+  font-size: 18px;
+  line-height: 1.25;
+}
+
+.bb-gear-note {
+  margin-top: 6px !important;
+  color: var(--muted, #5e5547);
+  font-size: 15px;
+  line-height: 1.45;
+}
+
+.bb-gear-act {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 14px;
+  margin-top: auto !important;
+  padding-top: 12px;
+}
+
+.bb-gear-more {
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.bb-pin {
+  margin-top: 18px;
+  padding-top: 16px;
+  border-top: 1px solid var(--bb-line);
+}
+
+.bb-pin-title {
+  margin: 0 0 6px;
+  font-family: var(--serif);
+  font-size: 19px;
+  font-weight: 600;
+}
+
+.bb-pin > .bb-btn {
+  margin-top: 12px;
+}
+
+.bb-pin-out img {
+  display: block;
+  width: min(300px, 100%);
+  height: auto;
+  margin-top: 14px;
+  border-radius: 8px;
+  box-shadow: 0 8px 20px rgba(42, 26, 12, 0.2);
+}
+
+.bb-pin-out .bb-fine {
+  margin-top: 10px;
 }
