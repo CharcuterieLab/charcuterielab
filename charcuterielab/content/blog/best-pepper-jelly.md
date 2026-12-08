@@ -15,6 +15,8 @@ slug: "best-pepper-jelly"
 
 > **Quick Answer:** Our top pick for pepper jelly on a charcuterie board is Braswell's Jalapeño Pepper Jelly (4.8 out of 5). Best value: Tabasco Spicy Pepper Jelly.
 
+**Rather make your own?** Try our [hot pepper jelly](/blog/pepper-jelly-recipe/), based on a tested recipe.
+
 :::html
 <div class="sk-top"><p class="sk-top-label">Our top picks</p><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best overall</p><a class="sk-top-name" href="#pick-1">Braswell&#x27;s Jalapeño Pepper Jelly</a><p class="sk-top-line">Top-ranked. Cheap and everywhere.</p></div><div class="sk-top-buy"><span class="sk-price">Our score 4.8/5 · about $4.30 / 10.5 oz</span><a class="button sk-buy-sm" href="https://www.amazon.com/dp/B0160ND8JK" target="_blank" rel="noopener">Check price on Amazon</a></div></div><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best value</p><a class="sk-top-name" href="#pick-2">Tabasco Spicy Pepper Jelly</a><p class="sk-top-line">Real heat.</p></div><div class="sk-top-buy"><span class="sk-price">Our score 4.0/5 · about $5.30 / 10 oz</span><a class="button sk-buy-sm" href="https://shop.tabasco.com/products/tabasco-spicy-pepper-jelly-10oz" target="_blank" rel="noopener">Find it at Tabasco</a></div></div></div>
 <nav class="sk-jump" aria-label="On this page"><a href="#picks">All 5, ranked</a><a href="#what-to-look-for">What to look for</a><a href="#faq">FAQ</a></nav>

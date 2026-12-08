@@ -16,6 +16,8 @@ tags: "["best pate", "store bought pate", "pate brands", "best pâté", "pate fo
 
 > **Quick Answer:** Buy **Les Trois Petits Cochons** (its truffle mousse won a sofi award) or **Alexian Pâté de Campagne**, sold at many cheese counters. Want it spreadable? Buy mousse. Sliceable? Buy country pâté.
 
+**Want to make your own?** Try our [pork rillettes](/blog/pork-rillettes-recipe/), French charcuterie with no curing gear.
+
 :::html
 <div class="sk-top"><p class="sk-top-label">Our top picks</p><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best overall</p><a class="sk-top-name" href="#pick-1">Les Trois Petits Cochons pâtés and mousses</a><p class="sk-top-line">Award-winning and fairly easy to find, with a style for every board.</p></div><div class="sk-top-buy"><span class="sk-price">$$</span><a class="button sk-buy-sm" href="#pick-1">Where to buy</a></div></div><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best country pâté</p><a class="sk-top-name" href="#pick-2">Alexian Pâté de Campagne</a><p class="sk-top-line">A small piece is just right for a board for 6 to 8.</p></div><div class="sk-top-buy"><span class="sk-price">$</span><a class="button sk-buy-sm" href="#pick-2">Where to buy</a></div></div><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best mousse</p><a class="sk-top-name" href="#pick-3">Alexian Duck Liver and Pork Mousse with Cognac</a><p class="sk-top-line">Silky, rich and spreadable.</p></div><div class="sk-top-buy"><span class="sk-price">$$</span><a class="button sk-buy-sm" href="#pick-3">Where to buy</a></div></div></div>
 <nav class="sk-jump" aria-label="On this page"><a href="#picks">All 4 picks</a><a href="#what-to-look-for">What to look for</a><a href="#faq">FAQ</a></nav>
@@ -65,6 +67,7 @@ Like pâté? Try [liverwurst](/ingredients/liverwurst/), its sliceable German co
 <p class="sk-why"><strong>Why it's here:</strong> Keeps in the pantry until opened.</p>
 <p class="sk-mind"><strong>Watch out:</strong> Usually milder and softer than fresh pâté.</p>
 
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B0148SGKD0" target="_blank" rel="noopener">Check price on Amazon</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p>US food-safety guidance for pregnancy lists refrigerated pâtés and meat spreads as foods to avoid, but says canned or shelf-stable pâtés are fine (<a href="https://www.fda.gov/food/health-educators/listeria-food-safety-moms-be" target="_blank" rel="noopener">FDA</a>). A tin of shelf-stable pâté means everyone can try some.</p><p></p></details>
 </article>
 </div>

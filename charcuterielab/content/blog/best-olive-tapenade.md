@@ -16,6 +16,8 @@ tags: "["best olive tapenade", "store bought tapenade", "olive tapenade brands",
 
 > **Quick Answer:** **DeLallo Black Olive Tapenade** ($7.95, 6.7 oz) is just olives, extra virgin olive oil and sea salt. For the classic style with capers and garlic, **Divina Organic Kalamata Olive Spread**. Budget: **Trader Joe's Olive Tapenade** ($3.49, refrigerated). For a dip, **olive tapenade hummus**.
 
+**Rather make your own?** Try our [10-minute olive tapenade](/blog/olive-tapenade-recipe/).
+
 :::html
 <div class="sk-top"><p class="sk-top-label">Our top picks</p><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best overall</p><a class="sk-top-name" href="#pick-1">DeLallo Black Olive Tapenade</a><p class="sk-top-line">Three ingredients: olives, oil, salt</p></div><div class="sk-top-buy"><span class="sk-price">$7.95 for 6.7 oz</span><a class="button sk-buy-sm" href="https://www.amazon.com/dp/B087D58H3K" target="_blank" rel="noopener">Check price on Amazon</a></div></div><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best classic style</p><a class="sk-top-name" href="#pick-2">Divina Organic Kalamata Olive Spread</a><p class="sk-top-line">Kalamata with capers, garlic and oregano</p></div><div class="sk-top-buy"><span class="sk-price">Grocery price</span><a class="button sk-buy-sm" href="https://www.amazon.com/dp/B008NURN1I" target="_blank" rel="noopener">Check price on Amazon</a></div></div><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best budget</p><a class="sk-top-name" href="#pick-3">Trader Joe&#x27;s Olive Tapenade</a><p class="sk-top-line">Refrigerated olives, pimentos and herbs</p></div><div class="sk-top-buy"><span class="sk-price">$3.49 for 7 oz</span><a class="button sk-buy-sm" href="https://www.traderjoes.com/home/search?q=olive+tapenade&amp;section=products" target="_blank" rel="noopener">Find it at Trader Joe&#x27;s</a></div></div></div>
 <nav class="sk-jump" aria-label="On this page"><a href="#picks">All 6 picks</a><a href="#how-to-choose">How to use it</a><a href="#tapenade-questions">FAQ</a></nav>
@@ -56,7 +58,7 @@ Tapenade is chopped or puréed olives, often with capers, garlic and olive oil, 
 <dl class="sk-facts"><div><dt>Size</dt><dd>4.6 oz</dd></div><div><dt>Ingredients</dt><dd>Black olives, olive oil, white wine, salt</dd></div><div><dt>From</dt><dd>Philadelphia&#x27;s Di Bruno Bros.</dd></div></dl>
 <p class="sk-why"><strong>Why it's here:</strong> A specialty-shop tapenade at a grocery price, with a hint of white wine.</p>
 <p class="sk-mind"><strong>Watch out:</strong> Often sold out online; may contain pits.</p>
-<div class="sk-actions"><a class="button primary sk-buy" href="https://dibruno.com/products/black-olive-tapenade" target="_blank" rel="noopener">See it at Di Bruno Bros.</a></div>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B0GPRM5CGW" target="_blank" rel="noopener">Check price on Amazon</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p>Di Bruno Bros. lists $6.99 and the ingredients (<a href="https://dibruno.com/products/black-olive-tapenade" target="_blank" rel="noopener">Di Bruno Bros.</a>).</p></details>
 </article>
 <article class="sk-card" id="pick-5">
