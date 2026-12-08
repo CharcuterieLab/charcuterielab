@@ -135,6 +135,7 @@ The myth that charcuterie is inherently unhealthy dissolves once you apply actua
 
 ## Related Reading
 
+- [Uncured vs. Cured Salami: What "No Nitrates Added" Means](/blog/uncured-vs-cured-salami/)
 - [Fermentation Science in Salami: Why the pH Drop Is the Safety Mechanism](https://charcuterielab.com/fermentation-salami/)
 - [Nitrates and Nitrites in Cured Meat: What They Actually Do (And What \"Uncured\" Really Means)](https://charcuterielab.com/nitrates-nitrites/)
 - [The Fermentation Science Behind Salami's Flavor (And Why It Tastes Nothing Like Prosciutto)](https://charcuterielab.com/fermentation-flavor/)

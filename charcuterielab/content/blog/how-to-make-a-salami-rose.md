@@ -144,6 +144,7 @@ Build the roses in their glasses, cover each glass with plastic wrap and **refri
 
 ## Related Reading
 
+- [Should You Peel Salami Casing?](/blog/should-you-peel-salami-casing/)
 - [The Best Meat Slicer for Home Charcuterie](/blog/best-meat-slicer/)
 - [How to Make a Prosciutto Rose](/blog/prosciutto-rose/)
 - [The Salami River](/blog/salami-river/)

@@ -15,6 +15,8 @@ tags: "["genoa salami vs hard salami", "what is hard salami", "hard salami vs ge
 
 > **Quick Answer:** **Genoa is softer**, usually all pork, with garlic and wine. **Hard salami is drier and firmer**, often pork and beef, and milder. Use Genoa on a board; hard salami for sandwiches and kids.
 
+**Also useful:** [white mold on salami](/blog/white-mold-on-salami/) and [should you peel salami casing?](/blog/should-you-peel-salami-casing/)
+
 :::html
 <aside class="vs-verdict" aria-label="Which should you buy?"><p class="vs-h">Which should you buy?</p><div class="vs-cols"><div class="vs-col"><p class="vs-pick">Pick <b>Genoa salami</b> if…</p><ul><li>You want soft, garlicky and tender</li><li>It's for a charcuterie board or antipasto</li><li>You'll fold it into rivers or roses</li></ul></div><div class="vs-col"><p class="vs-pick">Pick <b>Hard salami</b> if…</p><ul><li>You want firm, drier and a little smoky</li><li>It's for sandwiches or cracker stacks</li><li>You want the cheaper, longer-keeping option</li></ul></div></div><p class="vs-board"><b>On a board:</b> Genoa for the board, hard salami for sandwiches and snack plates.</p><p class="vs-price"><span class="vs-price-h">Price check</span> <span>Margherita Genoa salami, 16 oz: <b>$8.47</b> (53¢/oz)</span> · <span>Great Value hard salami, 6 oz: <b>$2.88</b> (47¢/oz)</span> · <span>Hillshire Farm hard salami, 7 oz: <b>$4.56</b> (65¢/oz)</span> <span class="vs-src">Regular price on Walmart.com, Nov 23, 2026.</span></p></aside>
 :::
