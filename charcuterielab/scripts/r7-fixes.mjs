@@ -52,7 +52,7 @@ function gifts(html, path) {
   if (path === "/gifts/wine-advent-calendars/" || path === "/gifts/personalized-boards/") {
     const steps = path.includes("advent") ? ADVENT : ENGRAVE;
     html = html.replace('<p class="gf-ship" data-gf-ship', () => { n++; return `${when("p", "gf-ship gf-when", steps)}\n<p class="gf-ship" data-gf-ship`; });
-    html = bumpDate(html, "2026-12-06");
+    html = bumpDate(html, path.includes("advent") ? "2026-12-08" : "2026-12-06"); // advent refreshed 8 Dec (gift hub audit v3)
   }
   return { html, n };
 }

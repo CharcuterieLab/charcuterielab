@@ -94,8 +94,10 @@ const ITEMS = {
   diyAdvent: { name: "DIY Cheese Advent Calendar Kit (printable)", price: [4, 4], href: "/printables/diy-cheese-advent-calendar-kit/", note: "A 12- or 24-night plan with the cheese for each night, the shopping list and printable door numbers. Build your own calendar from the cheese counter." },
   // Added 9 Nov 2026 for /gifts/wine-advent-calendars/. Prices from each retailer's 2026 page, checked 9 Nov 2026.
   igtFood: { name: "In Good Taste Food Pairing Wine Advent Calendar", price: [115, 115], buy: ["See it at In Good Taste", "https://ingoodtaste.com/products/wine-advent-calendar"], note: "24 single-glass (187ml) bottles, each with a food to pair it with, so every night becomes a small board. Free shipping; an adult 21+ signs for it, and it doesn't ship to AK, AR, DE, HI, MS, RI or UT." },
-  igtMixed: { name: "In Good Taste Wine Advent Calendar (Mixed)", price: [140, 165], buy: ["See it at In Good Taste", "https://ingoodtaste.com/products/wine-advent-calendar"], note: "Taste of Home's best overall: 24 single-glass bottles of red, white and rosé, about $140 on offer against a $154.99 list, or $164.99 for the all-red or white-and-rosé versions. It has sold out six years running, so the popular mixed box is the first to go. Free shipping, 21+ signature, same state limits as above." },
-  totalWineAdvent: { name: "Total Wine Wine Advent Calendar 2026", price: [89, 90], buy: ["See it at Total Wine", "https://www.totalwine.com/wine/gift-baskets-sets/gift-baskets/wine-advent-calendar-2026/p/2126275579"], note: "24 single-glass (187ml) bottles, about $89.99 — the $74.99 sale we saw on 9 November has ended. Taste of Home's best value, and you can often pick it up at a store the same day." },
+  igtMixed: { name: "In Good Taste Wine Advent Calendar (Mixed)", price: [140, 165], buy: ["See it at In Good Taste", "https://ingoodtaste.com/products/wine-advent-calendar"], note: "Taste of Home's best overall: 24 single-glass bottles of red, white and rosé, $134.99 on offer against a $154.99 list when we checked on Dec 8, or $164.99 for the all-red or white-and-rosé versions. It has sold out six years running, so the popular mixed box is the first to go. Free shipping, 21+ signature, same state limits as above." },
+  totalWineAdvent: { name: "Total Wine Wine Advent Calendar 2026", price: [50, 90], buy: ["See it at Total Wine", "https://www.totalwine.com/wine/gift-baskets-sets/gift-baskets/wine-advent-calendar-2026/p/2126275579"], note: "24 single-glass (187ml) bottles. On Dec 7 Total Wine had it at $49.99, down from $89.99, as a limited-quantity special. Taste of Home's best value, and many stores offer same-day pickup, so check your store's stock." },
+  wsjAdvent: { name: "WSJ Wine Advent Calendar 2026", price: [160, 160], buy: ["See it at WSJ Wine", "https://www.wsjwine.com/advent"], note: "24 single-glass (187ml) bottles with no repeats, $159.99 with free shipping, arriving in 1 to 7 business days depending on the state. It sells out most years; when we checked on Dec 8 it was back in stock in limited numbers. An adult 21+ has to receive it." },
+  murraysCard: { name: "Murray's Cheese digital gift card", price: [50, 450], priceLabel: "$50 to $450", instant: 1, buy: ["See it at Murray's", "https://www.murrayscheese.com/"], note: "Emailed in minutes, in steps of $50 from $50 to $450, so they pick their own cheeses, a club or a class. The fastest gift from a real cheese shop.", guide: ["Best cheese clubs, ranked", "/blog/best-cheese-of-the-month-clubs/"] },
   vinebox: { name: "Vinebox 12 Nights wine advent calendar", price: [139, 229], buy: ["See it at Vinebox", "https://vinebox.com/"], note: "Twelve 100ml glass vials of European wine for $139, or 24 for $229, with $5 shipping. Small pours, so it suits someone who wants to taste, not drink a glass a night." },
   laithwaites: { name: "Laithwaites 2026 wine advent calendar", price: [160, 160], buy: ["See it at Laithwaites", "https://www.laithwaites.com/advent"], note: "24 single-glass bottles in real glass, $159.99 with free shipping. An adult 21+ has to sign for it." },
   // Added 9 Nov 2026 for /gifts/personalized-boards/. Prices as listed 9 Nov 2026.
@@ -111,7 +113,7 @@ const ITEMS = {
   // guides, checked 29 Nov 2026.
   manCave: { asin: "B01KF7KFUW", name: "Wisconsin Cheese Company Ultimate Man Cave box", price: [80, 80], q: "Wisconsin Cheese Company Ultimate Man Cave", note: "A pound each of cheddar and pepper Jack, 3 lb of summer sausage and crackers, about $80. Real Wisconsin quantities for a big family or a hungry office.", guide: ["Best charcuterie gift boxes", "/blog/best-charcuterie-gift-boxes/"] },
   diBrunoAbb: { name: "Di Bruno Bros. Abbondanza gift box", price: [100, 100], buy: ["See it at Di Bruno Bros.", "https://dibruno.com/"], note: "A Philadelphia institution's mix of aged cheddar, salami, prosciutto-stuffed peppers, crostini, jam, candied nuts and dark chocolate, about $100.", guide: ["Best charcuterie gift boxes", "/blog/best-charcuterie-gift-boxes/"] },
-  murraysClub: { name: "Murray's Cheese Explorer's Club", price: [70, 70], priceLabel: "About $70 a month", instant: 1, buy: ["See it at Murray's", "https://www.murrayscheese.com/cheese-clubs"], note: "Our top-ranked cheese club: cheeses picked by Murray's cheesemongers in New York, shipped free every month.", guide: ["Best cheese clubs, ranked", "/blog/best-cheese-of-the-month-clubs/"] },
+  murraysClub: { name: "Murray's Cheese Explorer's Club", price: [70, 70], priceLabel: "About $70 a month", instant: 1, buy: ["See it at Murray's", "https://www.murrayscheese.com/cheese-clubs"], note: "Our top-ranked cheese club: cheeses picked by Murray's cheesemongers in New York, shipped free every month. Bought as a gift, the welcome letter carries your gift message, and you can print it or forward it on Christmas morning.", guide: ["Best cheese clubs, ranked", "/blog/best-cheese-of-the-month-clubs/"] },
   gourmetClub: { name: "The Gourmet Cheese of the Month Club", price: [46, 46], priceLabel: "From $45.95 a month", instant: 1, href: "/blog/best-cheese-of-the-month-clubs/", hrefLabel: "See our club ranking", note: "Our best-value cheese club: three farmhouse cheeses, about 1½ lb, every month.", guide: ["Best cheese clubs, ranked", "/blog/best-cheese-of-the-month-clubs/"] },
   zingCheese: { name: "Zingerman's Artisan Cheese Club (3 months)", price: [250, 250], priceLabel: "$250 for 3 months", instant: 1, buy: ["See it at Zingerman's", "https://zingermans.com/Product/artisan-cheese-club/G-CHE-3"], note: "A prepaid three-month cheese club from the Ann Arbor deli: one clear price, nothing to cancel later.", guide: ["Best cheese clubs, ranked", "/blog/best-cheese-of-the-month-clubs/"] },
   opSalami: { name: "Olympia Provisions Salami of the Month Club (6-month gift)", price: [105, 185], priceLabel: "$105 for 6 months, $185 for 12", instant: 1, buy: ["See it at Olympia Provisions", "https://www.olympiaprovisions.com/collections/gift-subscriptions"], note: "One salami a month, rotating through Oregon's first USDA-approved salumeria's European-style flavors, with a club-only salami every quarter. Comes with a printable gift note." },
@@ -309,7 +311,7 @@ const GUIDES = [
     kicker: "Gift guide · Stocking stuffers",
     description: "12 charcuterie stocking stuffers, most under $15: a cheese plane, fig spread, hot honey, Marcona almonds, slate cheese markers, a small board book and more.",
     quick: "Small, useful and edible: a <strong>cheese plane</strong> ($10–18), <strong>fig spread</strong>, <strong>hot honey</strong> or <strong>Marcona almonds</strong>. A book that fits: <strong>Around the World in 16 Boards</strong> ($16.99).",
-    intro: "A good stocking stuffer for a board lover is either a small tool they'll use every week or something good to eat that they wouldn't buy for themselves. Everything below fits in a stocking, and most of it costs less than $15.",
+    intro: "A good stocking stuffer for a board lover is either a small tool they'll use every week or something good to eat that they wouldn't buy for themselves. Everything below fits in a stocking, and most of it costs less than $15. For Christmas delivery, order Amazon picks by Fri, Dec 18 with Prime standard shipping or Mon, Dec 21 with Prime two-day. Later than that? The jars, honey and almonds are on most grocery shelves.",
     method: "Prices are typical ranges, checked " + PRICES_CHECKED + ". We have no paid relationship with any brand below. We wrote the Charcuterie Lab books.",
     picks: [
       { item: "plane", best: "Best overall" },
@@ -331,6 +333,7 @@ const GUIDES = [
       ["Can you put food in a stocking?", "Yes, if it's shelf-stable: sealed jars, nuts, chocolate and a whole unopened dry salami all keep at room temperature. Leave cheese out of the stocking and give it from the fridge."],
       ["What is a cheese plane?", "A flat server with a slot blade that shaves thin, even slices off semi-hard cheese like Gouda, Jarlsberg and Gruyère. It's the most-used cheese tool in Norway, where it was invented."],
       ["What small book makes a good stocking stuffer?", "Little Book of Charcuterie and Cheese by Lynda Balslev is pocket-sized. Around the World in 16 Boards ($16.99) is larger but fits a big stocking."],
+      ["When should I order stocking stuffers to arrive by Christmas?", "With Amazon Prime, by Friday, Dec 18 for standard shipping or Monday, Dec 21 for two-day. Without Prime, free shipping ended Dec 11. After that, buy the edible ones at a grocery store."],
       ["What fits in a stocking?", "A cheese plane, a jar of hot honey or fig spread, Marcona almonds, slate cheese markers and a chocolate bar all fit, and none of them need the fridge."]
     ],
     related: [["Charcuterie gifts under $25", "/gifts/under-25/"], ["White elephant gifts", "/gifts/white-elephant/"], ["Best charcuterie books", "/gifts/charcuterie-books/"], ["Secret Santa gifts by budget", "/gifts/secret-santa/"]]
@@ -419,10 +422,10 @@ const GUIDES = [
     card: "Gifts for keto friends",
     cardLine: "20 low-carb gifts that aren't diet food",
     image: "/images/books/keto/board-01.webp",
-    seoTitle: "Keto Gifts 2026: 20 Low-Carb Gift Ideas (Not Diet Food)",
+    seoTitle: "Keto Gift Ideas 2026: 20 Gifts for Keto People + Baskets",
     h1: "Gifts for keto friends: 20 low-carb ideas that aren't diet food",
     kicker: "Gift guide · Keto",
-    description: "20 keto and low-carb gifts: Parmesan crisps, dry salami, olives, pork rinds, a cheese plane, salami and bacon clubs, plus how to build a keto gift basket.",
+    description: "Keto gift ideas for people who eat low-carb: 20 picks from Parmesan crisps, salami and olives to a cheese plane and meat clubs, plus a DIY keto gift basket.",
     quick: "Best gift: <strong>Keto & Low-Carb Boards</strong> (ebook $9.99), 20 boards at 4–9 g net carbs each. Add-ons: a <strong>cheese plane</strong>, <strong>Parmesan crisps</strong> and <strong>Castelvetrano olives</strong>.",
     intro: "Most holiday gifts are sugar. A keto friend gets a lot of things they can't eat. Charcuterie is the exception: cheese, cured meat, olives and nuts are naturally low in carbs. Here are gifts that celebrate what they can have.",
     method: "Prices are typical ranges, checked " + PRICES_CHECKED + ". We have no paid relationship with any brand below. We wrote the Charcuterie Lab books. Nothing here is medical advice.",
@@ -732,7 +735,7 @@ const GUIDES = [
     kicker: "Gift guide · Ships well",
     description: "11 charcuterie gifts that ship without ice: a whole dry salami, a shelf-stable sausage and cheese box, Marcona almonds, fig spread, honeycomb, cheese crisps, books and tools, plus the USDA rules for mailing food.",
     quick: "Ships without ice: a <strong>whole dry salami</strong> ($12–16), <strong>hard aged cheese</strong>, crackers, nuts and jars (USDA). Ready-made: a <strong>shelf-stable sausage and cheese box</strong> ($20–25). Add-on: a <strong>board book</strong>, so the box turns into a board.",
-    intro: "Mailing a food gift goes wrong in one way: something that needed to stay cold sat in a warm truck. The fix is choosing food that never needed the cold in the first place. Whole dry salami, hard aged cheese, crackers, nuts, jars and chocolate all travel for days, which matters if the gift is going somewhere warm or sitting on a porch.",
+    intro: "Mailing a food gift goes wrong in one way: something that needed to stay cold sat in a warm truck. The fix is choosing food that never needed the cold in the first place. Whole dry salami, hard aged cheese, crackers, nuts, jars and chocolate all travel for days, which matters if the gift is going somewhere warm or sitting on a porch. Sending one now? Order perishable boxes by Dec 11. Shelf-stable gifts like these can still go USPS Priority Mail until Dec 18, or two-day UPS and FedEx until Dec 22.",
     method: "Prices are typical ranges, checked " + PRICES_CHECKED + ". Food safety guidance is from the USDA's advice on mail-order food. We have no paid relationship with any brand below. We wrote the Charcuterie Lab books. Links to Amazon are affiliate links.",
     picks: [
       { item: "salami", best: "Best meat to mail" },
@@ -756,6 +759,7 @@ const GUIDES = [
       ["What meat and cheese gifts ship well in warm weather?", "Whole, unopened dry salami or summer sausage, hard aged cheese such as aged cheddar or Parmesan, crackers, nuts and jars. Skip soft cheese and sliced meat, and ship early in the week."],
       ["Does salami need to be refrigerated when shipped?", "A whole, unopened dry salami doesn't. It keeps about 6 weeks in the pantry. Once it's sliced, it needs the fridge."],
       ["Can you mail cheese without ice?", "Hard aged cheese, yes: aged cheddar, Parmigiano-Reggiano, aged Gouda. Soft cheese like brie or fresh goat cheese needs frozen gel packs or dry ice and a Keep Refrigerated label."],
+      ["What is the last day to mail a food gift for Christmas 2026?", "For delivery by Christmas in the lower 48: USPS Ground Advantage Dec 17, Priority Mail Dec 18, Priority Mail Express Dec 19; UPS 2nd Day Air and FedEx 2Day Dec 22; overnight Dec 23. Ship perishables early in the week so they don't sit in a depot."],
       ["What should I do if a food gift arrives warm?", "Check it with a food thermometer. Perishable food should be below 40°F. If it's warmer, don't eat it or taste it; contact the company for a replacement."]
     ],
     related: [["Best charcuterie gift boxes, ranked", "/blog/best-charcuterie-gift-boxes/"], ["DIY charcuterie gift basket", "/blog/charcuterie-gift-basket/"], ["Why cured meat doesn't spoil", "/blog/why-cured-meat-doesnt-spoil/"], ["Last-minute charcuterie gifts", "/gifts/last-minute/"]]
@@ -813,7 +817,7 @@ const GUIDES = [
     kicker: "Gift guide · Teacher and coworker",
     description: "12 charcuterie gifts under $15 for teachers, coworkers and Secret Santa: hot honey, fig spread, Marcona almonds, a cheese plane, honey dippers, slate cheese markers and Parmesan crisps.",
     quick: "Under $15 and easy to wrap: a jar of <strong>hot honey</strong> or <strong>fig spread</strong>, <strong>Marcona almonds</strong>, or a <strong>cheese plane</strong> ($7–18). Under $10: a jar of <strong>whole-grain mustard</strong> with a <strong>honey dipper</strong>.",
-    intro: "A good small gift is something useful the person wouldn't buy for themselves, that doesn't need a shelf, and that's easy to tuck into a bag. Food does that best. Every pick here costs about $15 or less, and most of them are shelf-stable, so they can sit on a desk until the break.",
+    intro: "A good small gift is something useful the person wouldn't buy for themselves, that doesn't need a shelf, and that's easy to tuck into a bag. Food does that best. Every pick here costs about $15 or less, and most of them are shelf-stable, so they can sit on a desk until the break. Ordering for the last day before break? Give Amazon Prime two days (two-day Prime runs until Dec 21), or pick up the jars and chocolate at a grocery store the night before.",
     method: "Prices are typical ranges, checked " + PRICES_CHECKED + ". We have no paid relationship with any brand below. We wrote the Charcuterie Lab books. Links to Amazon are affiliate links.",
     picks: [
       { item: "hotHoney", best: "Best overall" },
@@ -838,6 +842,7 @@ const GUIDES = [
       ["What is a good food gift for a teacher under $15?", "A jar of hot honey or fig spread, Marcona almonds, or a dark chocolate bar. They're shelf-stable, so they can wait on a desk until the break."],
       ["What is a good Secret Santa gift under $15 for a foodie?", "A cheese plane, a jar of hot honey with a honey dipper, or a set of slate cheese markers. All are useful, small and easy to wrap."],
       ["What is a good group gift for coworkers?", "Buy one jar per person (hot honey, fig spread or whole-grain mustard) and tie a honey dipper to each. It looks like more than it costs."],
+      ["What if I need a dozen gifts by Friday?", "Buy the jars at a grocery store or warehouse club: hot honey, fig spread, mustard or a bag of Marcona almonds per person. Add a ribbon and a tag that says what to pair it with, and it costs well under $15 each."],
       ["Are food gifts OK for teachers?", "Usually, but check for allergies and school rules first. Nut-free picks here are hot honey, fig spread, mustard, the cheese plane, the honey dippers and the cheese markers."]
     ],
     related: [["Charcuterie stocking stuffers", "/gifts/stocking-stuffers/"], ["Charcuterie gifts under $25", "/gifts/under-25/"], ["White elephant gifts", "/gifts/white-elephant/"], ["Secret Santa gifts by budget", "/gifts/secret-santa/"]]
@@ -887,7 +892,7 @@ const GUIDES = [
     kicker: "Gift guide · Secret Santa",
     description: "10 Secret Santa gifts for someone who loves cheese and charcuterie, sorted by budget: a cheese plane, hot honey, slate cheese markers, a 3-piece knife set, a board book and a bamboo board with knives.",
     quick: "<strong>$10:</strong> a <strong>cheese plane</strong> or a jar of <strong>hot honey</strong>. <strong>$15:</strong> a <strong>3-piece cheese knife set</strong> with a jar of fig spread. <strong>$20 to $25:</strong> <strong>Around the World in 16 Boards</strong>. <strong>$30:</strong> a <strong>bamboo board with a drawer of knives</strong>.",
-    intro: "Secret Santa isn't white elephant. You drew one name, you know who it is, and there's a price everyone agreed to. So the goal is a gift that looks like you thought about them and lands right at the limit, not under it and not over it. Everything here is sorted by what it costs, with combinations that hit $10, $15, $20, $25 and $30.",
+    intro: "Secret Santa isn't white elephant. You drew one name, you know who it is, and there's a price everyone agreed to. So the goal is a gift that looks like you thought about them and lands right at the limit, not under it and not over it. Everything here is sorted by what it costs, with combinations that hit $10, $15, $20, $25 and $30. Exchange this week? The Amazon picks arrive in time with Prime if you order by Dec 18 for standard shipping or Dec 21 for two-day, and every budget below has a grocery-store version for tonight.",
     method: "Prices are typical ranges, checked " + PRICES_CHECKED + ". We have no paid relationship with any brand below. We wrote the Charcuterie Lab books. Links to Amazon are affiliate links.",
     picks: [
       { item: "plane", best: "Best at $10" },
@@ -910,6 +915,7 @@ const GUIDES = [
       ["What is a good Secret Santa gift for someone who loves charcuterie?", "At $10, a cheese plane or a jar of hot honey. At $15, a 3-piece cheese knife set. At $25, a board book with shopping lists, like Boards Around the World. At $30, a bamboo board with a drawer of knives."],
       ["What is the difference between Secret Santa and white elephant?", "In Secret Santa you draw one person's name and buy for them. In white elephant, gifts are anonymous and can be stolen, so the gift has to appeal to everyone."],
       ["What is a good $10 Secret Santa gift for a foodie?", "A cheese plane, a jar of hot honey, slate cheese markers, or a whole-grain mustard with a honey dipper. All are useful and easy to wrap."],
+      ["Will a Secret Santa gift ordered now arrive in time?", "With Amazon Prime, order by Friday, Dec 18 for standard shipping or Monday, Dec 21 for two-day. If the exchange is sooner, check the Arrives by date, or put together a grocery-store gift the night before."],
       ["What can I give for Secret Santa if I forgot?", "A grocery-store gift: a jar of hot honey or fig spread, a bar of good dark chocolate and a wedge of aged cheddar, tied together with ribbon."]
     ],
     related: [["White elephant gifts", "/gifts/white-elephant/"], ["Teacher and coworker gifts", "/gifts/teacher-coworker/"], ["Charcuterie gifts under $25", "/gifts/under-25/"], ["Stocking stuffers", "/gifts/stocking-stuffers/"]]
@@ -955,18 +961,19 @@ const GUIDES = [
   {
     slug: "wine-advent-calendars",
     card: "Wine advent calendars 2026",
-    cardLine: "6 calendars from $75 to $230, plus a cheese pairing",
+    cardLine: "7 calendars from $50 to $230, what's still in stock",
     image: "/images/wine-cheese-board.png",
-    seoTitle: "Best Wine Advent Calendars 2026 (and Cheese to Pair)",
+    seoTitle: "Best Wine Advent Calendars 2026: WSJ, Wine & Cheese Picks",
     h1: "The best wine advent calendars for 2026, and the cheese to pair with them",
     kicker: "Gift guide · Wine advent calendars",
-    description: "The 2026 wine advent calendars compared: In Good Taste's Food Pairing calendar, Total Wine at $74.99, Vinebox, Laithwaites and more, with what each holds, who it ships to, and a cheese advent calendar to pair with it.",
-    quick: "For a charcuterie lover: <strong>In Good Taste's Food Pairing calendar</strong> (about $115), 24 wines each matched with a food. Best value: <strong>Total Wine's 2026 calendar</strong> (about $89.99). Make it a pair: add a <strong>cheese advent calendar</strong> and a <strong>slate board</strong> for the nightly pour.",
-    intro: "A wine advent calendar holds 24 single-glass bottles (or 12 small vials) to open one a day through December. For someone who builds boards, it's the easy half of a pair: one glass of wine and one small cheese a night. The pre-filled calendars from In Good Taste, Vinebox and WSJ Wine usually sell out by the middle of November, and In Good Taste has sold out six years running, so if you want one, order it now rather than next week. Every calendar needs an adult 21 or over to sign for it, and some can't ship to every state.",
-    method: "Prices are from each retailer's 2026 page. In Good Taste, Total Wine and Vinebox were rechecked 14 November 2026; Laithwaites was checked 9 November 2026. Calendars sell out and discounts come and go, so check the seller's page before you count on a price. We have no paid relationship with any retailer below. We wrote the Charcuterie Lab books. Links to Amazon are affiliate links.",
+    description: "2026 wine advent calendars, rechecked in December: WSJ Wine, In Good Taste, Total Wine at $49.99, Vinebox and Laithwaites, plus the cheese to pair.",
+    quick: "Cheapest now: <strong>Total Wine's 2026 calendar</strong> ($49.99 special on Dec 7, often same-day pickup). Back in stock on Dec 8: <strong>WSJ Wine's calendar</strong> ($159.99, 24 bottles, no repeats). For a charcuterie lover: <strong>In Good Taste's Food Pairing calendar</strong> (about $115). Wine and cheese: add a <strong>cheese advent calendar</strong>.",
+    intro: "A wine advent calendar holds 24 single-glass bottles (or 12 small vials) to open one a day through December. For someone who builds boards, it's the easy half of a pair: one glass of wine and one small cheese a night. It's December, so the real questions are what's still in stock and what still arrives. When we checked on Dec 7 and 8, WSJ Wine's calendar was back in stock in limited numbers, Total Wine's was on a $49.99 special, and In Good Taste, which has sold out six years running, showed mixed stock. A calendar that arrives late still works: start the day it lands and open two a night, or save it for the 12 nights before Christmas. Every calendar needs an adult 21 or over to sign for it, and some can't ship to every state.",
+    method: "Prices and stock are from each retailer's 2026 page. WSJ Wine, In Good Taste, Total Wine and Vinebox were rechecked on 7 and 8 December 2026; Laithwaites was checked 9 November 2026. Calendars sell out and discounts come and go, so check the seller's page before you count on a price. We have no paid relationship with any retailer below. We wrote the Charcuterie Lab books. Links to Amazon are affiliate links.",
     picks: [
       { item: "igtFood", best: "Best for a charcuterie lover" },
       { item: "totalWineAdvent", best: "Best value" },
+      { item: "wsjAdvent", best: "Best no-repeat lineup" },
       { item: "igtMixed", best: "Best overall" },
       { item: "vinebox", best: "Best for tasting" },
       { item: "laithwaites", best: "Best in real glass bottles" },
@@ -978,15 +985,17 @@ const GUIDES = [
     ],
     extra: {
       title: "Before you order a wine advent calendar",
-      body: "<ul><li><strong>Check the state.</strong> Wine can't ship everywhere. In Good Taste doesn't ship to AK, AR, DE, HI, MS, RI or UT. Check at checkout for any calendar.</li><li><strong>Someone 21+ has to sign.</strong> If nobody's home, the box goes back to the depot, so ship it to a work address or to yourself and hand it over.</li><li><strong>Bottles or vials?</strong> Most calendars hold 187ml bottles, one glass each. Vinebox uses 100ml vials, closer to a tasting pour.</li><li><strong>Others worth knowing:</strong> the WSJ Wine advent calendar ($159 with shipping) sells out most years, and Costco sells a Wine Advent-ure calendar for about $100 in stores only.</li><li><strong>Make it a board a night.</strong> Pair it with a <a href=\"/blog/cheese-advent-calendars-2026/\">cheese advent calendar</a>. Our <a href=\"/blog/best-wine-for-charcuterie-board/\">best wines for a charcuterie board</a> covers what goes with what.</li></ul>"
+      body: "<ul><li><strong>Check the state.</strong> Wine can't ship everywhere. In Good Taste doesn't ship to AK, AR, DE, HI, MS, RI or UT. Check at checkout for any calendar.</li><li><strong>Someone 21+ has to sign.</strong> If nobody's home, the box goes back to the depot, so ship it to a work address or to yourself and hand it over.</li><li><strong>Bottles or vials?</strong> Most calendars hold 187ml bottles, one glass each. Vinebox uses 100ml vials, closer to a tasting pour.</li><li><strong>Others worth knowing:</strong> Costco sells a Wine Advent-ure calendar for about $100 in stores only.</li><li><strong>Want wine and cheese?</strong> Most wine calendars hold only wine, because cheese needs the fridge and wine doesn't. Give two calendars, a wine one and a cheese one, or pair any wine calendar with our DIY cheese advent plan.</li><li><strong>Make it a board a night.</strong> Pair it with a <a href=\"/blog/cheese-advent-calendars-2026/\">cheese advent calendar</a>. Our <a href=\"/blog/best-wine-for-charcuterie-board/\">best wines for a charcuterie board</a> covers what goes with what.</li></ul>"
     },
     set: "wine",
     faq: [
-      ["What is the best wine advent calendar for 2026?", "Taste of Home picks In Good Taste's calendar as best overall (about $140 for 24 bottles) and Total Wine's as best value ($74.99 on sale). For someone who loves charcuterie, In Good Taste's Food Pairing calendar (about $115) matches each wine with a food."],
+      ["What is the best wine advent calendar for 2026?", "Taste of Home picks In Good Taste's calendar as best overall (about $135 on offer for 24 bottles) and Total Wine's as best value ($49.99 on a special on Dec 7). For someone who loves charcuterie, In Good Taste's Food Pairing calendar (about $115) matches each wine with a food."],
+      ["Is the WSJ wine advent calendar still available?", "It sells out most years. On Dec 8, 2026 WSJ Wine listed it as back in stock in limited numbers: 24 bottles of 187ml with no repeats, $159.99 with free shipping, arriving in 1 to 7 business days. Check the page before you count on it."],
+      ["Is there a wine and cheese advent calendar?", "Most wine advent calendars hold only wine, because cheese needs the fridge and wine doesn't. The easy version is two calendars: a wine calendar plus a cheese advent calendar, or our DIY Cheese Advent Calendar Kit."],
       ["How much wine is in a wine advent calendar?", "Most hold 24 bottles of 187ml, one glass each, about six standard bottles in total. Vinebox uses 100ml vials instead."],
       ["Can wine advent calendars ship to every state?", "No. Wine shipping depends on state law. In Good Taste doesn't ship to Alaska, Arkansas, Delaware, Hawaii, Mississippi, Rhode Island or Utah, and every calendar needs an adult 21+ to sign for it."],
       ["What cheese goes with a wine advent calendar?", "One small piece a night: a cheese advent calendar does it for you, or our DIY Cheese Advent Calendar Kit plans 12 or 24 nights of cheese from the store."],
-      ["When should I order a wine advent calendar?", "Most ship from early November and the popular ones sell out before December, so a 24-day calendar needs to arrive by Dec 1. Missed it? A 12-day calendar can start as late as Dec 13 and still end on Christmas Eve."]
+      ["Is it too late to buy a wine advent calendar in December?", "No. Start it the day it arrives and open two a night, or use it for the 12 nights before Christmas starting Dec 13. Some sellers ship in 1 to 7 business days, and Total Wine stores often have them for same-day pickup."]
     ],
     related: [["Cheese advent calendars 2026", "/blog/cheese-advent-calendars-2026/"], ["Gifts for wine and cheese lovers", "/gifts/wine-and-cheese-lovers/"], ["Best wine for a charcuterie board", "/blog/best-wine-for-charcuterie-board/"]]
   },
@@ -1031,40 +1040,42 @@ const GUIDES = [
     slug: "last-minute",
     calendar: true,
     card: "Last-minute charcuterie gifts",
-    cardLine: "10 gifts you can still give tomorrow",
+    cardLine: "Still ships, pick up today, or instant",
     image: "/images/charcuterie-gift-basket-packing.jpg",
-    seoTitle: "Last-Minute Charcuterie Gifts 2026: 10 That Still Arrive",
-    h1: "Last-minute charcuterie gifts: 10 ideas you can still give in time",
+    seoTitle: "Last-Minute Charcuterie Gifts 2026: 11 That Still Make It",
+    h1: "Last-minute charcuterie gifts: 11 that still make it for Christmas",
     kicker: "Gift guide · Last minute",
-    description: "10 last-minute charcuterie gifts: instant ebooks, a cheese club, overnight-shipped boards, and a DIY board kit from one grocery run, plus when to order everything.",
-    quick: "Tonight: the <strong>50 Boards, Built by Science ebook</strong> with our free printable gift card. Two days left: a <strong>Boarderie board</strong> ships overnight. One evening: build a <strong>DIY board kit</strong> from the grocery store.",
-    intro: "A last-minute gift only works if it doesn't look last-minute. The fix is to pick a gift that was never meant to ship: a download, a plan that starts later, or a kit you put together yourself with a handwritten tag. Here's what still works, sorted by how much time you have left.",
-    method: "Prices are typical ranges, checked " + PRICES_CHECKED + ". Shipping times change in December, so check the delivery date at checkout. We have no paid relationship with any brand below. We wrote the Charcuterie Lab books. Links to Amazon are affiliate links.",
+    description: "11 last-minute charcuterie gifts: what still ships by Dec 24 (Amazon Prime, Harry & David overnight), what to pick up today, and instant gifts.",
+    quick: "<strong>Still ships:</strong> Harry & David's meat and cheese box (standard until Dec 18, overnight until Dec 23) or Amazon Prime picks (two-day until Dec 21). <strong>Pick up today:</strong> Total Wine's advent calendar or a grocery-store board kit. <strong>Instant:</strong> our ebook, a Murray's digital gift card or a cheese club gift.",
+    intro: "A last-minute gift only works if it doesn't look last-minute. There are three ways to get there: order something that still ships in time, pick something up today, or give something with nothing to ship at all, like a download, a gift card or a club that starts in January. The picks below are sorted in that order, with the real cutoff dates for each.",
+    method: "Prices are typical ranges, checked " + PRICES_CHECKED + ". The Total Wine price, Murray's gift options and every shipping cutoff here were checked on Dec 7 and 8, 2026, from Amazon, Harry & David, Murray's, USPS, UPS and FedEx. Cutoffs are recommendations, not guarantees, so check the delivery date at checkout. We have no paid relationship with any brand below. We wrote the Charcuterie Lab books. Links to Amazon are affiliate links.",
     picks: [
-      { book: "main", best: "Best instant gift", why: "Buy the ebook and the download link arrives by email in minutes. Forward it, or print our free \"Your first board is on me\" gift card and write the book's name inside. Fifty boards with shopping lists means the gift turns into a party." },
-      { book: "world", best: "Best instant gift under $20", why: "Sixteen international boards with shopping lists and prep countdowns. The ebook is the easy add-on to a bottle of wine you're bringing anyway." },
-      { item: "giftBox", best: "Best with a week left" },
-      { item: "mustard", best: "Best grocery-store add-on" },
-      { item: "club", best: "Best gift that starts later" },
-      { item: "boarderie", best: "Best with two days left" },
-      { item: "salami", best: "Best for a DIY kit", why: "Unopened, a whole dry salami keeps about 6 weeks in the pantry (USDA), so it can sit under the tree. Most grocery stores stock one in the deli case." },
-      { item: "honeycomb", best: "Best jar to grab" },
-      { item: "hotHoney", best: "Best stocking add-on" },
-      { item: "knives3", best: "Best tool to tie on" }
+      { group: "Order today, still arrives", item: "harryDavid", best: "Best box that still ships", why: "Harry & David's standard shipping runs until Fri, Dec 18 and overnight until Wed, Dec 23 (order express by 10am Pacific). About 5.5 lb of sausage, salami, cheese and crackers: our top-ranked gift box." },
+      { group: "Order today, still arrives", item: "knives3", best: "Best Prime add-on", why: "Cheap, light and Prime-eligible in most areas: order by Dec 18 for Prime standard shipping or Dec 21 for Prime two-day. Tie it to a jar and it's a gift." },
+      { group: "Order today, still arrives", item: "honeycomb", best: "Best jar to ship" },
+      { group: "Order today, still arrives", item: "hotHoney", best: "Best stocking add-on" },
+      { group: "Pick it up today", item: "totalWineAdvent", best: "Best wine gift to pick up", why: "Many Total Wine stores offer same-day pickup, and on Dec 7 it was a $49.99 special, down from $89.99. It's late for a 24-day calendar, so give it as 24 small bottles for the holidays, or open two a night." },
+      { group: "Pick it up today", item: "salami", best: "Best for a DIY kit", why: "Unopened, a whole dry salami keeps about 6 weeks in the pantry (USDA), so it can sit under the tree. Most grocery stores stock one in the deli case." },
+      { group: "Pick it up today", item: "mustard", best: "Best grocery-store add-on" },
+      { group: "Nothing to ship", book: "main", best: "Best instant gift", why: "Buy the ebook and the download link arrives by email in minutes. Forward it, or print our free \"Your first board is on me\" gift card and write the book's name inside. Fifty boards with shopping lists means the gift turns into a party." },
+      { group: "Nothing to ship", book: "world", best: "Best instant gift under $20", why: "Sixteen international boards with shopping lists and prep countdowns. The ebook is the easy add-on to a bottle of wine you're bringing anyway." },
+      { group: "Nothing to ship", item: "murraysCard", best: "Best instant gift from a cheese shop" },
+      { group: "Nothing to ship", item: "murraysClub", best: "Best gift that starts later" }
     ],
     extra: {
       title: "How much time do you have?",
-      body: "<ul><li><strong>Two weeks or more:</strong> anything ships, including engraved boards, which take longest. Order paperbacks by mid-December.</li><li><strong>About a week:</strong> order shelf-stable gifts and books now. Perishable boxes with soft cheese need expedited, insulated shipping and someone home to sign.</li><li><strong>Two or three days:</strong> ready-made boards with overnight shipping, or anything your store sells for pickup.</li><li><strong>Tonight:</strong> an ebook or a club gift, plus our free printable gift card.</li></ul><h3>The one-trip DIY board kit (about $40–60)</h3><p>One grocery run covers it: a wood board, two travel-friendly cheeses such as aged Gouda and Parmigiano-Reggiano, a whole dry salami, one jar of jam or honey, crackers, a bag of nuts and a small cheese knife. Wrap it in cellophane, add a ribbon, and tuck in a printed board plan. Full lists at $25, $50 and $100 are in our <a href=\"/blog/charcuterie-gift-basket/\">DIY gift basket guide</a>.</p>"
+      body: "<ul><li><strong>Until Fri, Dec 11:</strong> anything, including perishable meat and cheese boxes. Amazon's free shipping without Prime ends today too.</li><li><strong>Until Fri, Dec 18:</strong> USPS Priority Mail, Amazon Prime standard shipping and Harry &amp; David standard shipping.</li><li><strong>Until Mon, Dec 21 or Tue, Dec 22:</strong> Amazon Prime two-day (Dec 21), UPS 3 Day Select and FedEx Express Saver (Dec 21), and two-day UPS, FedEx and Harry &amp; David (Dec 22).</li><li><strong>Until Wed, Dec 23:</strong> overnight. Amazon One-Day on eligible items, UPS Next Day Air, FedEx Overnight, and Harry &amp; David overnight by 10am Pacific.</li><li><strong>Christmas Eve:</strong> Amazon Same-Day in some areas, anything a store will hold for pickup, or a gift with nothing to ship.</li></ul><p class=\"gf-fine\">Dates from Amazon, Harry &amp; David, USPS, UPS and FedEx holiday pages, checked Dec 8, 2026. They're recommendations, not guarantees.</p><h3>The one-trip DIY board kit (about $40–60)</h3><p>One grocery run covers it: a wood board, two travel-friendly cheeses such as aged Gouda and Parmigiano-Reggiano, a whole dry salami, one jar of jam or honey, crackers, a bag of nuts and a small cheese knife. Wrap it in cellophane, add a ribbon, and tuck in a printed board plan. Full lists at $25, $50 and $100 are in our <a href=\"/blog/charcuterie-gift-basket/\">DIY gift basket guide</a>.</p>"
     },
     set: "starter",
     faq: [
       ["What is a good last-minute charcuterie gift?", "An ebook. Buy 50 Boards, Built by Science as a PDF, then forward the download email or print our free gift card and write the book's name on it. It arrives in minutes and looks planned."],
-      ["What charcuterie gifts can I get the same day?", "A downloadable ebook, a cheese club gift, or a DIY board kit from the grocery store: a board, two hard cheeses, a whole salami, a jar of jam, crackers and nuts."],
+      ["What charcuterie gifts can I get the same day?", "An ebook or a Murray's digital gift card (both arrive by email), a cheese club gift with a printed welcome letter, a wine advent calendar from a Total Wine store, or a DIY board kit from the grocery store."],
+      ["When is the last day to order on Amazon for Christmas 2026?", "Free shipping without Prime: Dec 11. Prime standard: Dec 18. Prime two-day: Dec 21. One-Day: Dec 23 on eligible items. Same-Day: Dec 24 in some areas. Check the Arrives by date for your ZIP code."],
+      ["What's the last day to order a meat and cheese gift box for Christmas?", "Harry & David's cutoffs for Christmas are Dec 18 for standard shipping, Dec 21 for 3-day, Dec 22 for 2-day and Dec 23 for overnight (express by 10am Pacific). Other brands differ, so check at checkout."],
       ["How do I give a digital gift in person?", "Print our free \"Your first board is on me\" gift card, write the book's name inside, and put it in an envelope or tie it to a jar of fig spread."],
-      ["Can I still ship cheese a few days before Christmas?", "Hard cheeses and whole salami can ship with expedited shipping. Soft cheeses need insulated, overnight shipping and someone home to refrigerate them. When in doubt, give something shelf-stable."],
-      ["Is a gift subscription a good last-minute gift?", "Yes. A cheese club needs nothing to ship by the holiday: order it, print or forward the confirmation, and the first box arrives later."]
+      ["Is a gift subscription a good last-minute gift?", "Yes. A cheese club needs nothing to ship by the holiday. Murray's puts your gift message on the club's welcome letter, which you can print or forward, and the first box arrives later."]
     ],
-    related: [["DIY charcuterie gift basket ($25, $50, $100)", "/blog/charcuterie-gift-basket/"], ["Stocking stuffers", "/gifts/stocking-stuffers/"], ["Charcuterie gifts under $25", "/gifts/under-25/"]]
+    related: [["Cheese and charcuterie club gifts", "/gifts/subscription-gifts/"], ["DIY charcuterie gift basket ($25, $50, $100)", "/blog/charcuterie-gift-basket/"], ["Stocking stuffers", "/gifts/stocking-stuffers/"], ["Charcuterie gifts under $25", "/gifts/under-25/"]]
   },
   {
     slug: "under-100",
@@ -1186,7 +1197,7 @@ const GUIDES = [
   {
     slug: "subscription-gifts",
     card: "Charcuterie and cheese club gifts",
-    cardLine: "10 food clubs to give, from $15 a month",
+    cardLine: "10 food clubs you can still give on Christmas morning",
     image: "/images/charcuterie-gift-basket-packing.jpg",
     seoTitle: "Charcuterie and Cheese Club Gifts: 10 Subscriptions (2026)",
     h1: "Charcuterie and cheese club gifts: 10 food subscriptions to give",
@@ -1210,12 +1221,13 @@ const GUIDES = [
     ],
     extra: {
       title: "How to give a food club on Christmas morning",
-      body: "<ol><li><strong>Pick a prepaid plan</strong> (3, 6 or 12 months) so they're never billed and nothing renews by surprise.</li><li><strong>Choose the first ship month.</strong> January is ideal: no holiday shipping delays and nobody's fridge is full.</li><li><strong>Print the gift note.</strong> Olympia Provisions and Zingerman's offer printable cards. Or use our <a href=\"/gifts/#gift-card\">free printable gift card</a>.</li><li><strong>Add something to unwrap,</strong> like a cheese knife or a jar of fig spread, so there's a box under the tree.</li></ol>"
+      body: "<ol><li><strong>Pick a prepaid plan</strong> (3, 6 or 12 months) so they're never billed and nothing renews by surprise.</li><li><strong>Choose the first ship month.</strong> January is ideal: no holiday shipping delays and nobody's fridge is full.</li><li><strong>Print the gift note.</strong> Olympia Provisions and Zingerman's offer printable cards, and Murray's puts your gift message on the club's welcome letter, which you can print or forward. Or use our <a href=\"/gifts/#gift-card\">free printable gift card</a>.</li><li><strong>Add something to unwrap,</strong> like a cheese knife or a jar of fig spread, so there's a box under the tree.</li></ol>"
     },
     faq: [
       ["What is the best charcuterie subscription gift?", "Olympia Provisions' Salami of the Month Club is the best value at $105 for 6 months. Formaggio Kitchen's Charcuterie Club ($85 a month) is the best full charcuterie box."],
       ["Can I give a food subscription for Christmas if it's too late to ship?", "Yes. That's the best thing about a club: buy it, print the gift note and choose a January start. Nothing has to arrive by Christmas."],
       ["What is the best cheese of the month club to give?", "Murray's Cheese Explorer's Club, about $70 a month with free shipping. For a set price, Zingerman's sells a 3-month Artisan Cheese Club for $250. Our full ranking compares seven clubs."],
+      ["What if I'd rather let them choose?", "Give a gift card. Murray's sells digital gift cards from $50 to $450 in steps of $50, emailed in minutes, so they can pick a club, cheeses or a class themselves."],
       ["Do food subscriptions renew automatically?", "Monthly plans usually do until canceled. Prepaid gift plans (3, 6 or 12 months) don't, which is why they're better as gifts."],
       ["How much does a salami of the month club cost?", "Olympia Provisions charges $105 for a 6-month gift and $185 for 12 months. Charcuterie clubs with several items run about $85 to $89 a month."]
     ],
@@ -1419,7 +1431,7 @@ const GIFT_PUBLISHED = { "charcuterie-books": "2026-10-11", "under-25": "2026-10
 const GIFT_AUTHOR = { "@type": "Person", "@id": "https://charcuterielab.com/about/#jimmy-wilson", name: "Jimmy Wilson", url: "https://charcuterielab.com/about/" };
 const giftLongDate = (d) => new Intl.DateTimeFormat("en", { month: "long", day: "numeric", year: "numeric", timeZone: "UTC" }).format(new Date(`${d}T00:00:00Z`));
 // A guide first published after the last full pass shows its own date (29 Nov 2026).
-const GIFT_REFRESHED = { hub: "2026-12-01", "cheese-lovers": "2026-12-01", "hostess-gifts": "2026-12-01", "for-him": "2026-12-01", "for-her": "2026-12-01", "has-everything": "2026-11-30", "housewarming": "2026-11-30", "client-gifts": "2026-12-01", "vegan-foodie-gifts": "2026-11-30", "charcuterie-books": "2026-11-30", "under-25": "2026-12-01", "white-elephant": "2026-12-01", "wine-and-cheese-lovers": "2026-12-01", "keto-gifts": "2026-12-01", "couples": "2026-12-01" , "under-50": "2026-12-01", "luxury": "2026-12-01", "under-100": "2026-12-01"};
+const GIFT_REFRESHED = { "cheese-lovers": "2026-12-01", "hostess-gifts": "2026-12-01", "for-him": "2026-12-01", "for-her": "2026-12-01", "has-everything": "2026-11-30", "housewarming": "2026-11-30", "client-gifts": "2026-12-01", "vegan-foodie-gifts": "2026-11-30", "charcuterie-books": "2026-11-30", "under-25": "2026-12-01", "white-elephant": "2026-12-01", "wine-and-cheese-lovers": "2026-12-01", "keto-gifts": "2026-12-01", "couples": "2026-12-01" , "under-50": "2026-12-01", "luxury": "2026-12-01", "under-100": "2026-12-01", "last-minute": "2026-12-08", "stocking-stuffers": "2026-12-08", "secret-santa": "2026-12-08", "teacher-coworker": "2026-12-08", "ship-well": "2026-12-08", "wine-advent-calendars": "2026-12-08", "keto-gifts": "2026-12-08", "subscription-gifts": "2026-12-08", hub: "2026-12-08"};
 const giftUpdated = (slug) => [GIFTS_UPDATED, slug && GIFT_PUBLISHED[slug], GIFT_REFRESHED[slug || "hub"]].filter(Boolean).sort().at(-1);
 const giftByline = (slug) => `<p class="gf-byline"><span class="byline">By <a href="/about/">Jimmy Wilson</a> · Updated ${giftLongDate(giftUpdated(slug))}</span></p>`;
 
@@ -1769,14 +1781,18 @@ document.querySelectorAll(".gf-fd-opt").forEach(function(b){b.addEventListener("
   }
 
   // Christmas 2026. USPS dates: usps.com holiday shipping page, checked 8 Nov 2026.
+  // Amazon, UPS, FedEx and Harry & David dates added 8 Dec 2026 (gift hub audit v3).
   const ORDER_BY = [
     ["2026-11-25", "Now through Thanksgiving", "Engraved and personalized boards", "Makers need extra time to engrave, so these go first."],
     ["2026-11-30", "Black Friday (Nov 27) to Cyber Monday (Nov 30)", "Gear: knives, boards, serveware and books", "The biggest sales of the season, with weeks of shipping time left."],
-    ["2026-12-11", "By Friday, Dec 11", "Perishable gift boxes and cheese clubs", "Perishable boxes often ship only Monday to Wednesday, so the last safe shipping week is Dec 14."],
+    ["2026-12-11", "By Friday, Dec 11", "Perishable gift boxes, and Amazon's free shipping without Prime", "Perishable boxes often ship only Monday to Wednesday, so the last safe shipping week is Dec 14. Amazon's free standard shipping (no Prime) also ends Dec 11."],
     ["2026-12-17", "Thursday, Dec 17", "Last day for USPS Ground Advantage and First-Class Mail", "If you're mailing a gift yourself the cheap way, this is the cutoff."],
-    ["2026-12-18", "Friday, Dec 18", "Last day for USPS Priority Mail", "Also the day our shipping note switches to the instant ebook."],
-    ["2026-12-19", "Saturday, Dec 19", "Last day for USPS Priority Mail Express", "The final USPS option. For delivery by Dec 24, UPS 3 Day Select ships until Mon, Dec 21 and UPS 2nd Day Air until Tue, Dec 22; FedEx Ground Economy closes Tue, Dec 15."],
-    ["2026-12-25", "Dec 20 to Christmas morning", "Instant gifts only", "Ebooks, a club gift or a DIY board kit from the grocery store, plus our free printable gift card."]
+    ["2026-12-18", "Friday, Dec 18", "USPS Priority Mail, Amazon Prime standard and Harry & David standard", "The last cheap way to send almost anything."],
+    ["2026-12-19", "Saturday, Dec 19", "Last day for USPS Priority Mail Express", "The final USPS option."],
+    ["2026-12-21", "Monday, Dec 21", "Amazon Prime two-day, UPS 3 Day Select, FedEx Express Saver", "Harry & David 3 Day Express closes the same day."],
+    ["2026-12-22", "Tuesday, Dec 22", "UPS 2nd Day Air and FedEx 2Day", "Harry & David 2 Day Express too, by 10am Pacific."],
+    ["2026-12-23", "Wednesday, Dec 23", "Overnight: Amazon One-Day, UPS Next Day Air, FedEx Overnight", "Harry & David overnight orders close at 10am Pacific. After this, pick it up or give it instantly."],
+    ["2026-12-25", "Christmas Eve and morning", "Pick up today, or give it instantly", "Amazon Same-Day in some areas, store pickup, a club gift, a digital gift card or an ebook, plus our free printable gift card."]
   ];
   // "Order now" line under every gift page's quick answer (9 Nov 2026): the
   // current step of ORDER_BY, worked out on the visitor's clock, so it moves
@@ -1785,13 +1801,30 @@ document.querySelectorAll(".gf-fd-opt").forEach(function(b){b.addEventListener("
   const SHIP_LINES = [
     ["2026-11-25", "Engraved and personalized boards need ordering before Thanksgiving."],
     ["2026-11-30", "Black Friday to Cyber Monday (Nov 27 to 30) is the time to buy knives, boards and books."],
-    ["2026-12-11", "Order perishable gift boxes and cheese clubs by Friday, Dec 11."],
-    ["2026-12-17", "USPS Ground Advantage ships until Thursday, Dec 17, and Priority Mail until Friday, Dec 18."],
-    ["2026-12-18", "Last day for USPS Priority Mail: Friday, Dec 18."],
-    ["2026-12-19", "Last day for USPS Priority Mail Express: Saturday, Dec 19."]
+    ["2026-12-11", "Order perishable gift boxes by Friday, Dec 11. Amazon's free shipping without Prime ends the same day."],
+    ["2026-12-17", "USPS Ground Advantage ships until Thursday, Dec 17. Amazon Prime standard shipping runs until Friday, Dec 18."],
+    ["2026-12-18", "Last day for USPS Priority Mail and Amazon Prime standard shipping: Friday, Dec 18."],
+    ["2026-12-21", "Amazon Prime two-day and UPS 3 Day Select: order by Monday, Dec 21."],
+    ["2026-12-22", "Two-day shipping (UPS, FedEx, Harry & David) closes Tuesday, Dec 22."],
+    ["2026-12-23", "Last overnight day: Amazon One-Day, UPS Next Day Air and FedEx Overnight, Wednesday, Dec 23."]
   ];
   const shipStrip = `<p class="gf-ship" data-gf-ship data-steps="${esc(JSON.stringify(SHIP_LINES))}"><strong>Christmas 2026:</strong> ${esc((SHIP_LINES.find(([by]) => by >= new Date().toISOString().slice(0, 10)) || SHIP_LINES[SHIP_LINES.length - 1])[1])} <a href="/gifts/#order-by">Every deadline</a></p>
-  <script>(function(){try{var e=document.querySelector("[data-gf-ship]");if(!e)return;var S=JSON.parse(e.dataset.steps),t=new Date(),d=new Date(t.getFullYear(),t.getMonth(),t.getDate());if(t.getMonth()===11&&t.getDate()>=26||t.getMonth()===0){e.hidden=true;return}var a=' <a href="/gifts/#order-by">Every deadline</a>';for(var i=0;i<S.length;i++){var p=S[i][0].split("-"),b=new Date(+p[0],+p[1]-1,+p[2]);if(d<=b){e.innerHTML="<strong>Christmas 2026:</strong> "+S[i][1]+a;return}}e.classList.add("gf-ship-late");e.innerHTML='<strong>Too late to ship?</strong> Give something instant: an ebook or a <a href="/gifts/subscription-gifts/">cheese club gift</a>, with our <a href="/gifts/#gift-card">free printable gift card</a>. <a href="/gifts/last-minute/">10 last-minute gifts</a>'}catch(x){}})();</script>`;
+  <script>(function(){try{var e=document.querySelector("[data-gf-ship]");if(!e)return;var S=JSON.parse(e.dataset.steps),t=new Date(),d=new Date(t.getFullYear(),t.getMonth(),t.getDate());if(t.getMonth()===11&&t.getDate()>=26||t.getMonth()===0){e.hidden=true;return}var a=' <a href="/gifts/#order-by">Every deadline</a>';for(var i=0;i<S.length;i++){var p=S[i][0].split("-"),b=new Date(+p[0],+p[1]-1,+p[2]);if(d<=b){e.innerHTML="<strong>Christmas 2026:</strong> "+S[i][1]+a;return}}e.classList.add("gf-ship-late");e.innerHTML='<strong>Too late to ship?</strong> Pick it up today or give something instant: an ebook, a <a href="/gifts/subscription-gifts/">cheese club gift</a> or a digital gift card, with our <a href="/gifts/#gift-card">free printable gift card</a>. <a href="/gifts/last-minute/">Last-minute gifts</a>'}catch(x){}})();</script>`;
+
+  // "Right now" block at the top of the hub (8 Dec 2026, gift hub audit v3 #1):
+  // the guides that still work for today's date, switched on the visitor's
+  // clock like the ship strip. Each step runs through its date; after
+  // Christmas it hides. The build-day step is in the HTML for search engines.
+  const NOW_STEPS = [
+    ["2026-12-11", "Through Friday, Dec 11", "Last call for food that ships", "Perishable meat and cheese boxes need ordering by Friday. Everything else still has a week or more.", [["Luxury boxes and clubs", "/gifts/luxury/"], ["Ships without ice", "/gifts/ship-well/"], ["For him", "/gifts/for-him/"], ["For cheese lovers", "/gifts/cheese-lovers/"]]],
+    ["2026-12-18", "Through Friday, Dec 18", "Still arrives with Amazon Prime", "Prime standard shipping and USPS Priority Mail run until Friday. Small gifts are the safe bet now.", [["Under $25", "/gifts/under-25/"], ["Stocking stuffers", "/gifts/stocking-stuffers/"], ["Secret Santa", "/gifts/secret-santa/"], ["Teacher and coworker", "/gifts/teacher-coworker/"], ["White elephant", "/gifts/white-elephant/"]]],
+    ["2026-12-23", "Through Wednesday, Dec 23", "Fast shipping, or pick it up", "Prime two-day runs to Dec 21 and overnight to Dec 23. After that, it's pickup or instant.", [["Last-minute gifts", "/gifts/last-minute/"], ["Club gifts", "/gifts/subscription-gifts/"], ["Stocking stuffers", "/gifts/stocking-stuffers/"], ["Under $25", "/gifts/under-25/"]]],
+    ["2026-12-25", "Christmas Eve and morning", "Pick it up, or give it instantly", "An ebook, a club or a digital gift card, with our free printable gift card to hand over.", [["Last-minute gifts", "/gifts/last-minute/"], ["Club gifts", "/gifts/subscription-gifts/"], ["The ebook", "/ebook/"], ["Free gift card", "/gifts/#gift-card"]]]
+  ];
+  const nowHtml = ([, when, title, line, links]) => `<p class="gf-now-k">Right now · ${esc(when)}</p><p class="gf-now-t">${esc(title)}</p><p class="gf-now-l">${esc(line)}</p><p class="gf-now-links">${links.map(([t, u]) => `<a href="${u}">${esc(t)}</a>`).join("")}</p>`;
+  const nowBuild = NOW_STEPS.find(([by]) => by >= new Date().toISOString().slice(0, 10));
+  const nowBlock = `<aside class="gf-now" data-gf-now="${esc(JSON.stringify(NOW_STEPS.map((st) => [st[0], nowHtml(st)])))}" aria-label="Gift guides for today's date"${nowBuild ? "" : " hidden"}>${nowBuild ? nowHtml(nowBuild) : ""}</aside>
+  <script>(function(){try{var e=document.querySelector("[data-gf-now]");if(!e)return;var S=JSON.parse(e.getAttribute("data-gf-now")),t=new Date(),d=t.getFullYear()+"-"+("0"+(t.getMonth()+1)).slice(-2)+"-"+("0"+t.getDate()).slice(-2);for(var i=0;i<S.length;i++){if(S[i][0]>=d){e.innerHTML=S[i][1];e.hidden=false;return}}e.hidden=true}catch(x){}})();</script>`;
 
   function calendarSection(id = "order-by") {
     return `<section class="gf-cal" id="${id}" aria-labelledby="${id}-h">
@@ -1801,7 +1834,7 @@ document.querySelectorAll(".gf-fd-opt").forEach(function(b){b.addEventListener("
       <ol class="gf-cal-list">
         ${ORDER_BY.map(([by, when, what, why]) => `<li data-by="${by}"><p class="gf-cal-when">${esc(when)}</p><p class="gf-cal-what">${esc(what)}</p><p class="gf-cal-why">${esc(why)}</p></li>`).join("\n        ")}
       </ol>
-      <p class="gf-fine">USPS dates are its recommended send-by dates for delivery in the lower 48 states by Dec 25 (<a href="https://www.usps.com/holiday/holiday-shipping-dates.htm" target="_blank" rel="noopener">USPS</a>, checked Nov 8, 2026). Amazon and other stores show their own delivery date at checkout. Gift box brands set their own cutoffs: see <a href="/blog/best-charcuterie-gift-boxes/#send">every brand&rsquo;s Christmas order-by date</a>, or <a href="/blog/charcuterie-gift-basket/">make a DIY basket</a> with our free printable lists.</p>
+      <p class="gf-fine">USPS dates are its recommended send-by dates for delivery in the lower 48 states by Dec 25 (<a href="https://www.usps.com/holiday/holiday-shipping-dates.htm" target="_blank" rel="noopener">USPS</a>, checked Nov 8, 2026). UPS and FedEx dates are for delivery by Dec 24, from their published holiday schedules; Amazon and Harry &amp; David dates are from their holiday pages, checked Dec 8, 2026. They're recommendations, not guarantees, so check the delivery date at checkout. Gift box brands set their own cutoffs: see <a href="/blog/best-charcuterie-gift-boxes/#send">every brand&rsquo;s Christmas order-by date</a>, or <a href="/blog/charcuterie-gift-basket/">make a DIY basket</a> with our free printable lists.</p>
       <script>(function(){try{var t=new Date(),d=new Date(t.getFullYear(),t.getMonth(),t.getDate()),x=new Date(2026,11,25),n=Math.round((x-d)/864e5),c=document.querySelector("#${id} [data-cal-count]");if(c){c.textContent=n>1?n+" days until Christmas. The highlighted step is what to order now.":n===1?"Christmas is tomorrow: instant gifts only.":n===0?"Merry Christmas! Instant gifts still work today.":""}var done=false;document.querySelectorAll("#${id} li[data-by]").forEach(function(li){var p=li.dataset.by.split("-"),b=new Date(+p[0],+p[1]-1,+p[2]);if(d>b){li.classList.add("gf-cal-past")}else if(!done){li.classList.add("gf-cal-now");done=true}})}catch(e){}})();</script>
     </section>`;
   }
@@ -1938,7 +1971,7 @@ document.querySelectorAll(".gf-fd-opt").forEach(function(b){b.addEventListener("
       ["What is the best charcuterie book for a beginner?", "50 Boards, Built by Science. Every board comes with a shopping list with amounts, a build order and swaps, so a beginner can make a full board without guessing."],
       ["What's a good last-minute charcuterie gift?", "An ebook. Buy the PDF, then forward the download email or print our free \"Your first board is on me\" gift card and write the book's name on it."],
       ["How much should I spend on a charcuterie gift?", "$15 to $35 covers most gifts: a book, a knife set or a jar trio. Our ready-made gift sets run from about $35 to $95."],
-      ["When should I order charcuterie gifts for Christmas 2026?", "Order engraved boards before Thanksgiving and perishable cheese or meat boxes by Dec 11. USPS's last recommended send-by dates for Christmas delivery in the lower 48 are Dec 17 for Ground Advantage, Dec 18 for Priority Mail and Dec 19 for Priority Mail Express. After that, give an ebook or a club gift."],
+      ["When should I order charcuterie gifts for Christmas 2026?", "Order perishable cheese or meat boxes by Dec 11. USPS's last recommended send-by dates for Christmas delivery in the lower 48 are Dec 17 for Ground Advantage, Dec 18 for Priority Mail and Dec 19 for Priority Mail Express. Amazon Prime standard runs to Dec 18, Prime two-day to Dec 21 and One-Day to Dec 23. After that, pick something up in a store or give an ebook, a club gift or a digital gift card."],
       ["Can you mail cheese and salami as a gift?", "Yes. Whole hard salami and hard aged cheese ship without ice; the USDA suggests them for that reason. Soft cheese and sliced meat need frozen gel packs or dry ice, a Keep Refrigerated label and shipping early in the week. If a perishable gift arrives above 40°F, don't eat it."],
       ["What is a good charcuterie gift for a man?", "A board book with a whole dry salami and a jar of whole-grain mustard, or a tool he'll use every time, like a cheese knife set or the Wüsthof cheese plane. Our gifts for him guide has 12 ideas."]
     ];
@@ -1952,7 +1985,7 @@ document.querySelectorAll(".gf-fd-opt").forEach(function(b){b.addEventListener("
         type: "article",
         published: "2026-10-11",
         modified: giftUpdated(),
-        head: schema(guideCards.map(([t, u]) => [t, u]), [["Home", "/"], ["Gift guide", path]], faq, { headline: "Charcuterie Gift Ideas 2026: 30 Guides by Budget and Person", description: "Charcuterie gift ideas for 2026 for every board lover and every budget.", url: path, image: "/images/charcuterie-gift-basket.jpg", published: "2026-10-11" }),
+        head: schema(guideCards.map(([t, u]) => [t, u]), [["Home", "/"], ["Gift guide", path]], faq, { headline: "Charcuterie Gift Ideas 2026: 30 Guides by Budget and Person", description: "Charcuterie gift ideas for 2026 for every board lover and every budget.", url: path, image: "/images/charcuterie-gift-basket.jpg", published: "2026-10-11", modified: giftUpdated() }),
         body: `<main class="gf-page gf-hub">
   <section class="gf-hero">
     <div class="gf-inner">
@@ -1960,6 +1993,7 @@ document.querySelectorAll(".gf-fd-opt").forEach(function(b){b.addEventListener("
       <h1>Charcuterie gift ideas for every board lover and every budget</h1>
       ${giftByline()}
       ${shipStrip}
+      ${nowBlock}
       <img class="gf-hero-img" src="${esc(h.thumb("/images/charcuterie-gift-basket.jpg", "m"))}" alt="A charcuterie gift basket with cheese, salami, crackers and a jar of fig spread" width="1200" height="800" fetchpriority="high" decoding="async">
       <nav class="gf-chips" aria-label="Shop gifts by">
         ${chips.map(([label, list]) => `<div class="gf-chip-row"><span>${esc(label)}</span>${list.map(([t, u]) => `<a href="${u}">${esc(t)}</a>`).join("")}</div>`).join("\n        ")}
@@ -2010,7 +2044,7 @@ document.querySelectorAll(".gf-fd-opt").forEach(function(b){b.addEventListener("
 
     ${fold("compare", "Compare every gift by price", "Every gift from our guides in one table, cheapest first, with a budget filter.", compareSection())}
 
-    ${fold("order-by", "When to order charcuterie gifts for Christmas 2026", "Perishable boxes by Dec 11, USPS Priority Mail by Dec 18, instant gifts after that.", calendarSection("order-by-cal"))}
+    ${fold("order-by", "When to order charcuterie gifts for Christmas 2026", "Perishable boxes by Dec 11, Priority Mail and Amazon Prime by Dec 18, overnight until Dec 23, then pickup and instant gifts.", calendarSection("order-by-cal"))}
 
     ${fold("food-safety", "How to ship and receive cheese and cured meat safely", "Hard salami and aged cheese ship without ice; soft cheese and sliced meat need cold packs.", safetySection)}
     <script>(function(){function o(){var h=location.hash.slice(1);if(!h)return;var d=document.getElementById(h);if(d&&d.tagName==="DETAILS")d.open=true}o();addEventListener("hashchange",o);document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener("click",function(){var d=document.getElementById(a.getAttribute("href").slice(1));if(d&&d.tagName==="DETAILS")d.open=true})})})();</script>
