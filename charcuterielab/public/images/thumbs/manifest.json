@@ -3008,6 +3008,10 @@
 1024,
 687
 ],
+"/images/christmas-candy-cane-charcuterie-board.jpg": [
+1248,
+832
+],
 "/images/christmas-charcuterie-board.png": [
 1024,
 687
@@ -3016,9 +3020,25 @@
 1024,
 687
 ],
+"/images/christmas-eve-charcuterie-board.jpg": [
+1248,
+832
+],
+"/images/christmas-gingerbread-charcuterie-board.jpg": [
+1248,
+832
+],
+"/images/christmas-hub.jpg": [
+1248,
+832
+],
 "/images/christmas-morning-charcuterie-board.jpg": [
 1024,
 687
+],
+"/images/christmas-trader-joes-shortcut-board.jpg": [
+1248,
+832
 ],
 "/images/christmas-tree-charcuterie-board.jpg": [
 1024,
@@ -12964,6 +12984,14 @@
 240,
 161
 ],
+"/images/thumbs/christmas-candy-cane-charcuterie-board-jpg-m.webp": [
+640,
+427
+],
+"/images/thumbs/christmas-candy-cane-charcuterie-board-jpg-s.webp": [
+240,
+160
+],
 "/images/thumbs/christmas-charcuterie-board-png-m.webp": [
 640,
 429
@@ -12980,6 +13008,30 @@
 240,
 161
 ],
+"/images/thumbs/christmas-eve-charcuterie-board-jpg-m.webp": [
+640,
+427
+],
+"/images/thumbs/christmas-eve-charcuterie-board-jpg-s.webp": [
+240,
+160
+],
+"/images/thumbs/christmas-gingerbread-charcuterie-board-jpg-m.webp": [
+640,
+427
+],
+"/images/thumbs/christmas-gingerbread-charcuterie-board-jpg-s.webp": [
+240,
+160
+],
+"/images/thumbs/christmas-hub-jpg-m.webp": [
+640,
+427
+],
+"/images/thumbs/christmas-hub-jpg-s.webp": [
+240,
+160
+],
 "/images/thumbs/christmas-morning-charcuterie-board-jpg-m.webp": [
 640,
 429
@@ -12987,6 +13039,14 @@
 "/images/thumbs/christmas-morning-charcuterie-board-jpg-s.webp": [
 240,
 161
+],
+"/images/thumbs/christmas-trader-joes-shortcut-board-jpg-m.webp": [
+640,
+427
+],
+"/images/thumbs/christmas-trader-joes-shortcut-board-jpg-s.webp": [
+240,
+160
 ],
 "/images/thumbs/christmas-tree-charcuterie-board-jpg-m.webp": [
 640,
@@ -24738,6 +24798,10 @@
 "m": "/images/thumbs/christmas-appetizers-jpg-m.webp",
 "s": "/images/thumbs/christmas-appetizers-jpg-s.webp"
 },
+"/images/christmas-candy-cane-charcuterie-board.jpg": {
+"m": "/images/thumbs/christmas-candy-cane-charcuterie-board-jpg-m.webp",
+"s": "/images/thumbs/christmas-candy-cane-charcuterie-board-jpg-s.webp"
+},
 "/images/christmas-charcuterie-board.png": {
 "m": "/images/thumbs/christmas-charcuterie-board-png-m.webp",
 "s": "/images/thumbs/christmas-charcuterie-board-png-s.webp"
@@ -24746,9 +24810,25 @@
 "m": "/images/thumbs/christmas-cookie-charcuterie-board-jpg-m.webp",
 "s": "/images/thumbs/christmas-cookie-charcuterie-board-jpg-s.webp"
 },
+"/images/christmas-eve-charcuterie-board.jpg": {
+"m": "/images/thumbs/christmas-eve-charcuterie-board-jpg-m.webp",
+"s": "/images/thumbs/christmas-eve-charcuterie-board-jpg-s.webp"
+},
+"/images/christmas-gingerbread-charcuterie-board.jpg": {
+"m": "/images/thumbs/christmas-gingerbread-charcuterie-board-jpg-m.webp",
+"s": "/images/thumbs/christmas-gingerbread-charcuterie-board-jpg-s.webp"
+},
+"/images/christmas-hub.jpg": {
+"m": "/images/thumbs/christmas-hub-jpg-m.webp",
+"s": "/images/thumbs/christmas-hub-jpg-s.webp"
+},
 "/images/christmas-morning-charcuterie-board.jpg": {
 "m": "/images/thumbs/christmas-morning-charcuterie-board-jpg-m.webp",
 "s": "/images/thumbs/christmas-morning-charcuterie-board-jpg-s.webp"
+},
+"/images/christmas-trader-joes-shortcut-board.jpg": {
+"m": "/images/thumbs/christmas-trader-joes-shortcut-board-jpg-m.webp",
+"s": "/images/thumbs/christmas-trader-joes-shortcut-board-jpg-s.webp"
 },
 "/images/christmas-tree-charcuterie-board.jpg": {
 "m": "/images/thumbs/christmas-tree-charcuterie-board-jpg-m.webp",

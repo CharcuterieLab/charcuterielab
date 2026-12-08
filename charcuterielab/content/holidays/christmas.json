@@ -9,8 +9,8 @@
   "season": "Winter",
   "status": "published",
   "h1": "Christmas Charcuterie Board Ideas",
-  "seo_title": "Christmas Charcuterie Board Ideas: Wreath, Tree + 8 More",
-  "description": "10 Christmas charcuterie board ideas: a wreath, a tree board, hot cocoa, candy and dessert boards, Christmas Eve and Christmas morning, plus how much to buy.",
+  "seo_title": "25 Christmas Charcuterie Board Ideas: Wreath, Tree & More",
+  "description": "25 Christmas charcuterie board ideas: wreath, tree and candy cane boards, Christmas Eve, Seven Fishes, cookie and gingerbread boards, and how much to buy.",
   "image": "/images/50-boards-06-holiday-entertaining.webp",
   "answer": "Make it shaped: a wreath around a bowl, or a tree built in rows. Use red and green (pomegranate, rosemary, green olives) and plan about 2 oz each of cheese and meat per guest.",
   "ideas": [
@@ -33,7 +33,25 @@
       "guests": 12,
       "post": "christmas-wreath-charcuterie-board",
       "image": "/images/christmas-wreath-charcuterie-board.jpg",
-      "link_text": "Wreath board step by step"
+      "link_text": "Christmas wreath charcuterie board, step by step"
+    },
+    {
+      "title": "The Christmas Tree Board",
+      "for": "The other showstopper · 8–20 guests",
+      "post": "christmas-tree-charcuterie-board",
+      "image": "/images/christmas-tree-charcuterie-board.jpg",
+      "text": "Cheese, salami and rosemary built in rows into a tree shape on a rectangle board, with a star cut from cheese on top. The same layout works as a vegetable tray.",
+      "on_it": "Cheddar and pepper jack cubes · salami · rosemary sprigs · green olives · cherry tomatoes · grapes · crackers · a cheese star",
+      "link_text": "Christmas tree charcuterie board, step by step"
+    },
+    {
+      "title": "The Candy Cane Board",
+      "for": "The third shape · 8–12 guests",
+      "text": "A big J laid out on a long board in red and white stripes: Brie and fresh mozzarella for white, salami, strawberries and red peppers for red, framed with rosemary and green grapes.",
+      "on_it": "Brie · fresh mozzarella · Genoa salami · strawberries · red bell pepper · rosemary · green grapes · water crackers",
+      "href": "#shapes",
+      "link_text": "How to lay out the candy cane",
+      "image": "/images/christmas-candy-cane-charcuterie-board.jpg"
     },
     {
       "title": "The Christmas Eve Board",
@@ -50,7 +68,8 @@
         "baguette",
         "honey"
       ],
-      "guests": 8
+      "guests": 8,
+      "image": "/images/christmas-eve-charcuterie-board.jpg"
     },
     {
       "title": "The Feast of the Seven Fishes Board",
@@ -80,12 +99,91 @@
       "link_text": "Read the Noche Buena guide"
     },
     {
+      "title": "The Swiss Fondue Christmas Eve Board",
+      "for": "Cozy Christmas Eve · 8–10 guests",
+      "text": "An alpine board built around Gruyère AOP and a pot of fondue: Raclette, Appenzeller, Landjäger, cornichons, boiled potatoes and crusty bread. Warm, filling and made for a cold night.",
+      "board": "swiss-alpine-charcuterie-board",
+      "link_text": "See the Swiss alpine board"
+    },
+    {
       "title": "The Christmas Morning Board",
       "for": "Christmas morning · 4–10 guests",
       "post": "christmas-morning-charcuterie-board",
       "text": "Breakfast everyone picks at during presents: something warm (mini pancakes, cinnamon rolls, bacon), red and green fruit, something creamy and toppings. Prep it on Christmas Eve and build it in 20 minutes.",
       "link_text": "See the Christmas morning board",
       "image": "/images/christmas-morning-charcuterie-board.jpg"
+    },
+    {
+      "title": "Christmas Morning Bagel Board",
+      "for": "Christmas morning · 6–20 guests",
+      "post": "bagel-board",
+      "image": "/images/bagel-board.jpg",
+      "text": "Set it out the night before, minus the fresh things, and brunch is done while the presents get opened.",
+      "on_it": "Bagels · cream cheeses · smoked salmon · capers · red onion · tomato · cucumber · fruit"
+    },
+    {
+      "title": "The Holiday Entertaining Board",
+      "for": "Holiday party · 10–15 guests",
+      "board": "holiday-entertaining-board",
+      "text": "A full party board in red and green, with a luxury cheese, cranberry, rosemary and pomegranate. Sized for the party, not for before a meal."
+    },
+    {
+      "title": "The Luxury Christmas Board",
+      "for": "Splurge night · 8–12 guests",
+      "text": "The one to pull out for a special Christmas: Jamón Ibérico, aged Comté, a triple-crème, Marcona almonds, honeycomb and a little caviar, with Champagne.",
+      "board": "luxury-charcuterie-board",
+      "link_text": "See the luxury board"
+    },
+    {
+      "title": "The Office Holiday Party Board",
+      "for": "Work party · 15–25 guests",
+      "text": "Crowd-friendly cheeses and meats, labeled, easy to grab with one hand and safe for most diets. Everything is cut ahead, so it travels and sets up in 10 minutes.",
+      "board": "office-party-charcuterie-board",
+      "link_text": "See the office party board"
+    },
+    {
+      "title": "The Christmas Wine and Cheese Board",
+      "for": "Adults · 6–10 guests",
+      "text": "Build it around the bottles: dry sparkling wine with Brie and Comté, port with Stilton, a soft red like Zinfandel with ham and aged cheddar, and Moscato with the cookies.",
+      "post": "christmas-wine-and-cheese-pairing",
+      "link_text": "Which wine with which cheese",
+      "image": "/images/christmas-wine-and-cheese-pairing.jpg"
+    },
+    {
+      "title": "The Mulled Wine Board",
+      "for": "Cozy nights · 6–10 guests",
+      "text": "A slow cooker of mulled wine on Warm, and a board that loves it: aged cheddar, Stilton, gingerbread cookies, spiced nuts, clementines and dark chocolate.",
+      "on_it": "Mulled wine · aged cheddar · Stilton · spiced walnuts · gingersnaps · clementines · dark chocolate · dried cranberries",
+      "post": "mulled-wine-recipe",
+      "link_text": "Mulled wine recipe",
+      "image": "/images/best-mulled-wine.jpg"
+    },
+    {
+      "title": "The Baked Brie Board",
+      "for": "Warm centerpiece · 6–8 guests",
+      "text": "A wheel of Brie baked for 10 to 15 minutes, topped with fig jam, pecans and thyme, in the middle of the board with crackers, apples and pears around it. One wheel serves 6 to 8.",
+      "on_it": "Baked Brie · fig jam · pecans · thyme · apples · pears · baguette toasts · water crackers",
+      "post": "baked-brie-recipe",
+      "link_text": "Baked Brie recipe and 12 toppings",
+      "image": "/images/baked-brie-recipe.jpg"
+    },
+    {
+      "title": "The Winter Cheese Board",
+      "for": "Bold and rich · 8–12 guests",
+      "text": "Winter flavors, not decorations: Stilton, aged Gouda, Comté and aged cheddar with prosciutto, coppa, dark honey, spiced walnuts, fig jam and dried cranberries.",
+      "on_it": "Stilton · aged Gouda · Comté · aged cheddar · prosciutto · coppa · dark honey · spiced walnuts · fig jam · dried cranberries",
+      "post": "winter-charcuterie-board",
+      "link_text": "Build the winter board",
+      "image": "/images/winter-charcuterie-board.png"
+    },
+    {
+      "title": "The Christmas Butter Board",
+      "for": "Quick and festive · 8 guests",
+      "text": "Softened butter swooshed across a board and topped for Christmas: cranberry sauce, chopped rosemary, honey, orange zest and flaky salt, with warm sourdough. About 1½ sticks for 8.",
+      "on_it": "Butter · cranberry sauce · rosemary · honey · orange zest · flaky salt · warm sourdough",
+      "post": "butter-board",
+      "link_text": "How to make a butter board",
+      "image": "/images/butter-board.jpg"
     },
     {
       "title": "Christmas Charcuterie Cups",
@@ -106,12 +204,12 @@
       "link_text": "How to make charcuterie cups"
     },
     {
-      "title": "The Christmas Tree Board",
-      "for": "The other showstopper · 8–20 guests",
-      "post": "christmas-tree-charcuterie-board",
-      "image": "/images/christmas-tree-charcuterie-board.jpg",
-      "text": "Cheese, salami and rosemary built in rows into a tree shape on a rectangle board, with a star cut from cheese on top. The same layout works as a vegetable tray.",
-      "on_it": "Cheddar and pepper jack cubes · salami · rosemary sprigs · green olives · cherry tomatoes · grapes · crackers · a cheese star"
+      "title": "Charcuterie Skewers",
+      "for": "Standing parties · 24+ skewers",
+      "post": "charcuterie-skewers",
+      "image": "/images/charcuterie-skewers.jpg",
+      "text": "A board's worth of bites on sticks: tortellini, mozzarella, salami, olives and tomato. Easy to eat with a drink in hand, and no crowd around one board.",
+      "on_it": "Salami · mozzarella balls · tortellini · olives · cherry tomatoes · basil · rosemary"
     },
     {
       "title": "The Hot Cocoa Board",
@@ -120,12 +218,6 @@
       "image": "/images/hot-cocoa-board.jpg",
       "text": "A hot chocolate bar on a board: marshmallows, peppermint, whipped cream and cookies around a pot of cocoa. Good for a cookie swap, a movie night or Christmas Eve.",
       "on_it": "Hot cocoa · marshmallows · whipped cream · crushed candy canes · chocolate chips · caramel · cookies · cinnamon sticks"
-    },
-    {
-      "title": "The Holiday Entertaining Board",
-      "for": "Holiday party · 10–15 guests",
-      "board": "holiday-entertaining-board",
-      "text": "A full party board in red and green, with a luxury cheese, cranberry, rosemary and pomegranate. Sized for the party, not for before a meal."
     },
     {
       "title": "The Candy Board",
@@ -145,26 +237,26 @@
       "link_text": "Cookie board step by step"
     },
     {
+      "title": "The Gingerbread Board",
+      "for": "Dessert and kids · 8–12 guests",
+      "text": "Gingerbread people and gingersnaps with the cheeses that love warm spice: aged Gouda, a sharp white cheddar and Stilton, plus pears, candied pecans, dried cranberries and a pot of cream cheese frosting for dipping.",
+      "on_it": "Gingerbread cookies · gingersnaps · aged Gouda · sharp white cheddar · Stilton · pears · candied pecans · dried cranberries · cream cheese dip",
+      "image": "/images/christmas-gingerbread-charcuterie-board.jpg"
+    },
+    {
       "title": "The Vegan Holiday Board",
       "for": "Mixed crowds · 10–14 guests",
       "board": "plant-based-holiday-board",
       "text": "Vegan brie with rosemary, a cranberry walnut spread, pomegranate and spiced nuts. Built so a vegan guest can eat everything on it, and everyone else won't notice."
     },
     {
-      "title": "Christmas Morning Bagel Board",
-      "for": "Christmas morning · 6–20 guests",
-      "post": "bagel-board",
-      "image": "/images/bagel-board.jpg",
-      "text": "Set it out the night before, minus the fresh things, and brunch is done while the presents get opened.",
-      "on_it": "Bagels · cream cheeses · smoked salmon · capers · red onion · tomato · cucumber · fruit"
-    },
-    {
-      "title": "Charcuterie Skewers",
-      "for": "Standing parties · 24+ skewers",
-      "post": "charcuterie-skewers",
-      "image": "/images/charcuterie-skewers.jpg",
-      "text": "A board's worth of bites on sticks: tortellini, mozzarella, salami, olives and tomato. Easy to eat with a drink in hand, and no crowd around one board.",
-      "on_it": "Salami · mozzarella balls · tortellini · olives · cherry tomatoes · basil · rosemary"
+      "title": "The Trader Joe's Shortcut Board",
+      "for": "Last-minute · 8 guests",
+      "text": "One trip, about $40: Creamy Toscano with Cinnamon, White Stilton with Cranberries, Pink Peppercorn Fontina, Pumpkin Cranberry Crisps and Maple Brown Butter Almonds, plus salami and grapes.",
+      "post": "trader-joes-holiday-charcuterie-items",
+      "link_text": "What to buy at Trader Joe's",
+      "image": "/images/ingredients/cranberry-goat-cheese.jpg",
+      "image_next": "/images/christmas-trader-joes-shortcut-board.jpg"
     }
   ],
   "boards": [
@@ -309,7 +401,7 @@
       "a": "Sparkling wine (Champagne, Prosecco or Cava) goes with nearly everything on the board, because the bubbles and acid cut the fat and salt. For a red, pick a light one like Pinot Noir or Gamay; big tannic reds flatten soft cheese. Off-dry Riesling suits the fruit and spiced meats."
     }
   ],
-  "updated": "2026-11-22",
+  "updated": "2026-12-07",
   "read": [
     "charcuterie-cups"
   ],
@@ -344,5 +436,7 @@
       "Soft cheese out only 20 to 30 minutes before",
       "Crackers on just before serving"
     ]
-  }
+  },
+  "idea_grid": true,
+  "hero_next": "/images/christmas-hub.jpg"
 }

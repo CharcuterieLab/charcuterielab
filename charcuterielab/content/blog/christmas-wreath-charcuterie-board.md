@@ -1,6 +1,6 @@
 ---
 title: "Christmas Wreath Charcuterie Board: How to Build It (Serves 8 to 20)"
-seo_title: "Christmas Wreath Charcuterie Board: Step-by-Step + Amounts"
+seo_title: "Christmas Wreath Charcuterie Board: Easy Step-by-Step"
 date: "2026-10-06"
 image: "/images/christmas-wreath-charcuterie-board.jpg"
 excerpt: "How to make a Christmas wreath charcuterie board: the ring layout, which board size to use, how much to buy for 8, 12 or 20, the red, green and white ingredients that make it look like a wreath, a prosciutto bow and what greenery to keep off the board."

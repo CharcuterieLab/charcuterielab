@@ -3,8 +3,22 @@
 // each fall, update the dates, prices and one new board on each page and the
 // page keeps its search history.
 import { readdir, readFile } from "node:fs/promises";
+import { existsSync } from "node:fs";
+import { fileURLToPath } from "node:url";
 import { join } from "node:path";
 import { card, worldOffer } from "./boards.mjs";
+// Idea cards (7 Dec 2026): a stable anchor per idea for the at-a-glance grid, and
+// an image only when the file exists, so a photo can be added later by file name.
+const ideaId = (i) => "idea-" + i.title.toLowerCase().replace(/^the /, "").normalize("NFKD").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+// a new hub photo can be dropped in by file name (hero_next) and replaces the shared one
+const heroOf = (hol) => (hol.hero_next && ideaImg({ image: hol.hero_next }) ? hol.hero_next : hol.image);
+function ideaImg(i, ib) {
+  if (i.image_next && ideaImg({ image: i.image_next })) return i.image_next;
+  const img = i.image || (ib && !ib.placeholder ? ib.image : "");
+  if (!img) return "";
+  return existsSync(join(fileURLToPath(new URL("../public/", import.meta.url)), img.replace(/^\//, ""))) ? img : "";
+}
+
 
 // The full calendar. Pages that exist link; the rest show as "coming".
 export const HOLIDAY_CALENDAR = [
@@ -155,7 +169,7 @@ export function holidayPage(h, hol, { boardsBySlug, known, blogTitles, holidays 
   return h.layout({
     title: `${hol.seo_title} | Charcuterie Lab`,
     canonical: `/holidays/${hol.slug}/`,
-    image: hol.image,
+    image: heroOf(hol),
     description: hol.description,
     head: schema.map((s) => `  <script type="application/ld+json">${h.jsonForScript(s)}</script>`).join("\n"),
     body: `<main class="bl-main hol-main">
@@ -171,11 +185,17 @@ export function holidayPage(h, hol, { boardsBySlug, known, blogTitles, holidays 
         ${h.byline ? `<p class="bl-byline">${h.byline(h.longDate ? ` · Updated ${h.longDate(updated)}` : "")}</p>` : ""}
         <p class="bl-cta-row"><a class="button primary" href="${builderPreset(hol.builder.items, hol.builder.guests, `holiday_${hol.slug}`)}">Plan ${/^[aeiou]/i.test(hol.name) ? "an" : "a"} ${h.escapeHtml(hol.name)} board for your guest count</a></p>
       </div>
-      <img class="hol-photo" src="${h.escapeHtml(hol.image)}" alt="${h.escapeHtml(hol.name)} charcuterie board" width="1200" height="800" fetchpriority="high">
+      <img class="hol-photo" src="${h.escapeHtml(heroOf(hol))}" alt="${h.escapeHtml(hol.name)} charcuterie board" width="1200" height="800" fetchpriority="high">
     </header>
     ${timely.last}
     ${timely.js}
 
+    ${hol.idea_grid ? `<section class="hol-grid-wrap" aria-labelledby="hol-grid-h">
+      <h2 id="hol-grid-h" class="hol-grid-h">All ${hol.ideas.length} ${h.escapeHtml(hol.name)} board ideas at a glance</h2>
+      <ol class="hol-grid">
+        ${hol.ideas.map((i) => { const ib = i.board ? boardsBySlug.get(i.board) : null; const img = ideaImg(i, ib); return `<li><a href="#${ideaId(i)}">${img ? `<img src="${h.escapeHtml((h.thumb || ((x) => x))(img))}" alt="" width="240" height="160" loading="lazy" decoding="async">` : `<span class="hol-grid-ph" aria-hidden="true"></span>`}<span>${h.escapeHtml(i.title.replace(/^The /, ""))}</span></a></li>`; }).join("\n        ")}
+      </ol>
+    </section>` : ""}
     <nav class="hol-jump" aria-label="On this page"><a href="#ideas">Board ideas</a><a href="#shapes">Shapes</a><a href="#plan">Countdown and make-ahead</a><a href="#amounts">How much to buy</a>${hol.mistakes ? `<a href="#mistakes">Mistakes</a>` : ""}<a href="#faq">Questions</a></nav>
 
     <section class="bl-section" id="ideas" aria-labelledby="ideas-h">
@@ -185,10 +205,10 @@ export function holidayPage(h, hol, { boardsBySlug, known, blogTitles, holidays 
           // An idea can point at a published board ("board") or a live post ("post") (18 Oct 2026).
           const ib = i.board ? boardsBySlug.get(i.board) : null;
           const post = i.post && blogTitles.has(i.post) ? i.post : "";
-          const href = post ? `/blog/${post}/` : ib ? `/boards/${ib.slug}/` : "";
-          const img = i.image || (ib && !ib.placeholder ? ib.image : "");
+          const href = post ? `/blog/${post}/` : ib ? `/boards/${ib.slug}/` : i.href || "";
+          const img = ideaImg(i, ib);
           const onIt = i.items && i.items.length ? i.items.map(item).join(" · ") : ib ? h.escapeHtml(ib.groups.flatMap((g) => g.items.map((x) => x.name)).slice(0, 10).join(" · ")) : i.on_it ? h.escapeHtml(i.on_it) : "";
-          return `<article class="hol-idea">
+          return `<article class="hol-idea" id="${ideaId(i)}">
           ${img ? `<a class="hol-idea-img" href="${href || "#ideas"}"><img src="${h.escapeHtml((h.thumb || ((x) => x))(img))}" alt="${h.escapeHtml(i.title)}" width="600" height="400" loading="lazy" decoding="async"></a>` : ""}
           <p class="hol-for">${h.escapeHtml(i.for)}</p>
           <h3>${href ? `<a href="${href}">${h.escapeHtml(i.title)}</a>` : h.escapeHtml(i.title)}</h3>
