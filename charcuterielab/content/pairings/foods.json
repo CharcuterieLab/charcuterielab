@@ -2645,5 +2645,474 @@
    }
   ],
   "updated": "2026-12-06"
+ },
+ {
+  "slug": "cream-crackers",
+  "bite": {"sweet": "mango-chutney", "crunch": "walnuts", "salty": "pate-de-campagne"},
+  "top": [
+   "aged-cheddar",
+   "red-leicester",
+   "pate-de-campagne"
+  ],
+  "seo_title": "What Goes on Cream Crackers? Cheese, Toppings & Drinks",
+  "seo_description": "Cream crackers go best with butter and sharp cheddar, Red Leicester, Wensleydale, blue cheese and pâté. What to put on them, what to drink and how to serve them",
+  "answer": "Cream crackers go best with butter and mature cheddar, Red Leicester, Wensleydale with cranberries, blue cheese and pâté. They're plain, flaky and barely salted, so they carry rich, strong toppings.",
+  "qa": [
+   {
+    "k": "wine",
+    "a": [
+     "Best match: a dry [hard cider](/pairings/beer/hard-cider/), the British cheese-and-cracker drink",
+     "Also good: [port](/pairings/wine/port/) with Stilton, or an oaked [Chardonnay](/pairings/wine/chardonnay/) with cheddar",
+     "Beer: a bitter or brown ale, or a crisp [lager](/pairings/beer/lager-pilsner/)",
+     "No alcohol: a strong cup of black tea, the classic way to eat them"
+    ]
+   },
+   {
+    "q": "How do you serve cream crackers on a cheese board?",
+    "a": [
+     "Butter them thinly first if you're serving cheddar. It's the British way and it stops the cracker tasting dry",
+     "Put them next to the hard and blue cheeses, and keep a plainer water cracker for soft cheese",
+     "Plan 4 to 5 crackers per guest beside a second cracker",
+     "Leave them in the sleeve until people arrive. They go soft fast once open",
+     "More: [best crackers for charcuterie](/blog/best-crackers-for-charcuterie/) and [a British ploughman's board](/boards/british-ploughmans-board/)"
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "What do you put on cream crackers?",
+    "a": "Butter and cheddar is the classic. Red Leicester, Wensleydale, Stilton, pâté, chutney and even Marmite all work, because the cracker itself is plain."
+   },
+   {
+    "q": "Are cream crackers the same as saltines?",
+    "a": "Close, but no. Saltines have salt sprinkled on top and are lighter and crisper. Cream crackers have no salt on top and are flakier, made to be buttered."
+   },
+   {
+    "q": "Is there cream in cream crackers?",
+    "a": "No. Despite the name they're made from flour, fat, salt and a raising agent. There's no cream in the dough."
+   }
+  ],
+  "updated": "2026-12-08"
+ },
+ {
+  "slug": "lomo",
+  "top": [
+   "manchego",
+   "membrillo",
+   "marcona-almonds"
+  ],
+  "seo_title": "What Goes With Lomo? Cheese, Sides & Spanish Wine",
+  "seo_description": "Lomo goes best with Manchego, membrillo, Marcona almonds, green olives and piquillo peppers. What cheese and wine to serve with Spanish cured pork loin.",
+  "answer": "Lomo goes best with Manchego, membrillo, Marcona almonds, green olives and piquillo peppers. Lean, paprika-rubbed cured pork loin wants a rich sheep's cheese and something sweet or fatty to round it out.",
+  "qa": [
+   {
+    "k": "wine",
+    "a": [
+     "Best match: a Tempranillo red such as Rioja or Ribera del Duero",
+     "Also good: a dry Fino [sherry](/pairings/wine/sherry/), or a dry [rosé](/pairings/wine/rose/)",
+     "Beer: a cold [lager](/pairings/beer/lager-pilsner/), the way it's served in a Spanish bar"
+    ]
+   },
+   {
+    "q": "How do you serve lomo on a charcuterie board?",
+    "a": [
+     "Peel off the casing, then slice it paper thin across the grain",
+     "Let it sit out 20 minutes. Lean meat tastes of very little when it's cold",
+     "Plan 1 to 1.5 ounces per guest. It's lean and intense",
+     "Fan the slices beside Manchego and a block of membrillo",
+     "More: [a Spanish tapas board](/boards/spanish-tapas-board/) and [types of cured meat](/blog/types-of-cured-meat/)"
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "What cheese goes with lomo?",
+    "a": "Manchego first. Aged Mahón and Zamorano also work. Skip smoked cheese, because the pimentón rub already brings smoke."
+   },
+   {
+    "q": "Is lomo the same as chorizo?",
+    "a": "No. Lomo is a whole cured pork loin, sliced like a ham. Chorizo is a sausage of chopped pork and fat. Both use pimentón, so they taste related."
+   },
+   {
+    "q": "Does lomo need to be cooked?",
+    "a": "No. It's dry-cured and air-dried for months, so it's ready to eat in thin slices, like prosciutto."
+   }
+  ],
+  "updated": "2026-12-08"
+ },
+ {
+  "slug": "salchichon",
+  "bite": {"salty": "castelvetrano-olives"},
+  "top": [
+   "manchego",
+   "membrillo",
+   "marcona-almonds"
+  ],
+  "seo_title": "What Goes With Salchichón? Cheese, Bread & Wine",
+  "seo_description": "Salchichón goes best with Manchego, membrillo, Marcona almonds, green olives and pan con tomate. What cheese and wine to serve with Spain's peppery salami.",
+  "answer": "Salchichón goes best with Manchego, membrillo, Marcona almonds, green olives and pan con tomate. It's Spain's black-pepper salami, made without paprika, so it suits nutty sheep's cheese and something sweet.",
+  "qa": [
+   {
+    "k": "wine",
+    "a": [
+     "Best match: a young Rioja or a Garnacha",
+     "Also good: a dry Fino [sherry](/pairings/wine/sherry/), or a [Beaujolais](/pairings/wine/beaujolais/) if you want something lighter",
+     "Beer: a cold [lager](/pairings/beer/lager-pilsner/) rinses the pepper and fat"
+    ]
+   },
+   {
+    "q": "How do you serve salchichón on a charcuterie board?",
+    "a": [
+     "Peel the casing and slice it thin, on a slight angle",
+     "Plan about 2 ounces of cured meat per guest in total, so one 7 oz stick covers 4 to 6 people beside a second meat",
+     "Pair it with chorizo for a red-and-pink Spanish pair, one with paprika and one with pepper",
+     "Put membrillo and Manchego right next to it",
+     "More: [a Spanish tapas board](/boards/spanish-tapas-board/) and [types of salami](/blog/types-of-salami/)"
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "What's the difference between salchichón and chorizo?",
+    "a": "Chorizo is red with smoked paprika and garlic. Salchichón has no paprika. It's pink, seasoned with black pepper, and tastes closer to an Italian salami."
+   },
+   {
+    "q": "Is salchichón like salami?",
+    "a": "Yes. It's Spain's version of a dry-cured salami, usually pork with black peppercorns and sometimes nutmeg or garlic."
+   },
+   {
+    "q": "What cheese goes with salchichón?",
+    "a": "Manchego, aged Mahón or Idiazábal. Firm, nutty Spanish cheeses stand up to the pepper."
+   }
+  ],
+  "updated": "2026-12-08"
+ },
+ {
+  "slug": "liverwurst",
+  "bite": {"sweet": "apples"},
+  "top": [
+   "pumpernickel",
+   "cornichons",
+   "whole-grain-mustard"
+  ],
+  "seo_title": "What Goes With Liverwurst? Bread, Mustard & Pickles",
+  "seo_description": "Liverwurst goes best with pumpernickel or rye, onion, grainy mustard, cornichons and apples. What bread, pickles and drinks to serve with it, and how.",
+  "answer": "Liverwurst goes best with pumpernickel or rye, raw or pickled onion, grainy mustard, cornichons and apple slices. Smooth, rich liver sausage needs sharp acid and dark bread to balance it.",
+  "qa": [
+   {
+    "k": "wine",
+    "a": [
+     "Best match: a dry [Riesling](/pairings/wine/riesling/), whose acid lifts the liver",
+     "Also good: a light [Pinot Noir](/pairings/wine/pinot-noir/) or a dry [hard cider](/pairings/beer/hard-cider/)",
+     "Beer: a dark lager, or a [stout or porter](/pairings/beer/stout-porter/) for malt sweetness"
+    ]
+   },
+   {
+    "q": "How do you serve liverwurst on a charcuterie board?",
+    "a": [
+     "Serve it chilled. Peel the casing and cut thick rounds, or scoop it into a ramekin to spread",
+     "Butter the bread first, then the liverwurst, then thin onion on top",
+     "Plan 1 to 2 ounces per guest. It's rich, and one liver item per board is plenty",
+     "Keep cornichons and mustard right beside it",
+     "More: [a German Bavarian board](/boards/german-bavarian-charcuterie-board/) and [the best pâté](/blog/best-pate/)"
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is liverwurst the same as braunschweiger?",
+    "a": "Nearly. Braunschweiger is a type of liverwurst. In the US it's usually smoked and softer, while plain liverwurst is unsmoked."
+   },
+   {
+    "q": "Do you eat liverwurst cold?",
+    "a": "Yes. It's fully cooked, so it's eaten cold, sliced or spread on bread. Some people fry thick slices, but that's optional."
+   },
+   {
+    "q": "Can you eat liverwurst while pregnant?",
+    "a": "It's best avoided. It's a refrigerated meat spread, and liver is very high in vitamin A. See [pâté during pregnancy](/blog/can-you-eat-pate-while-pregnant/)."
+   }
+  ],
+  "updated": "2026-12-08"
+ },
+ {
+  "slug": "prosciutto-cotto",
+  "top": [
+   "fontina",
+   "focaccia",
+   "melon"
+  ],
+  "seo_title": "What Goes With Prosciutto Cotto? Cheese, Bread & Wine",
+  "seo_description": "Prosciutto cotto goes best with fontina, fresh mozzarella, focaccia, grissini, melon and Dijon. What cheese, bread and wine to serve with Italian cooked ham.",
+  "answer": "Prosciutto cotto goes best with fontina, fresh mozzarella, focaccia, grissini, melon and a little Dijon. It's mild Italian cooked ham, so it wants soft cheese and gentle sweetness, not big flavors.",
+  "qa": [
+   {
+    "k": "wine",
+    "a": [
+     "Best match: a crisp [Pinot Grigio](/pairings/wine/pinot-grigio/)",
+     "Also good: [Prosecco](/pairings/wine/champagne-prosecco/), a dry [rosé](/pairings/wine/rose/) or a chilled [Beaujolais](/pairings/wine/beaujolais/)",
+     "Beer: a [wheat beer](/pairings/beer/wheat-beer/) or a light [lager](/pairings/beer/lager-pilsner/)"
+    ]
+   },
+   {
+    "q": "How do you serve prosciutto cotto on a charcuterie board?",
+    "a": [
+     "Ask the deli to slice it thin, then fold the slices loosely in ruffles",
+     "Plan about 2 ounces of meat per guest in total. Cotto is a good main meat for kids and cautious eaters",
+     "Wrap a few slices around grissini, or drape them over melon",
+     "Put it next to a raw ham like prosciutto crudo, so guests can taste the difference",
+     "More: [an Italian antipasto board](/boards/italian-antipasto-board/), [Italian cured meats](/blog/italian-cured-meats/) and [what goes with prosciutto](/pairings/food/prosciutto-di-parma/)"
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "What's the difference between prosciutto cotto and prosciutto crudo?",
+    "a": "Cotto means cooked: the ham is brined and then steamed or roasted. Crudo means raw: the leg is salted and air-dried for a year or more."
+   },
+   {
+    "q": "Is prosciutto cotto just ham?",
+    "a": "Yes. It's Italian cooked ham, usually a whole boneless leg, more delicate than most American deli ham."
+   },
+   {
+    "q": "Can you eat prosciutto cotto while pregnant?",
+    "a": "Like other deli meats, heat it until steaming hot first. See [deli ham during pregnancy](/blog/can-you-eat-deli-ham-while-pregnant/)."
+   }
+  ],
+  "updated": "2026-12-08"
+ },
+ {
+  "slug": "pastirma",
+  "bite": {"sweet": "dried-apricots"},
+  "top": [
+   "labneh",
+   "feta",
+   "dried-apricots"
+  ],
+  "seo_title": "What Goes With Pastirma? Cheese, Bread & Meze Sides",
+  "seo_description": "Pastirma goes best with labneh, feta, warm pita, Kalamata olives, dried apricots and hummus. What to serve with Turkish and Armenian spiced cured beef.",
+  "answer": "Pastirma goes best with labneh, feta, warm pita, Kalamata olives, dried apricots and hummus. The garlicky, fenugreek-crusted cured beef needs cool, tangy dairy and something sweet to calm it.",
+  "qa": [
+   {
+    "k": "wine",
+    "a": [
+     "Best match: a dry [rosé](/pairings/wine/rose/)",
+     "Also good: a juicy [Zinfandel](/pairings/wine/zinfandel/) or a [Beaujolais](/pairings/wine/beaujolais/)",
+     "Beer: a crisp [lager](/pairings/beer/lager-pilsner/)",
+     "Spirits: rakı or ouzo with water and ice, the meze-table classic"
+    ]
+   },
+   {
+    "q": "How do you serve pastirma on a charcuterie board?",
+    "a": [
+     "Buy it sliced paper thin. Thick slices are chewy",
+     "Scrape off some of the red spice crust if your guests are new to it",
+     "Plan about 1 ounce per guest. It's strong, so it's a side meat, not the main one",
+     "Put labneh or feta right next to it, and pita warm if you can",
+     "More: [a Turkish meze board](/boards/turkish-meze-board/) and [a Middle Eastern mezze board](/boards/middle-eastern-mezze-board/)"
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "What is pastirma?",
+    "a": "Air-dried cured beef from Turkey and Armenia. The meat is salted, pressed and dried, then coated in çemen, a paste of fenugreek, garlic and paprika."
+   },
+   {
+    "q": "Is pastirma the same as pastrami?",
+    "a": "They share a name but not a method. Pastrami is brined, smoked and cooked. Pastirma is air-dried and eaten raw in thin slices."
+   },
+   {
+    "q": "How else do you eat pastirma?",
+    "a": "Fried with eggs for breakfast, a Turkish classic, or baked into flatbreads and börek."
+   }
+  ],
+  "updated": "2026-12-08"
+ },
+ {
+  "slug": "colby-jack",
+  "top": [
+   "hard-salami",
+   "apples",
+   "pepper-jelly"
+  ],
+  "seo_title": "What Goes With Colby Jack? Meat, Crackers & Fruit Pairings",
+  "seo_description": "Colby Jack goes best with hard salami, summer sausage, apples, grapes, butter crackers and pepper jelly. What meat, fruit and drinks to serve with it.",
+  "answer": "Colby Jack goes best with hard salami, summer sausage, apples, grapes, butter crackers and pepper jelly. It's a mild, creamy everyday cheese, so it loves salty meat and something sweet or spicy.",
+  "qa": [
+   {
+    "k": "wine",
+    "a": [
+     "Best match: a fruity red like [Zinfandel](/pairings/wine/zinfandel/)",
+     "Also good: [Merlot](/pairings/wine/merlot/), or an off-dry [Riesling](/pairings/wine/riesling/) with pepper jelly",
+     "Beer: a [lager](/pairings/beer/lager-pilsner/) or an amber ale",
+     "No alcohol: apple cider, which is also why apples work with it"
+    ]
+   },
+   {
+    "q": "How do you serve Colby Jack on a charcuterie board?",
+    "a": [
+     "Cut it in cubes or small sticks. It's too soft to slice paper thin",
+     "Plan 2 ounces of cheese per guest in total, so an 8 oz block covers 4 people on its own",
+     "Put a bolder cheese beside it, such as sharp cheddar or pepper jack",
+     "Add pepper jelly and a sweet fruit: the marbled cheese tastes better with both",
+     "More: [a kid-friendly board](/boards/kid-friendly-charcuterie-board/), [a game day board](/boards/game-day-charcuterie-board/) and [a $25 budget board](/boards/25-dollar-budget-charcuterie-board/)"
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "What is Colby Jack?",
+    "a": "Two American cheeses, mild orange Colby and white Monterey Jack, pressed together so they marble."
+   },
+   {
+    "q": "Is Colby Jack good on a charcuterie board?",
+    "a": "Yes, as the mild, cheap crowd-pleaser, especially for kids. Pair it with one stronger cheese so the board isn't all mild."
+   },
+   {
+    "q": "Does Colby Jack melt well?",
+    "a": "Very well. It's a go-to for quesadillas, burgers and baked dips, so leftover cubes won't go to waste."
+   }
+  ],
+  "updated": "2026-12-08"
+ },
+ {
+  "slug": "finocchiona",
+  "bite": {"salty": "castelvetrano-olives"},
+  "top": [
+   "pecorino-toscano",
+   "honey",
+   "fig-jam"
+  ],
+  "seo_title": "What Goes With Finocchiona? Cheese, Fruit & Wine Pairings",
+  "seo_description": "Finocchiona goes best with Pecorino Toscano, honey, fig jam, Marcona almonds, taralli and orange. What cheese and wine to serve with Tuscan fennel salami.",
+  "answer": "Finocchiona goes best with Pecorino Toscano, honey, fig jam, Marcona almonds, taralli and fresh orange. The soft, fennel-scented Tuscan salami likes a young sheep's cheese and something sweet.",
+  "qa": [
+   {
+    "k": "wine",
+    "a": [
+     "Best match: [Chianti](/pairings/wine/chianti-sangiovese/), its Tuscan neighbor",
+     "Also good: a dry [rosé](/pairings/wine/rose/), or a crisp white such as Vernaccia or [Pinot Grigio](/pairings/wine/pinot-grigio/)",
+     "Beer: a crisp [lager](/pairings/beer/lager-pilsner/)"
+    ]
+   },
+   {
+    "q": "How do you serve finocchiona on a charcuterie board?",
+    "a": [
+     "Slice it thin. It's softer than most salami, so use a sharp knife and chill it first",
+     "Plan about 2 ounces of cured meat per guest in total, beside a second salami",
+     "Put it next to Pecorino Toscano and a drizzle of honey",
+     "Add shaved fresh fennel or orange segments to echo the fennel seed",
+     "More: [an Italian salumeria board](/boards/italian-salumeria-board/), [types of salami](/blog/types-of-salami/) and [Italian cured meats](/blog/italian-cured-meats/)"
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "What does finocchiona taste like?",
+    "a": "Pork, black pepper and a sweet anise note from fennel seed. It's softer and more aromatic than most salami."
+   },
+   {
+    "q": "Is finocchiona the same as fennel salami?",
+    "a": "Yes. Finocchiona is the Tuscan name, and Finocchiona IGP is the protected version from Tuscany."
+   },
+   {
+    "q": "What cheese goes with finocchiona?",
+    "a": "Pecorino Toscano is the classic. Young Parmigiano and fresh ricotta also work. Skip blue cheese, which buries the fennel."
+   }
+  ],
+  "updated": "2026-12-08"
+ },
+ {
+  "slug": "black-forest-ham",
+  "top": [
+   "emmental",
+   "rye-crispbread",
+   "cornichons"
+  ],
+  "seo_title": "What Goes With Black Forest Ham? Cheese, Bread & Wine",
+  "seo_description": "Black Forest ham goes best with Emmental or Gruyère, rye, cornichons, grainy mustard, melon and pears. What cheese, bread and wine to serve with it.",
+  "answer": "Black Forest ham goes best with Emmental or Gruyère, dark rye, cornichons, grainy mustard, melon and pears. The smoky, salty ham wants a nutty Alpine cheese and something sour or sweet.",
+  "qa": [
+   {
+    "k": "wine",
+    "a": [
+     "Best match: a dry [Riesling](/pairings/wine/riesling/) from Germany or Alsace",
+     "Also good: [Pinot Noir](/pairings/wine/pinot-noir/), [Beaujolais](/pairings/wine/beaujolais/) or a dry [hard cider](/pairings/beer/hard-cider/)",
+     "Beer: a [wheat beer](/pairings/beer/wheat-beer/) or a malty dark lager"
+    ]
+   },
+   {
+    "q": "How do you serve Black Forest ham on a charcuterie board?",
+    "a": [
+     "Slice it thin and fold it in loose ribbons",
+     "Plan about 2 ounces of meat per guest in total. A pound covers 8 people as the main meat",
+     "Put Emmental or Gruyère, cornichons and grainy mustard right beside it",
+     "For Christmas, add pears and apple butter for a sweet note",
+     "More: [a German Bavarian board](/boards/german-bavarian-charcuterie-board/), [Gruyère, ham, cornichons and Dijon](/blog/gruyere-ham-cornichon-dijon-pairing/) and [a Christmas charcuterie board](/blog/christmas-charcuterie-board/)"
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "What's the difference between German and American Black Forest ham?",
+    "a": "German Schwarzwälder Schinken is raw ham, dry-cured and cold-smoked over fir, then eaten in thin slices. American Black Forest ham is a cooked, smoked deli ham."
+   },
+   {
+    "q": "Is Black Forest ham raw?",
+    "a": "The German original is cured and smoked but not cooked, like prosciutto. The American deli version is fully cooked."
+   },
+   {
+    "q": "What cheese goes with Black Forest ham?",
+    "a": "Emmental, Gruyère and Jarlsberg. Nutty Alpine cheese is the classic match for smoked ham."
+   }
+  ],
+  "updated": "2026-12-08"
+ },
+ {
+  "slug": "brunost",
+  "top": [
+   "apples",
+   "rye-crispbread",
+   "gingersnaps"
+  ],
+  "seo_title": "What Goes With Brunost? Norwegian Brown Cheese Pairings",
+  "seo_description": "Brunost goes best with lefse or rye crispbread, tart apples, pears, gingersnaps and strawberry jam on waffles. How to serve Norway's caramel brown cheese.",
+  "answer": "Brunost goes best with lefse or rye crispbread, tart apples, pears, gingersnaps, and strawberry jam on waffles. The sweet, caramel-like Norwegian cheese needs tart fruit or plain bread to balance it.",
+  "qa": [
+   {
+    "k": "wine",
+    "a": [
+     "Best match: black coffee, the way Norwegians eat it",
+     "Also good: a tawny [port](/pairings/wine/port/) or an off-dry [Riesling](/pairings/wine/riesling/)",
+     "Beer: a malty brown ale, or a [stout or porter](/pairings/beer/stout-porter/)",
+     "Spirits: aquavit, at a Scandinavian Christmas table"
+    ]
+   },
+   {
+    "q": "How do you serve brunost on a charcuterie board?",
+    "a": [
+     "Shave it paper thin with a cheese plane. Don't cube it: it's dense and very sweet",
+     "Plan about 1 ounce per guest as a dessert or sweet cheese",
+     "Lay the shavings on rye crispbread or lefse, with apple slices beside them",
+     "Keep blue cheese and sharp pickles away from it",
+     "More: [a Scandinavian charcuterie board](/boards/scandinavian-charcuterie-board/) and [unique charcuterie ingredients](/blog/unique-charcuterie-ingredients/)"
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "What is brunost?",
+    "a": "Norwegian brown cheese, made by boiling whey until its sugars caramelize. Gudbrandsdalsost mixes goat's and cow's milk, and fløtemysost is all cow's milk."
+   },
+   {
+    "q": "How do Norwegians eat brunost?",
+    "a": "In thin slices from a cheese plane, on bread, crispbread or warm waffles, often with jam, and usually with coffee."
+   },
+   {
+    "q": "What does brunost taste like?",
+    "a": "Sweet, salty and fudgy, like caramel or dulce de leche, with a tangy edge from goat's milk in the darker kinds."
+   }
+  ],
+  "updated": "2026-12-08"
  }
 ]

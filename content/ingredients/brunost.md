@@ -7,13 +7,13 @@ board_role: "Caramel whey cheese"
 role_group: "Specialty"
 excerpt: "Norway's brown cheese: whey boiled down until its milk sugar caramelizes. Fudgy, sweet and salty, shaved thin with a cheese plane."
 date: 2026-10-13
-updated: 2026-10-13
+updated: 2026-12-08
 price_tier: "$$"
 serving_per_person: "0.5 oz"
 prep_time: "5 minutes"
 allergens: ["dairy"]
 tags: ["cheese", "unique", "scandinavian", "dessert", "winter"]
-pairs_with: ["lefse", "rye-crispbread", "apples", "pears", "gingersnaps"]
+pairs_with: ["lefse", "rye-crispbread", "apples", "pears", "gingersnaps", "strawberry-jam", "jarlsberg"]
 avoid_with: ["blue-cheese", "pickles"]
 faq: "[{"question": "Is brunost really cheese?", "answer": "It's a whey cheese. It's made from the whey left over from cheesemaking, boiled down with milk or cream until the sugars caramelize, rather than from curds."}, {"question": "What does brunost taste like?", "answer": "Like salted caramel or dulce de leche, with a tangy finish. Versions made with goat's milk taste sharper."}, {"question": "What is the difference between gjetost and brunost?", "answer": "Brunost means brown cheese. Gjetost or geitost is the goat's milk kind. Gudbrandsdalsost, sold in the US as Ski Queen, mixes goat's and cow's milk."}, {"question": "How do you cut brunost?", "answer": "With a cheese plane, into paper-thin sheets. Thick slices are too sweet and too sticky."}, {"question": "How long does it keep?", "answer": "Weeks in the fridge once opened, wrapped tightly. It's very low in moisture."}]"
 ---
@@ -52,6 +52,8 @@ tasting like candy.
 | **Pears** | Juicy and mild, a gentler version of the apple trick. |
 | **Gingersnaps** | Spice and snap turn it into a dessert bite. |
 | **Lingonberry jam** | Tart berries against caramel, a Scandinavian classic. |
+| **Strawberry jam** | On waffles with brunost, Norway's Sunday treat. Bright fruit against caramel. |
+| **Jarlsberg** | A mild, nutty Norwegian partner for a two-cheese Nordic plate. |
 | **Coffee, aquavit or a malty brown ale** | Roast and malt match the caramel notes. |
 
 **Skip it with:** blue cheese and sharp pickles side by side. Brunost is

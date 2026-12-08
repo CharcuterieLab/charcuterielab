@@ -9,13 +9,13 @@ board_role: "Liver spread"
 role_group: "Spreadable"
 excerpt: "Liverwurst is a German liver sausage: pork liver and pork cooked and blended into a smooth, spreadable paste with onion, marjoram and allspice. It's fully cooked and ready to eat. Braunschweiger is the same sausage, smoked."
 date: 2026-09-07
-updated: 2026-11-01
+updated: 2026-12-08
 price_tier: "$"
 serving_per_person: "1–1.5 oz"
 prep_time: "20 min to temper"
 allergens: []
 tags: ["cured meat", "german", "liver", "budget"]
-pairs_with: ["teewurst", "pate-de-campagne", "rillettes", "cocktail-rye", "pumpernickel", "cornichons", "apples"]
+pairs_with: ["teewurst", "pate-de-campagne", "rillettes", "cocktail-rye", "pumpernickel", "cornichons", "apples", "whole-grain-mustard", "pickled-red-onions"]
 avoid_with: ["smoked-cheese", "delicate-fresh-cheese"]
 faq: "[{"question": "Is braunschweiger the same as liverwurst?", "answer": "Effectively yes — braunschweiger is smoked liverwurst, named after the German city. Same product, extra step."}, {"question": "Is it cooked?", "answer": "Yes, fully cooked and ready to eat."}, {"question": "Why does everyone serve it with onion?", "answer": "Sharp raw allium cuts the mineral richness of liver. It's the pairing that makes the sausage work, and skipping it is why people think they dislike it."}, {"question": "How much per person?", "answer": "1–1.5 oz."}, {"question": "Liverwurst or pâté de campagne?", "answer": "Liverwurst is smooth, cheap and German. Pâté is coarse, pricier and French. The pâté has more texture; the liverwurst is milder."}]"
 ---
@@ -63,10 +63,11 @@ better or worse is taste; it's certainly milder.
 |---|---|
 | **Raw onion, thinly sliced** | The traditional partner and genuinely essential. Sharp allium against sweet mineral liver. |
 | **Pumpernickel or cocktail rye** | Dark sour bread. The German plate. |
-| **Grainy or brown mustard** | Vinegar and heat against a smooth mineral spread. |
+| **Whole grain mustard** | Vinegar and heat against a smooth mineral spread. |
 | **Cornichons and pickled onion** | More acid. Liver spreads need it. |
 | **Apple slices** | Sweet and tart, and better than it sounds. |
 | **Butter under it on the bread** | The German way, and it softens the mineral edge. |
+| **Pickled red onions** | The bite of raw onion with softer heat, and a flash of color on the board. |
 | **Dark beer, dry Riesling** | Malt sweetness or sharp acid, either of which lifts liver. |
 
 **Skip it with:** smoked cheese, delicate fresh cheeses, and any other liver

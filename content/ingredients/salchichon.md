@@ -9,13 +9,13 @@ board_role: "Peppered Spanish salami"
 role_group: "Salami"
 excerpt: "Salchichón is a Spanish dry-cured salami seasoned with black pepper instead of paprika. Coarsely chopped pork is mixed with whole peppercorns and garlic, cased and air-dried. It's like chorizo without the pimentón: milder, drier and peppery rather than hot."
 date: 2026-09-07
-updated: 2026-11-01
+updated: 2026-12-08
 price_tier: "$"
 serving_per_person: "1–2 oz"
 prep_time: "20 min to temper"
 allergens: []
 tags: ["cured meat", "spanish", "salami", "peppered"]
-pairs_with: ["chorizo", "fuet", "genoa-salami", "manchego", "olive-oil-crackers", "membrillo", "marcona-almonds", "idiazabal", "mahon"]
+pairs_with: ["chorizo", "fuet", "genoa-salami", "manchego", "olive-oil-crackers", "membrillo", "marcona-almonds", "idiazabal", "mahon", "castelvetrano-olives"]
 avoid_with: ["delicate-fresh-cheese"]
 faq: "[{"question": "What is salchichón in English?", "answer": "There's no separate English name. Salchichón comes from salchicha, Spanish for sausage, and in the US it's usually sold as Spanish salami or peppered Spanish salami."}, {"question": "How is salchichón different from chorizo?", "answer": "Chorizo is seasoned with smoked paprika; salchichón with black pepper. Same country, same technique, completely different flavor."}, {"question": "Is it spicy?", "answer": "Peppery rather than hot. The whole peppercorns give sharp bursts, not chili heat."}, {"question": "Salchichón or fuet?", "answer": "Fuet is thinner, milder and softer, with a white mold bloom. Salchichón is wider, drier and more peppery."}, {"question": "How much per person?", "answer": "1–2 oz as one of several meats."}, {"question": "Can I eat the casing?", "answer": "Natural casing is edible but chewy. Most people peel it."}]"
 ---
@@ -62,7 +62,7 @@ intermittently sharp — which keeps a mild salami from getting monotonous.
 | **Manchego** | Spanish default. Buttery sheep's milk against black pepper. |
 | **Membrillo** | Sweet against peppery salt. |
 | **Marcona almonds** | Salt and fat with a lean, dry sausage. |
-| **Green olives and pickled guindilla peppers** | Brine and acid cutting the fat. |
+| **Castelvetrano or other green olives, and pickled guindilla peppers** | Brine and acid cutting the fat. |
 | **Pan con tomate** | Acid and oil under a dry sausage. |
 | **Aged Mahón or Idiazábal** | Spanish cheeses with enough character to meet it. |
 | **Rioja, Priorat, cold lager** | Spanish reds or something plain and cold. |

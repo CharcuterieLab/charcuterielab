@@ -9,13 +9,13 @@ board_role: "British neutral base"
 role_group: "Neutral base"
 excerpt: "Britain and Ireland's default cheese cracker — flaky, dry and completely plain. Why it isn't a water cracker and why there's no cream in it."
 date: 2026-09-07
-updated: 2026-09-07
+updated: 2026-12-08
 price_tier: "$"
 serving_per_person: "3–4 crackers"
 prep_time: "1 minute"
 allergens: ["wheat", "gluten"]
 tags: ["british", "irish", "neutral base", "classic"]
-pairs_with: ["water-crackers", "oatcakes", "digestive-biscuits", "aged-cheddar", "gorgonzola", "red-leicester", "bath-olivers", "pate-de-campagne"]
+pairs_with: ["water-crackers", "oatcakes", "digestive-biscuits", "aged-cheddar", "gorgonzola", "red-leicester", "bath-olivers", "pate-de-campagne", "mango-chutney", "walnuts"]
 avoid_with: ["thick-dips"]
 faq: "[{"question": "Is there cream in cream crackers?", "answer": "No. The name comes from an old dough-beating technique called creaming."}, {"question": "Cream crackers vs. water crackers — what's the difference?", "answer": "Water crackers are dense, glassy and snap cleanly. Cream crackers are laminated, flaky and absorbent. The cream cracker wants butter; the water cracker doesn't."}, {"question": "How do the British eat them?", "answer": "Buttered, with a thick slice of mature cheddar, often with chutney or pickle."}, {"question": "How many per person?", "answer": "3–4."}, {"question": "Where do I buy them in the US?", "answer": "The international aisle at larger grocery stores, World Market, British import shops, or Amazon."}]"
 ---
@@ -54,6 +54,8 @@ from it.
 | **Blue cheese** | Dry and absorbent handles a wet, crumbly blue better than a glassy cracker does. |
 | **Pâté and potted meats** | The layers grip a soft spread instead of letting it slide. |
 | **Marmite, if you're brave** | Genuinely traditional. Butter first, then a scrape. |
+| **Mango chutney** | Sweet, spiced and sharp on top of mature cheddar. A cheese-and-chutney cracker is a British staple. |
+| **Walnuts** | With Stilton on a buttered cracker, the classic Christmas cheese plate. |
 | **Tea, ale, cider** | The British cheese-course drinks. |
 
 **Skip it with:** thick dips — they're dry and flaky and they break apart. And

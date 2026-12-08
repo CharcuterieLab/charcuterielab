@@ -8,13 +8,13 @@ board_role: "Spice-crusted cured beef"
 role_group: "Air-dried whole muscle"
 excerpt: "Pastirma (also called basturma) is Armenian and Turkish air-dried beef. A whole muscle is salted, pressed and dried, then coated in çemen, a paste of fenugreek, garlic and paprika. It's eaten raw in thin slices and tastes beefy, garlicky and warmly spiced."
 date: 2026-10-13
-updated: 2026-11-01
+updated: 2026-12-08
 price_tier: "$$"
 serving_per_person: "0.75 oz"
 prep_time: "10 minutes"
 allergens: []
 tags: ["cured meat", "middle-eastern", "unique", "spice", "pork-free"]
-pairs_with: ["labneh", "feta", "pita-chips", "kalamata-olives", "dried-apricots"]
+pairs_with: ["labneh", "feta", "pita-chips", "kalamata-olives", "dried-apricots", "hummus", "pomegranate"]
 avoid_with: ["delicate-fresh-cheese", "prosciutto-di-parma"]
 faq: "[{"question": "What is pastirma?", "answer": "Air-dried, pressed beef coated in a thick paste called çemen, made from fenugreek, garlic and red pepper. It's eaten across Armenia, Turkey and the Middle East."}, {"question": "Is pastirma the same as pastrami?", "answer": "They share a name origin, but pastrami is brined, smoked and cooked. Pastirma is cured and air-dried, not cooked."}, {"question": "Do you eat the spice coating?", "answer": "Yes. The çemen is the flavor. Some people scrape off a little if it's very thick."}, {"question": "Why does it smell so strong?", "answer": "Fenugreek and garlic. Fenugreek has a maple-like, curry-like aroma that lingers, so serve it with something cooling like labneh."}, {"question": "Where can I buy it?", "answer": "Armenian, Turkish and Middle Eastern markets. Ohanyan's basturma from Fresno is sold in many of them and online."}]"
 ---
@@ -67,6 +67,8 @@ pastirma has a sweet-savory aroma unlike any European cured meat.
 | **Warm pita or pita chips** | A plain starch to carry the spice. |
 | **Kalamata olives** | Briny fruit and fat against lean, spiced meat. |
 | **Dried apricots** | Sweetness tames the heat. |
+| **Hummus** | Smooth chickpeas and tahini soften the spice, the way it is served on a meze table. |
+| **Pomegranate** | Sharp, juicy seeds cut the garlic and fenugreek. |
 | **Rakı, a dry rosé or a crisp lager** | Anise or bright acid cuts through the garlic. |
 
 **Skip it with:** delicate meats like prosciutto. Fenugreek and garlic

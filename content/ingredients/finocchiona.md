@@ -9,13 +9,13 @@ board_role: "Fennel salami"
 role_group: "Salami"
 excerpt: "Finocchiona is a soft Tuscan salami seasoned with fennel seed, garlic and red wine. Coarsely ground pork is cured and aged, so it's ready to eat sliced. It tastes gently of aniseed and crumbles at the edges. The protected version is Finocchiona IGP."
 date: 2026-09-07
-updated: 2026-11-01
+updated: 2026-12-08
 price_tier: "$$"
 serving_per_person: "1–2 oz"
 prep_time: "20 min to temper"
 allergens: []
 tags: ["cured meat", "italian", "salami", "tuscan"]
-pairs_with: ["genoa-salami", "soppressata", "pecorino-toscano", "taralli", "olive-oil-crackers", "fig-jam", "honey", "marcona-almonds"]
+pairs_with: ["genoa-salami", "soppressata", "pecorino-toscano", "taralli", "olive-oil-crackers", "fig-jam", "honey", "marcona-almonds", "castelvetrano-olives"]
 avoid_with: ["delicate-fresh-cheese"]
 faq: "[{"question": "What is finocchiona?", "answer": "A Tuscan salami made from coarsely ground pork seasoned with fennel seed, garlic and red wine. The protected version is Finocchiona IGP."}, {"question": "How do you pronounce finocchiona?", "answer": "fee-noh-KYOH-nah. The name comes from finocchio, Italian for fennel."}, {"question": "Is finocchiona raw?", "answer": "It isn't cooked, but it's cured and dried, which makes it ready to eat sliced, like any salami."}, {"question": "What's the difference between finocchiona and Genoa salami?", "answer": "Finocchiona is softer and crumblier, with fennel seed and a gentle aniseed flavor. Genoa is firmer, finer and garlicky, with no fennel."}, {"question": "What does finocchiona taste like?", "answer": "Aniseed and sweet herbs from wild fennel seed, over a soft, mildly tangy pork salami."}, {"question": "Why is it so crumbly?", "answer": "Coarse grind, soft texture and a relatively short cure. It's characteristic — some slices will break."}, {"question": "Why fennel?", "answer": "Fennel grew wild in Tuscany and pepper was expensive. The fennel oils also have mild antimicrobial properties, which helped preserve the salami."}, {"question": "How much per person?", "answer": "1–2 oz, ideally alongside a milder salami."}, {"question": "Is it like licorice?", "answer": "Same aromatic family, but savory rather than sweet. Most people who dislike licorice candy still like finocchiona."}]"
 ---
@@ -90,6 +90,7 @@ steaming hot during pregnancy.
 | **Honey and fig jam** | Sweetness against aniseed is an old Tuscan pairing. |
 | **Marcona almonds** | Nut and salt against herbal fat. |
 | **Fresh orange segments** | Citrus and fennel are a classic Sicilian combination and it carries. |
+| **Castelvetrano olives** | Buttery green olives with a mild brine that leaves room for the fennel. |
 | **Chianti, Sangiovese, Vernaccia** | Tuscan wines, and the tannin handles the fat. |
 
 **Skip it with:** delicate fresh cheeses. Fennel is aromatic and lingers, and
