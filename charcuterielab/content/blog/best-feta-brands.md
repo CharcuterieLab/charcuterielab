@@ -35,6 +35,7 @@ Once you've chosen, see [what goes with feta](/pairings/food/feta/) for the best
 <p class="sk-why"><strong>Why it's here:</strong> Creamy, traditional and easy to find.</p>
 <p class="sk-mind"><strong>Watch out:</strong> Saltier than most. Pair it with fruit or honey.</p>
 
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B01BCEYVCA" target="_blank" rel="noopener">Check price on Amazon</a></div>
 <details class="sk-more"><summary>Why we ranked it here (sources)</summary><p>Made in Greece from sheep&#x27;s and goat&#x27;s milk. <a href="https://sporked.com/article/best-feta/" target="_blank" rel="noopener">Sporked</a> named it the best of the best with 10 out of 10: creamy, moist without brine, and more flavor than just tang. <a href="https://www.tastingtable.com/2130882/store-bought-feta-cheese-ranked" target="_blank" rel="noopener">Tasting Table</a> placed it 6th of 9, finding it very salty with mild acidity.</p><p> <span class="sk-subscores">Scores: On the board 5 · Reviews 5 · Ingredients 5 · Value 3 · Easy to find 4</span></p></details>
 </article>
 <article class="sk-card" id="pick-2">
@@ -89,6 +90,7 @@ Once you've chosen, see [what goes with feta](/pairings/food/feta/) for the best
 <p class="sk-why"><strong>Why it's here:</strong> Creamy and tangy, with more depth than cow&#x27;s milk feta.</p>
 <p class="sk-mind"><strong>Watch out:</strong> Strong for cautious guests.</p>
 
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B005SU7HB2" target="_blank" rel="noopener">Check price on Amazon</a></div>
 <details class="sk-more"><summary>Why we ranked it here (sources)</summary><p>A French sheep&#x27;s milk cheese aged in brine. <a href="https://sporked.com/article/best-feta/" target="_blank" rel="noopener">Sporked</a> gave it 9 out of 10 and called it very funky. It doesn&#x27;t say &quot;feta&quot; on every label, because in Europe only Greek cheese can use the name.</p><p> <span class="sk-subscores">Scores: On the board 4 · Reviews 4 · Ingredients 5 · Value 3 · Easy to find 3</span></p></details>
 </article>
 <article class="sk-card" id="pick-8">

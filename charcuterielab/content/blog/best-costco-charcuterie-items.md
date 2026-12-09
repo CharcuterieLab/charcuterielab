@@ -34,6 +34,7 @@ Costco is the cheapest way to feed a crowd from a board, as long as you buy the 
 <p class="sk-why"><strong>Why it's here:</strong> One cracker that works for nearly every guest.</p>
 <p class="sk-mind"><strong>Watch out:</strong> Plain flavor. Add a baguette for guests who want bread.</p>
 
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B07NPF5WJ8" target="_blank" rel="noopener">Check price on Amazon</a></div>
 <details class="sk-more"><summary>Why we ranked it here (sources)</summary><p>A crunchy seeded rice cracker that&#x27;s gluten-free and vegan, and our top-rated cracker for a board. <a href="https://www.tastingtable.com/1927609/costco-charcuterie-board-ingredients/" target="_blank" rel="noopener">Tasting Table</a> picked the Costco box for its six-seed crunch and how many diets it covers.</p><p> <span class="sk-subscores">Scores: On the board 5 · Reviews 5 · Ingredients 3 · Value 5 · Easy to find 5</span></p></details>
 </article>
 <article class="sk-card" id="pick-2">
@@ -43,6 +44,7 @@ Costco is the cheapest way to feed a crowd from a board, as long as you buy the 
 <p class="sk-why"><strong>Why it's here:</strong> Plain and crisp, so it never fights the cheese.</p>
 <p class="sk-mind"><strong>Watch out:</strong> Breaks under very firm cheese. Pair it with a sturdier cracker.</p>
 
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B0BPPTL4JF" target="_blank" rel="noopener">Check price on Amazon</a></div>
 <details class="sk-more"><summary>Why we ranked it here (sources)</summary><p>Three flavors of the classic thin water cracker in a 25.5 oz box, made in England. <a href="https://www.chowhound.com/2098962/costco-charcuterie-board-finds-to-try/" target="_blank" rel="noopener">Chowhound</a> lists it at about $9.</p><p> <span class="sk-subscores">Scores: On the board 5 · Reviews 5 · Ingredients 4 · Value 3 · Easy to find 5</span></p></details>
 </article>
 <article class="sk-card" id="pick-3">

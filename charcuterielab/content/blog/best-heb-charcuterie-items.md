@@ -43,6 +43,7 @@ H-E-B's own cheeses get mixed reviews. Mix national-brand cheese with H-E-B's de
 <p class="sk-why"><strong>Why it's here:</strong> Crunchy crystals and less expensive than imported Parmigiano.</p>
 <p class="sk-mind"><strong>Watch out:</strong> It isn&#x27;t Parmigiano Reggiano; for that, H-E-B carries Galli.</p>
 
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B01DFQEG50" target="_blank" rel="noopener">Check price on Amazon</a></div>
 <details class="sk-more"><summary>Why we ranked it here (sources)</summary><p>A Wisconsin aged parmesan with sweet, nutty crystals, about $17.98 a pound at <a href="https://www.heb.com/category/shop/deli-prepared-food/cheese/490017/490057" target="_blank" rel="noopener">H-E-B</a>. It ranked second in our <a href="/blog/best-parmesan-brands/">Parmesan ranking</a>.</p><p> <span class="sk-subscores">Scores: On the board 4 · Reviews 5 · Ingredients 4 · Value 4 · Easy to find 4</span></p></details>
 </article>
 <article class="sk-card" id="pick-3">
