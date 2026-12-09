@@ -1,12 +1,12 @@
 ---
 title: "The Best Pepperoni for a Charcuterie Board, Ranked"
-seo_title: "Best Pepperoni Brands for Pizza and Boards, Ranked (2026)"
+seo_title: "Best Pepperoni (2026): Top Picks for Boards and for Pizza"
 date: "2026-09-29"
-updated: "2026-11-09"
+updated: "2026-12-08"
 image: "/images/ingredients/pepperoni.jpg"
 excerpt: "The best pepperoni for a charcuterie board, ranked: Boar's Head Pepperoni is our top pick. Star ratings, a best value and a splurge pick, and why."
 description: "The best pepperoni brands, ranked: Boar's Head wins, Trader Joe's is the best value and Vincenza's the splurge, plus Primo Taglio uncured and Sugardale."
-meta_description: "Boar's Head is our best pepperoni (4.5/5), Primo Taglio the top uncured pick and Trader Joe's the best value for pizza night. 5 brands scored from taste tests."
+meta_description: "Boar's Head is the best pepperoni overall, Trader Joe's the best value and Vincenza's the splurge, plus an uncured pick and which kind to use on pizza."
 faq: "[{"question": "What is the best pepperoni for a charcuterie board?", "answer": "Boar's Head, which topped Tasting Table's test. Buy it sliced at the deli or as a whole stick."}, {"question": "Is pepperoni a salami?", "answer": "Yes. It's an American salami, usually pork and beef seasoned with paprika and chili."}, {"question": "How do I serve pepperoni on a board?", "answer": "Fan large slices or cut a stick into coins. Fold them so they don't lie flat and dry out."}]"
 slug: "best-pepperoni-brands"
 ---
@@ -19,7 +19,7 @@ slug: "best-pepperoni-brands"
 
 :::html
 <div class="sk-top"><p class="sk-top-label">Our top picks</p><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best overall</p><a class="sk-top-name" href="#pick-1">Boar&#x27;s Head Pepperoni</a><p class="sk-top-line">Top-ranked twice. Big slices.</p></div><div class="sk-top-buy"><span class="sk-price">Our score 4.5/5 · about $5 / 6 oz</span><a class="button sk-buy-sm" href="https://www.amazon.com/dp/B01MTAZRDI" target="_blank" rel="noopener">Check price on Amazon</a></div></div><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best value</p><a class="sk-top-name" href="#pick-3">Trader Joe&#x27;s Ciao Pizza Prima Pepperoni</a><p class="sk-top-line">Cheap. Bright flavor.</p></div><div class="sk-top-buy"><span class="sk-price">Our score 4.0/5 · $</span><a class="button sk-buy-sm" href="#pick-3">Where to buy</a></div></div><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best splurge</p><a class="sk-top-name" href="#pick-4">Vincenza&#x27;s Crafted Charcuterie Pepperoni</a><p class="sk-top-line">Big, complex slices.</p></div><div class="sk-top-buy"><span class="sk-price">Our score 3.8/5 · $$$</span><a class="button sk-buy-sm" href="https://www.wholefoodsmarket.com/search?text=vincenza%27s+pepperoni" target="_blank" rel="noopener">Find it at Whole Foods</a></div></div></div>
-<nav class="sk-jump" aria-label="On this page"><a href="#picks">All 5, ranked</a><a href="#what-to-look-for">What to look for</a><a href="#faq">FAQ</a></nav>
+<nav class="sk-jump" aria-label="On this page"><a href="#picks">All 5, ranked</a><a href="#pizza">For pizza</a><a href="#what-to-look-for">What to look for</a><a href="#faq">FAQ</a></nav>
 :::
 
 Pepperoni on a board should have real flavor, not just grease. Larger, sandwich-style slices and whole sticks work better than tiny pizza rounds.
@@ -76,6 +76,13 @@ Pepperoni on a board should have real flavor, not just grease. Larger, sandwich-
 :::
 
 :::html
+<h2 id="pizza">Best pepperoni for pizza</h2>
+<p>Board pepperoni and pizza pepperoni want different things. On a board you want big, flat slices. On a pizza most people want "cup and char": small, thick slices in a natural casing that curl into little cups and crisp at the edges in a hot oven.</p>
+<ul class="sk-checks"><li><strong>Best cup and char:</strong> Battistoni Cup &amp; Char. It got a unanimous perfect score in <a href="https://sporked.com/article/best-pepperoni-for-pizza/" target="_blank" rel="noopener">Sporked's pizza pepperoni test</a> and scored highest for cupping and taste in <a href="https://nepapizzareview.com/2024/03/pepperoni-power-rankings-testing-the-best-cup-n-char.html" target="_blank" rel="noopener">NEPA Pizza Review's cup-and-char rankings</a>. Look for it in specialty stores or online.</li><li><strong>Easiest to find that cups:</strong> Hormel Cup N' Crisp. Sporked named it the best cupping pepperoni, and <a href="https://hormelfoods.com/newsroom/news/people-food-awards-2021-the-best-supermarket-products-of-the-year" target="_blank" rel="noopener">People's 2021 Food Awards</a> named it best pepperoni. It's in most big supermarkets.</li><li><strong>Best flat slices:</strong> Boar's Head, our board winner, lies flat and covers more pizza per slice.</li><li><strong>Bake it hot:</strong> cupping needs high heat (500°F or more). In a cooler oven even cup-and-char pepperoni stays mostly flat.</li></ul>
+<p>Making a pizza-night board? Put a few cups of crisped pepperoni in a small bowl next to the flat slices. It's the same meat in two textures.</p>
+:::
+
+:::html
 <h2 id="what-to-look-for">What to look for</h2>
 <ul class="sk-checks"><li><strong>Look for:</strong> Pork and beef, salt, paprika and spices. A long list with corn syrup or lots of additives is a sign of a lesser product.</li><li class="sk-x"><strong>Skip:</strong> Tiny pizza pepperoni for a board. It&#x27;s oily and gets lost next to the cheese.</li></ul>
 :::
@@ -103,7 +110,7 @@ Fan large slices or cut a stick into coins. Fold them so they don't lie flat and
 <p>These are researched picks, not a hands-on tasting. We scored 5 widely sold options on how they work on a board, taste tests and awards, ingredients, value and how easy they are to find. Prices checked September 2026. <a href="/blog/best-charcuterie-brands/#how-we-rank">How we rank</a> · Amazon links are affiliate links.</p>
 <p>Each product is scored 1 to 5 on five things, then weighted: how it works on a board (30%), published taste tests and awards (25%), ingredients (15%), value (15%) and how easy it is to find (15%).</p>
 <div class="sk-table-wrap"><table class="sk-table"><thead><tr><th scope="col">Product</th><th scope="col">On the board</th><th scope="col">Reviews and awards</th><th scope="col">Ingredients</th><th scope="col">Value</th><th scope="col">Easy to find</th><th scope="col">Total</th></tr></thead><tbody><tr><td>Boar&#x27;s Head Pepperoni</td><td>5</td><td>5</td><td>4</td><td>3</td><td>5</td><td><strong>4.5</strong></td></tr><tr><td>Primo Taglio Uncured Pepperoni</td><td>5</td><td>4</td><td>4</td><td>4</td><td>3</td><td><strong>4.2</strong></td></tr><tr><td>Trader Joe&#x27;s Ciao Pizza Prima Pepperoni</td><td>4</td><td>4</td><td>4</td><td>5</td><td>3</td><td><strong>4.0</strong></td></tr><tr><td>Vincenza&#x27;s Crafted Charcuterie Pepperoni</td><td>5</td><td>4</td><td>4</td><td>2</td><td>3</td><td><strong>3.8</strong></td></tr><tr><td>Sugardale Pepperoni</td><td>3</td><td>3</td><td>3</td><td>4</td><td>4</td><td><strong>3.3</strong></td></tr></tbody></table></div>
-<ul class="sk-src"><li><a href="https://www.tastingtable.com/1847567/store-bought-pepperoni-brands-ranked-worst-best/" target="_blank" rel="noopener">Tasting Table: 7 Store-Bought Pepperoni Brands, Ranked</a></li><li><a href="https://www.thekitchn.com/best-pepperoni-brands-22932367" target="_blank" rel="noopener">The Kitchn: I Taste Tested Seven Packs of Pepperoni (updated Jan 2021)</a></li></ul>
+<ul class="sk-src"><li><a href="https://www.tastingtable.com/1847567/store-bought-pepperoni-brands-ranked-worst-best/" target="_blank" rel="noopener">Tasting Table: 7 Store-Bought Pepperoni Brands, Ranked</a></li><li><a href="https://www.thekitchn.com/best-pepperoni-brands-22932367" target="_blank" rel="noopener">The Kitchn: I Taste Tested Seven Packs of Pepperoni (updated Jan 2021)</a></li><li><a href="https://sporked.com/article/best-pepperoni-for-pizza/" target="_blank" rel="noopener">Sporked: We Found the Best Pepperoni for Pizza</a></li><li><a href="https://nepapizzareview.com/2024/03/pepperoni-power-rankings-testing-the-best-cup-n-char.html" target="_blank" rel="noopener">NEPA Pizza Review: Pepperoni Power Rankings (Mar 2024)</a></li></ul>
 <img src="/images/best-pepperoni-brands-ranking.webp" alt="Ranked list of the best pepperoni for a charcuterie board, scored out of 5" width="1000" height="1500" loading="lazy" decoding="async" class="sk-pin">
 </details>
 :::

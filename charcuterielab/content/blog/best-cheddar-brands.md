@@ -1,12 +1,12 @@
 ---
 title: "The Best Cheddar Brands for a Charcuterie Board, Ranked"
-seo_title: "Best Cheddar Cheese Brands, Ranked: Aged and Sharp (2026)"
+seo_title: "Best Cheddar Cheese (2026): 7 Sharp and Aged Brands Ranked"
 date: "2026-09-29"
 updated: "2026-11-08"
 image: "/images/ingredients/aged-cheddar.jpg"
 excerpt: "The best cheddar for a charcuterie board, ranked: Kerrygold Reserve Cheddar is our top pick. Star ratings, a best value and a splurge pick, and why."
 description: "The best cheddar for a charcuterie board, ranked: Kerrygold Reserve Cheddar is our top pick. Star ratings, a best value and a splurge pick, and why."
-meta_description: "Kerrygold Reserve tops our cheddar ranking (4.8/5), Trader Joe's Unexpected is the crunchy budget pick and Cabot Clothbound the splurge. 7 brands scored."
+meta_description: "Kerrygold Reserve is the best cheddar for a cheese board, Trader Joe's Unexpected Cheddar the best value and Cabot Clothbound the splurge. All 7 ranked."
 faq: "[{"question": "What is the best cheddar for a charcuterie board?", "answer": "Kerrygold Reserve for availability and flavor, Trader Joe's Unexpected Cheddar for value, and Cabot Clothbound as the splurge."}, {"question": "What are the white crystals in aged cheddar?", "answer": "Small crystals that form as the cheese ages. They are a sign of a well-aged cheddar."}, {"question": "How long before serving should cheddar come out of the fridge?", "answer": "Aged hard cheese needs 45 to 60 minutes."}]"
 slug: "best-cheddar-brands"
 ---

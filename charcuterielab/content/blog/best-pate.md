@@ -1,12 +1,12 @@
 ---
 title: "The Best Pâté for a Charcuterie Board: What to Buy"
-seo_title: "Best Store-Bought Pâté to Buy in 2026 (US Guide)"
+seo_title: "Best Store-Bought Pâté (2026): Mousse, Country and Canned"
 date: "2026-10-16"
-updated: "2026-11-02"
+updated: "2026-12-08"
 image: "/images/ingredients/pate-de-campagne.jpg"
 excerpt: "The best store-bought pâté for a charcuterie board: Les Trois Petits Cochons, Alexian pâté de campagne and duck mousse, how much to buy, how to serve it and the pregnancy safety rule."
 description: "The best store-bought pâté for a charcuterie board: Les Trois Petits Cochons, Alexian pâté de campagne and duck mousse, how much to buy, how to serve it and the pregnancy safety rule."
-meta_description: "The best store-bought pâté for a charcuterie board: Les Trois Petits Cochons, Alexian pâté de campagne and duck mousse."
+meta_description: "The best store-bought pâté in the US: Les Trois Petits Cochons, Alexian pâté de campagne and duck mousse, a shelf-stable canned pick and the pregnancy rule."
 faq: "[{"question": "What is the best store-bought pâté?", "answer": "Les Trois Petits Cochons, a New York maker with several Gold sofi awards, and Alexian, whose Pâté de Campagne and duck mousse are sold in many supermarkets."}, {"question": "What do you eat with pâté on a charcuterie board?", "answer": "Sliced baguette or crackers, cornichons, grainy mustard and a sweet jam such as fig. Pickled onions also cut the richness."}, {"question": "Can you eat pâté when pregnant?", "answer": "The FDA lists refrigerated pâtés and meat spreads as foods to avoid during pregnancy, but canned or shelf-stable pâtés are fine. Ask your doctor if you're unsure."}, {"question": "What is the difference between pâté and mousse?", "answer": "Mousse is smooth and spreadable, usually made with liver. Pâté de campagne is coarse and sliceable, mostly pork."}]"
 slug: "best-pate"
 tags: "["best pate", "store bought pate", "pate brands", "best pâté", "pate for charcuterie board", "duck liver mousse"]"
@@ -20,7 +20,7 @@ tags: "["best pate", "store bought pate", "pate brands", "best pâté", "pate fo
 
 :::html
 <div class="sk-top"><p class="sk-top-label">Our top picks</p><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best overall</p><a class="sk-top-name" href="#pick-1">Les Trois Petits Cochons pâtés and mousses</a><p class="sk-top-line">Award-winning and fairly easy to find, with a style for every board.</p></div><div class="sk-top-buy"><span class="sk-price">$$</span><a class="button sk-buy-sm" href="#pick-1">Where to buy</a></div></div><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best country pâté</p><a class="sk-top-name" href="#pick-2">Alexian Pâté de Campagne</a><p class="sk-top-line">A small piece is just right for a board for 6 to 8.</p></div><div class="sk-top-buy"><span class="sk-price">$</span><a class="button sk-buy-sm" href="#pick-2">Where to buy</a></div></div><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best mousse</p><a class="sk-top-name" href="#pick-3">Alexian Duck Liver and Pork Mousse with Cognac</a><p class="sk-top-line">Silky, rich and spreadable.</p></div><div class="sk-top-buy"><span class="sk-price">$$</span><a class="button sk-buy-sm" href="#pick-3">Where to buy</a></div></div></div>
-<nav class="sk-jump" aria-label="On this page"><a href="#picks">All 4 picks</a><a href="#what-to-look-for">What to look for</a><a href="#faq">FAQ</a></nav>
+<nav class="sk-jump" aria-label="On this page"><a href="#picks">All 4 picks</a><a href="#which-style">Which style</a><a href="#how-much">How much</a><a href="#what-to-look-for">What to look for</a><a href="#faq">FAQ</a></nav>
 :::
 
 One slab next to cornichons, mustard and baguette makes a board feel like a French bistro.
@@ -74,6 +74,13 @@ Like pâté? Try [liverwurst](/ingredients/liverwurst/), its sliceable German co
 :::
 
 :::html
+<h2 id="which-style">Which style of pâté for your board?</h2>
+<ul class="sk-checks"><li><strong>Mousse</strong> (smooth, spreadable): the easiest for guests. Spread it on toasts or crackers. Les Trois Petits Cochons' Mousse Truffée won a Gold sofi award, per the <a href="https://3pigs.com/pages/about-us" target="_blank" rel="noopener">company's history</a>.</li><li><strong>Country pâté</strong> (pâté de campagne): coarse and sliceable. Cut it into thin slabs and serve with cornichons and grainy mustard.</li><li><strong>Canned or shelf-stable:</strong> a pantry backup that keeps until opened. Chill it before serving so it slices cleanly.</li><li><strong>Mail order:</strong> <a href="https://dartagnan.com/buy/pate-mousse-terrines" target="_blank" rel="noopener">D'Artagnan</a> ships pâtés and mousses chilled, including a country pâté and a truffle mousse, if your stores don't carry any.</li></ul>
+<h2 id="how-much">How much pâté to buy, and how long it keeps</h2>
+<ul class="sk-checks"><li><strong>How much:</strong> about 1 oz per person as one item on a mixed board. A 7 to 8 oz piece covers 6 to 8 people.</li><li><strong>Serve it cool:</strong> take it out of the fridge about 15 minutes before guests arrive, not hours.</li><li><strong>After opening:</strong> wrap it tightly and eat it within a few days. Check the label for the exact time. <a href="https://www.tastingtable.com/1606694/what-is-pate-how-to-use/" target="_blank" rel="noopener">Tasting Table</a> notes that homemade pâté keeps for less time than store-bought.</li><li><strong>Pregnant guests:</strong> see the note above. Refrigerated pâté is on the avoid list; canned or shelf-stable is the safer choice.</li></ul>
+:::
+
+:::html
 <h2 id="what-to-look-for">What to look for</h2>
 <ul class="sk-checks"><li><strong>Look for:</strong> Check the date and keep it cold. Fresh pâté is perishable: refrigerate it, and eat it within a few days of opening.</li><li class="sk-x"><strong>Skip:</strong> Leaving pâté out for the whole party. Like other perishable foods, it shouldn&#x27;t sit at room temperature for more than 2 hours. Put out a small piece and refill from the fridge.</li></ul>
 :::
@@ -116,7 +123,7 @@ Mousse is smooth and spreadable, usually made with liver. Pâté de campagne is 
 <details class="sk-method"><summary>How we picked these, and sources</summary>
 <p></p>
 
-<ul class="sk-src"><li><a href="https://3pigs.com/pages/about-us" target="_blank" rel="noopener">Les Trois Petits Cochons: About us</a></li><li><a href="https://shoprite.com/product/alexian-pt-de-campagne-5-oz-id-00042251000484" target="_blank" rel="noopener">ShopRite: Alexian Pâté de Campagne</a></li><li><a href="https://alexianpate.com/ap_product/duck-with-cognac/" target="_blank" rel="noopener">Alexian: Duck Liver and Pork Mousse with Cognac</a></li><li><a href="https://www.fda.gov/food/health-educators/listeria-food-safety-moms-be" target="_blank" rel="noopener">FDA: Listeria and food safety for moms-to-be</a></li></ul>
+<ul class="sk-src"><li><a href="https://3pigs.com/pages/about-us" target="_blank" rel="noopener">Les Trois Petits Cochons: About us</a></li><li><a href="https://shoprite.com/product/alexian-pt-de-campagne-5-oz-id-00042251000484" target="_blank" rel="noopener">ShopRite: Alexian Pâté de Campagne</a></li><li><a href="https://alexianpate.com/ap_product/duck-with-cognac/" target="_blank" rel="noopener">Alexian: Duck Liver and Pork Mousse with Cognac</a></li><li><a href="https://www.fda.gov/food/health-educators/listeria-food-safety-moms-be" target="_blank" rel="noopener">FDA: Listeria and food safety for moms-to-be</a></li><li><a href="https://www.tastingtable.com/1606694/what-is-pate-how-to-use/" target="_blank" rel="noopener">Tasting Table: What Exactly Is Pâté, and How Do You Use It?</a></li><li><a href="https://dartagnan.com/buy/pate-mousse-terrines" target="_blank" rel="noopener">D'Artagnan: Pâté and Mousse</a></li></ul>
 <img src="/images/best-pate-ranking.webp" alt="The best store-bought pâté for a charcuterie board" width="1000" height="1500" loading="lazy" decoding="async" class="sk-pin">
 </details>
 :::

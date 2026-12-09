@@ -1,6 +1,6 @@
 ---
 title: "The Best Hot Cocoa Mix for a Hot Cocoa Board"
-seo_title: "Best Hot Chocolate Mix 2026: Chef-Recommended Picks Ranked"
+seo_title: "Best Hot Cocoa Mix (2026): Winners of 9 Taste Tests"
 date: "2026-10-26"
 updated: "2026-11-03"
 image: "/images/hot-cocoa-board.jpg"

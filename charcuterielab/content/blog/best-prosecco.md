@@ -1,11 +1,11 @@
 ---
 title: "The Best Prosecco for a Charcuterie Board, Ranked"
-seo_title: "Best Prosecco to Buy in 2026: 7 Bottles Under $20, Ranked"
+seo_title: "Best Prosecco (2026): 7 Bottles Ranked, Most Under $20"
 date: "2026-10-13"
 updated: "2026-11-08"
 image: "/images/pairings/pairings-wine-champagne-prosecco.webp"
 excerpt: "The best prosecco for a charcuterie board, ranked: Mionetto Prosecco Brut is our top pick. Star ratings, a value pick and a splurge pick, and why."
-description: "The best prosecco for a charcuterie board, ranked: Mionetto Prosecco Brut is our top pick. Star ratings, a value pick and a splurge pick, and why."
+description: "Mionetto Brut is our top prosecco, Ruffino the best value and Santa Margherita Superiore the splurge. Seven bottles ranked, with what each tastes like."
 faq: "[{"question": "What is the best prosecco under $20?", "answer": "Mionetto Prosecco Brut, a classic, dry bottle sold almost everywhere. Ruffino is the value pick, and Torresella won Cheapism's blind tasting."}, {"question": "Which is drier, Brut or Extra Dry prosecco?", "answer": "Brut. Extra Dry is slightly sweeter, despite the name."}, {"question": "Is prosecco good with charcuterie?", "answer": "Yes. Its acidity and bubbles cut through salty cured meat and rich cheese. Brut suits savory boards; Extra Dry suits fruit and dessert boards."}, {"question": "How much prosecco do I need for a party?", "answer": "About half a bottle per guest who drinks. A 750 ml bottle pours about five glasses."}]"
 slug: "best-prosecco"
 tags: "["best prosecco", "best prosecco under 20", "prosecco brands", "prosecco for charcuterie", "new years eve board"]"

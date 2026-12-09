@@ -2,7 +2,7 @@
 title: "The Best Fig Jam for a Cheese Board, Ranked"
 seo_title: "Best Fig Jam for a Cheese Board, Ranked (2026)"
 date: "2026-09-29"
-updated: "2026-11-09"
+updated: "2026-12-08"
 image: "/images/ingredients/fig-jam.jpg"
 excerpt: "The best fig jam for a charcuterie board, ranked: Dalmatia Original Fig Spread is our top pick. Star ratings, a best value and a splurge pick, and why."
 description: "The best fig jam for a charcuterie board, ranked: Dalmatia Original Fig Spread is our top pick. Star ratings, a best value and a splurge pick, and why."
@@ -18,7 +18,7 @@ slug: "best-fig-jam"
 
 :::html
 <div class="sk-top"><p class="sk-top-label">Our top picks</p><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best overall</p><a class="sk-top-name" href="#pick-1">Dalmatia Original Fig Spread</a><p class="sk-top-line">Thick and seedy. Widely stocked.</p></div><div class="sk-top-buy"><span class="sk-price">Our score 4.4/5 · about $8.50 / 8.5 oz</span><a class="button sk-buy-sm" href="https://www.amazon.com/dp/B005GGUITQ" target="_blank" rel="noopener">Check price on Amazon</a></div></div><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best value</p><a class="sk-top-name" href="#pick-3">Bonne Maman Fig Preserves</a><p class="sk-top-line">Figs first. Everywhere.</p></div><div class="sk-top-buy"><span class="sk-price">Our score 3.9/5 · about $6.50 / 13 oz</span><a class="button sk-buy-sm" href="https://www.amazon.com/dp/B0B4BQ34HP" target="_blank" rel="noopener">Check price on Amazon</a></div></div><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best splurge</p><a class="sk-top-name" href="#pick-2">Stonewall Kitchen Fig &amp; Ginger Jam</a><p class="sk-top-line">Top-ranked. Bright flavor.</p></div><div class="sk-top-buy"><span class="sk-price">Our score 4.0/5 · about $9 / 12.5 oz</span><a class="button sk-buy-sm" href="https://www.amazon.com/dp/B000M5JUJA" target="_blank" rel="noopener">Check price on Amazon</a></div></div></div>
-<nav class="sk-jump" aria-label="On this page"><a href="#picks">All 4, ranked</a><a href="#what-to-look-for">What to look for</a><a href="#faq">FAQ</a></nav>
+<nav class="sk-jump" aria-label="On this page"><a href="#picks">All 4, ranked</a><a href="#jam-vs-spread">Jam vs spread</a><a href="#pair">Pairings</a><a href="#what-to-look-for">What to look for</a><a href="#faq">FAQ</a></nav>
 :::
 
 Fig jam is the spread that ties a board together. The best ones are thick, seedy and not too sweet, so they hold on a cracker and stand up to salty cheese.
@@ -68,6 +68,13 @@ Fig jam is the spread that ties a board together. The best ones are thick, seedy
 :::
 
 :::html
+<h2 id="jam-vs-spread">Fig jam, fig spread or fig butter?</h2>
+<ul class="sk-checks"><li><strong>Fig spread</strong> (Dalmatia): thick, seedy and less sweet. It holds its shape on a cracker, so it's the best all-rounder for a cheese board.</li><li><strong>Fig jam or preserves</strong> (Stonewall, Bonne Maman): looser, with pieces of fruit. Serve it in a small bowl with a spoon. <a href="https://sporked.com/article/best-jam/" target="_blank" rel="noopener">Sporked</a> ranked Stonewall's Fig &amp; Ginger its best fig jam, a step above Dalmatia, and <a href="https://www.thetakeout.com/1873839/popular-bonne-maman-preserves-flavors-ranked-worst-best" target="_blank" rel="noopener">The Takeout</a> praised Bonne Maman's fig for its gentle, honeyed flavor.</li><li><strong>Fig butter</strong> (Trader Joe's): smooth and sweet, like a Fig Newton filling. Better spread under goat cheese on crostini than served on its own.</li></ul>
+<h2 id="pair">What to pair fig jam with</h2>
+<ul class="sk-checks"><li><strong>Soft cheese:</strong> brie, camembert and fresh goat cheese. The sweetness balances the tang and the richness.</li><li><strong>Salty, firm cheese:</strong> Manchego, aged Gouda and Parmigiano. Fig is the classic partner for Manchego.</li><li><strong>Blue cheese:</strong> Stilton or gorgonzola with the ginger version.</li><li><strong>Cured meat:</strong> prosciutto and speck. Sweet against salty.</li><li><strong>How much:</strong> one 8 to 10 oz jar covers a board for 8 to 12 people.</li></ul>
+:::
+
+:::html
 <h2 id="what-to-look-for">What to look for</h2>
 <ul class="sk-checks"><li><strong>Look for:</strong> Figs should be the first ingredient, not sugar or glucose syrup. A jar where sugar leads will be sweet and thin.</li><li class="sk-x"><strong>Skip:</strong> Fig-flavored jelly with no visible seeds. The seeds are half the point.</li></ul>
 :::
@@ -100,7 +107,7 @@ A small bowl of about 1/4 to 1/2 cup covers a board for 6 to 8 people.
 <p>These are researched picks, not a hands-on tasting. We scored 4 widely sold options on how they work on a board, taste tests and awards, ingredients, value and how easy they are to find. Prices checked September 2026. <a href="/blog/best-charcuterie-brands/#how-we-rank">How we rank</a> · Amazon links are affiliate links.</p>
 <p>Each product is scored 1 to 5 on five things, then weighted: how it works on a board (30%), published taste tests and awards (25%), ingredients (15%), value (15%) and how easy it is to find (15%).</p>
 <div class="sk-table-wrap"><table class="sk-table"><thead><tr><th scope="col">Product</th><th scope="col">On the board</th><th scope="col">Reviews and awards</th><th scope="col">Ingredients</th><th scope="col">Value</th><th scope="col">Easy to find</th><th scope="col">Total</th></tr></thead><tbody><tr><td>Dalmatia Original Fig Spread</td><td>5</td><td>5</td><td>4</td><td>3</td><td>4</td><td><strong>4.4</strong></td></tr><tr><td>Stonewall Kitchen Fig &amp; Ginger Jam</td><td>4</td><td>5</td><td>3</td><td>3</td><td>4</td><td><strong>4.0</strong></td></tr><tr><td>Bonne Maman Fig Preserves</td><td>4</td><td>3</td><td>4</td><td>4</td><td>5</td><td><strong>3.9</strong></td></tr><tr><td>Trader Joe&#x27;s Fig Butter</td><td>3</td><td>3</td><td>3</td><td>5</td><td>3</td><td><strong>3.3</strong></td></tr></tbody></table></div>
-<ul class="sk-src"><li><a href="https://sporked.com/article/best-jams-for-charcuterie-board/" target="_blank" rel="noopener">Sporked: Best Jams for Charcuterie Boards</a></li><li><a href="https://figspread.com/products/fig-spread" target="_blank" rel="noopener">Dalmatia Fig Spread product page</a></li><li><a href="https://bonnemaman.us/products/fig-preserves" target="_blank" rel="noopener">Bonne Maman Fig Preserves product page</a></li><li><a href="https://www.tastingtable.com/1622425/trader-joes-fruit-spreads-ranked/" target="_blank" rel="noopener">Tasting Table: Trader Joe&#x27;s Fruit Spreads, Ranked</a></li></ul>
+<ul class="sk-src"><li><a href="https://sporked.com/article/best-jams-for-charcuterie-board/" target="_blank" rel="noopener">Sporked: Best Jams for Charcuterie Boards</a></li><li><a href="https://figspread.com/products/fig-spread" target="_blank" rel="noopener">Dalmatia Fig Spread product page</a></li><li><a href="https://bonnemaman.us/products/fig-preserves" target="_blank" rel="noopener">Bonne Maman Fig Preserves product page</a></li><li><a href="https://www.tastingtable.com/1622425/trader-joes-fruit-spreads-ranked/" target="_blank" rel="noopener">Tasting Table: Trader Joe&#x27;s Fruit Spreads, Ranked</a></li><li><a href="https://sporked.com/article/best-jam/" target="_blank" rel="noopener">Sporked: All the Best Jams We've Tasted</a></li><li><a href="https://www.thetakeout.com/1873839/popular-bonne-maman-preserves-flavors-ranked-worst-best" target="_blank" rel="noopener">The Takeout: Bonne Maman Preserves Flavors, Ranked</a></li></ul>
 <img src="/images/best-fig-jam-ranking.webp" alt="Ranked list of the best fig jam for a charcuterie board, scored out of 5" width="1000" height="1500" loading="lazy" decoding="async" class="sk-pin">
 </details>
 :::

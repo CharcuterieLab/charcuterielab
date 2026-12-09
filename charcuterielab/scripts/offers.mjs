@@ -309,7 +309,20 @@ export function makeOffers(h, products, books) {
     const sm = path.match(/^\/blog\/([^/]+)\/$/);
     const st = sm && STORE_LISTS.find((x) => x.guide === sm[1] || (x.pages || []).includes(sm[1]));
     if (st) return { short: `Free: the ${st.store} shopping list`, title: `Free ${st.store} shopping list`, line: `Our ranked ${st.store} picks as a printable checklist, with amounts for 8, 12 or 20 guests and a timeline. Plus the weekly Lab Report.`, img: `/images/leads/store-${st.key}.webp`, label: `Download the ${st.store} shopping list (PDF)`, pdf: `/downloads/stores/${st.key}-shopping-list.pdf` };
-    if (/^\/blog\/best-/.test(path)) return FREEBIES.best;
+    // Buying guides get a freebie that matches the guide (8 Dec 2026, Best Buys re-audit):
+    // Christmas guides the holiday countdown (Oct-Dec builds only), drink guides the
+    // Pairing Cheat Sheet, cured-meat guides the Cured Meat Chart, cheese guides the
+    // Cheese Counter Card. Gear and everything else keep the Top Picks list.
+    if (/^\/blog\/best-/.test(path)) {
+      const slug = path.slice(6, -1);
+      const month = new Date().getMonth() + 1;
+      if (month >= 10 && /^best-(spiral-ham|mulled-wine|panettone|eggnog|store-bought-christmas-cookies|hot-cocoa-mix|store-bought-cheese-balls|peppermint-bark|fruitcake|turron|marrons-glaces|shortbread|toffee|cranberry-sauce|cranberry-cheese)$/.test(slug)) return FREEBIES.holiday;
+      if (/^best-(prosecco|champagne-under-30|cava-under-20|red-wine-under-20|rose-under-20|port-wine|wine-for-charcuterie-board|beer-for-cheese-board|non-alcoholic-wine|non-alcoholic-beer|sparkling-cider|wine-clubs)$/.test(slug)) return FREEBIES.pairing;
+      if (/(knife|domes|paper|graters|slicers|storage|markers|making-kits|of-the-month|fondue-sets|raclette-grills|boards|trays|platters)/.test(slug)) return FREEBIES.best;
+      if (MEAT.test(slug) || /^best-(beef-jerky|kielbasa|meat-sticks|deli-meat-brands|halal-salami|jamon-serrano|jamon-iberico|spiral-ham|smoked-salmon|smoked-oysters|tinned-fish|caviar)$/.test(slug)) return FREEBIES.meatchart;
+      if (CHEESE.test(slug)) return FREEBIES.cheese;
+      return FREEBIES.best;
+    }
     if (path === "/holidays/" || /^\/holidays\/(thanksgiving|christmas|hanukkah|new-years-eve)\//.test(path) || /^\/blog\/[^/]*(thanksgiving|friendsgiving|christmas|hanukkah|new-years|holiday|seven-fishes)/.test(path)) return FREEBIES.holiday;
     // food guides, the Lab, the charts, the hub and the rules get the meat and cheese chart;
     // drink guides and drink posts keep the Pairing Cheat Sheet (what to pour)

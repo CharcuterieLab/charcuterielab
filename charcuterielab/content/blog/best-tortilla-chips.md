@@ -1,11 +1,11 @@
 ---
 title: "The Best Tortilla Chips for a Game Day Board, Ranked"
-seo_title: "Best Store-Bought Tortilla Chips, Ranked (2026)"
+seo_title: "Best Tortilla Chips (2026): 6 Brands Ranked for Dips"
 date: "2026-10-13"
 updated: "2026-11-02"
 image: "/images/ingredients/tortilla-chips.jpg"
 excerpt: "The best tortilla chips for a charcuterie board, ranked: On The Border Café Style is our top pick. Star ratings, an organic pick and a value pick, and why."
-description: "The best tortilla chips for a charcuterie board, ranked: On The Border Café Style is our top pick. Star ratings, an organic pick and a value pick, and why."
+description: "On The Border Café Style are the best store-bought tortilla chips, Late July the best organic and Tostitos the best value. Six brands ranked for dipping."
 faq: "[{"question": "What are the best store-bought tortilla chips?", "answer": "On The Border Café Style. It won taste tests at The Takeout and Eat This, Not That, and Food Network named it best for nachos."}, {"question": "What are the best tortilla chips for nachos?", "answer": "Thicker restaurant-style chips like On The Border Café Style, which stay crisp under toppings. Thin chips like Xochitl get soggy."}, {"question": "What are the best organic tortilla chips?", "answer": "Late July Organic Sea Salt."}, {"question": "How do you keep tortilla chips crisp on a board?", "answer": "Serve a small bowl and refill it, keep the bag sealed between refills, and keep wet dips in bowls rather than spooned onto the board."}]"
 slug: "best-tortilla-chips"
 tags: "["best tortilla chips", "best store bought tortilla chips", "tortilla chips for nachos", "on the border cafe style", "game day board"]"
