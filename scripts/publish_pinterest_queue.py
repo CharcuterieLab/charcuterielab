@@ -737,12 +737,37 @@ def create_buffer_post(item, channel_id, token, due_at=None):
     if due_at:
         variables["input"]["dueAt"] = due_at
 
-    result = graphql_request(mutation, token, variables)
+    try:
+        result = graphql_request(mutation, token, variables)
+    except RuntimeError as exc:
+        if due_at and is_buffer_planned_day_limit(str(exc)):
+            return create_buffer_queue_fallback(mutation, variables, token, str(exc))
+        raise
+
     response = result.get("createPost") or {}
     if response.get("message"):
-        raise RuntimeError(response["message"])
+        message = response["message"]
+        if due_at and is_buffer_planned_day_limit(message):
+            return create_buffer_queue_fallback(mutation, variables, token, message)
+        raise RuntimeError(message)
     post = response.get("post") or {}
-    return post.get("id", "created")
+    return post.get("id", "created"), post.get("dueAt") or due_at, None
+
+
+def create_buffer_queue_fallback(mutation, variables, token, original_message):
+    variables["input"]["mode"] = "addToQueue"
+    variables["input"].pop("dueAt", None)
+    retry_result = graphql_request(mutation, token, variables)
+    retry_response = retry_result.get("createPost") or {}
+    if retry_response.get("message"):
+        raise RuntimeError(retry_response["message"])
+    retry_post = retry_response.get("post") or {}
+    return retry_post.get("id", "created"), retry_post.get("dueAt"), original_message
+
+
+def is_buffer_planned_day_limit(message):
+    normalized = message.lower()
+    return "planned" in normalized and "per day" in normalized
 
 
 def list_boards(token):
@@ -853,11 +878,15 @@ def main():
                 )
                 continue
 
-            post_id = create_buffer_post(item, buffer_channel_id, buffer_token, due_at)
-            if due_at:
-                record_buffer_schedule(buffer_schedule_log, item, due_at, post_id)
+            post_id, scheduled_due_at, queue_fallback_message = create_buffer_post(item, buffer_channel_id, buffer_token, due_at)
+            if scheduled_due_at:
+                record_buffer_schedule(buffer_schedule_log, item, scheduled_due_at, post_id)
             published += 1
-            schedule_note = f" for {due_at}" if due_at else ""
+            schedule_note = f" for {scheduled_due_at}" if scheduled_due_at else ""
+            if queue_fallback_message:
+                messages.append(
+                    f"Buffer planned-date limit hit for {item['path'].name}; added it to the normal Buffer queue instead. Original Buffer message: {queue_fallback_message}"
+                )
             messages.append(f"Queued {item['path'].name} in Buffer{schedule_note}: post {post_id}")
             move_completed(item)
             time.sleep(2)
