@@ -72,6 +72,7 @@ Garlic and fresh herbs held in oil are low-acid and sealed from air, which is th
 
 ## Related Reading
 
+- [All Charcuterie Recipes](/blog/charcuterie-recipes/)
 - [Olives for a Charcuterie Board](/blog/charcuterie-board-olives/)
 - [The Best Olives for Charcuterie](/blog/best-olives-for-charcuterie/)
 - [Castelvetrano Olives](/ingredients/castelvetrano-olives/)

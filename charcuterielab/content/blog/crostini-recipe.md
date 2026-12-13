@@ -77,6 +77,7 @@ Plan **3 to 4 crostini per guest** next to crackers on a charcuterie board, or *
 
 ## Related Reading
 
+- [All Charcuterie Recipes](/blog/charcuterie-recipes/)
 - [What Bread to Serve With a Charcuterie Board](/blog/what-bread-for-charcuterie-board/)
 - [Crackers for a Charcuterie Board](/blog/charcuterie-board-crackers/)
 - [Homemade Crackers for Charcuterie](/blog/homemade-crackers-for-charcuterie/)

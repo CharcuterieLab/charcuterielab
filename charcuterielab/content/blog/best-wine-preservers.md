@@ -31,7 +31,7 @@ After a cheese night, half a bottle is the usual leftover. America's Test Kitche
 <dl class="sk-facts"><div><dt>Type</dt><dd>Manual vacuum pump</dd></div><div><dt>Fresh for</dt><dd>About 1 week in ATK&#x27;s test</dd></div><div><dt>Rating</dt><dd>Highly Recommended</dd></div></dl>
 <p class="sk-why"><strong>Why it's here:</strong> ATK&#x27;s winner: wine stayed well-preserved at one week and was only a little less fresh than the Coravin at two weeks, for a fraction of the price.</p>
 <p class="sk-mind"><strong>Watch out:</strong> Not for sparkling wine.</p>
-<div class="sk-actions"><a class="button primary sk-buy" href="https://www.target.com/s?searchTerm=vacu+vin+wine+saver" target="_blank" rel="noopener">Search Target</a></div>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B07ZTXD1R6" target="_blank" rel="noopener">Check price on Amazon</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p><a href="https://www.americastestkitchen.com/equipment_reviews/1510-wine-savers" target="_blank" rel="noopener">America&#x27;s Test Kitchen: the best wine savers</a>; <a href="https://www.consumerreports.org/health/wine/how-to-preserve-an-open-bottle-of-wine-a2795123173/" target="_blank" rel="noopener">Consumer Reports: how to preserve an open bottle of wine</a>.</p></details>
 </article>
 <article class="sk-card" id="pick-2">

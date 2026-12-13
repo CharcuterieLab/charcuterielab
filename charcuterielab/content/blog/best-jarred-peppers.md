@@ -39,6 +39,7 @@ A jar of peppers adds color, acid and a little heat to a board for a few dollars
 <dl class="sk-facts"><div><dt>Ranked</dt><dd>#1 at Milk Street</dd></div><div><dt>Pepper</dt><dd>Florina peppers</dd></div><div><dt>Price</dt><dd>About $8 for 12 oz</dd></div></dl>
 <p class="sk-why"><strong>Why it's here:</strong> Milk Street&#x27;s top pick for its balance of sweetness and charred smokiness; the long Florina peppers beat roasted bell peppers.</p>
 <p class="sk-mind"><strong>Watch out:</strong> The priciest jar here. Use the value pick for cooking.</p>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B074CHMRLP" target="_blank" rel="noopener">Check price on Amazon</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p><a href="https://prod.177milkstreet.com/stories/roasted-red-peppers" target="_blank" rel="noopener">Milk Street: roasted red peppers taste test</a>.</p></details>
 </article>
 <article class="sk-card" id="pick-3">
@@ -46,6 +47,7 @@ A jar of peppers adds color, acid and a little heat to a board for a few dollars
 <dl class="sk-facts"><div><dt>Ranked</dt><dd>#2 at Milk Street</dd></div><div><dt>Price</dt><dd>About $3.99 for 16 oz</dd></div><div><dt>Packed in</dt><dd>Water</dd></div></dl>
 <p class="sk-why"><strong>Why it's here:</strong> Milk Street&#x27;s runner-up, praised for appearance and texture, at half the price per ounce of the winner.</p>
 <p class="sk-mind"><strong>Watch out:</strong> Some tasters found it bland. Drain, then dress it with olive oil, garlic and salt.</p>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B01DPYKFEI" target="_blank" rel="noopener">Check price on Amazon</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p><a href="https://prod.177milkstreet.com/stories/roasted-red-peppers" target="_blank" rel="noopener">Milk Street: roasted red peppers taste test</a>.</p></details>
 </article>
 <article class="sk-card" id="pick-4">

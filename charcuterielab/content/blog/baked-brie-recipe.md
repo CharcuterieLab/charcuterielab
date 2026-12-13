@@ -120,6 +120,7 @@ For pregnant guests: the CDC focuses on avoiding raw-milk cheese, and the NHS sa
 
 ## Related Reading
 
+- [All Charcuterie Recipes](/blog/charcuterie-recipes/)
 - [Brie: Everything to Know](/ingredients/brie/)
 - [Brie Charcuterie Board](/blog/brie-charcuterie-board/)
 - [Best Brie Brands](/blog/best-brie-brands/)

@@ -39,7 +39,7 @@ Cold smoking adds smoke flavor without cooking, so cheese stays firm and nuts st
 <dl class="sk-facts"><div><dt>Type</dt><dd>Passive tube</dd></div><div><dt>Fuel</dt><dd>Wood pellets</dd></div><div><dt>Lengths</dt><dd>Several</dd></div></dl>
 <p class="sk-why"><strong>Why it's here:</strong> The Naked Whiz found the tube makes plenty of smoke for as long as A-MAZE-N claims; it&#x27;s the easy starting point.</p>
 <p class="sk-mind"><strong>Watch out:</strong> Shorter burn than the maze.</p>
-<div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazenproducts.com/" target="_blank" rel="noopener">See A-MAZE-N</a></div>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B0765C4LML" target="_blank" rel="noopener">Check price on Amazon</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p><a href="https://www.nakedwhiz.com/productreviews/amazen/amazentubemaze.htm" target="_blank" rel="noopener">The Naked Whiz: A-Maze-N smoke tube and maze review</a>; <a href="https://weberkettleclub.com/?p=5227" target="_blank" rel="noopener">Weber Kettle Club: cold smoking cheese on a Weber</a>.</p></details>
 </article>
 <article class="sk-card" id="pick-3">

@@ -39,7 +39,7 @@ Stone boards keep cheese cool, wipe clean, and photograph beautifully. Slate is 
 <dl class="sk-facts"><div><dt>Set</dt><dd>6 small slates</dd></div><div><dt>Best for</dt><dd>Plated cheese courses</dd></div><div><dt>Picked by</dt><dd>The Recipe Critic</dd></div></dl>
 <p class="sk-why"><strong>Why it's here:</strong> Six small slates for individual cheese plates, place cards or a tasting flight.</p>
 <p class="sk-mind"><strong>Watch out:</strong> Thin; handle gently.</p>
-<div class="sk-actions"><a class="button primary sk-buy" href="https://www.target.com/s?searchTerm=juvale+slate+cheese+boards+6+pack" target="_blank" rel="noopener">Search Target</a></div>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B01G6JGST0" target="_blank" rel="noopener">Check price on Amazon</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p><a href="https://therecipecritic.com/best-charcuterie-boards/" target="_blank" rel="noopener">The Recipe Critic: the best charcuterie boards</a>.</p></details>
 </article>
 <article class="sk-card" id="pick-3">

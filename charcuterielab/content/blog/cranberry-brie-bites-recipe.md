@@ -72,6 +72,7 @@ Set the bites on a separate plate or tray next to the board, so the warm pastry 
 
 ## Related Reading
 
+- [All Charcuterie Recipes](/blog/charcuterie-recipes/)
 - [Baked Brie Recipe](/blog/baked-brie-recipe/)
 - [Christmas Appetizers](/blog/christmas-appetizers/)
 - [Thanksgiving Charcuterie Board](/blog/thanksgiving-charcuterie-board/)

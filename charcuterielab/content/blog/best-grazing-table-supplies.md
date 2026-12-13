@@ -40,7 +40,7 @@ A grazing table is a charcuterie board scaled up to cover a table, the format ca
 <dl class="sk-facts"><div><dt>Base</dt><dd>11.6 in acacia, footed</dd></div><div><dt>Dome</dt><dd>Tall glass</dd></div><div><dt>Use</dt><dd>Cheese, desserts, pastries</dd></div></dl>
 <p class="sk-why"><strong>Why it&#x27;s here:</strong> A footed stand lifts a wheel of brie or a dessert to eye level, and the dome keeps soft cheese covered while the table fills up.</p>
 <p class="sk-mind"><strong>Watch out:</strong> One stand isn&#x27;t enough height for a long table; pair it with risers.</p>
-<div class="sk-actions"><a class="button primary sk-buy" href="https://shop.libbey.com/products/libbey-acaciawood-footed-round-wood-server-cake-stand-with-glass-dome" target="_blank" rel="noopener">See it at Libbey</a></div>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B07CP4XWJY" target="_blank" rel="noopener">Check price on Amazon</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p>Libbey product page (<a href="https://shop.libbey.com/products/libbey-acaciawood-footed-round-wood-server-cake-stand-with-glass-dome" target="_blank" rel="noopener">Libbey</a>).</p></details>
 </article>
 <article class="sk-card" id="pick-3">

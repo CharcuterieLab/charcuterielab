@@ -79,6 +79,7 @@ About **1/4 cup per guest** if they're one of several nuts and sweets on a board
 
 ## Related Reading
 
+- [All Charcuterie Recipes](/blog/charcuterie-recipes/)
 - [The Best Store-Bought Candied Pecans](/blog/best-candied-pecans/)
 - [Nuts for a Charcuterie Board](/blog/charcuterie-board-nuts/)
 - [Classic Cheese Ball Recipe](/blog/cheese-ball-recipe/)

@@ -39,7 +39,7 @@ A good ice bucket keeps Champagne cold through midnight and the ice from turning
 <dl class="sk-facts"><div><dt>Wall</dt><dd>Double-walled stainless</dd></div><div><dt>Size</dt><dd>About 4 qt</dd></div><div><dt>Picked by</dt><dd>BestReviews</dd></div></dl>
 <p class="sk-why"><strong>Why it's here:</strong> BestReviews&#x27; top ice bucket: double-walled stainless that holds ice for a long party, from a trusted barware brand.</p>
 <p class="sk-mind"><strong>Watch out:</strong> Plain looks.</p>
-<div class="sk-actions"><a class="button primary sk-buy" href="https://www.walmart.com/search?q=oggi+insulated+ice+bucket" target="_blank" rel="noopener">Search Walmart</a></div>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B002B4SX8O" target="_blank" rel="noopener">Check price on Amazon</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p><a href="https://bestreviews.com/kitchen/entertaining/best-ice-buckets" target="_blank" rel="noopener">BestReviews: best ice buckets</a>.</p></details>
 </article>
 <article class="sk-card" id="pick-3">

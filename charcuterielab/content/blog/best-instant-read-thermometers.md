@@ -39,7 +39,7 @@ An instant-read thermometer is the one tool that answers "is it done?" and "is i
 <dl class="sk-facts"><div><dt>Read time</dt><dd>2 to 3 seconds</dd></div><div><dt>Display</dt><dd>Auto-rotating, backlit</dd></div><div><dt>Picked by</dt><dd>ATK, Your Best Digs</dd></div></dl>
 <p class="sk-why"><strong>Why it's here:</strong> America&#x27;s Test Kitchen&#x27;s favorite midprice thermometer and Your Best Digs&#x27; top pick after years of use: quick, accurate and easy to read at any angle.</p>
 <p class="sk-mind"><strong>Watch out:</strong> Your Best Digs&#x27; timing was slower than the Thermapen.</p>
-<div class="sk-actions"><a class="button primary sk-buy" href="https://www.lavatools.co/" target="_blank" rel="noopener">See Lavatools</a></div>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B01F59K0KA" target="_blank" rel="noopener">Check price on Amazon</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p><a href="https://www.americastestkitchen.com/cooksillustrated/equipment_reviews/1891-digital-thermometers" target="_blank" rel="noopener">America&#x27;s Test Kitchen: the best instant-read thermometers</a>; <a href="https://www.yourbestdigs.com/reviews/best-digital-meat-thermometer/" target="_blank" rel="noopener">Your Best Digs: the best digital meat thermometers</a>.</p></details>
 </article>
 <article class="sk-card" id="pick-3">
@@ -47,7 +47,7 @@ An instant-read thermometer is the one tool that answers "is it done?" and "is i
 <dl class="sk-facts"><div><dt>Picked by</dt><dd>Reviewed, best overall</dd></div><div><dt>Type</dt><dd>Digital instant-read</dd></div><div><dt>Best for</dt><dd>Gadget lovers</dd></div></dl>
 <p class="sk-why"><strong>Why it's here:</strong> Reviewed&#x27;s best overall: when they say instant, they mean it. A newer brand that&#x27;s winning tests on speed and precision.</p>
 <p class="sk-mind"><strong>Watch out:</strong> Newer brand with a shorter track record.</p>
-<div class="sk-actions"><a class="button primary sk-buy" href="https://www.typhur.com/" target="_blank" rel="noopener">See Typhur</a></div>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B0DDPP45YR" target="_blank" rel="noopener">Check price on Amazon</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p><a href="https://reviewed.com/ovens/best-right-now/the-best-digital-meat-thermometers" target="_blank" rel="noopener">Reviewed: the best digital meat thermometers</a>.</p></details>
 </article>
 <article class="sk-card" id="pick-4">
@@ -79,7 +79,7 @@ An instant-read thermometer is the one tool that answers "is it done?" and "is i
 <dl class="sk-facts"><div><dt>Picked by</dt><dd>CNN Underscored</dd></div><div><dt>Type</dt><dd>Thermocouple</dd></div><div><dt>Best for</dt><dd>Counter-worthy design</dd></div></dl>
 <p class="sk-why"><strong>Why it's here:</strong> CNN Underscored&#x27;s most stylish instant-read thermometer, with fast thermocouple readings.</p>
 <p class="sk-mind"><strong>Watch out:</strong> Pricier than the budget picks.</p>
-<div class="sk-actions"><a class="button primary sk-buy" href="https://www.target.com/s?searchTerm=oxo+thermocouple+thermometer" target="_blank" rel="noopener">Search Target</a></div>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B071Z26XV1" target="_blank" rel="noopener">Check price on Amazon</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p><a href="https://www.cnn.com/cnn-underscored/reviews/best-meat-thermometer" target="_blank" rel="noopener">CNN Underscored: the best meat thermometers</a>.</p></details>
 </article>
 </div>

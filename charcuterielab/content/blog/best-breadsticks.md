@@ -39,6 +39,7 @@ Breadsticks do two jobs on a board: they add height, standing up in a glass, and
 <dl class="sk-facts"><div><dt>Style</dt><dd>Thin Turin-style grissini</dd></div><div><dt>Made with</dt><dd>Alessi extra virgin olive oil</dd></div><div><dt>Price</dt><dd>$1.76 at H-E-B, $2.49 at ShopRite (3 oz)</dd></div></dl>
 <p class="sk-why"><strong>Why it's here:</strong> Long, thin and plain: the right shape for wrapping a slice of prosciutto and standing in a glass. Made in Italy to the traditional Turin recipe.</p>
 <p class="sk-mind"><strong>Watch out:</strong> They break easily in shipping. Buy them in the store if you can.</p>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B0FBZ9J9WM" target="_blank" rel="noopener">Check price on Amazon</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p><a href="https://www.heb.com/product-detail/alessi-thin-grissini-torinesi-breadsticks/163570" target="_blank" rel="noopener">H-E-B: Alessi Grissini Torinesi, 3 oz</a>; <a href="https://www.shoprite.com/sm/delivery/rsid/207/product/alessi-grissini-torinesi-thin-breadsticks-3-oz-id-00071072030509" target="_blank" rel="noopener">ShopRite: Alessi Grissini Torinesi, 3 oz</a>.</p></details>
 </article>
 <article class="sk-card" id="pick-3">
@@ -46,6 +47,7 @@ Breadsticks do two jobs on a board: they add height, standing up in a glass, and
 <dl class="sk-facts"><div><dt>Style</dt><dd>Wavy, homestyle grissini</dd></div><div><dt>Seasoning</dt><dd>Extra virgin olive oil and sea salt</dd></div><div><dt>Also</dt><dd>Thin Torinesi and sesame versions</dd></div></dl>
 <p class="sk-why"><strong>Why it's here:</strong> DeLallo&#x27;s wavy grissini look handmade and taste of fresh bread; the brand designs them for charcuterie boards with Genoa salami and prosciutto.</p>
 <p class="sk-mind"><strong>Watch out:</strong> Thicker than Torinesi, so less good for wrapping.</p>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B0787G4CRT" target="_blank" rel="noopener">Check price on Amazon</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p><a href="https://www.delallo.com/shop/delallo-grissini-breadsticks" target="_blank" rel="noopener">DeLallo: grissini breadsticks</a>; <a href="https://www.delallo.com/delallo-torinese-breadsticks-3-oz" target="_blank" rel="noopener">DeLallo: thin breadsticks (Torinesi)</a>.</p></details>
 </article>
 <article class="sk-card" id="pick-4">

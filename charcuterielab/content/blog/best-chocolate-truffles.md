@@ -47,7 +47,7 @@ A truffle is the simplest test of a chocolatier: ganache, a thin shell, cocoa. B
 <dl class="sk-facts"><div><dt>Box</dt><dd>12 truffles</dd></div><div><dt>Rated</dt><dd>Bloomberg #3; Food &amp; Wine best dark chocolate</dd></div><div><dt>Made in</dt><dd>France</dd></div></dl>
 <p class="sk-why"><strong>Why it's here:</strong> Bloomberg&#x27;s taster said it packed the biggest punch, and Food &amp; Wine picked La Maison as its best dark chocolate. The brown couture box makes it an easy gift.</p>
 <p class="sk-mind"><strong>Watch out:</strong> Intense; it&#x27;s for people who already love dark chocolate.</p>
-<div class="sk-actions"><a class="button primary sk-buy" href="https://www.lamaisonduchocolat.com/" target="_blank" rel="noopener">See it at La Maison du Chocolat</a></div>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B09KMH8HMG" target="_blank" rel="noopener">Check price on Amazon</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p><a href="https://www.bloomberg.com/news/articles/2017-02-03/we-found-the-best-chocolate-truffle-in-the-world" target="_blank" rel="noopener">Bloomberg: we found the best chocolate truffle in the world</a>; <a href="https://ca.style.yahoo.com/9-best-gourmet-chocolates-buy-130000992.html" target="_blank" rel="noopener">Food &amp; Wine (via Yahoo): the 9 best gourmet chocolates</a>.</p></details>
 </article>
 <article class="sk-card" id="pick-4">
@@ -55,7 +55,7 @@ A truffle is the simplest test of a chocolatier: ganache, a thin shell, cocoa. B
 <dl class="sk-facts"><div><dt>Box</dt><dd>15 truffles</dd></div><div><dt>Rated</dt><dd>Bloomberg #4</dd></div><div><dt>Made in</dt><dd>France</dd></div></dl>
 <p class="sk-why"><strong>Why it's here:</strong> Fourth in Bloomberg&#x27;s tasting, from a French chocolate maker that controls its own cocoa sourcing.</p>
 <p class="sk-mind"><strong>Watch out:</strong> Harder to find in US stores; order direct.</p>
-<div class="sk-actions"><a class="button primary sk-buy" href="https://www.cluizel.com/" target="_blank" rel="noopener">See it at Michel Cluizel</a></div>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B07JGGY6Q2" target="_blank" rel="noopener">Check price on Amazon</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p><a href="https://www.bloomberg.com/news/articles/2017-02-03/we-found-the-best-chocolate-truffle-in-the-world" target="_blank" rel="noopener">Bloomberg: we found the best chocolate truffle in the world</a>.</p></details>
 </article>
 <article class="sk-card" id="pick-5">

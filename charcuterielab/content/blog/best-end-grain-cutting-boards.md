@@ -31,7 +31,7 @@ End-grain boards show the ends of the wood fibers, so knife edges slip between t
 <dl class="sk-facts"><div><dt>Grain</dt><dd>Edge</dd></div><div><dt>Wood</dt><dd>Teak</dd></div><div><dt>Size</dt><dd>About 18 x 24 in</dd></div></dl>
 <p class="sk-why"><strong>Why it's here:</strong> ATK&#x27;s longtime favorite wood board: large and reversible with plenty of room to work. Reviewed also names a Teakhaus its best teak board.</p>
 <p class="sk-mind"><strong>Watch out:</strong> Big and heavy; the L size is ATK&#x27;s pick for smaller kitchens.</p>
-<div class="sk-actions"><a class="button primary sk-buy" href="https://www.target.com/s?searchTerm=teakhaus+edge+grain+cutting+board" target="_blank" rel="noopener">Search Target</a></div>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B001CMRQUW" target="_blank" rel="noopener">Check price on Amazon</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p><a href="https://www.americastestkitchen.com/equipment_reviews/1972-heavy-duty-cutting-boards" target="_blank" rel="noopener">America&#x27;s Test Kitchen: the best wood and bamboo cutting boards</a>; <a href="https://reviewed.com/cooking/best-right-now/the-best-cutting-boards" target="_blank" rel="noopener">Reviewed: the best cutting boards</a>.</p></details>
 </article>
 <article class="sk-card" id="pick-2">
@@ -63,7 +63,7 @@ End-grain boards show the ends of the wood fibers, so knife edges slip between t
 <dl class="sk-facts"><div><dt>Grain</dt><dd>Edge</dd></div><div><dt>Wood</dt><dd>Maple</dd></div><div><dt>Picked by</dt><dd>The Independent, Dotdash Meredith</dd></div></dl>
 <p class="sk-why"><strong>Why it's here:</strong> The Independent&#x27;s budget pick and Dotdash Meredith&#x27;s best large board: classic maple from a long-time butcher block maker.</p>
 <p class="sk-mind"><strong>Watch out:</strong> Thinner than premium boards.</p>
-<div class="sk-actions"><a class="button primary sk-buy" href="https://www.target.com/s?searchTerm=john+boos+chop+n+slice" target="_blank" rel="noopener">Search Target</a></div>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B00063QBL8" target="_blank" rel="noopener">Check price on Amazon</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p><a href="https://shopping.yahoo.com/home-garden/kitchen/articles/six-best-plastic-free-cutting-191528941.html" target="_blank" rel="noopener">The Independent (via Yahoo): the best plastic-free cutting boards, tested</a>; <a href="https://www.yahoo.com/lifestyle/8-best-wooden-cutting-boards-140000465.html" target="_blank" rel="noopener">Yahoo/Dotdash Meredith: the 8 best wooden cutting boards, tested</a>.</p></details>
 </article>
 </div>

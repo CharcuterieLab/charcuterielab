@@ -31,7 +31,7 @@ Hot dips, meatballs and queso go cold fast on a party table. An electric buffet 
 <dl class="sk-facts"><div><dt>Trays</dt><dd>3</dd></div><div><dt>Type</dt><dd>Electric</dd></div><div><dt>Bonus</dt><dd>Works as a warming tray</dd></div></dl>
 <p class="sk-why"><strong>Why it's here:</strong> BestReviews&#x27; top pick: a three-tray serving station that doubles as a food warmer.</p>
 <p class="sk-mind"><strong>Watch out:</strong> Takes up table space; a bit pricey.</p>
-<div class="sk-actions"><a class="button primary sk-buy" href="https://www.walmart.com/search?q=proctor+silex+triple+buffet+server" target="_blank" rel="noopener">Search Walmart</a></div>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B07822Z42L" target="_blank" rel="noopener">Check price on Amazon</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p><a href="https://bestreviews.com/kitchen/entertaining/best-chafing-dishes" target="_blank" rel="noopener">BestReviews: best chafing dishes</a>.</p></details>
 </article>
 <article class="sk-card" id="pick-2">
@@ -47,7 +47,7 @@ Hot dips, meatballs and queso go cold fast on a party table. An electric buffet 
 <dl class="sk-facts"><div><dt>Use</dt><dd>Server or flat warming tray</dd></div><div><dt>Picked by</dt><dd>Cuisine at Home</dd></div><div><dt>Best for</dt><dd>Big gatherings</dd></div></dl>
 <p class="sk-why"><strong>Why it's here:</strong> Cuisine at Home&#x27;s best overall: it works as a buffet server or a flat warming tray for your own dishes.</p>
 <p class="sk-mind"><strong>Watch out:</strong> Large footprint.</p>
-<div class="sk-actions"><a class="button primary sk-buy" href="https://www.walmart.com/search?q=chefman+buffet+server+warming+tray" target="_blank" rel="noopener">Search Walmart</a></div>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B0DJ3HR489" target="_blank" rel="noopener">Check price on Amazon</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p><a href="https://cuisineathome.com/review/best-buffet-food-warmer/" target="_blank" rel="noopener">Cuisine at Home: the best buffet food warmers</a>.</p></details>
 </article>
 <article class="sk-card" id="pick-4">
@@ -55,7 +55,7 @@ Hot dips, meatballs and queso go cold fast on a party table. An electric buffet 
 <dl class="sk-facts"><div><dt>Trays</dt><dd>3</dd></div><div><dt>Strength</dt><dd>Temperature regulation</dd></div><div><dt>Type</dt><dd>Electric</dd></div></dl>
 <p class="sk-why"><strong>Why it's here:</strong> Cuisine at Home singled it out for impressive temperature regulation across three trays.</p>
 <p class="sk-mind"><strong>Watch out:</strong> Plain looks.</p>
-<div class="sk-actions"><a class="button primary sk-buy" href="https://www.walmart.com/search?q=nutrichef+buffet+server+warmer" target="_blank" rel="noopener">Search Walmart</a></div>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B0179JTVVS" target="_blank" rel="noopener">Check price on Amazon</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p><a href="https://cuisineathome.com/review/best-buffet-food-warmer/" target="_blank" rel="noopener">Cuisine at Home: the best buffet food warmers</a>.</p></details>
 </article>
 <article class="sk-card" id="pick-5">

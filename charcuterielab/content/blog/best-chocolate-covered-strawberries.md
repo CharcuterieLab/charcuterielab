@@ -55,7 +55,7 @@ Chocolate-covered strawberries are fresh fruit, so the seller matters as much as
 <dl class="sk-facts"><div><dt>Type</dt><dd>Jumbo dozen, dark and milk chocolate</dd></div><div><dt>Rated</dt><dd>The Manual: best bargain</dd></div><div><dt>Good for</dt><dd>A gift on a budget</dd></div></dl>
 <p class="sk-why"><strong>Why it's here:</strong> The Manual&#x27;s budget pick: hand-dipped jumbo berries with a freshness guarantee, also sold through Amazon and Walmart.</p>
 <p class="sk-mind"><strong>Watch out:</strong> Bargain prices often mean standard shipping; check the delivery date.</p>
-<div class="sk-actions"><a class="button primary sk-buy" href="https://www.goldenstatefruit.com/" target="_blank" rel="noopener">See it at Golden State Fruit</a></div>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B004MPBJBS" target="_blank" rel="noopener">Check price on Amazon</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p><a href="https://www.themanual.com/?p=1072214" target="_blank" rel="noopener">The Manual: best chocolate-covered strawberry delivery</a>.</p></details>
 </article>
 <article class="sk-card" id="pick-5">

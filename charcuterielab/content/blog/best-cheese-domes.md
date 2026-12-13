@@ -40,7 +40,7 @@ A glass dome does two jobs. On the table, it keeps cheese from drying out and ke
 <dl class="sk-facts"><div><dt>Base</dt><dd>Acacia wood, round</dd></div><div><dt>Dome</dt><dd>Tall glass</dd></div><div><dt>Doubles as</dt><dd>Cake stand</dd></div></dl>
 <p class="sk-why"><strong>Why it&#x27;s here:</strong> A bigger round base for a wheel of brie or a few wedges, and it pulls double duty for cakes and pastries.</p>
 <p class="sk-mind"><strong>Watch out:</strong> Wood isn&#x27;t dishwasher safe; wipe and oil it like any board.</p>
-<div class="sk-actions"><a class="button primary sk-buy" href="https://harristeeter.com/p/libbey-acaciawood-flat-round-wood-server-cake-stand-with-glass-dome/0003100966647" target="_blank" rel="noopener">See it at Harris Teeter</a></div>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B00PP0CKGW" target="_blank" rel="noopener">Check price on Amazon</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p>Libbey's product sheet (<a href="https://sites.salsify.com/33ac81d1-e55f-4556-b829-49594f1aae42/fcaafea4-2b5b-4dc6-b2c1-8bbf6f121296/product/666478/Libbey-Acaciawood-Flat-Round-Wood-Server-Cake-Stand-with-Glass-Dome/" target="_blank" rel="noopener">Libbey</a>); Harris Teeter lists $54.99, rated 4.7 of 5 (<a href="https://harristeeter.com/p/libbey-acaciawood-flat-round-wood-server-cake-stand-with-glass-dome/0003100966647" target="_blank" rel="noopener">Harris Teeter</a>).</p></details>
 </article>
 <article class="sk-card" id="pick-3">

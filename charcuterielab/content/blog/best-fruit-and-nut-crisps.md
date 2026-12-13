@@ -39,6 +39,7 @@ Fruit and nut crisps are the cracker that makes a cheese board look like it came
 <dl class="sk-facts"><div><dt>Flavor</dt><dd>Cranberry, hazelnut, seeds</dd></div><div><dt>Pairs with</dt><dd>Brie, triple crème, goat cheese</dd></div><div><dt>Price</dt><dd>About $7 for 150 g</dd></div></dl>
 <p class="sk-why"><strong>Why it's here:</strong> The Kitchn&#x27;s experts pair it with brie as a cracker of the finest quality, and it&#x27;s the holiday-colored one for a Christmas board.</p>
 <p class="sk-mind"><strong>Watch out:</strong> The sweetest of the three. Keep a plain cracker on the board too.</p>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B00PJ4LLRS" target="_blank" rel="noopener">Check price on Amazon</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p><a href="https://www.thekitchn.com/best-cheese-and-cracker-pairings-23256198" target="_blank" rel="noopener">The Kitchn: 13 best cheese and cracker pairings</a>; <a href="https://www.cheeseprofessor.com/blog/what-do-experts-think-are-the-best-crackers-to-go-with-cheese" target="_blank" rel="noopener">Cheese Professor: the best crackers for cheese, according to experts</a>.</p></details>
 </article>
 <article class="sk-card" id="pick-3">
@@ -46,6 +47,7 @@ Fruit and nut crisps are the cracker that makes a cheese board look like it came
 <dl class="sk-facts"><div><dt>Flavor</dt><dd>Date, almond, flaky salt</dd></div><div><dt>Pairs with</dt><dd>Comté, aged Gouda, cheddar</dd></div><div><dt>Price</dt><dd>About $7 for 150 g</dd></div></dl>
 <p class="sk-why"><strong>Why it's here:</strong> A cheese writer quoted by the Cheese Professor pairs it with Comté and calls the Raincoast line balanced and perfectly crunchy.</p>
 <p class="sk-mind"><strong>Watch out:</strong> Less widely stocked than the other flavors.</p>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B076CJHWHS" target="_blank" rel="noopener">Check price on Amazon</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p><a href="https://www.cheeseprofessor.com/blog/what-do-experts-think-are-the-best-crackers-to-go-with-cheese" target="_blank" rel="noopener">Cheese Professor: the best crackers for cheese, according to experts</a>.</p></details>
 </article>
 <article class="sk-card" id="pick-4">

@@ -31,7 +31,7 @@ Flutes keep bubbles longer and look like a celebration; coupes look vintage but 
 <dl class="sk-facts"><div><dt>Shape</dt><dd>Tulip</dd></div><div><dt>Picked by</dt><dd>Taste of Home</dd></div><div><dt>Best for</dt><dd>Fine Champagne</dd></div></dl>
 <p class="sk-why"><strong>Why it's here:</strong> A wider bowl and tapered rim designed to keep bubbles going while showing more aroma. Riedel&#x27;s CEO told Taste of Home he&#x27;d serve Champagne in it or in a white wine glass.</p>
 <p class="sk-mind"><strong>Watch out:</strong> Crystal; handle with care.</p>
-<div class="sk-actions"><a class="button primary sk-buy" href="https://www.target.com/s?searchTerm=riedel+champagne+wine+glass" target="_blank" rel="noopener">Search Target</a></div>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B0788DPQ42" target="_blank" rel="noopener">Check price on Amazon</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p><a href="https://www.tasteofhome.com/collection/best-champagne-glasses/" target="_blank" rel="noopener">Taste of Home: the best Champagne glasses</a>.</p></details>
 </article>
 <article class="sk-card" id="pick-2">
