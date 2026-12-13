@@ -27,6 +27,8 @@ chili** and often fennel. It's hotter than pepperoni, milder than nduja. Put
 something **sweet or creamy** beside it: honey, ricotta, burrata, figs. Plan **1.5
 oz per person**.
 
+Calabrese is one of 13 styles in our [types of salami guide](/blog/types-of-salami/), which compares them side by side.
+
 ## What it is
 
 A dry-cured pork salami in the style of **Calabria**, the toe of Italy, where

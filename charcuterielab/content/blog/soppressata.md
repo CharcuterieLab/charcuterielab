@@ -16,6 +16,8 @@ faq: "[{"question":"What is soppressata?","answer":"Soppressata is a coarse, dry
 
 > **Quick Answer:** Soppressata is a **coarse, bold Italian salami**, sweet or hot. Slice it on an angle to show the fat, and pair it with provolone or mozzarella plus dried apricots or honey.
 
+Soppressata is one of many salami styles. Our [types of salami guide](/blog/types-of-salami/) compares 13 styles side by side, from mild Genoa to spicy Calabrese.
+
 It's the salami that changes a board, not just fills it.
 
 ---

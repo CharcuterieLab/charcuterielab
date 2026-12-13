@@ -24,6 +24,8 @@ The deli salami Americans grew up on: firm, round slices, mild garlic and
 pepper, often a little smoke. It's drier and less funky than Genoa, which
 makes it the salami kids eat and the one that folds into the neatest roses.
 
+Hard salami is one of 13 styles in our [types of salami guide](/blog/types-of-salami/), which compares them side by side.
+
 ## What it is
 
 Hard salami is an American style descended from Italian dry sausages.

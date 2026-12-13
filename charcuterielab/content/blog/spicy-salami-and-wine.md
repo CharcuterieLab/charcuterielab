@@ -14,6 +14,8 @@ faq: "[{"question": "Why does alcohol make spicy food taste hotter?", "answer": 
 
 > **Quick Answer:** **Alcohol makes chili heat feel stronger.** Capsaicin sets off a heat receptor in your mouth, and alcohol makes that receptor easier to trigger. So a 15% red with nduja burns more, not less. Pour **lower-alcohol, fruity or slightly sweet** drinks, and put **creamy cheese, honey and fruit** next to spicy meats to cool them down.
 
+Looking for more spicy styles? Our [types of salami guide](/blog/types-of-salami/) compares 13 styles side by side, from mild Genoa to spicy Calabrese.
+
 ## The science, in three parts
 
 ### 1. Chili heat is a pain signal, not a taste

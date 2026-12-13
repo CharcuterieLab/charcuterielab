@@ -15,6 +15,8 @@ tags: "["genoa salami vs hard salami", "what is hard salami", "hard salami vs ge
 
 > **Quick Answer:** **Genoa is softer**, usually all pork, with garlic and wine. **Hard salami is drier and firmer**, often pork and beef, and milder. Use Genoa on a board; hard salami for sandwiches and kids.
 
+Genoa and hard salami are just two styles. Our [types of salami guide](/blog/types-of-salami/) compares 13 styles side by side, from mild Genoa to spicy Calabrese.
+
 **Also useful:** [white mold on salami](/blog/white-mold-on-salami/) and [should you peel salami casing?](/blog/should-you-peel-salami-casing/)
 
 :::html

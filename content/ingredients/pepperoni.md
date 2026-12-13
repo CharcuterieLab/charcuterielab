@@ -25,6 +25,8 @@ in New York in the early 1900s. Ask for pepperoni in Italy and you'll get bell
 peppers. Buy it as a whole stick from a deli and it's a genuinely good board
 meat rather than a pizza topping.
 
+Pepperoni is one of 13 styles in our [types of salami guide](/blog/types-of-salami/), which compares them side by side.
+
 ## What it is
 
 Pepperoni is pork and beef ground fine, seasoned heavily with paprika and

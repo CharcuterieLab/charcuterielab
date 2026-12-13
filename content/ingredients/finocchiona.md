@@ -27,6 +27,8 @@ than most, with an unmistakable aniseed perfume. It's the salami that tastes
 least like the others, and the fennel began as a cost-saving trick rather than
 a flavor choice.
 
+Finocchiona is one of 13 styles in our [types of salami guide](/blog/types-of-salami/), which compares them side by side.
+
 ## Quick facts
 
 | | |

@@ -15,6 +15,8 @@ faq: "[{"question": "How much salami do you need for a salami river?", "answer":
 
 > **Quick Answer:** Use salami **2–3 mm thick**. Fold each slice in half (or quarters) and stand the folds in a **curving line** across the board. Build the river first, then put cheese and fruit along its banks.
 
+Choosing the salami for your river? Our [types of salami guide](/blog/types-of-salami/) compares 13 styles side by side, from mild Genoa to spicy Calabrese.
+
 Five minutes to learn, and it makes meat look full instead of flat. It photographs beautifully.
 
 ---

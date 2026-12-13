@@ -27,6 +27,8 @@ sweet and delicate**, seasoned with garlic, pepper and white wine. Peel the
 casing and slice it **thick, on a long slant**. Serve it with Parmigiano and a
 glass of Lambrusco. Plan **1.5 oz per person**.
 
+Felino is one of 13 styles in our [types of salami guide](/blog/types-of-salami/), which compares them side by side.
+
 ## What it is
 
 A dry-cured salami named after the town of Felino in the province of Parma,

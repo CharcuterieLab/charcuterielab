@@ -16,6 +16,8 @@ tags: "["can you eat salami while pregnant", "salami pregnancy", "is salami safe
 
 > **Quick Answer:** **Heat it first.** Not cold. Salami is a fermented, dry sausage, and US agencies say to heat it to 165°F or until steaming hot during pregnancy. ([CDC](https://www.cdc.gov/listeria/prevention/index.html), [FoodSafety.gov](https://www.foodsafety.gov/people-at-risk/pregnant-women))
 
+Wondering which style you have? Our [types of salami guide](/blog/types-of-salami/) compares 13 styles side by side, from mild Genoa to spicy Calabrese.
+
 *This is food-safety information from US and UK health agencies, not medical advice. Your doctor or midwife knows your pregnancy. Last reviewed December 6, 2026; every verdict cites two sources where two exist.*
 
 ## What salami is

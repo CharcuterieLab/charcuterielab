@@ -15,6 +15,8 @@ faq: "[{"question":"Is soppressata a type of salami?","answer":"Yes. Soppressata
 
 > **Quick Answer:** **Soppressata is a type of salami**: coarsely chopped, pressed flat, and often spicy. Compared with Genoa, it's chunkier, chewier and bolder. Buy it hot for personality.
 
+Soppressata is one of many salami styles. Our [types of salami guide](/blog/types-of-salami/) compares 13 styles side by side, from mild Genoa to spicy Calabrese.
+
 ## Is soppressata salami?
 
 Yes. **All soppressata is salami, but most salami isn't soppressata.**

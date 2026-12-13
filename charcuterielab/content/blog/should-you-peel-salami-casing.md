@@ -14,6 +14,8 @@ faq: "[{"question": "Do you peel salami before eating?", "answer": "Usually. Man
 
 > **Quick Answer:** **Usually, yes: peel it.** Whole dry salami is often in a **fibrous (cellulose) or thick collagen casing** that isn't meant to be eaten; it's papery or plasticky and peels off in a sheet. Thin **natural casings** are edible. When you can't tell, or there's a white mold coat, **peel it**: chill the salami, score it lengthwise and pull the casing off.
 
+Casings vary by style. Our [types of salami guide](/blog/types-of-salami/) compares 13 styles side by side, from mild Genoa to spicy Calabrese.
+
 A whole salami looks best on a board sliced into thin coins, but first there's the casing question: eat it or peel it? It depends on what the salami was stuffed into, and the label rarely says.
 
 ## The 3 kinds of casing

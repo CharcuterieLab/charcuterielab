@@ -14,6 +14,8 @@ faq: "[{"question": "Is uncured salami really uncured?", "answer": "Usually not.
 
 > **Quick Answer:** **"Uncured" doesn't mean nitrite-free.** Most uncured salami and pepperoni are cured with **celery powder** (or a similar vegetable source) instead of sodium nitrite. Under current USDA rules, meat cured that way must be labeled **"uncured"** with **"no nitrates or nitrites added except those naturally occurring in celery powder."** It's a labeling distinction, not a different kind of meat.
 
+Choosing a style? Our [types of salami guide](/blog/types-of-salami/) compares 13 styles side by side, from mild Genoa to spicy Calabrese.
+
 Stand at the deli case and you'll see "Uncured Salami" right next to regular salami, often at a higher price. It sounds like a fresher or nitrite-free product. In most cases it isn't, and the reason is a decades-old labeling rule that USDA itself has said it wants to change.
 
 ## What "cured" means

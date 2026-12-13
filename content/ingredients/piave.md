@@ -42,6 +42,26 @@ and every wheel has "Piave" stamped around the rind. It is sold by age:
 **Texture:** firm, flaky, crystalline when aged
 **Look:** straw-yellow paste, name stamped on the rind
 
+## Piave vs Parmesan
+
+Piave is often called a younger, sweeter Parmesan, and on a board it does the
+same job: chunks of hard, nutty cheese that people break off and eat with honey.
+It is softer, sweeter and less salty, and it costs less.
+
+| | Piave Vecchio | Parmigiano-Reggiano |
+|---|---|---|
+| **Made** | Province of Belluno, Veneto (DOP) | Emilia-Romagna and part of Lombardy (DOP) |
+| **Aged** | Over 6 months | At least 12 months, usually 24 |
+| **Taste** | Sweet, nutty, fruity | Savory, salty, brothy |
+| **Texture** | Firm and flaky | Hard and granular |
+| **Best use** | Board chunks, with honey and prosciutto | Board chunks, plus grating and cooking |
+
+**Which to buy:** for a board, Piave Vecchio gives you most of the Parmesan
+experience for less money and is easier to eat in larger bites. For grating
+over pasta, stick with
+[Parmigiano-Reggiano](/ingredients/parmigiano-reggiano/); our
+[best Parmesan brands](/blog/best-parmesan-brands/) ranks the options.
+
 ## What it pairs with — and why
 
 | Pair it with | Why it works |

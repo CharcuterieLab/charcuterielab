@@ -15,6 +15,8 @@ slug: "best-pepperoni-brands"
 
 > **Quick Answer:** Our top pick for pepperoni on a charcuterie board is Boar's Head Pepperoni (4.5 out of 5). Best value: Trader Joe's Ciao Pizza Prima Pepperoni. Splurge: Vincenza's Crafted Charcuterie Pepperoni.
 
+Pepperoni is one of many salami styles. Our [types of salami guide](/blog/types-of-salami/) compares 13 styles side by side, from mild Genoa to spicy Calabrese.
+
 **Label question:** what does "uncured" pepperoni mean? See [uncured vs. cured](/blog/uncured-vs-cured-salami/).
 
 :::html

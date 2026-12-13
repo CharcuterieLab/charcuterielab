@@ -16,6 +16,8 @@ tags: "["soppressata vs pepperoni", "hot soppressata vs pepperoni", "soppressata
 
 > **Quick Answer:** Both are salami. **Soppressata** is a coarse, flat-pressed Italian pork salami, sweet or hot. **Pepperoni** is a fine-ground American salami, smoked, and the one that cups on pizza.
 
+Both are salami styles. Our [types of salami guide](/blog/types-of-salami/) compares 13 styles side by side, from mild Genoa to spicy Calabrese.
+
 :::html
 <aside class="vs-verdict" aria-label="Which should you buy?"><p class="vs-h">Which should you buy?</p><div class="vs-cols"><div class="vs-col"><p class="vs-pick">Pick <b>Soppressata</b> if…</p><ul><li>It's for a charcuterie board</li><li>You want chunky, rustic texture</li><li>You want real chili heat (buy hot)</li></ul></div><div class="vs-col"><p class="vs-pick">Pick <b>Pepperoni</b> if…</p><ul><li>It's for pizza: it cups and crisps</li><li>You want smoky and evenly spiced</li><li>It's a casual or kids' board</li></ul></div></div><p class="vs-board"><b>On a board:</b> Soppressata as the bold meat next to a mild Genoa salami; pepperoni for pizza night.</p><p class="vs-price"><span class="vs-price-h">Price check</span> <span>Marketside soppressata salami stick, 7 oz: <b>$6.46</b> (92¢/oz)</span> · <span>Hormel pepperoni, 6 oz: <b>$4.46</b> (73¢/oz)</span> · <span>Margherita Genoa salami, 16 oz: <b>$8.47</b> (53¢/oz)</span> <span class="vs-src">Regular price on Walmart.com, Nov 23, 2026.</span></p></aside>
 :::

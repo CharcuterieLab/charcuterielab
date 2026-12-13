@@ -26,6 +26,8 @@ The Spanish salami seasoned with black pepper instead of paprika — essentially
 what chorizo would be without the pimentón. Milder, drier and more versatile.
 If chorizo is already on the board, this is the second Spanish sausage to add.
 
+Salchichón is one of 13 styles in our [types of salami guide](/blog/types-of-salami/), which compares them side by side.
+
 ## Quick facts
 
 | | |

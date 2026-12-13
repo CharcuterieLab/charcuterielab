@@ -26,6 +26,8 @@ The fine-ground, mildly spiced, wine-scented salami in every American deli
 case. It's the default for a reason — cheap, widely liked, and it goes with
 almost everything. Its connection to Genoa is essentially nominal.
 
+Genoa is one of 13 styles in our [types of salami guide](/blog/types-of-salami/), which compares them side by side.
+
 ## What it is
 
 Genoa salami is an Italian-American category rather than a protected Italian

@@ -24,6 +24,8 @@ A coarse-ground, pressed salami from southern Italy, usually spiked with chili.
 Chunkier and more rustic than Genoa salami, with visible fat and a flattened
 oval shape. Buy *piccante* — the heat is what makes it distinctive.
 
+Soppressata is one of 13 styles in our [types of salami guide](/blog/types-of-salami/), which compares them side by side.
+
 ## What it is
 
 The name comes from *soppressare*, to press. Coarsely chopped pork is seasoned

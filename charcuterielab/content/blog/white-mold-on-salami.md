@@ -14,6 +14,8 @@ faq: "[{"question": "Is white mold on salami safe?", "answer": "On a whole, dry-
 
 > **Quick Answer:** **Usually it's fine.** The even, powdery white coat on a **whole, dry-cured salami** is a mold that's often added on purpose, and USDA says surface mold is normal on hard salami: **scrub it off and use it**. Toss it if the mold is **fuzzy, green, black or blue**, if it's on **sliced or opened deli salami**, or if the meat smells off or feels slimy.
 
+Mold coats some styles more than others. Our [types of salami guide](/blog/types-of-salami/) compares 13 styles side by side, from mild Genoa to spicy Calabrese.
+
 You unwrap a whole salami for the board and it's dusted in white, almost like flour. It looks alarming, but on a dry-cured salami that coating is usually part of how it was made. The rules change once the salami is sliced, though, and not every mold is the good kind.
 
 ## What the white coating is

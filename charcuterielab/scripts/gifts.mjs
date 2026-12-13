@@ -204,7 +204,7 @@ const GUIDES = [
       ["What should I get a cheese lover for under $25?", "Formaticum cheese storage bags, a Norwegian cheese plane or a 3-piece cheese knife set. All three get used constantly and most cheese lovers don't own them."],
       ["Can I give an ebook as a gift?", "Yes. Buy the PDF and forward the download email, or print our free gift card and write the book's name on it. It's the best option if you've missed the shipping deadline."]
     ],
-    related: [["DIY charcuterie gift basket ($25, $50, $100)", "/blog/charcuterie-gift-basket/"], ["Hostess gifts", "/gifts/hostess-gifts/"], ["Best charcuterie books", "/gifts/charcuterie-books/"]]
+    related: [["DIY charcuterie gift basket ($25, $50, $100)", "/blog/charcuterie-gift-basket/"], ["Best beef jerky, ranked", "/blog/best-beef-jerky/"], ["Hostess gifts", "/gifts/hostess-gifts/"], ["Best charcuterie books", "/gifts/charcuterie-books/"]]
   },
   {
     slug: "hostess-gifts",
@@ -336,7 +336,7 @@ const GUIDES = [
       ["When should I order stocking stuffers to arrive by Christmas?", "With Amazon Prime, by Friday, Dec 18 for standard shipping or Monday, Dec 21 for two-day. Without Prime, free shipping ended Dec 11. After that, buy the edible ones at a grocery store."],
       ["What fits in a stocking?", "A cheese plane, a jar of hot honey or fig spread, Marcona almonds, slate cheese markers and a chocolate bar all fit, and none of them need the fridge."]
     ],
-    related: [["Charcuterie gifts under $25", "/gifts/under-25/"], ["White elephant gifts", "/gifts/white-elephant/"], ["Best charcuterie books", "/gifts/charcuterie-books/"], ["Secret Santa gifts by budget", "/gifts/secret-santa/"]]
+    related: [["Charcuterie gifts under $25", "/gifts/under-25/"], ["Best beef jerky, ranked (a stocking favorite)", "/blog/best-beef-jerky/"], ["White elephant gifts", "/gifts/white-elephant/"], ["Best charcuterie books", "/gifts/charcuterie-books/"], ["Secret Santa gifts by budget", "/gifts/secret-santa/"]]
   },
   {
     slug: "white-elephant",
@@ -370,7 +370,7 @@ const GUIDES = [
       ["What white elephant gifts get stolen most?", "Useful, good-looking things everyone wants: a board with knives, a book with a knife set or a well-packed food kit. Gag gifts get laughs but rarely get stolen."],
       ["How do I wrap a charcuterie kit?", "Use a small wooden crate or a box lined with crinkle paper, stand the jars upright and put the salami on top. A board book underneath doubles as the base."]
     ],
-    related: [["Stocking stuffers", "/gifts/stocking-stuffers/"], ["DIY charcuterie gift basket", "/blog/charcuterie-gift-basket/"], ["Charcuterie gifts under $25", "/gifts/under-25/"], ["Secret Santa gifts by budget", "/gifts/secret-santa/"]]
+    related: [["Stocking stuffers", "/gifts/stocking-stuffers/"], ["DIY charcuterie gift basket", "/blog/charcuterie-gift-basket/"], ["Best beef jerky, ranked", "/blog/best-beef-jerky/"], ["Charcuterie gifts under $25", "/gifts/under-25/"], ["Secret Santa gifts by budget", "/gifts/secret-santa/"]]
   },
   {
     slug: "wine-and-cheese-lovers",
@@ -581,7 +581,7 @@ const GUIDES = [
       ["What goes well with whiskey on a charcuterie board?", "Aged cheddar, smoked Gouda, blue cheese, salami, dark chocolate and candied pecans. Our whiskey and cheese pairing guide has the full list, by whiskey style."],
       ["Does salami need to be refrigerated as a gift?", "A whole, unopened dry salami doesn't: it keeps about 6 weeks in the pantry. Once sliced, wrap it and refrigerate it."]
     ],
-    related: [["Gifts for cheese lovers", "/gifts/cheese-lovers/"], ["Best charcuterie gift boxes", "/blog/best-charcuterie-gift-boxes/"], ["Whiskey and cheese pairing", "/blog/whiskey-and-cheese-pairing/"]]
+    related: [["Gifts for cheese lovers", "/gifts/cheese-lovers/"], ["Best charcuterie gift boxes", "/blog/best-charcuterie-gift-boxes/"], ["Best beef jerky, ranked", "/blog/best-beef-jerky/"], ["Whiskey and cheese pairing", "/blog/whiskey-and-cheese-pairing/"]]
   },
   {
     slug: "client-gifts",
@@ -918,7 +918,7 @@ const GUIDES = [
       ["Will a Secret Santa gift ordered now arrive in time?", "With Amazon Prime, order by Friday, Dec 18 for standard shipping or Monday, Dec 21 for two-day. If the exchange is sooner, check the Arrives by date, or put together a grocery-store gift the night before."],
       ["What can I give for Secret Santa if I forgot?", "A grocery-store gift: a jar of hot honey or fig spread, a bar of good dark chocolate and a wedge of aged cheddar, tied together with ribbon."]
     ],
-    related: [["White elephant gifts", "/gifts/white-elephant/"], ["Teacher and coworker gifts", "/gifts/teacher-coworker/"], ["Charcuterie gifts under $25", "/gifts/under-25/"], ["Stocking stuffers", "/gifts/stocking-stuffers/"]]
+    related: [["White elephant gifts", "/gifts/white-elephant/"], ["Teacher and coworker gifts", "/gifts/teacher-coworker/"], ["Charcuterie gifts under $25", "/gifts/under-25/"], ["Stocking stuffers", "/gifts/stocking-stuffers/"], ["DIY charcuterie gift basket ($25, $50, $100)", "/blog/charcuterie-gift-basket/"]]
   },
   {
     slug: "hanukkah",

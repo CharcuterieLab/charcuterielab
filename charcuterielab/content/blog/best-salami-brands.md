@@ -15,6 +15,8 @@ slug: "best-salami-brands"
 
 > **Quick Answer:** Our top pick for salami on a charcuterie board is Olli Salumeria (4.5 out of 5). Best value: Volpi Genoa Salame. Splurge: Fra' Mani.
 
+Not sure which style to buy? Our [types of salami guide](/blog/types-of-salami/) compares 13 styles side by side, from mild Genoa to spicy Calabrese.
+
 **Salami questions:** [white mold on salami](/blog/white-mold-on-salami/) · [should you peel the casing?](/blog/should-you-peel-salami-casing/) · [uncured vs. cured](/blog/uncured-vs-cured-salami/)
 
 :::html

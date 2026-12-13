@@ -27,6 +27,8 @@ Tuscany. It's deep red, leaner than pork salami and richly savory with a
 **gentle gamey sweetness**. Pair it with **Pecorino Toscano, figs and Chianti**.
 Plan **1.5 oz per person**.
 
+Comparing it with pork salami? Our [types of salami guide](/blog/types-of-salami/) compares 13 classic styles side by side.
+
 ## What it is
 
 A dry-cured salami made from wild boar, usually mixed with pork fat (wild boar is

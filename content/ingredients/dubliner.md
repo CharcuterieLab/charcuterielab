@@ -41,6 +41,26 @@ little white crunchy crystals (tyrosine and calcium lactate).
 Sweet and sharp at once, it gets along with almost everything on a board: fruit,
 mustard, ham, chocolate.
 
+## Dubliner vs cheddar
+
+Dubliner looks like a cheddar and sits next to it in the case, but it tastes
+sweeter. The difference is the culture: Dubliner uses one from Swiss-style
+cheesemaking, so you get a nutty, almost caramel note on top of the sharpness.
+
+| | Dubliner | Aged cheddar |
+|---|---|---|
+| **Made** | Kerrygold, County Cork, Ireland | England, Ireland, Vermont, Wisconsin and beyond |
+| **Aged** | About 12 months | 2 months (mild) to 2+ years (extra sharp) |
+| **Taste** | Sweet, nutty, sharp | Tangy and sharp, sharper with age |
+| **Texture** | Firm, slightly crumbly, crunchy crystals | Firm to crumbly; crystals in the oldest |
+| **Best on a board** | With apples, mustard and stout | With apples, chutney and crackers |
+
+**Which to buy:** for a crowd that likes cheddar but wants something a little
+different, buy Dubliner. For a classic sharp bite, buy an
+[aged cheddar](/ingredients/aged-cheddar/); our
+[best cheddar brands](/blog/best-cheddar-brands/) ranks them. Both are about
+1 oz per person.
+
 ## What it pairs with — and why
 
 | Pair it with | Why it works |

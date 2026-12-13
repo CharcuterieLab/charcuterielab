@@ -14,6 +14,8 @@ slug: "best-soppressata-brands"
 
 > **Quick Answer:** Our top pick for soppressata on a charcuterie board is Brooklyn Cured Sweet Soppressata (4.2 out of 5). Best value: Volpi Soppressata. Splurge: Fra' Mani Soppressata.
 
+Soppressata is one of many salami styles. Our [types of salami guide](/blog/types-of-salami/) compares 13 styles side by side, from mild Genoa to spicy Calabrese.
+
 :::html
 <div class="sk-top"><p class="sk-top-label">Our top picks</p><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best overall</p><a class="sk-top-name" href="#pick-1">Brooklyn Cured Sweet Soppressata</a><p class="sk-top-line">Top-ranked. Very versatile.</p></div><div class="sk-top-buy"><span class="sk-price">Our score 4.2/5 · $$</span></div></div><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best value</p><a class="sk-top-name" href="#pick-3">Volpi Soppressata</a><p class="sk-top-line">Available. Reliable.</p></div><div class="sk-top-buy"><span class="sk-price">Our score 3.8/5 · $$</span></div></div><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best splurge</p><a class="sk-top-name" href="#pick-2">Fra&#x27; Mani Soppressata</a><p class="sk-top-line">Award-winning maker.</p></div><div class="sk-top-buy"><span class="sk-price">Our score 3.8/5 · about $6 / 2.5–3 oz</span></div></div></div>
 <nav class="sk-jump" aria-label="On this page"><a href="#picks">All 5, ranked</a><a href="#what-to-look-for">What to look for</a><a href="#faq">FAQ</a></nav>
