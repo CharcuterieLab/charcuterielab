@@ -449,6 +449,22 @@
     X-Frame-Options = "DENY"
     Referrer-Policy = "strict-origin-when-cross-origin"
 
+# Lead-magnet PDFs are email-gated (9 Dec 2026). Google was ranking them and
+# people were downloading the lists without ever subscribing: the 25-guest
+# shopping list sat at position 3.8 on 13.2% CTR, competing with its own page at
+# 4.0. Every PDF under /downloads/ is a signup reward, so none of them should be
+# an entry point from search.
+#
+# noindex by header, not Disallow in robots.txt. Disallow only stops the crawl,
+# so Google never sees a noindex and an already-indexed URL stays in the index.
+# That is exactly what the "indexed, though blocked by robots.txt" row in Search
+# Console was reporting against the /downloads/boards/ rule, so that rule comes
+# out of robots.txt in the same change.
+[[headers]]
+  for = "/downloads/*"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+
 # Merged 18 Oct 2026: date night post folded into the board-for-two post
 [[redirects]]
   from = "/blog/date-night-charcuterie-board/"

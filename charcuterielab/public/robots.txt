@@ -1,5 +1,7 @@
 User-agent: *
 Allow: /
-Disallow: /downloads/boards/
+# /downloads/ is noindex by header (see netlify.toml). Deliberately not
+# Disallowed here: a blocked URL cannot be crawled, so Google would never
+# see the noindex and already-indexed PDFs would stay in the index.
 
 Sitemap: https://charcuterielab.com/sitemap.xml
