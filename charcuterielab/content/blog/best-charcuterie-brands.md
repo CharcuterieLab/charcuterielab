@@ -218,6 +218,7 @@ Each guide gives you a top pick, a budget pick and a splurge.
 | [Best Cava Under $20](/blog/best-cava-under-20/) | Segura Viudas Brut Reserva | Buyer's guide (unscored) |
 | [Best Red Wine Under $20](/blog/best-red-wine-under-20/) | Domaine de la Madone Beaujolais-Villages | Buyer's guide (unscored) |
 | [Best Beer for a Cheese Board](/blog/best-beer-for-cheese-board/) | Allagash White | Buyer's guide (unscored) |
+| [Best Kombucha to Serve With a Cheese Board](/blog/best-kombucha/) | Health-Ade Kombucha | Buyer's guide (unscored) |
 
 ## Gifts
 
@@ -275,6 +276,10 @@ Each guide gives you a top pick, a budget pick and a splurge.
 | [Best End-Grain Cutting Boards and Butcher Blocks](/blog/best-end-grain-cutting-boards/) | Teakhaus Edge-Grain (XL) | Buyer's guide (unscored) |
 | [Best Cold Smokers for Cheese and Salmon](/blog/best-cold-smokers/) | A-MAZE-N Maze Pellet Smoker | Buyer's guide (unscored) |
 | [Best Marble and Slate Cheese Boards](/blog/best-marble-and-slate-cheese-boards/) | Brooklyn Slate Cheese Board | Buyer's guide (unscored) |
+| [Best Bread Knives for a Charcuterie Board](/blog/best-bread-knives/) | Mercer Culinary Millennia 10-Inch | Buyer's guide (unscored) |
+| [Best Bar Tools for a Cocktail or Mocktail Board](/blog/best-bar-tools/) | Tovolo Stainless Steel 4-in-1 Shaker | Buyer's guide (unscored) |
+| [Best Soft Coolers for Carrying a Board](/blog/best-soft-coolers/) | Engel HD20 22qt Soft Sided Cooler | Buyer's guide (unscored) |
+| [Best Food Storage Containers for Leftovers](/blog/best-food-storage-containers/) | Rubbermaid Brilliance 10-Piece Set | Buyer's guide (unscored) |
 
 ## Store guides
 
