@@ -3,6 +3,7 @@ import { injectAffiliate, DISCLOSURE, AMAZON_TAG } from "./affiliate.mjs";
 import { fetchAmazonImages } from "./amazon-images.mjs";
 import { outboundLinks } from "./outbound.mjs";
 import { injectBookLines } from "./book-lines.mjs";
+import { injectExplainerBuys } from "./explainer-buys.mjs";
 import { injectBookShelf } from "./book-shelf.mjs";
 import { injectTools } from "./tools-box.mjs";
 import { injectGuideLinks } from "./guide-links.mjs";
@@ -4162,6 +4163,7 @@ await injectDietaryBooks(dist);
   console.log(`Budget book: by-price hub ${hub ? "built" : "skipped"}, price box on ${r.pages} pages${r.missed.length ? `; missed: ${r.missed.join(", ")}` : ""}`);
 }
 { const s = await injectBookShelf(dist, root, (x) => thumb(x, "s")); console.log(`Book shelf: ${s.pages} pages (${Object.entries(s.bySec).map(([k, v]) => `${k} ${v}`).join(", ")}); ${s.removed} older book promos replaced; first book ${Object.entries(s.counts).map(([k, v]) => `${k} ${v}`).join(", ")}${s.off.length ? `; outside 40-60%: ${s.off.length} (${s.off.slice(0, 8).join(", ")})` : ""}${s.none.length ? `; no spot: ${s.none.join(", ")}` : ""}`); }
+{ const x = await injectExplainerBuys(dist); console.log(`What-to-buy boxes: ${x.done.length} explainers, ${x.picks} picks${x.missed.length ? `; missed: ${x.missed.join(", ")}` : ""}`); }
 { const a = await injectAffiliate(dist); console.log(`Amazon: ${a.tagged} tagged links on ${a.pages} pages, notice under the H1 on ${a.notes}${a.noH1.length ? `; no H1 for the notice: ${a.noH1.slice(0, 5).join(", ")}` : ""}`); }
 { const o = await outboundLinks(dist); console.log(`Outbound: ${o.moved} inline citations moved to Sources on ${o.pages} pages; OneLink on ${o.onelink} pages; 0 Amazon search links`); }
 { const q = await injectQuickSubscribe(dist); console.log(`Quick subscribe bar: under the H1 on ${q.pages} pages${q.noH1.length ? `; no H1: ${q.noH1.slice(0, 5).join(", ")}` : ""}`); }
