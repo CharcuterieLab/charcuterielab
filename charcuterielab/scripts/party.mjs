@@ -123,9 +123,18 @@ function amountsTable(h, p, id) {
 
 const modeSwitchJs = `<script>(function(){document.querySelectorAll("[data-pp-modes]").forEach(function(w){var bs=w.querySelectorAll("[data-pp-mode]");function set(m){bs.forEach(function(b){var on=b.dataset.ppMode===m;b.classList.toggle("is-on",on);b.setAttribute("aria-pressed",on)});document.querySelectorAll("[data-pp-panel]").forEach(function(p){p.hidden=p.dataset.ppPanel!==m})}bs.forEach(function(b){b.addEventListener("click",function(){set(b.dataset.ppMode)})});set(w.dataset.ppDefault)})})();</script>`;
 
+// Count pages (14 Dec 2026): an instant form, the same as the hub's "send it
+// free" box. It posts to /api/subscribe and opens the PDF in place, instead of
+// the beehiiv embed, which loaded slowly and sent readers to a thank-you page
+// away from their list. Already-subscribed readers get the download straight
+// away. The page path (with #list) reaches beehiiv as quick_party_planner_...
 function leadForm(h, id, campaign, pdf, n) {
-  return `${bhForm(id, campaign, { label: `Download the shopping list for ${n} (PDF)`, pdf })}
-      <p class="fx-fine">The list opens on the next page, with the free cheat sheet. You'll also get the weekly Lab Report; leave any time.</p>`;
+  return `<form class="pp-send-form" data-pp-lead="${id}" action="/newsletter/" method="get" novalidate>
+        <div class="pp-send-row"><label class="sr-only" for="${id}">Email address</label><input id="${id}" type="email" name="email" placeholder="Your email address" autocomplete="email" inputmode="email" required><input class="qs-hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true"><button type="submit" class="button primary">Send me the plan</button></div>
+        <p class="pp-send-note fx-fine" aria-live="polite">Free PDF for ${n} people, then the weekly Lab Report. Leave any time.</p>
+      </form>
+      <div class="pp-send-done" data-pp-lead-done hidden><p><strong>You&rsquo;re in.</strong> Your plan for ${n}:</p><a class="button primary" href="${pdf}" download>Download the shopping list for ${n} (PDF)</a></div>
+      <script>(function(){var f=document.querySelector('[data-pp-lead="${id}"]'),d=f&&f.nextElementSibling;if(!f||!d)return;var sub=false;try{sub=!!localStorage.getItem("cl-sub")}catch(e){}if(sub){f.hidden=true;d.hidden=false;d.querySelector("p").innerHTML="<strong>Your plan for ${n}:</strong>";return}f.addEventListener("submit",function(e){e.preventDefault();var i=f.querySelector("input[type=email]"),b=f.querySelector("button"),t=f.querySelector(".pp-send-note"),v=i.value.trim();if(!/^[^\\s@]+@[^\\s@]+\\.[^\\s@]{2,}$/.test(v)){t.textContent="Please enter a full email address, like name@example.com.";i.focus();return}b.disabled=true;b.textContent="Sending\\u2026";fetch("/api/subscribe",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({email:v,page:location.pathname+"#list",website:f.website.value})}).then(function(r){return r.json().catch(function(){return{ok:false}})}).then(function(j){if(!j.ok)throw j;try{localStorage.setItem("cl-sub","1")}catch(e){}f.hidden=true;d.hidden=false}).catch(function(j){b.disabled=false;b.textContent="Send me the plan";t.textContent=j&&j.error==="invalid_email"?"That address didn't work. Check it and try again.":"That didn't go through. Try again in a moment."})})})();</script>`;
 }
 
 export function pdfFor(n) {
@@ -214,7 +223,7 @@ ${crumbs(h, [["Party Planner", "/party-planner/"], [`${n} people`, urlFor(n)]])}
       <button type="button" class="button" onclick="window.print()">Print this list</button>
     </div>
     <div class="pp-lead-box">
-      <p><strong>Get this list as a printable PDF</strong> with checkboxes, all three party sizes and the timeline.</p>
+      <p><strong>Get this plan for ${n} as a free printable:</strong> the shopping list with checkboxes, all three party sizes and the make-ahead timeline.</p>
       ${leadForm(h, `pp-email-${n}`, `party_list_${n}`, pdfFor(n), n)}
     </div>
   </section>
