@@ -301,7 +301,7 @@ const HOLIDAY_NEXT = {
   hanukkah: { guides: [["best-smoked-salmon", "Best smoked salmon"], ["best-cream-cheese", "Best cream cheese"], ["best-hummus", "Best hummus"]], gifts: true },
   "new-years-eve": { guides: [["best-prosecco", "Best prosecco"], ["best-frozen-appetizers", "Best frozen appetizers"], ["best-blini", "Best store-bought blini"], ["best-shrimp-cocktail", "Best shrimp cocktail"], ["best-non-alcoholic-wine", "Best non-alcoholic wine"]], print: ["new-years-eve-blini-bar", "New Year's Eve Blini Bar"] },
   "super-bowl": { guides: [["best-frozen-chicken-wings", "Best frozen wings"], ["best-frozen-meatballs", "Best frozen meatballs"], ["best-store-bought-dips", "Best store-bought dips"], ["best-queso", "Best queso"]], print: ["salami-tasting-party-kit", "Salami Tasting Party Kit"] },
-  "valentines-day": { guides: [["best-dark-chocolate", "Best dark chocolate"], ["best-strawberry-jam", "Best strawberry jam"], ["best-brie-brands", "Best brie"]] },
+  "valentines-day": { guides: [["best-chocolate-truffles", "Best chocolate truffles"], ["best-chocolate-covered-strawberries", "Best chocolate-covered strawberries"], ["best-dark-chocolate", "Best dark chocolate"], ["best-prosecco", "Best prosecco"]] },
   halloween: { guides: [["best-pretzels-for-charcuterie", "Best pretzels"], ["best-cheddar-brands", "Best cheddar"], ["best-meat-sticks", "Best meat sticks"]] },
   easter: { guides: [["best-goat-cheese-brands", "Best goat cheese"], ["best-strawberry-jam", "Best strawberry jam"], ["best-prosciutto-brands", "Best prosciutto"]] },
   "st-patricks-day": { guides: [["best-cheddar-brands", "Best cheddar"], ["best-butter-for-butter-board", "Best butter"], ["best-mustard-for-charcuterie", "Best mustard"]] }
@@ -338,7 +338,17 @@ const HUB_SHAPES = [
 const HUB_IDEAS = ["friendsgiving-charcuterie-board", "thanksgiving-pie-board", "feast-of-the-seven-fishes-board", "christmas-cookie-charcuterie-board", "hot-cocoa-board", "christmas-morning-charcuterie-board", "noche-buena-charcuterie-board", "charcuterie-board-new-years-eve", "winter-charcuterie-board", "cheese-advent-calendars-2026", "halloween-to-new-years-charcuterie-boards", "christmas-appetizers", "holiday-board"];
 // 23 Nov 2026: winter picks (cranberry sauce and hot cocoa make way for mulled wine and
 // frozen appetizers), and the three store guides say which store they are.
-const HUB_SHOP = ["best-panettone", "best-eggnog", "best-mulled-wine", "best-champagne-under-30", "best-store-bought-christmas-cookies", "best-frozen-appetizers", "best-charcuterie-gift-boxes", "best-beef-jerky", "charcuterie-gift-basket", "costco-holiday-charcuterie", "trader-joes-holiday-charcuterie-items", "aldi-holiday-charcuterie-items", "best-stilton", "best-cranberry-cheese"];
+// The holidays hub shopping row. Until 14 Dec 2026 this was a fixed winter
+// list with nothing to rotate it, so from 1 January it would still have been
+// selling panettone and mulled wine. Windows match SEASONS in best-buys.mjs.
+const HUB_SHOP_BY_MONTH = [
+  { m: [11, 12], s: ["best-panettone", "best-eggnog", "best-mulled-wine", "best-champagne-under-30", "best-store-bought-christmas-cookies", "best-frozen-appetizers", "best-charcuterie-gift-boxes", "best-beef-jerky", "charcuterie-gift-basket", "costco-holiday-charcuterie", "trader-joes-holiday-charcuterie-items", "aldi-holiday-charcuterie-items", "best-stilton", "best-cranberry-cheese"] },
+  { m: [1, 2], s: ["best-frozen-chicken-wings", "best-store-bought-dips", "best-buffalo-chicken-dip", "best-queso", "best-tortilla-chips", "best-frozen-meatballs", "best-chocolate-truffles", "best-chocolate-covered-strawberries", "best-dark-chocolate", "best-prosecco", "best-rose-under-20", "best-non-alcoholic-beer", "costco-holiday-charcuterie", "trader-joes-holiday-charcuterie-items"] },
+  { m: [3, 4, 5], s: ["best-goat-cheese-brands", "best-prosciutto-brands", "best-strawberry-jam", "best-sparkling-cider", "best-burrata", "best-fresh-mozzarella", "best-green-olives", "best-halloumi", "best-pesto", "best-marinated-artichoke-hearts"] },
+  { m: [6, 7, 8], s: ["best-soft-coolers", "best-picnic-baskets", "best-kettle-chips", "best-summer-sausage", "best-marcona-almonds", "best-rose-under-20", "best-fresh-mozzarella", "best-green-olives", "best-pita-chips", "best-smoked-almonds"] },
+  { m: [9, 10], s: ["best-beef-jerky", "best-meat-sticks", "best-pretzels-for-charcuterie", "best-cheddar-brands", "best-summer-sausage", "best-pork-rinds", "best-ranch-dip", "best-mixed-nuts", "best-kettle-chips", "best-smoked-almonds"] }
+];
+const HUB_SHOP = (HUB_SHOP_BY_MONTH.find((x) => x.m.includes(new Date().getMonth() + 1)) || { s: [] }).s;
 const SHOP_STORE = { "costco-holiday-charcuterie": "At Costco", "trader-joes-holiday-charcuterie-items": "At Trader Joe's", "aldi-holiday-charcuterie-items": "At Aldi" };
 // Lunar New Year: the date moves every year.
 const LUNAR_NEW_YEAR = ["2027-02-06", "2028-01-26", "2029-02-13"];

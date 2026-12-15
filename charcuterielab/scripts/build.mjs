@@ -2839,7 +2839,19 @@ const BLOG_PILLARS = [
 ];
 const BLOG_SHORT = { buying: "Buying guide", holidays: "Holidays", pairing: "Pairing", building: "How-to", ingredients: "Ingredients", ideas: "Board idea" };
 const BLOG_WORLD = /noche-buena|smorgasbord|halal|nduja|jamon-iberico|mezze|meze|tapas|antipasto|international|around-the-world|world-|-world|cheese-advent-calendar-australia/;
-const BLOG_SEASONAL_BUYING = ["best-frozen-appetizers", "best-mulled-wine", "best-shrimp-cocktail", "best-panettone", "best-eggnog", "best-cranberry-sauce", "best-champagne-under-30", "best-store-bought-christmas-cookies", "best-charcuterie-gift-boxes", "best-hot-cocoa-mix", "costco-holiday-charcuterie", "trader-joes-holiday-charcuterie-items", "aldi-holiday-charcuterie-items", "best-sparkling-cider", "best-stilton"];
+// Seasonal lead for the buying row. Until 14 Dec 2026 this was a single
+// hard-coded Christmas list with nothing to rotate it, so on 1 January the
+// blog still opened with panettone and eggnog. Windows match SEASONS in
+// best-buys.mjs. Resolved at build time, so a month boundary needs a deploy
+// to show - the site rebuilds on every push, which is most days.
+const BLOG_SEASONAL_BY_MONTH = [
+  { m: [11, 12], s: ["best-frozen-appetizers", "best-mulled-wine", "best-shrimp-cocktail", "best-panettone", "best-eggnog", "best-cranberry-sauce", "best-champagne-under-30", "best-store-bought-christmas-cookies", "best-charcuterie-gift-boxes", "best-hot-cocoa-mix", "costco-holiday-charcuterie", "trader-joes-holiday-charcuterie-items", "aldi-holiday-charcuterie-items", "best-sparkling-cider", "best-stilton"] },
+  { m: [1, 2], s: ["best-frozen-chicken-wings", "best-store-bought-dips", "best-buffalo-chicken-dip", "best-queso", "best-salsa", "best-tortilla-chips", "best-frozen-meatballs", "best-guacamole", "best-chocolate-truffles", "best-chocolate-covered-strawberries", "best-dark-chocolate", "best-prosecco", "best-rose-under-20", "best-non-alcoholic-beer", "best-kombucha"] },
+  { m: [3, 4, 5], s: ["best-goat-cheese-brands", "best-prosciutto-brands", "best-strawberry-jam", "best-sparkling-cider", "best-burrata", "best-fresh-mozzarella", "best-marinated-artichoke-hearts", "best-green-olives", "best-halloumi", "best-pesto"] },
+  { m: [6, 7, 8], s: ["best-soft-coolers", "best-picnic-baskets", "best-kettle-chips", "best-summer-sausage", "best-marcona-almonds", "best-smoked-almonds", "best-rose-under-20", "best-fresh-mozzarella", "best-green-olives", "best-pita-chips"] },
+  { m: [9, 10], s: ["best-beef-jerky", "best-meat-sticks", "best-pretzels-for-charcuterie", "best-cheddar-brands", "best-summer-sausage", "best-smoked-almonds", "best-pork-rinds", "best-kettle-chips", "best-ranch-dip", "best-mixed-nuts"] }
+];
+const BLOG_SEASONAL_BUYING = (BLOG_SEASONAL_BY_MONTH.find((x) => x.m.includes(new Date().getMonth() + 1)) || { s: [] }).s;
 function blogPillarOf(slug) {
   const hit = BLOG_PILLARS.find(([, , , re]) => re.test(slug));
   return hit ? hit[0] : "ingredients";
