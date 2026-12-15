@@ -43,7 +43,7 @@ export const EXPLAINER_BUYS = {
 
 const strip = (s) => s.replace(/<[^>]+>/g, "").replace(/\s+/g, " ").trim();
 const decode = (s) => s.replace(/&#x27;/g, "'").replace(/&quot;/g, '"').replace(/&amp;/g, "&");
-const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#x27;");
+export const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#x27;");
 
 function firstSentence(text, max = 120) {
   const t = decode(text);
@@ -54,7 +54,7 @@ function firstSentence(text, max = 120) {
 }
 
 // The guide's cards, in order, with only those carrying an Amazon button.
-async function guidePicks(dist, slug) {
+export async function guidePicks(dist, slug) {
   const f = join(dist, "blog", `best-${slug}`, "index.html");
   if (!existsSync(f)) return { title: "", picks: [] };
   const html = await readFile(f, "utf8");
@@ -74,7 +74,7 @@ async function guidePicks(dist, slug) {
 }
 
 // "crackers-for-charcuterie" -> "Crackers", "chilled-serving-trays" -> "Chilled serving trays"
-const topic = (slug) => { const t = slug.replace(/-(for-charcuterie-board|for-charcuterie|charcuterie-board|for-cheese-board|for-cheese|brands)$/, "").replace(/-/g, " "); return t.charAt(0).toUpperCase() + t.slice(1); };
+export const topic = (slug) => { const t = slug.replace(/-(for-charcuterie-board|for-charcuterie|charcuterie-board|for-cheese-board|for-cheese|brands)$/, "").replace(/-/g, " "); return t.charAt(0).toUpperCase() + t.slice(1); };
 
 function boxHtml(label, rows, guides) {
   const many = guides.length > 1;
