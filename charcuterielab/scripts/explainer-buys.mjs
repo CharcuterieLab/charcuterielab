@@ -38,6 +38,12 @@ export const EXPLAINER_BUYS = {
   "meat-and-cheese-tray": ["Trays and meats for a tray", "ahead", ["serving-platters", "chilled-serving-trays", "salami-brands"]],
   "wedding-charcuterie-grazing-table": ["Supplies for a grazing table", "the-timeline", ["grazing-table-supplies", "chafing-dishes-and-buffet-servers", "serving-platters"]],
   "how-much-charcuterie-per-person": ["Weigh it, then buy it", "the-budget-calculation", ["kitchen-scales", "meats-charcuterie-board", "cheese-charcuterie-board"]],
+  // Super Bowl and Valentine's posts (15 Dec 2026)
+  "super-bowl-valentines-day-party": ["What to buy for the game and the date", "one-board-for-both-the-heart", ["queso", "salami-brands", "chocolate-covered-strawberries"]],
+  "super-bowl-snack-board": ["Snack board shortcuts we'd buy", "keep-it-safe-and-fresh", ["queso", "tortilla-chips", "pretzels-for-charcuterie"]],
+  "how-much-food-super-bowl-party": ["Game-day picks that keep", "buying-for-a-crowd-without-waste", ["queso", "salami-brands", "tortilla-chips"]],
+  "galentines-charcuterie-board": ["Sweet extras for the board", "what-to-pour", ["chocolate-covered-strawberries", "store-bought-macarons", "honey-for-cheese", "fig-jam"]],
+  "valentines-dessert-board": ["Chocolate we'd put on it", "build-it-in-10-minutes", ["chocolate-truffles", "dark-chocolate", "chocolate-covered-strawberries"]],
   "blue-cheese-charcuterie-board": ["What to put next to the blue", "pairs", ["honey-for-cheese", "fig-jam", "crackers-for-charcuterie"]]
 };
 
@@ -103,8 +109,8 @@ export async function injectExplainerBuys(dist) {
     }
     // Round-robin across guides, so each guide gives its best pick first.
     const rows = [], seen = new Set();
-    // At most two picks from one guide when another guide has picks too.
-    const cap = lists.length > 1 ? 2 : 3;
+    // One pick per guide when three or more have picks, two when two do.
+    const cap = lists.length >= 3 ? 1 : lists.length === 2 ? 2 : 3;
     for (let i = 0; rows.length < 3 && lists.some((l) => l.picks[i]); i++) {
       for (const l of lists) {
         const p = l.picks[i];
