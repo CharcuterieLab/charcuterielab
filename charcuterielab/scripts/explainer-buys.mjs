@@ -38,6 +38,7 @@ export const EXPLAINER_BUYS = {
   "meat-and-cheese-tray": ["Trays and meats for a tray", "ahead", ["serving-platters", "chilled-serving-trays", "salami-brands"]],
   "wedding-charcuterie-grazing-table": ["Supplies for a grazing table", "the-timeline", ["grazing-table-supplies", "chafing-dishes-and-buffet-servers", "serving-platters"]],
   "how-much-charcuterie-per-person": ["Weigh it, then buy it", "the-budget-calculation", ["kitchen-scales", "meats-charcuterie-board", "cheese-charcuterie-board"]],
+  "mold-on-cheese": ["Keep it from molding next time", "sources", ["cheese-paper", "vacuum-sealers", "cheese-domes"]],
   // Super Bowl and Valentine's posts (15 Dec 2026)
   "super-bowl-valentines-day-party": ["What to buy for the game and the date", "one-board-for-both-the-heart", ["queso", "salami-brands", "chocolate-covered-strawberries"]],
   "super-bowl-snack-board": ["Snack board shortcuts we'd buy", "keep-it-safe-and-fresh", ["queso", "tortilla-chips", "pretzels-for-charcuterie"]],
