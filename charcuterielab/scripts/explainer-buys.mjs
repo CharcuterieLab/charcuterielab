@@ -81,7 +81,7 @@ export async function guidePicks(dist, slug) {
 }
 
 // "crackers-for-charcuterie" -> "Crackers", "chilled-serving-trays" -> "Chilled serving trays"
-export const topic = (slug) => { const t = slug.replace(/-(for-charcuterie-board|for-charcuterie|charcuterie-board|for-cheese-board|for-cheese|brands)$/, "").replace(/-/g, " "); return t.charAt(0).toUpperCase() + t.slice(1); };
+export const topic = (slug) => { const t = slug.replace(/-(for-charcuterie-board|for-charcuterie|charcuterie-board|for-cheese-board|for-cheese|brands)$/, "").replace(/-/g, " "); return (t.charAt(0).toUpperCase() + t.slice(1)).replace(/^Non alcoholic/, "Non-alcoholic"); };
 
 function boxHtml(label, rows, guides) {
   const many = guides.length > 1;

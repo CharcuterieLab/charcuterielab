@@ -3719,7 +3719,7 @@
   "family": "zero",
   "name": "Zero-Proof Pairings",
   "color": "#c08a4a",
-  "answer": "The best non-alcoholic drinks for a charcuterie board are sparkling apple cider, black or green iced tea, kombucha, tart cherry spritz and sparkling water with citrus. Bubbles, acid and tannin do what wine does.",
+  "answer": "The best non-alcoholic drinks for a charcuterie board are sparkling apple cider, non-alcoholic sparkling wine, NA beer, black or green iced tea, kombucha and sparkling water with citrus. Bubbles, acid and tannin do what wine does, so the same pairing rules apply, including for Dry January.",
   "intro": "Wine works with cheese because of acid, bubbles and tannin. Plenty of alcohol-free drinks have the same three things, so the same pairing rules apply.",
   "items": [
    {
@@ -3732,6 +3732,28 @@
      "prosciutto-di-parma"
     ],
     "why": "Acid and bubbles, like Champagne or cider, with apple fruit that loves cheddar."
+   },
+   {
+    "name": "Non-alcoholic sparkling wine",
+    "pairs": [
+     "brie",
+     "triple-creme",
+     "prosciutto-di-parma",
+     "parmigiano-reggiano",
+     "smoked-salmon"
+    ],
+    "why": "The closest thing to Champagne without the alcohol: dry, high-acid bubbles that cut through creamy cheese and salty ham. Pick a brut or dry style; sweet ones taste like soda next to cheese."
+   },
+   {
+    "name": "Non-alcoholic beer (IPA or lager)",
+    "pairs": [
+     "aged-cheddar",
+     "pepper-jack",
+     "pepperoni",
+     "soppressata",
+     "genoa-salami"
+    ],
+    "why": "Hops and malt still do their job at 0.5% or less: bitterness cuts fat, and a malty lager loves sharp cheddar and salami. The easiest swap for a game-day board."
    },
    {
     "name": "Black iced tea, unsweetened",
@@ -3834,11 +3856,25 @@
    {
     "q": "What's a good mocktail for a cheese board?",
     "a": "A tart cherry or pomegranate spritz with blue cheese, or sparkling cider with cheddar and brie."
+   },
+   {
+    "q": "Does non-alcoholic wine go with cheese?",
+    "a": "Yes, if it's dry. A brut-style non-alcoholic sparkling wine pairs like Champagne: its acid and bubbles cut through brie, triple crème and salty prosciutto. Sweet NA wines taste flat next to cheese."
    }
   ],
   "h1": "Non-alcoholic drinks for a charcuterie board",
   "qa_h2": "Non-alcoholic charcuterie drinks: quick answers",
   "qa": [
+   {
+    "q": "What should I serve with charcuterie for Dry January?",
+    "a": [
+     "Closest to wine: a dry non-alcoholic sparkling wine with brie and prosciutto ([our picks](/blog/best-non-alcoholic-wine/))",
+     "Closest to beer: an NA IPA or lager with cheddar and salami ([our picks](/blog/best-non-alcoholic-beer/))",
+     "Easiest crowd-pleaser: [sparkling apple cider](/blog/best-sparkling-cider/) with almost any board",
+     "No bottle at all: unsweetened black iced tea, whose tannin works like red wine",
+     "More ideas: [zero-proof pairings that actually work](/blog/non-alcoholic-charcuterie-pairings/)"
+    ]
+   },
    {
     "q": "What sparkling drink goes with a charcuterie board?",
     "a": [
@@ -3878,7 +3914,7 @@
     ]
    }
   ],
-  "seo_description": "The best non-alcoholic drinks for a charcuterie board: sparkling cider, iced tea, kombucha, tart cherry spritz and more, with which cheeses and meats each one suits."
+  "seo_description": "Non-alcoholic drinks for a charcuterie board, for Dry January or any night: sparkling cider, NA wine and beer, iced tea, kombucha, and which cheeses each suits."
  },
  "spirits": [
   {

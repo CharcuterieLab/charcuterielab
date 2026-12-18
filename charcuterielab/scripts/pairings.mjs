@@ -914,7 +914,7 @@ ${featured("pairs", 4).map((c) => comboCard(h, idx, art, c)).join("\n")}
     <section class="bl-section" id="faq" aria-labelledby="faq-h"><h2 id="faq-h">${(pageData.qa || []).length ? "More questions" : "Questions"}</h2>${faqHtml(h, pageData.faq)}</section>`
   });
   add("pairings/cocktails/index.html", itemPage("cocktails", idx.data.drinks.cocktails, "/pairings/cocktails/", "Cocktails for a Charcuterie Board: 8 Drinks & Pairings", "pairings-cocktails"));
-  add("pairings/zero-proof/index.html", itemPage("zero", idx.data.drinks.zero, "/pairings/zero-proof/", "Non-Alcoholic Drinks for a Charcuterie Board: 7 Picks", "pairings-zero-proof"));
+  add("pairings/zero-proof/index.html", itemPage("zero", idx.data.drinks.zero, "/pairings/zero-proof/", "Non-Alcoholic Drinks for a Charcuterie Board: 11 Picks", "pairings-zero-proof"));
 
   // "What to drink with a charcuterie board": a pick-by-situation table so the
   // page answers the question itself (8 Nov 2026).
