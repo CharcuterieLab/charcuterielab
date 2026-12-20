@@ -59,6 +59,8 @@ const DRINK_GEAR = [
   [/^\/pairings\/beer\/hard-cider\/$/, ["pretzels-for-charcuterie", "sparkling-cider"]],
   [/^\/pairings\/beer\/[^/]+\/$/, ["pretzels-for-charcuterie", "non-alcoholic-beer"]],
   [/^\/pairings\/cocktails\/$/, ["cocktail-cherries", "smoke-infusers"], "What to buy for cocktail night"],
+  // gin, tequila, rum and sake (20 Dec 2026): no gear guide fits, so food partners only
+  [/^\/pairings\/spirits\/(gin|tequila-mezcal|rum|sake)\/$/, []],
   [/^\/pairings\/spirits\/[^/]+\/$/, ["cocktail-cherries", "smoke-infusers"]]
 ];
 

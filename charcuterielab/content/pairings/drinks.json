@@ -499,8 +499,8 @@
   },
   {
    "slug": "sauvignon-blanc",
-   "seo_title": "Sauvignon Blanc Cheese Pairing: Goat Cheese Wins + 10 More",
-   "seo_description": "Sancerre or New Zealand? Which Sauvignon Blanc suits goat cheese, feta or burrata, 11 pairings ranked, the 3 cheeses that clash and the bottle to buy.",
+   "seo_title": "Best Cheese With Sauvignon Blanc: Goat Cheese & 10 More",
+   "seo_description": "Goat cheese first, then feta, burrata and prosciutto. Which cheese suits Sancerre vs New Zealand Sauvignon Blanc, 3 cheeses to skip and a $14 bottle.",
    "family": "wine",
    "name": "Sauvignon Blanc",
    "color": "#dfe6a0",
@@ -659,7 +659,7 @@
      "after": "Crottin de Chavignol is made a few miles from Sancerre, which is why goat cheese and Loire Sauvignon Blanc are the classic match."
     }
    ],
-   "updated": "2026-11-22"
+   "updated": "2026-12-20"
   },
   {
    "slug": "chardonnay",
@@ -765,7 +765,7 @@
     }
    ],
    "h1": "Chardonnay cheese pairing: oaked vs unoaked, and what to skip",
-   "seo_description": "Chardonnay cheese pairing by style: unoaked with goat cheese and Comté, oaked with brie and Camembert. Plus the charcuterie that works and 3 things to skip.",
+   "seo_description": "Oaked Chardonnay with brie and Camembert, unoaked with goat cheese and Comté. 11 ranked cheese and charcuterie matches, plus the 3 things to skip.",
    "sections": [
     {
      "id": "styles",
@@ -820,7 +820,8 @@
      ]
     }
    ],
-   "updated": "2026-11-16"
+   "updated": "2026-12-20",
+   "seo_title": "Best Cheese With Chardonnay: Brie, Comté & 9 More"
   },
   {
    "slug": "rose",
@@ -1141,7 +1142,7 @@
   },
   {
    "slug": "merlot",
-   "seo_description": "Merlot pairs with Gouda, cheddar, Gruyère and Genoa salami. When to pour Merlot instead of Cabernet, 11 ranked matches and the 3 foods that clash.",
+   "seo_description": "Merlot's best cheeses are aged Gouda, aged cheddar and Gruyère, plus Genoa salami. 11 ranked matches, 3 that clash, and when to pick it over Cabernet.",
    "family": "wine",
    "name": "Merlot",
    "color": "#6d1f33",
@@ -1296,7 +1297,8 @@
      ]
     }
    ],
-   "updated": "2026-11-22"
+   "updated": "2026-12-20",
+   "seo_title": "Best Cheese With Merlot: Gouda, Cheddar & 9 More"
   },
   {
    "slug": "malbec",
@@ -1812,8 +1814,9 @@
      "p": "\"Port wine cheese\" or \"red port cheese\" is a spreadable, cheddar-style cheese colored red and flavored with port, sold in tubs and cheese balls. It is a party spread, not a pairing. Serve it on crackers with a glass of ruby port or a fruity red. Our picks: [the best port wine cheese spreads](/blog/best-port-wine-cheese/)."
     }
    ],
-   "seo_description": "Which port with which cheese: ruby with Stilton, tawny with aged Gouda, white port with goat cheese. Serving temperatures, pour sizes and a board for 6.",
-   "updated": "2026-11-22"
+   "seo_description": "Ruby port with Stilton, tawny with aged Gouda and walnuts, white port with goat cheese. Which port suits which cheese, how to serve it, and a board for 6.",
+   "updated": "2026-12-20",
+   "seo_title": "Best Cheese With Port: Stilton, Aged Gouda & 9 More"
   },
   {
    "slug": "beaujolais",
@@ -4549,6 +4552,603 @@
     }
    ],
    "updated": "2026-11-29"
+  },
+  {
+   "slug": "gin",
+   "family": "spirits",
+   "name": "Gin",
+   "color": "#5f8f86",
+   "seo_title": "Gin and Cheese Pairing: Goat Cheese, Smoked Salmon & More",
+   "seo_description": "Gin goes best with fresh goat cheese, smoked salmon, cucumber, olives and prosciutto. What to serve with a G&T or martini, and the cheeses to skip.",
+   "h1": "Gin and cheese pairing: what to serve with a G&T or a martini",
+   "profile": {
+    "body": 2,
+    "tannin": 0,
+    "acid": 3,
+    "sweet": 1
+   },
+   "serve": "In a gin and tonic or a martini; neat gin is too strong for food",
+   "answer": "Gin goes best with fresh goat cheese, smoked salmon, cucumber, olives and prosciutto. Its juniper, citrus and herbs suit fresh, salty and briny bites more than rich, aged cheese.",
+   "intro": "Gin is a neutral spirit flavored with juniper, plus citrus peel, coriander and other botanicals. On a board it's almost always poured as a gin and tonic or a martini, so think of it like a crisp, herbal white wine: it loves fresh cheese, cured fish and anything briny, and it cuts through salty ham.",
+   "matches": [
+    {
+     "s": "fresh-chevre",
+     "why": "Tangy, fresh goat cheese with citrus and herbs: the same job Sauvignon Blanc does.",
+     "rule": "acid"
+    },
+    {
+     "s": "smoked-salmon",
+     "why": "Juniper and cured fish are a Northern European classic.",
+     "rule": "place"
+    },
+    {
+     "s": "gravlax",
+     "why": "Dill-cured salmon with a cold, herbal gin and tonic.",
+     "rule": "place"
+    },
+    {
+     "s": "cucumbers",
+     "why": "Cool and green, the garnish in half the gin and tonics poured.",
+     "rule": "acid"
+    },
+    {
+     "s": "castelvetrano-olives",
+     "why": "Buttery olives for a martini, the drink's own garnish.",
+     "rule": "salt-sweet"
+    },
+    {
+     "s": "caperberries",
+     "why": "Briny bites that echo a dirty martini.",
+     "rule": "acid"
+    },
+    {
+     "s": "prosciutto-di-parma",
+     "why": "Bubbles and bitterness in a tonic cut the sweet fat.",
+     "rule": "texture"
+    },
+    {
+     "s": "feta",
+     "why": "Salty, tangy cheese with a bright, herbal drink.",
+     "rule": "acid"
+    },
+    {
+     "s": "marcona-almonds",
+     "why": "Salty, fatty nuts are the classic bar snack with a martini.",
+     "rule": "salt-sweet"
+    },
+    {
+     "s": "grapefruit",
+     "why": "Citrus peel is a gin botanical; fresh grapefruit echoes it.",
+     "rule": "acid"
+    },
+    {
+     "s": "smoked-trout",
+     "why": "Lighter smoked fish with a lighter spirit.",
+     "rule": "place"
+    }
+   ],
+   "avoid": [
+    {
+     "s": "blue-cheese",
+     "why": "Strong blue mold flattens juniper and citrus."
+    },
+    {
+     "s": "dark-chocolate",
+     "why": "Bitter chocolate and bitter tonic clash."
+    }
+   ],
+   "swap": "No gin? A dry Sauvignon Blanc or a crisp lager plays the same role with the same foods.",
+   "holidays": [
+    "fourth-of-july",
+    "memorial-day",
+    "mothers-day"
+   ],
+   "faq": [
+    {
+     "q": "What cheese goes with gin?",
+     "a": "Fresh goat cheese, feta and other young, tangy cheeses. Gin's citrus and herbs suit fresh flavors more than aged, nutty ones."
+    },
+    {
+     "q": "What snacks go with a gin and tonic?",
+     "a": "Olives, salted almonds, cucumber, smoked salmon and potato chips. Salty, briny bites work best with the bitter tonic."
+    },
+    {
+     "q": "What do you serve with a martini?",
+     "a": "Olives, caperberries, salted Marcona almonds and smoked salmon, the classic martini bar snacks."
+    }
+   ],
+   "sections": [
+    {
+     "id": "styles",
+     "h": "Gin and cheese by style",
+     "p": "Gin styles differ in how much juniper and sweetness they show.",
+     "table": {
+      "head": [
+       "Style",
+       "What it tastes like",
+       "Best on the board",
+       "Examples"
+      ],
+      "rows": [
+       [
+        "London Dry",
+        "Dry, juniper-forward, citrus",
+        "Goat cheese, smoked salmon, olives",
+        "Tanqueray, Beefeater"
+       ],
+       [
+        "Contemporary",
+        "Lighter juniper, more floral or cucumber",
+        "Feta, cucumber, prosciutto",
+        "Hendrick's, Aviation"
+       ],
+       [
+        "Old Tom",
+        "A little sweeter and rounder",
+        "Prosciutto, Marcona almonds, mild cheddar",
+        "Hayman's Old Tom"
+       ],
+       [
+        "Sloe gin",
+        "Sweet, red, plummy liqueur",
+        "Stilton, aged cheddar",
+        "Plymouth Sloe"
+       ]
+      ]
+     }
+    }
+   ],
+   "updated": "2026-12-20"
+  },
+  {
+   "slug": "tequila-mezcal",
+   "family": "spirits",
+   "name": "Tequila & Mezcal",
+   "color": "#c9a227",
+   "seo_title": "Tequila and Cheese Pairing: Plus Mezcal, by Style",
+   "seo_description": "Tequila goes best with queso fresco, Cotija, pepper jack, chorizo, mango and pumpkin seeds. Which cheese suits blanco, reposado, añejo and smoky mezcal.",
+   "h1": "Tequila and mezcal pairing: what to put on the board",
+   "profile": {
+    "body": 3,
+    "tannin": 1,
+    "acid": 2,
+    "sweet": 1
+   },
+   "serve": "Sipped neat in ½–1 oz pours, or in a margarita or Paloma",
+   "answer": "Tequila goes best with queso fresco, Cotija, pepper jack, chorizo, mango and pumpkin seeds. Match the age: fresh cheese with blanco, aged Gouda and Manchego with añejo, smoky foods with mezcal.",
+   "intro": "Tequila is distilled from blue agave in Mexico. Blanco is unaged, peppery and green; reposado rests in oak for months; añejo for one to three years, which adds vanilla and caramel. Mezcal can be made from many agaves, and roasting the agave in earthen pits gives most of it a smoky taste. Pour small for sipping, and pair by age.",
+   "matches": [
+    {
+     "s": "queso-fresco",
+     "why": "Mild, milky fresh cheese with bright, peppery blanco.",
+     "rule": "acid"
+    },
+    {
+     "s": "cotija",
+     "why": "Salty, crumbly Mexican cheese with lime and agave.",
+     "rule": "salt-sweet"
+    },
+    {
+     "s": "pepper-jack",
+     "why": "Chili in the cheese, chili-friendly spirit.",
+     "rule": "weight"
+    },
+    {
+     "s": "chorizo",
+     "why": "Paprika and pork with reposado or smoky mezcal.",
+     "rule": "weight"
+    },
+    {
+     "s": "manchego",
+     "why": "Nutty sheep's milk cheese with oaky añejo.",
+     "rule": "weight"
+    },
+    {
+     "s": "aged-gouda",
+     "why": "Caramel cheese with caramel-and-vanilla añejo.",
+     "rule": "weight"
+    },
+    {
+     "s": "mango",
+     "why": "Sweet tropical fruit against agave's green, peppery bite.",
+     "rule": "salt-sweet"
+    },
+    {
+     "s": "pineapple",
+     "why": "Sweet and sour, the margarita and Paloma flavor on the board.",
+     "rule": "acid"
+    },
+    {
+     "s": "pumpkin-seeds",
+     "why": "Toasted pepitas are a classic Mexican snack with mezcal.",
+     "rule": "place"
+    },
+    {
+     "s": "pickled-jalapenos",
+     "why": "Heat and vinegar with a margarita.",
+     "rule": "acid"
+    },
+    {
+     "s": "jicama",
+     "why": "Cool, crunchy and watery, often served with chili and lime.",
+     "rule": "place"
+    },
+    {
+     "s": "dark-chocolate",
+     "why": "Bitter cocoa with smoky mezcal or an añejo.",
+     "rule": "weight"
+    }
+   ],
+   "avoid": [
+    {
+     "s": "brie",
+     "why": "Soft, mild bloomy rind gets lost next to agave."
+    },
+    {
+     "s": "blue-cheese",
+     "why": "Blue mold and agave's peppery bite fight."
+    }
+   ],
+   "swap": "No tequila? A cold Mexican lager does the same job with the same board.",
+   "holidays": [
+    "super-bowl",
+    "fourth-of-july",
+    "new-years-eve"
+   ],
+   "faq": [
+    {
+     "q": "What cheese goes with tequila?",
+     "a": "Queso fresco and Cotija with blanco; Manchego and aged Gouda with añejo. Pepper jack is the easy pick for a margarita crowd."
+    },
+    {
+     "q": "What food goes with mezcal?",
+     "a": "Smoky and spicy food: chorizo, toasted pumpkin seeds, orange slices with chili salt and dark chocolate."
+    },
+    {
+     "q": "Should you sip tequila with a cheese board?",
+     "a": "Reposado and añejo are good for sipping, about half an ounce to an ounce. Blanco works best in a margarita or Paloma."
+    }
+   ],
+   "sections": [
+    {
+     "id": "styles",
+     "h": "Tequila and mezcal by style",
+     "p": "The longer it rests in oak, the richer the cheese it can handle.",
+     "table": {
+      "head": [
+       "Style",
+       "What it tastes like",
+       "Best on the board",
+       "Examples"
+      ],
+      "rows": [
+       [
+        "Blanco (silver)",
+        "Unaged: peppery, green agave, citrus",
+        "Queso fresco, Cotija, mango, jícama",
+        "Espolòn Blanco, Olmeca Altos Plata"
+       ],
+       [
+        "Reposado",
+        "Rested in oak: softer, a little vanilla",
+        "Pepper jack, chorizo, pineapple",
+        "Espolòn Reposado, Cazadores Reposado"
+       ],
+       [
+        "Añejo",
+        "1 to 3 years in oak: caramel, vanilla",
+        "Aged Gouda, Manchego, dark chocolate",
+        "Don Julio Añejo"
+       ],
+       [
+        "Mezcal",
+        "Smoky, earthy, roasted agave",
+        "Chorizo, pumpkin seeds, dark chocolate, orange",
+        "Del Maguey Vida"
+       ]
+      ]
+     }
+    }
+   ],
+   "updated": "2026-12-20"
+  },
+  {
+   "slug": "rum",
+   "family": "spirits",
+   "name": "Rum",
+   "color": "#8a4b2a",
+   "seo_title": "Rum and Cheese Pairing: Aged Gouda, Chocolate & More",
+   "seo_description": "Aged rum goes best with aged Gouda, aged cheddar, Manchego, dark chocolate, pineapple and candied pecans. Which foods suit light, dark and spiced rum.",
+   "h1": "Rum and cheese pairing: what to serve with light, dark and spiced rum",
+   "profile": {
+    "body": 4,
+    "tannin": 1,
+    "acid": 1,
+    "sweet": 3
+   },
+   "serve": "Aged rum neat in ½–1 oz pours; light rum in a daiquiri or mojito",
+   "answer": "Aged rum goes best with aged Gouda, aged cheddar, Manchego, dark chocolate, pineapple and candied pecans. Its molasses, caramel and vanilla want nutty, caramel-like cheese and something sweet.",
+   "intro": "Rum is distilled from sugarcane juice or molasses. Light rum is young and clean and goes into cocktails; aged rum spends years in barrels and tastes of caramel, toffee and dried fruit, more like a bourbon or Cognac. Spiced rum adds vanilla and baking spice. For a cheese board, sip a good aged rum and pair it like you would brandy.",
+   "matches": [
+    {
+     "s": "aged-gouda",
+     "why": "Butterscotch crystals in the cheese, toffee in the glass.",
+     "rule": "weight"
+    },
+    {
+     "s": "aged-cheddar",
+     "why": "Sharp, salty cheddar against sweet molasses.",
+     "rule": "salt-sweet"
+    },
+    {
+     "s": "manchego",
+     "why": "Nutty sheep's milk cheese with Spanish-style aged rum.",
+     "rule": "weight"
+    },
+    {
+     "s": "dark-chocolate",
+     "why": "Cocoa and caramel: one of the easiest spirit pairings.",
+     "rule": "weight"
+    },
+    {
+     "s": "pineapple",
+     "why": "Tropical fruit with a Caribbean spirit, sweet with sweet.",
+     "rule": "place"
+    },
+    {
+     "s": "dried-mango",
+     "why": "Chewy tropical sweetness for a dark rum.",
+     "rule": "place"
+    },
+    {
+     "s": "candied-pecans",
+     "why": "Toasted sugar and nuts echo the barrel.",
+     "rule": "weight"
+    },
+    {
+     "s": "smoked-almonds",
+     "why": "Salt and smoke against a sweet spirit.",
+     "rule": "salt-sweet"
+    },
+    {
+     "s": "plantain-chips",
+     "why": "Salty, crunchy and Caribbean.",
+     "rule": "place"
+    },
+    {
+     "s": "honey-roasted-peanuts",
+     "why": "Sweet-salty bar snack for a rum and Coke crowd.",
+     "rule": "salt-sweet"
+    },
+    {
+     "s": "medjool-dates",
+     "why": "Caramel fruit with molasses rum.",
+     "rule": "weight"
+    }
+   ],
+   "avoid": [
+    {
+     "s": "fresh-chevre",
+     "why": "Tangy fresh goat cheese turns sour against sweet rum."
+    },
+    {
+     "s": "fresh-mozzarella",
+     "why": "Milky, delicate cheese vanishes under the sugar and alcohol."
+    }
+   ],
+   "swap": "No rum? Bourbon or Cognac takes the same cheeses and sweets.",
+   "holidays": [
+    "christmas",
+    "new-years-eve",
+    "fourth-of-july"
+   ],
+   "faq": [
+    {
+     "q": "What cheese goes with rum?",
+     "a": "Aged Gouda first, then aged cheddar and Manchego. Nutty, caramel-like aged cheeses match aged rum's toffee and vanilla."
+    },
+    {
+     "q": "What goes with dark rum?",
+     "a": "Dark chocolate, aged Gouda, candied pecans and dried tropical fruit. Rich, sweet foods for a rich, sweet spirit."
+    },
+    {
+     "q": "Does spiced rum go with cheese?",
+     "a": "Yes, with sharp cheddar or aged Gouda. Its vanilla and baking spice also suit gingersnaps and dried fruit."
+    }
+   ],
+   "sections": [
+    {
+     "id": "styles",
+     "h": "Rum and cheese by style",
+     "p": "The older the rum, the more it behaves like brandy on the board.",
+     "table": {
+      "head": [
+       "Style",
+       "What it tastes like",
+       "Best on the board",
+       "Examples"
+      ],
+      "rows": [
+       [
+        "Light (white)",
+        "Clean, grassy, a little sweet",
+        "Pineapple, plantain chips, mild cheese, in a daiquiri",
+        "Bacardi Superior, Plantation 3 Stars"
+       ],
+       [
+        "Gold and dark",
+        "Molasses, caramel, brown sugar",
+        "Aged cheddar, candied pecans, dried mango",
+        "Mount Gay Eclipse, Myers's"
+       ],
+       [
+        "Aged (sipping)",
+        "Toffee, vanilla, dried fruit, oak",
+        "Aged Gouda, Manchego, dark chocolate",
+        "Diplomático Reserva, Appleton 12"
+       ],
+       [
+        "Spiced",
+        "Vanilla, cinnamon, clove",
+        "Sharp cheddar, gingersnaps, dates",
+        "Sailor Jerry, Kraken"
+       ]
+      ]
+     }
+    }
+   ],
+   "updated": "2026-12-20"
+  },
+  {
+   "slug": "sake",
+   "family": "spirits",
+   "name": "Sake",
+   "color": "#c8b98a",
+   "seo_title": "Sake and Cheese Pairing: Brie, Parmesan & Blue Cheese",
+   "seo_description": "Sake goes best with brie, Camembert, Parmigiano-Reggiano, blue cheese, smoked salmon and rice crackers. Which sake style suits which cheese.",
+   "h1": "Sake and cheese pairing: why it works, and what to serve",
+   "profile": {
+    "body": 2,
+    "tannin": 0,
+    "acid": 2,
+    "sweet": 2
+   },
+   "serve": "Chilled for premium styles, room temperature or warm for richer ones",
+   "answer": "Sake goes best with brie, Camembert, Parmigiano-Reggiano, blue cheese, smoked salmon and rice crackers. It has no tannin and lots of umami, so creamy and savory cheeses taste rounder with it.",
+   "intro": "Sake is brewed from polished rice, more like beer than wine, and comes in at about 15% alcohol. It has almost no tannin, gentle acidity and lots of umami, which is why it gets along with salty, creamy and aged cheeses that make some red wines taste harsh. Lighter, fragrant styles suit fresh and creamy cheese; richer, rice-forward styles take aged and blue.",
+   "matches": [
+    {
+     "s": "brie",
+     "why": "Creamy bloomy rind with a smooth, rich junmai.",
+     "rule": "texture"
+    },
+    {
+     "s": "camembert",
+     "why": "Earthy and creamy, rounded by rice and umami.",
+     "rule": "texture"
+    },
+    {
+     "s": "triple-creme",
+     "why": "Butter-rich cheese with a clean, dry sake to cut it.",
+     "rule": "acid"
+    },
+    {
+     "s": "parmigiano-reggiano",
+     "why": "Umami meets umami: aged cheese and rice brew.",
+     "rule": "weight"
+    },
+    {
+     "s": "blue-cheese",
+     "why": "Cloudy nigori sake's sweetness against salty blue.",
+     "rule": "salt-sweet"
+    },
+    {
+     "s": "gorgonzola",
+     "why": "Creamy blue with a sweeter, richer sake.",
+     "rule": "salt-sweet"
+    },
+    {
+     "s": "aged-gouda",
+     "why": "Nutty, caramel cheese with an aged or rich sake.",
+     "rule": "weight"
+    },
+    {
+     "s": "smoked-salmon",
+     "why": "Fish and sake, the pairing sake was made for.",
+     "rule": "place"
+    },
+    {
+     "s": "rice-crackers",
+     "why": "Rice with rice: a light, crisp base.",
+     "rule": "place"
+    },
+    {
+     "s": "wasabi-peas",
+     "why": "Heat and crunch against a cool, clean glass.",
+     "rule": "texture"
+    },
+    {
+     "s": "fresh-chevre",
+     "why": "Young goat cheese with a light, fragrant ginjo.",
+     "rule": "acid"
+    },
+    {
+     "s": "mandarins",
+     "why": "Juicy citrus with fruity, fragrant styles.",
+     "rule": "acid"
+    }
+   ],
+   "avoid": [
+    {
+     "s": "smoked-gouda",
+     "why": "Heavy smoke mutes a delicate sake."
+    },
+    {
+     "s": "dark-chocolate",
+     "why": "Bitter cocoa overwhelms most sake."
+    }
+   ],
+   "swap": "No sake? A dry Riesling or a crisp lager handles the same umami-rich cheeses.",
+   "holidays": [
+    "new-years-eve",
+    "valentines-day"
+   ],
+   "faq": [
+    {
+     "q": "Does sake go with cheese?",
+     "a": "Yes. Sake and cheese both get flavor from lactic acid and umami, and sake has no tannin, so salty and creamy cheeses don't taste bitter with it."
+    },
+    {
+     "q": "What cheese goes with sake?",
+     "a": "Brie and Camembert with a rich junmai, Parmigiano-Reggiano and aged Gouda with aged or rich sake, and blue cheese with cloudy nigori."
+    },
+    {
+     "q": "Should sake be served cold with cheese?",
+     "a": "Light, fragrant ginjo and daiginjo are best chilled. Richer junmai can be served at room temperature or gently warm, which suits creamy cheese."
+    }
+   ],
+   "sections": [
+    {
+     "id": "styles",
+     "h": "Sake and cheese by style",
+     "p": "Lighter, fragrant styles want fresh cheese; richer styles want aged and blue.",
+     "table": {
+      "head": [
+       "Style",
+       "What it tastes like",
+       "Best on the board",
+       "Serve"
+      ],
+      "rows": [
+       [
+        "Ginjo / daiginjo",
+        "Light, fragrant, fruity, delicate",
+        "Fresh goat cheese, smoked salmon, mandarins",
+        "Chilled"
+       ],
+       [
+        "Junmai",
+        "Fuller, ricey, savory, more acid",
+        "Brie, Camembert, Parmigiano-Reggiano",
+        "Cool or room temperature"
+       ],
+       [
+        "Nigori",
+        "Cloudy, sweet, creamy",
+        "Blue cheese, Gorgonzola, spicy crackers",
+        "Chilled, shaken"
+       ],
+       [
+        "Koshu (aged)",
+        "Amber, nutty, sherry-like",
+        "Aged Gouda, blue cheese, nuts",
+        "Room temperature"
+       ]
+      ]
+     }
+    }
+   ],
+   "updated": "2026-12-20"
   }
  ]
 }
