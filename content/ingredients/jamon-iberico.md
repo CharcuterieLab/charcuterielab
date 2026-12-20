@@ -7,13 +7,13 @@ board_role: "The luxury ham"
 role_group: "Dry-cured ham"
 excerpt: "Black-hoofed Iberian pigs fattened on acorns, cured for years. The fat is unsaturated enough to melt on your hand — that's what you're paying for."
 date: 2026-09-07
-updated: 2026-09-07
+updated: 2026-12-20
 price_tier: "$$$"
 serving_per_person: "1 oz"
 prep_time: "30 min to temper"
 allergens: []
 tags: ["cured meat", "spanish", "luxury", "ham"]
-pairs_with: ["jamon-serrano", "lomo", "manchego", "olive-oil-crackers", "idiazabal", "marcona-almonds"]
+pairs_with: ["jamon-serrano", "lomo", "manchego", "olive-oil-crackers", "idiazabal", "marcona-almonds", "manzanilla-olives"]
 avoid_with: ["everything-crackers", "smoked-cheese", "blue-cheese"]
 faq: "[{"question": "Why is jamón ibérico so expensive?", "answer": "A distinct slow-growing breed, free-range acorn feeding, and three to four years of curing. The best hams take longer to make than most wine."}, {"question": "What does *bellota* mean?", "answer": "Acorn. It means the pig was finished on acorns during the autumn montanera, which is what produces the melting fat."}, {"question": "How do I know it's real?", "answer": "Rest a slice on your palm. Genuine bellota fat goes glossy and starts to melt within seconds."}, {"question": "How much per person?", "answer": "About 1 oz. It's the richest and most expensive item you'll serve."}, {"question": "What should I serve with it?", "answer": "Ideally nothing. If you must, Manchego, Marcona almonds and a dry sherry."}]"
 ---
@@ -48,6 +48,7 @@ seconds — that's the single best test of whether you have the real thing.
 | **Nothing** | Genuinely the correct answer. Room temperature, on its own, first. |
 | **Manchego** | If you add one thing. Nutty sheep's milk beside nutty pork. |
 | **Marcona almonds** | Both taste of oleic-rich fat. Direct echo. |
+| **Manzanilla olives** | The Spanish bar snack. Brine between slices, without hiding the ham. |
 | **Pan con tomate** | Bread rubbed with tomato and oil. The Spanish service. |
 | **Fino or Manzanilla sherry** | The classic pairing — dry, saline, and it cuts the fat. |
 | **Cava** | Bubbles against melting fat. |

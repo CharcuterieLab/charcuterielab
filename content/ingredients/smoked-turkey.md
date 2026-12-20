@@ -7,13 +7,13 @@ board_role: "Lean deli roll-up"
 role_group: "Cooked sausage & deli"
 excerpt: "Deli smoked turkey breast: lean, mild and the meat for guests who skip pork. Roll it, fold it or wrap it around cheese, and it fills a board for very little money."
 date: 2026-11-02
-updated: 2026-11-02
+updated: 2026-12-20
 price_tier: "$"
 serving_per_person: "1.5 oz"
 prep_time: "10 minutes"
 allergens: []
 tags: ["cured meat", "american", "budget", "crowd-pleaser", "smoked", "holiday"]
-pairs_with: ["cranberry-sauce", "baby-swiss", "havarti", "honey-mustard", "apples", "pepper-jelly"]
+pairs_with: ["cranberry-sauce", "baby-swiss", "havarti", "honey-mustard", "apples", "pepper-jelly", "butter-crackers", "dill-pickles"]
 avoid_with: ["strong-cured-meat"]
 faq: "[{"question": "Can you put turkey on a charcuterie board?", "answer": "Yes. Deli smoked turkey is a lean, mild option and the go-to meat when some guests don't eat pork."}, {"question": "How do you serve deli turkey on a board?", "answer": "Fold slices into quarters, roll them into tubes, or roll them around a stick of cheese. Ask for slices a little thicker than sandwich-thin."}, {"question": "How long can deli turkey sit out?", "answer": "No more than 2 hours at room temperature, or 1 hour above 90°F. Put out half and refill from the fridge."}, {"question": "What goes with smoked turkey on a board?", "answer": "Cranberry sauce, baby Swiss, havarti, honey mustard and apples. Think Thanksgiving sandwich."}, {"question": "Is smoked turkey gluten-free?", "answer": "Most plain deli turkey is, but some brands use wheat-based binders or glazes. Read the label."}]"
 ---
@@ -52,6 +52,8 @@ roast.
 | **Honey mustard** | Sweet heat on a mild bite. |
 | **Apples** | Crisp, juicy and tart. |
 | **Pepper jelly** | Sweet heat for a party twist. |
+| **Butter crackers** | A soft, rich cracker for rolled slices. |
+| **Dill pickles** | Sour crunch that wakes up a mild, lean meat. |
 | **Pinot noir, Beaujolais or a dry cider** | Light, fruity drinks for light meat. |
 
 **Skip it with:** strong cured meats like 'nduja or spicy soppressata on

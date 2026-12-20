@@ -7,13 +7,13 @@ board_role: "Sweet Chinese sausage"
 role_group: "Cooked sausage & deli"
 excerpt: "Chinese cured sausage: sweet, savory and glossy with fat. Steam or sear it, slice it on the bias, and it's the star of a fusion board."
 date: 2026-10-13
-updated: 2026-10-13
+updated: 2026-12-20
 price_tier: "$"
 serving_per_person: "1 oz"
 prep_time: "15 minutes to cook"
 allergens: ["soy"]
 tags: ["cured meat", "fusion", "unique", "warm", "budget"]
-pairs_with: ["rice-crackers", "kimchi", "chili-oil", "pickled-red-onions", "mandarins"]
+pairs_with: ["rice-crackers", "kimchi", "chili-oil", "pickled-red-onions", "mandarins", "pineapple", "cucumbers"]
 avoid_with: ["delicate-fresh-cheese", "fig-jam"]
 faq: "[{"question": "Can you eat lap cheong without cooking it?", "answer": "No. It's cured and dried but meant to be cooked. Steam it for about 15 minutes or slice and pan-fry it before serving."}, {"question": "Why is it sweet?", "answer": "The recipe uses sugar, soy sauce and usually rose wine. The sugar caramelizes when you cook it."}, {"question": "Where do I buy it?", "answer": "Asian markets like H Mart and 99 Ranch, and Costco often sells Kam Yen Jan in a two-pack. It keeps for weeks unopened."}, {"question": "Is it gluten-free?", "answer": "Usually not. Most brands use soy sauce made with wheat. Check the label."}, {"question": "What's the difference between lap cheong and pepperoni?", "answer": "Both are cured, but lap cheong is sweet and is cooked before eating. Pepperoni is spicy and ready to eat."}]"
 ---
@@ -51,6 +51,8 @@ the brain is wired to like, which is why it disappears so fast.
 | **Chili crisp or chili oil** | Heat and crunch against sweet, caramelized meat. |
 | **Pickled red onions** | Vinegar resets the palate between rich slices. |
 | **Mandarins** | Juicy citrus acid, and a nod to Lunar New Year boards. |
+| **Pineapple** | Sweet-sour juice against sweet pork fat, the fried-rice pairing. |
+| **Cucumbers** | Cool, crisp and watery between rich, warm slices. |
 | **Riesling, a crisp lager or jasmine tea** | Off-dry wine and cold beer both handle sweet and salty. |
 
 **Skip it with:** fig jam and other very sweet spreads. Lap cheong is
