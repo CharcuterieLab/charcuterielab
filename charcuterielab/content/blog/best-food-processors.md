@@ -16,7 +16,7 @@ tags: "["best food processor", "cuisinart custom 14", "best mini food processor"
 > **Quick Answer:** Best overall: **Cuisinart Custom 14-Cup** (America's Test Kitchen, Wirecutter and CNN Underscored's winner). Best value: **Cuisinart Pro Custom 11** (ATK's Best Buy). Best small: **Cuisinart Elite 4-Cup Chopper/Grinder** (ATK's favorite small model). Budget mini: **KitchenAid 3.5 Cup Food Chopper**.
 
 :::html
-<div class="sk-top"><p class="sk-top-label">Our top picks</p><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best overall</p><a class="sk-top-name" href="#pick-1">Cuisinart Custom 14-Cup Food Processor</a><p class="sk-top-line">ATK, Wirecutter and CNN Underscored&#x27;s winner</p></div><div class="sk-top-buy"><span class="sk-price">Price varies</span><a class="button sk-buy-sm" href="https://www.walmart.com/search?q=cuisinart+custom+14+cup+food+processor" target="_blank" rel="noopener">Search Walmart</a></div></div><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best value</p><a class="sk-top-name" href="#pick-2">Cuisinart Pro Custom 11 Food Processor</a><p class="sk-top-line">ATK&#x27;s Best Buy</p></div><div class="sk-top-buy"><span class="sk-price">Price varies</span><a class="button sk-buy-sm" href="https://www.walmart.com/search?q=cuisinart+pro+custom+11+food+processor" target="_blank" rel="noopener">Search Walmart</a></div></div><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best with accessories</p><a class="sk-top-name" href="#pick-3">Breville Sous Chef 16</a><p class="sk-top-line">ATK&#x27;s pick for a larger model</p></div><div class="sk-top-buy"><span class="sk-price">Splurge</span><a class="button sk-buy-sm" href="https://www.breville.com/" target="_blank" rel="noopener">See Breville</a></div></div><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Runner-up</p><a class="sk-top-name" href="#pick-4">Breville Sous Chef 12</a><p class="sk-top-line">CNN Underscored&#x27;s runner-up</p></div><div class="sk-top-buy"><span class="sk-price">Splurge</span><a class="button sk-buy-sm" href="https://www.breville.com/" target="_blank" rel="noopener">See Breville</a></div></div></div>
+<div class="sk-top"><p class="sk-top-label">Our top picks</p><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best overall</p><a class="sk-top-name" href="#pick-1">Cuisinart Custom 14-Cup Food Processor</a><p class="sk-top-line">ATK, Wirecutter and CNN Underscored&#x27;s winner</p></div><div class="sk-top-buy"><span class="sk-price">Price varies</span><a class="button sk-buy-sm" href="https://www.amazon.com/dp/B01AXM4WV2" target="_blank" rel="noopener">Check price on Amazon</a></div></div><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best value</p><a class="sk-top-name" href="#pick-2">Cuisinart Pro Custom 11 Food Processor</a><p class="sk-top-line">ATK&#x27;s Best Buy</p></div><div class="sk-top-buy"><span class="sk-price">Price varies</span><a class="button sk-buy-sm" href="https://www.amazon.com/dp/B01AXM4VPY" target="_blank" rel="noopener">Check price on Amazon</a></div></div><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best with accessories</p><a class="sk-top-name" href="#pick-3">Breville Sous Chef 16</a><p class="sk-top-line">ATK&#x27;s pick for a larger model</p></div><div class="sk-top-buy"><span class="sk-price">Splurge</span><a class="button sk-buy-sm" href="https://www.amazon.com/dp/B0CDM1FZBX" target="_blank" rel="noopener">Check price on Amazon</a></div></div><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Runner-up</p><a class="sk-top-name" href="#pick-4">Breville Sous Chef 12</a><p class="sk-top-line">CNN Underscored&#x27;s runner-up</p></div><div class="sk-top-buy"><span class="sk-price">Splurge</span><a class="button sk-buy-sm" href="https://www.amazon.com/dp/B0HK4K2BKJ" target="_blank" rel="noopener">Check price on Amazon</a></div></div></div>
 <nav class="sk-jump" aria-label="On this page"><a href="#picks">All 6 picks</a><a href="#how-to-choose">Tips</a><a href="#food-processor-questions">FAQ</a></nav>
 :::
 
@@ -31,7 +31,7 @@ Homemade hummus, pesto, olive tapenade, whipped feta and pimento cheese all star
 <dl class="sk-facts"><div><dt>Bowl</dt><dd>14 cups</dd></div><div><dt>Controls</dt><dd>On, off, pulse</dd></div><div><dt>Picked by</dt><dd>ATK, Wirecutter, CNN Underscored</dd></div></dl>
 <p class="sk-why"><strong>Why it's here:</strong> ATK calls it powerful, precise and compact for its large capacity at a moderate price. Wirecutter still picks it after nearly four years of long-term testing, and CNN Underscored found it matched or beat everything else.</p>
 <p class="sk-mind"><strong>Watch out:</strong> No-frills; extra blades are sold separately.</p>
-<div class="sk-actions"><a class="button primary sk-buy" href="https://www.walmart.com/search?q=cuisinart+custom+14+cup+food+processor" target="_blank" rel="noopener">Search Walmart</a></div>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B01AXM4WV2" target="_blank" rel="noopener">Check price on Amazon</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p><a href="https://www.cooksillustrated.com/equipment_reviews/1649-food-processors" target="_blank" rel="noopener">America&#x27;s Test Kitchen: the best food processors</a>; <a href="https://www.engadget.com/best-food-processor-160000622.html" target="_blank" rel="noopener">Wirecutter (via Engadget): the best food processor</a>; <a href="https://www.cnn.com/cnn-underscored/reviews/best-food-processor" target="_blank" rel="noopener">CNN Underscored: the best food processors, tested</a>.</p></details>
 </article>
 <article class="sk-card" id="pick-2">
@@ -39,7 +39,7 @@ Homemade hummus, pesto, olive tapenade, whipped feta and pimento cheese all star
 <dl class="sk-facts"><div><dt>Bowl</dt><dd>11 cups</dd></div><div><dt>Picked by</dt><dd>America&#x27;s Test Kitchen</dd></div><div><dt>Best for</dt><dd>Smaller kitchens</dd></div></dl>
 <p class="sk-why"><strong>Why it's here:</strong> ATK&#x27;s Best Buy: the slightly smaller sibling of its winner, with the same responsive pulse for chunky dips.</p>
 <p class="sk-mind"><strong>Watch out:</strong> Smaller bowl for doubled recipes.</p>
-<div class="sk-actions"><a class="button primary sk-buy" href="https://www.walmart.com/search?q=cuisinart+pro+custom+11+food+processor" target="_blank" rel="noopener">Search Walmart</a></div>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B01AXM4VPY" target="_blank" rel="noopener">Check price on Amazon</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p><a href="https://www.cooksillustrated.com/equipment_reviews/1649-food-processors" target="_blank" rel="noopener">America&#x27;s Test Kitchen: the best food processors</a>.</p></details>
 </article>
 <article class="sk-card" id="pick-3">
@@ -47,7 +47,7 @@ Homemade hummus, pesto, olive tapenade, whipped feta and pimento cheese all star
 <dl class="sk-facts"><div><dt>Bowl</dt><dd>16 cups plus a small bowl</dd></div><div><dt>Picked by</dt><dd>America&#x27;s Test Kitchen</dd></div><div><dt>Best for</dt><dd>Big batches, slicing</dd></div></dl>
 <p class="sk-why"><strong>Why it's here:</strong> When ATK retested in 2024, it added the Breville Sous Chef 16 as its recommendation for a bigger machine with more accessories.</p>
 <p class="sk-mind"><strong>Watch out:</strong> Expensive and takes counter space.</p>
-<div class="sk-actions"><a class="button primary sk-buy" href="https://www.breville.com/" target="_blank" rel="noopener">See Breville</a></div>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B0CDM1FZBX" target="_blank" rel="noopener">Check price on Amazon</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p><a href="https://www.cooksillustrated.com/equipment_reviews/1649-food-processors" target="_blank" rel="noopener">America&#x27;s Test Kitchen: the best food processors</a>.</p></details>
 </article>
 <article class="sk-card" id="pick-4">
@@ -55,7 +55,7 @@ Homemade hummus, pesto, olive tapenade, whipped feta and pimento cheese all star
 <dl class="sk-facts"><div><dt>Bowl</dt><dd>12 cups</dd></div><div><dt>Picked by</dt><dd>CNN Underscored</dd></div><div><dt>Best for</dt><dd>A premium mid-size</dd></div></dl>
 <p class="sk-why"><strong>Why it's here:</strong> CNN Underscored&#x27;s runner-up: pricier than its winner but still a standout.</p>
 <p class="sk-mind"><strong>Watch out:</strong> Costs more than the Cuisinart.</p>
-<div class="sk-actions"><a class="button primary sk-buy" href="https://www.breville.com/" target="_blank" rel="noopener">See Breville</a></div>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B0HK4K2BKJ" target="_blank" rel="noopener">Check price on Amazon</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p><a href="https://www.cnn.com/cnn-underscored/reviews/best-food-processor" target="_blank" rel="noopener">CNN Underscored: the best food processors, tested</a>.</p></details>
 </article>
 <article class="sk-card" id="pick-5">
@@ -71,7 +71,7 @@ Homemade hummus, pesto, olive tapenade, whipped feta and pimento cheese all star
 <dl class="sk-facts"><div><dt>Bowl</dt><dd>3.5 cups</dd></div><div><dt>Picked by</dt><dd>ATK, CNN Underscored</dd></div><div><dt>Best for</dt><dd>Pesto, small dips</dd></div></dl>
 <p class="sk-why"><strong>Why it's here:</strong> ATK&#x27;s Best Buy small processor is durable and works fast without overprocessing; CNN Underscored named it its best mini.</p>
 <p class="sk-mind"><strong>Watch out:</strong> Small capacity.</p>
-<div class="sk-actions"><a class="button primary sk-buy" href="https://www.walmart.com/search?q=kitchenaid+3.5+cup+food+chopper" target="_blank" rel="noopener">Search Walmart</a></div>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B01LZIHVTC" target="_blank" rel="noopener">Check price on Amazon</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p><a href="https://www.americastestkitchen.com/equipment_reviews/1337-nutcrackers" target="_blank" rel="noopener">America&#x27;s Test Kitchen: the best small food processors</a>; <a href="https://www.cnn.com/cnn-underscored/reviews/best-food-processor" target="_blank" rel="noopener">CNN Underscored: the best food processors, tested</a>.</p></details>
 </article>
 </div>

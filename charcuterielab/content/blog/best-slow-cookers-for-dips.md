@@ -16,7 +16,7 @@ tags: "["best mini slow cooker", "slow cooker for queso", "small crock pot for d
 > **Quick Answer:** Best overall: **Winnerbella 1.5-Quart Slow Cooker** (America's Test Kitchen's winner: queso stayed liquid for 2 hours). Best for dips: **KOOC 2-Quart** (Food Network). Best for a buffet: **Amazon Basics Triple Slow Cooker Server**. Best value: **Beautiful by Drew 2-Quart set**.
 
 :::html
-<div class="sk-top"><p class="sk-top-label">Our top picks</p><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best overall</p><a class="sk-top-name" href="#pick-1">Winnerbella 1.5-Quart Slow Cooker</a><p class="sk-top-line">ATK&#x27;s mini slow cooker winner</p></div><div class="sk-top-buy"><span class="sk-price">About $17 to $20</span><a class="button sk-buy-sm" href="https://www.walmart.com/search?q=winnerbella+1.5+quart+slow+cooker" target="_blank" rel="noopener">Search Walmart</a></div></div><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best known brand</p><a class="sk-top-name" href="#pick-2">Crock-Pot 2-Quart Classic Slow Cooker</a><p class="sk-top-line">ATK recommended</p></div><div class="sk-top-buy"><span class="sk-price">Price varies</span><a class="button sk-buy-sm" href="https://www.walmart.com/search?q=crock+pot+2+quart+classic+slow+cooker" target="_blank" rel="noopener">Search Walmart</a></div></div><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best for dips</p><a class="sk-top-name" href="#pick-3">KOOC 2-Quart Small Slow Cooker</a><p class="sk-top-line">Food Network&#x27;s best for dips</p></div><div class="sk-top-buy"><span class="sk-price">About $30</span><a class="button sk-buy-sm" href="https://www.walmart.com/search?q=kooc+2+quart+small+slow+cooker" target="_blank" rel="noopener">Search Walmart</a></div></div><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best for a buffet</p><a class="sk-top-name" href="#pick-4">Amazon Basics Triple Slow Cooker Server</a><p class="sk-top-line">Food Network&#x27;s best buffet-style</p></div><div class="sk-top-buy"><span class="sk-price">About $72</span><a class="button sk-buy-sm" href="https://www.walmart.com/search?q=triple+slow+cooker+buffet+server" target="_blank" rel="noopener">Search Walmart</a></div></div></div>
+<div class="sk-top"><p class="sk-top-label">Our top picks</p><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best overall</p><a class="sk-top-name" href="#pick-1">Winnerbella 1.5-Quart Slow Cooker</a><p class="sk-top-line">ATK&#x27;s mini slow cooker winner</p></div><div class="sk-top-buy"><span class="sk-price">About $17 to $20</span><a class="button sk-buy-sm" href="https://www.amazon.com/dp/B0CZPFSVM9" target="_blank" rel="noopener">Check price on Amazon</a></div></div><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best known brand</p><a class="sk-top-name" href="#pick-2">Crock-Pot 2-Quart Classic Slow Cooker</a><p class="sk-top-line">ATK recommended</p></div><div class="sk-top-buy"><span class="sk-price">Price varies</span><a class="button sk-buy-sm" href="https://www.amazon.com/dp/B004P2LEE0" target="_blank" rel="noopener">Check price on Amazon</a></div></div><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best for dips</p><a class="sk-top-name" href="#pick-3">KOOC 2-Quart Small Slow Cooker</a><p class="sk-top-line">Food Network&#x27;s best for dips</p></div><div class="sk-top-buy"><span class="sk-price">About $30</span><a class="button sk-buy-sm" href="https://www.amazon.com/dp/B0969TXFLY" target="_blank" rel="noopener">Check price on Amazon</a></div></div><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best for a buffet</p><a class="sk-top-name" href="#pick-4">Amazon Basics Triple Slow Cooker Server</a><p class="sk-top-line">Food Network&#x27;s best buffet-style</p></div><div class="sk-top-buy"><span class="sk-price">About $72</span><a class="button sk-buy-sm" href="https://www.amazon.com/dp/B0F7988YRR" target="_blank" rel="noopener">Check price on Amazon</a></div></div></div>
 <nav class="sk-jump" aria-label="On this page"><a href="#picks">All 6 picks</a><a href="#how-to-choose">Tips</a><a href="#slow-cooker-questions">FAQ</a></nav>
 :::
 
@@ -31,7 +31,7 @@ A warm dip is gone in an hour; a cold one sits there. A 1.5- to 2.5-quart slow c
 <dl class="sk-facts"><div><dt>Size</dt><dd>1.5 quarts</dd></div><div><dt>Settings</dt><dd>Warm, low, high</dd></div><div><dt>Picked by</dt><dd>America&#x27;s Test Kitchen</dd></div></dl>
 <p class="sk-why"><strong>Why it's here:</strong> ATK&#x27;s winner kept every dip it made in its ideal state: queso stayed perfectly liquid without breaking for 2 hours. A bright light shows it&#x27;s on.</p>
 <p class="sk-mind"><strong>Watch out:</strong> Small dial labels, per ATK.</p>
-<div class="sk-actions"><a class="button primary sk-buy" href="https://www.walmart.com/search?q=winnerbella+1.5+quart+slow+cooker" target="_blank" rel="noopener">Search Walmart</a></div>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B0CZPFSVM9" target="_blank" rel="noopener">Check price on Amazon</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p><a href="https://www.americastestkitchen.com/equipment-reviews/1751-mini-slow-cookers" target="_blank" rel="noopener">America&#x27;s Test Kitchen: the best mini slow cookers</a>.</p></details>
 </article>
 <article class="sk-card" id="pick-2">
@@ -39,7 +39,7 @@ A warm dip is gone in an hour; a cold one sits there. A 1.5- to 2.5-quart slow c
 <dl class="sk-facts"><div><dt>Size</dt><dd>2 quarts</dd></div><div><dt>Picked by</dt><dd>America&#x27;s Test Kitchen</dd></div><div><dt>Best for</dt><dd>Dips and meatballs</dd></div></dl>
 <p class="sk-why"><strong>Why it's here:</strong> Recommended by ATK: a little more room than the winner for meatballs or a double batch of dip.</p>
 <p class="sk-mind"><strong>Watch out:</strong> Basic manual controls.</p>
-<div class="sk-actions"><a class="button primary sk-buy" href="https://www.walmart.com/search?q=crock+pot+2+quart+classic+slow+cooker" target="_blank" rel="noopener">Search Walmart</a></div>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B004P2LEE0" target="_blank" rel="noopener">Check price on Amazon</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p><a href="https://www.americastestkitchen.com/equipment-reviews/1751-mini-slow-cookers" target="_blank" rel="noopener">America&#x27;s Test Kitchen: the best mini slow cookers</a>.</p></details>
 </article>
 <article class="sk-card" id="pick-3">
@@ -47,7 +47,7 @@ A warm dip is gone in an hour; a cold one sits there. A 1.5- to 2.5-quart slow c
 <dl class="sk-facts"><div><dt>Size</dt><dd>2 quarts</dd></div><div><dt>Picked by</dt><dd>Food Network, 2026</dd></div><div><dt>Best for</dt><dd>Queso</dd></div></dl>
 <p class="sk-why"><strong>Why it's here:</strong> Food Network made more than 50 cups of queso across 15 mini slow cookers and named this its best for dips.</p>
 <p class="sk-mind"><strong>Watch out:</strong> Lesser-known brand.</p>
-<div class="sk-actions"><a class="button primary sk-buy" href="https://www.walmart.com/search?q=kooc+2+quart+small+slow+cooker" target="_blank" rel="noopener">Search Walmart</a></div>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B0969TXFLY" target="_blank" rel="noopener">Check price on Amazon</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p><a href="https://www.foodnetwork.com/how-to/packages/shopping/product-reviews/best-mini-slow-cookers" target="_blank" rel="noopener">Food Network: the best mini slow cookers of 2026, tested</a>.</p></details>
 </article>
 <article class="sk-card" id="pick-4">
@@ -55,7 +55,7 @@ A warm dip is gone in an hour; a cold one sits there. A 1.5- to 2.5-quart slow c
 <dl class="sk-facts"><div><dt>Size</dt><dd>Three 2.5-quart crocks</dd></div><div><dt>Picked by</dt><dd>Food Network</dd></div><div><dt>Best for</dt><dd>Queso, meatballs and spinach dip at once</dd></div></dl>
 <p class="sk-why"><strong>Why it's here:</strong> Three crocks in one base: Food Network&#x27;s best buffet-style pick for a game-day dip lineup.</p>
 <p class="sk-mind"><strong>Watch out:</strong> Takes a lot of table space.</p>
-<div class="sk-actions"><a class="button primary sk-buy" href="https://www.walmart.com/search?q=triple+slow+cooker+buffet+server" target="_blank" rel="noopener">Search Walmart</a></div>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B0F7988YRR" target="_blank" rel="noopener">Check price on Amazon</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p><a href="https://www.foodnetwork.com/how-to/packages/shopping/product-reviews/best-mini-slow-cookers" target="_blank" rel="noopener">Food Network: the best mini slow cookers of 2026, tested</a>.</p></details>
 </article>
 <article class="sk-card" id="pick-5">
@@ -63,7 +63,7 @@ A warm dip is gone in an hour; a cold one sits there. A 1.5- to 2.5-quart slow c
 <dl class="sk-facts"><div><dt>Size</dt><dd>2.5 quarts, shallow</dd></div><div><dt>Picked by</dt><dd>Food Network</dd></div><div><dt>Best for</dt><dd>Taking a dip to a party</dd></div></dl>
 <p class="sk-why"><strong>Why it's here:</strong> Food Network&#x27;s best for potlucks: the wide, shallow shape suits dips and is easy to carry.</p>
 <p class="sk-mind"><strong>Watch out:</strong> Pricier than the basic crocks.</p>
-<div class="sk-actions"><a class="button primary sk-buy" href="https://www.walmart.com/search?q=crock+pot+2.5+quart+casserole+slow+cooker" target="_blank" rel="noopener">Search Walmart</a></div>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B012CP15H2" target="_blank" rel="noopener">Check price on Amazon</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p><a href="https://www.foodnetwork.com/how-to/packages/shopping/product-reviews/best-mini-slow-cookers" target="_blank" rel="noopener">Food Network: the best mini slow cookers of 2026, tested</a>.</p></details>
 </article>
 <article class="sk-card" id="pick-6">

@@ -16,7 +16,7 @@ tags: "["best carving knife", "best slicing knife", "ham slicing knife", "victor
 > **Quick Answer:** Best overall: **Victorinox Swiss Army Fibrox 12" Granton Edge Slicing/Carving Knife** (America's Test Kitchen's longtime winner). Best budget: **Mercer Culinary Genesis 10" Carving Knife**. Best set: **Wüsthof Classic Carving Set**. Best electric: **Black + Decker ComfortGrip 9"** (ATK's winner).
 
 :::html
-<div class="sk-top"><p class="sk-top-label">Our top picks</p><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best overall</p><a class="sk-top-name" href="#pick-1">Victorinox Swiss Army Fibrox 12&quot; Granton Edge Slicing/Carving Knife</a><p class="sk-top-line">ATK&#x27;s longtime winner</p></div><div class="sk-top-buy"><span class="sk-price">Price varies</span><a class="button sk-buy-sm" href="https://www.walmart.com/search?q=victorinox+fibrox+12+granton+slicing+knife" target="_blank" rel="noopener">Search Walmart</a></div></div><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best budget</p><a class="sk-top-name" href="#pick-2">Mercer Culinary Genesis 10&quot; Carving Knife</a><p class="sk-top-line">BestReviews&#x27; best bang for the buck</p></div><div class="sk-top-buy"><span class="sk-price">Price varies</span><a class="button sk-buy-sm" href="https://www.walmart.com/search?q=mercer+genesis+10+inch+carving+knife" target="_blank" rel="noopener">Search Walmart</a></div></div><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best premium</p><a class="sk-top-name" href="#pick-3">Wüsthof Classic 9&quot; Hollow Edge Carving Knife</a><p class="sk-top-line">Yahoo Life&#x27;s best carving knife overall</p></div><div class="sk-top-buy"><span class="sk-price">Price varies</span><a class="button sk-buy-sm" href="https://www.wusthof.com/" target="_blank" rel="noopener">See Wüsthof</a></div></div><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best set</p><a class="sk-top-name" href="#pick-4">Wüsthof Classic Carving Set</a><p class="sk-top-line">BestReviews&#x27; best of the best</p></div><div class="sk-top-buy"><span class="sk-price">Splurge</span><a class="button sk-buy-sm" href="https://www.wusthof.com/" target="_blank" rel="noopener">See Wüsthof</a></div></div></div>
+<div class="sk-top"><p class="sk-top-label">Our top picks</p><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best overall</p><a class="sk-top-name" href="#pick-1">Victorinox Swiss Army Fibrox 12&quot; Granton Edge Slicing/Carving Knife</a><p class="sk-top-line">ATK&#x27;s longtime winner</p></div><div class="sk-top-buy"><span class="sk-price">Price varies</span><a class="button sk-buy-sm" href="https://www.amazon.com/dp/B0000CFDB9" target="_blank" rel="noopener">Check price on Amazon</a></div></div><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best budget</p><a class="sk-top-name" href="#pick-2">Mercer Culinary Genesis 10&quot; Carving Knife</a><p class="sk-top-line">BestReviews&#x27; best bang for the buck</p></div><div class="sk-top-buy"><span class="sk-price">Price varies</span><a class="button sk-buy-sm" href="https://www.amazon.com/dp/B000OOLD62" target="_blank" rel="noopener">Check price on Amazon</a></div></div><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best premium</p><a class="sk-top-name" href="#pick-3">Wüsthof Classic 9&quot; Hollow Edge Carving Knife</a><p class="sk-top-line">Yahoo Life&#x27;s best carving knife overall</p></div><div class="sk-top-buy"><span class="sk-price">Price varies</span><a class="button sk-buy-sm" href="https://www.amazon.com/dp/B085V653K6" target="_blank" rel="noopener">Check price on Amazon</a></div></div><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best set</p><a class="sk-top-name" href="#pick-4">Wüsthof Classic Carving Set</a><p class="sk-top-line">BestReviews&#x27; best of the best</p></div><div class="sk-top-buy"><span class="sk-price">Splurge</span><a class="button sk-buy-sm" href="https://www.amazon.com/dp/B002CZOSJU" target="_blank" rel="noopener">Check price on Amazon</a></div></div></div>
 <nav class="sk-jump" aria-label="On this page"><a href="#picks">All 6 picks</a><a href="#how-to-choose">Tips</a><a href="#carving-knife-questions">FAQ</a></nav>
 :::
 
@@ -31,7 +31,7 @@ A long, thin slicing knife turns a spiral ham, a roast or a whole soppressata in
 <dl class="sk-facts"><div><dt>Blade</dt><dd>12 inches, granton edge</dd></div><div><dt>Handle</dt><dd>Cushioned plastic</dd></div><div><dt>Picked by</dt><dd>America&#x27;s Test Kitchen</dd></div></dl>
 <p class="sk-why"><strong>Why it's here:</strong> ATK&#x27;s previous winner won again: a long, ultrasharp blade for effortless slicing and a well-cushioned handle that suits all hand sizes. ATK stocks it for daily use on turkeys and brisket.</p>
 <p class="sk-mind"><strong>Watch out:</strong> Plain looks, and 12 inches needs a big board.</p>
-<div class="sk-actions"><a class="button primary sk-buy" href="https://www.walmart.com/search?q=victorinox+fibrox+12+granton+slicing+knife" target="_blank" rel="noopener">Search Walmart</a></div>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B0000CFDB9" target="_blank" rel="noopener">Check price on Amazon</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p><a href="https://www.americastestkitchen.com/equipment-reviews/2745-the-best-slicing-knives" target="_blank" rel="noopener">America&#x27;s Test Kitchen: the best slicing knives</a>.</p></details>
 </article>
 <article class="sk-card" id="pick-2">
@@ -39,7 +39,7 @@ A long, thin slicing knife turns a spiral ham, a roast or a whole soppressata in
 <dl class="sk-facts"><div><dt>Blade</dt><dd>10 inches, forged German steel</dd></div><div><dt>Picked by</dt><dd>BestReviews</dd></div><div><dt>Best for</dt><dd>Ham and roasts</dd></div></dl>
 <p class="sk-why"><strong>Why it's here:</strong> BestReviews calls it a carving knife with the features of pricier brands at a lower price, with a forged German carbon-steel blade.</p>
 <p class="sk-mind"><strong>Watch out:</strong> Some users didn&#x27;t like the handle material, per BestReviews.</p>
-<div class="sk-actions"><a class="button primary sk-buy" href="https://www.walmart.com/search?q=mercer+genesis+10+inch+carving+knife" target="_blank" rel="noopener">Search Walmart</a></div>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B000OOLD62" target="_blank" rel="noopener">Check price on Amazon</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p><a href="https://bestreviews.com/kitchen/knives/best-carving-knives" target="_blank" rel="noopener">BestReviews: best carving knives</a>.</p></details>
 </article>
 <article class="sk-card" id="pick-3">
@@ -47,7 +47,7 @@ A long, thin slicing knife turns a spiral ham, a roast or a whole soppressata in
 <dl class="sk-facts"><div><dt>Blade</dt><dd>9 inches, hollow edge</dd></div><div><dt>Maker</dt><dd>Wüsthof, Germany</dd></div><div><dt>Picked by</dt><dd>Yahoo Life</dd></div></dl>
 <p class="sk-why"><strong>Why it's here:</strong> Yahoo Life&#x27;s best overall: the dimples keep slices from sticking, and the handle is built to last.</p>
 <p class="sk-mind"><strong>Watch out:</strong> Pricey for a knife you may use mostly on holidays.</p>
-<div class="sk-actions"><a class="button primary sk-buy" href="https://www.wusthof.com/" target="_blank" rel="noopener">See Wüsthof</a></div>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B085V653K6" target="_blank" rel="noopener">Check price on Amazon</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p><a href="https://ca.style.yahoo.com/the-4-best-carving-knives-for-precise-slicing-143000076.html" target="_blank" rel="noopener">Yahoo Life: the best carving knives for precise slicing</a>.</p></details>
 </article>
 <article class="sk-card" id="pick-4">
@@ -55,7 +55,7 @@ A long, thin slicing knife turns a spiral ham, a roast or a whole soppressata in
 <dl class="sk-facts"><div><dt>Includes</dt><dd>Carving knife and fork</dd></div><div><dt>Warranty</dt><dd>Lifetime</dd></div><div><dt>Picked by</dt><dd>BestReviews</dd></div></dl>
 <p class="sk-why"><strong>Why it's here:</strong> BestReviews&#x27; top pick: a knife and fork that resist corrosion and come with a lifetime warranty. A good gift for the person who carves the ham.</p>
 <p class="sk-mind"><strong>Watch out:</strong> One of the more expensive sets, says BestReviews.</p>
-<div class="sk-actions"><a class="button primary sk-buy" href="https://www.wusthof.com/" target="_blank" rel="noopener">See Wüsthof</a></div>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B002CZOSJU" target="_blank" rel="noopener">Check price on Amazon</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p><a href="https://bestreviews.com/kitchen/knives/best-carving-knives" target="_blank" rel="noopener">BestReviews: best carving knives</a>.</p></details>
 </article>
 <article class="sk-card" id="pick-5">
@@ -63,7 +63,7 @@ A long, thin slicing knife turns a spiral ham, a roast or a whole soppressata in
 <dl class="sk-facts"><div><dt>Blade</dt><dd>Long granton edge</dd></div><div><dt>Picked by</dt><dd>Bob Vila</dd></div><div><dt>Best for</dt><dd>Brisket, ham, whole salami</dd></div></dl>
 <p class="sk-why"><strong>Why it's here:</strong> Bob Vila&#x27;s best for large meats: a long granton blade that glides through big roasts and long salami logs.</p>
 <p class="sk-mind"><strong>Watch out:</strong> Bob Vila&#x27;s roundup is older; the knife is unchanged.</p>
-<div class="sk-actions"><a class="button primary sk-buy" href="https://www.walmart.com/search?q=mercer+millennia+granton+edge+slicer" target="_blank" rel="noopener">Search Walmart</a></div>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B016BRBPGI" target="_blank" rel="noopener">Check price on Amazon</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p><a href="https://www.bobvila.com/articles/best-carving-knife/" target="_blank" rel="noopener">Bob Vila: the best carving knife</a>.</p></details>
 </article>
 <article class="sk-card" id="pick-6">
@@ -71,7 +71,7 @@ A long, thin slicing knife turns a spiral ham, a roast or a whole soppressata in
 <dl class="sk-facts"><div><dt>Type</dt><dd>Electric, 9-inch blades</dd></div><div><dt>Picked by</dt><dd>America&#x27;s Test Kitchen</dd></div><div><dt>Best for</dt><dd>Carving for a crowd</dd></div></dl>
 <p class="sk-why"><strong>Why it's here:</strong> ATK found the best electric knives carve poultry neatly and efficiently, with thin blades that cut close to the bone. This was its winner.</p>
 <p class="sk-mind"><strong>Watch out:</strong> Loud, and less precise than a sharp slicer for paper-thin cured meat.</p>
-<div class="sk-actions"><a class="button primary sk-buy" href="https://www.walmart.com/search?q=black+decker+comfortgrip+electric+knife" target="_blank" rel="noopener">Search Walmart</a></div>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B01K1JJAI2" target="_blank" rel="noopener">Check price on Amazon</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p><a href="https://www.americastestkitchen.com/cooksillustrated/equipment_reviews/1829-electric-knives" target="_blank" rel="noopener">America&#x27;s Test Kitchen: the best electric knives</a>.</p></details>
 </article>
 </div>
