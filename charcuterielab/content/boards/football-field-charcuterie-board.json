@@ -172,5 +172,10 @@
  "status": "published",
  "wave": 5,
  "date": "2026-10-26",
- "updated": "2026-11-16"
+ "updated": "2026-11-16",
+ "holiday": {
+  "name": "the Super Bowl",
+  "url": "/holidays/super-bowl/",
+  "link_text": "Super Bowl charcuterie board ideas"
+ }
 }

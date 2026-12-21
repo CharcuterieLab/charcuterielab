@@ -83,7 +83,7 @@ export async function guidePicks(dist, slug) {
 // "crackers-for-charcuterie" -> "Crackers", "chilled-serving-trays" -> "Chilled serving trays"
 export const topic = (slug) => { const t = slug.replace(/-(for-charcuterie-board|for-charcuterie|charcuterie-board|for-cheese-board|for-cheese|brands)$/, "").replace(/-/g, " "); return (t.charAt(0).toUpperCase() + t.slice(1)).replace(/^Non alcoholic/, "Non-alcoholic"); };
 
-function boxHtml(label, rows, guides) {
+export function boxHtml(label, rows, guides) {
   const many = guides.length > 1;
   const items = rows.map((p) => `<div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">${esc(many ? (p.pill ? `${topic(p.guide)} · ${p.pill}` : topic(p.guide)) : (p.pill || topic(p.guide)))}</p><a class="sk-top-name" href="/blog/best-${p.guide}/#${p.id}">${esc(p.name)}</a>${p.line ? `<p class="sk-top-line">${esc(p.line)}</p>` : ""}</div><div class="sk-top-buy"><a class="button primary sk-buy sk-buy-sm" href="${p.amazon}" target="_blank" rel="noopener">Check price on Amazon</a></div></div>`).join("\n");
   const more = guides.map((g) => `<a href="/blog/best-${g.slug}/">${esc(g.title)}</a>`).join(" · ");

@@ -851,6 +851,7 @@ export function boardPage(h, b, { all, bySlug, notes, blogTitles }) {
       <p class="section-kicker">${h.escapeHtml(cat.name)}${b.book === "plant" && cat.slug !== "plant-based" ? " · 100% plant-based" : ""}</p>
       <h1>${h.escapeHtml(b.h1)}</h1>
       <p class="bl-lede">${h.escapeHtml(b.hook)}</p>
+      ${b.holiday ? `<p class="bl-note bl-holiday">Planning for ${h.escapeHtml(b.holiday.name)}? See the <a href="${h.escapeHtml(b.holiday.url)}">${h.escapeHtml(b.holiday.link_text)}</a>.</p>` : ""}
       ${h.byline ? `<p class="bl-byline">${h.byline(h.longDate ? ` · Updated ${h.longDate(b.updated || BOARD_UPDATED)}` : "")}</p>` : ""}
       <img class="bl-photo" src="${h.escapeHtml(b.image)}" alt="${h.escapeHtml(boardAlt(b))}" width="1200" height="800" fetchpriority="high">
       <dl class="bl-glance">
@@ -894,6 +895,7 @@ export function boardPage(h, b, { all, bySlug, notes, blogTitles }) {
 ${[...related, ...fill].map((x) => card(x, h, { plain: true })).join("\n")}
       </ul>
       ${blogs.length ? `<p class="bl-note">Want more ideas? Read ${blogs.map((s) => `<a href="/blog/${s}/">${h.escapeHtml(blogTitles.get(s))}</a>`).join(" or ")}.</p>` : ""}
+      ${b.holiday ? `<p class="bl-note">More ${h.escapeHtml(b.holiday.name)} ideas: <a href="${h.escapeHtml(b.holiday.url)}">${h.escapeHtml(b.holiday.link_text)}</a></p>` : ""}
       ${hub ? `<p class="bl-note">More ideas: <a href="/boards/${cat.slug}/">${h.escapeHtml(hub.link_text || hub.h1)}</a></p>` : ""}
       <p class="bl-note">More like this in <a href="/blog/charcuterie-board-ideas/#${sectionOf(b)}">charcuterie board ideas</a>, or browse the <a href="/boards/">Board Library</a>.</p>
     </section>

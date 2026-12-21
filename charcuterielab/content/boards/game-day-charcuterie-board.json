@@ -165,5 +165,10 @@
  "slug": "game-day-charcuterie-board",
  "status": "published",
  "wave": 1,
- "updated": "2026-11-16"
+ "updated": "2026-11-16",
+ "holiday": {
+  "name": "the Super Bowl",
+  "url": "/holidays/super-bowl/",
+  "link_text": "Super Bowl charcuterie board ideas"
+ }
 }

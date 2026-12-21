@@ -149,5 +149,10 @@
  "status": "published",
  "wave": 5,
  "date": "2026-10-26",
- "updated": "2026-11-16"
+ "updated": "2026-11-16",
+ "holiday": {
+  "name": "Valentine's Day",
+  "url": "/holidays/valentines-day/",
+  "link_text": "Valentine's Day charcuterie board ideas"
+ }
 }
