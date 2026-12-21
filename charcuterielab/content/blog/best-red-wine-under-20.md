@@ -100,7 +100,7 @@ The best reds for a charcuterie board are juicy and lively rather than big and o
 :::html
 <h2 id="how-to-choose">How to pick a red for a board</h2>
 <ul class="sk-checks"><li><strong>Go lighter than you think.</strong> Juicy, lower-tannin reds like Gamay and Pinot Noir suit more cheeses than big Cabernet.</li><li><strong>Match the region.</strong> Chianti with Italian salumi, Rioja with Manchego and chorizo, Beaujolais with French pâté.</li><li><strong>Chill it slightly.</strong> Twenty minutes in the fridge brings light reds to about 55°F.</li><li><strong>Avoid oak bombs with soft cheese.</strong> Heavy oak and tannin clash with brie and fresh goat cheese.</li><li><strong>Plan a bottle for 4 to 5 guests.</strong> About two glasses each over an evening.</li></ul>
-<p class="sk-note">More pairing help: <a href="/blog/best-wine-for-charcuterie-board/">the best wine for a charcuterie board</a>, <a href="/pairings/wine/beaujolais/">what goes with Beaujolais</a> and <a href="/pairings/wine/chianti-sangiovese/">what goes with Chianti</a>.</p>
+<p class="sk-note">More pairing help: <a href="/blog/wine-and-charcuterie-board/">the best wine for a charcuterie board</a>, <a href="/pairings/wine/beaujolais/">what goes with Beaujolais</a> and <a href="/pairings/wine/chianti-sangiovese/">what goes with Chianti</a>.</p>
 :::
 
 ## Which red goes with which board item

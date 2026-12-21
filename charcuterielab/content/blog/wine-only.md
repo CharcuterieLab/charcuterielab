@@ -77,6 +77,8 @@ This isn't an argument against wine. There are pairings where wine is clearly th
 - **Fresh goat cheese + Sauvignon Blanc:** the acid-on-acid complementarity here is difficult to replicate with beer or spirits. See [Sauvignon Blanc cheese pairing](/pairings/wine/sauvignon-blanc/).
 - **Aged Manchego + Fino Sherry:** the yeasty, oxidative, saline character of Fino echoes Manchego's production and is an essentially unreplicable pairing.
 
+Pouring wine tonight? The [charcuterie board wine pairing guide](/blog/wine-and-charcuterie-board/) has the bottle for every meat, cheese and board.
+
 The point isn't that wine is wrong. It's that "wine only" is a limitation that doesn't hold up to examination.
 
 ---
@@ -127,6 +129,7 @@ Yes. Pick cocktails with acid or bubbles, like a spritz or a French 75, and skip
 
 ## Related Reading
 
+- [Charcuterie Board Wine Pairing: Best Wine for Every Board](/blog/wine-and-charcuterie-board/)
 - [Beer and Charcuterie: The Style-by-Style Pairing Guide](/blog/beer-pairing/)
 - [Whiskey and Cheese Pairing](/blog/whiskey-and-cheese-pairing/)
 - [Wine and Cheese Pairing Chart](/pairings/wine-and-cheese-chart/)

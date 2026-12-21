@@ -269,7 +269,7 @@
     }
    ],
    "h1": "Cabernet Sauvignon cheese pairing: the aged cheeses that tame tannin",
-   "seo_description": "The best cheese for Cabernet Sauvignon: aged cheddar, aged Gouda, Parmigiano and Manchego, plus salami and dark chocolate. Why it works and what to skip.",
+   "seo_description": "Cabernet Sauvignon's best cheeses are aged cheddar, aged Gouda, Parmigiano and Manchego, plus salami. 11 ranked matches and 3 that clash, like brie.",
    "sections": [
     {
      "id": "why-aged",
@@ -327,7 +327,8 @@
      ]
     }
    ],
-   "updated": "2026-11-16"
+   "updated": "2026-11-16",
+   "seo_title": "Best Cheese With Cabernet: Aged Cheddar, Gouda & 9 More"
   },
   {
    "slug": "champagne-prosecco",
@@ -1081,7 +1082,7 @@
     }
    ],
    "h1": "Riesling cheese pairing: dry, off-dry or sweet",
-   "seo_description": "Riesling cheese pairing by sweetness: dry with Gruyère and goat cheese, off-dry with Munster and spicy salami, sweet with blue cheese. How to read the label.",
+   "seo_description": "Riesling's best cheeses are Muenster, Taleggio and Époisses, plus speck and spicy salami. 11 ranked matches by sweetness, 3 that clash, and label tips.",
    "sections": [
     {
      "id": "styles",
@@ -1138,7 +1139,8 @@
      ]
     }
    ],
-   "updated": "2026-11-16"
+   "updated": "2026-11-16",
+   "seo_title": "Best Cheese With Riesling: Muenster, Taleggio & 9 More"
   },
   {
    "slug": "merlot",
@@ -1404,7 +1406,7 @@
     }
    ],
    "h1": "Malbec cheese pairing: smoky, aged and spicy",
-   "seo_description": "Malbec cheese pairing: smoked Gouda, aged cheddar and Manchego, with chorizo and soppressata. Argentine vs French Malbec, food pairings, and 3 to skip.",
+   "seo_description": "Malbec's best cheeses are smoked Gouda, aged cheddar and Manchego, plus chorizo and soppressata. 11 ranked matches, 3 that clash, Argentine vs French.",
    "sections": [
     {
      "id": "styles",
@@ -1455,7 +1457,8 @@
      ]
     }
    ],
-   "updated": "2026-11-16"
+   "updated": "2026-11-16",
+   "seo_title": "Best Cheese With Malbec: Smoked Gouda, Manchego & 9 More"
   },
   {
    "slug": "chianti-sangiovese",
@@ -2114,8 +2117,8 @@
    "family": "wine",
    "name": "Pinot Grigio",
    "color": "#d9cf8a",
-   "seo_title": "Pinot Grigio Cheese Pairing: 11 Best Matches + What to Skip",
-   "seo_description": "Pinot Grigio goes best with fresh mozzarella, burrata, feta, goat cheese, prosciutto and melon. The 11 best matches, 3 to skip, and Grigio vs Gris.",
+   "seo_title": "Best Cheese With Pinot Grigio: Mozzarella, Feta & 9 More",
+   "seo_description": "Pinot Grigio's best cheeses are fresh mozzarella, burrata, feta and goat cheese, plus prosciutto and melon. 11 ranked matches, 3 to skip, Grigio vs Gris.",
    "profile": {
     "body": 1,
     "tannin": 1,
@@ -3622,7 +3625,8 @@
      "parmigiano-reggiano",
      "smoked-salmon"
     ],
-    "why": "Cold, dry and briny. Olives are the garnish for a reason; salty almonds and Parmigiano stay in the same lane."
+    "why": "Cold, dry and briny. Olives are the garnish for a reason; salty almonds and Parmigiano stay in the same lane.",
+    "guide": "/pairings/spirits/gin/"
    },
    {
     "name": "Aperol spritz",
@@ -3655,7 +3659,8 @@
      "candied-pecans",
      "dark-chocolate"
     ],
-    "why": "Caramel, vanilla and oak meet sharp cheese, smoke and sweet nuts."
+    "why": "Caramel, vanilla and oak meet sharp cheese, smoke and sweet nuts.",
+    "guide": "/pairings/spirits/bourbon/"
    },
    {
     "name": "Gin and tonic",
@@ -3666,7 +3671,8 @@
      "cornichons",
      "pistachios"
     ],
-    "why": "Botanical and bitter-bright; it treats briny and fresh foods like a crisp white would."
+    "why": "Botanical and bitter-bright; it treats briny and fresh foods like a crisp white would.",
+    "guide": "/pairings/spirits/gin/"
    },
    {
     "name": "Margarita / tequila",
@@ -3677,7 +3683,20 @@
      "mango",
      "pickled-jalapenos"
     ],
-    "why": "Lime and agave cut spicy, salty Mexican flavors."
+    "why": "Lime and agave cut spicy, salty Mexican flavors.",
+    "guide": "/pairings/spirits/tequila-mezcal/"
+   },
+   {
+    "name": "Dark and stormy / aged rum",
+    "pairs": [
+     "aged-gouda",
+     "aged-cheddar",
+     "manchego",
+     "dark-chocolate",
+     "pineapple"
+    ],
+    "why": "Molasses, caramel and ginger spice want nutty, caramel-like cheese and something sweet.",
+    "guide": "/pairings/spirits/rum/"
    },
    {
     "name": "Scotch (neat or with a splash)",
@@ -3688,7 +3707,8 @@
      "smoked-salmon",
      "dark-chocolate"
     ],
-    "why": "Smoke and malt with Britain's big cheeses. Smoky Islay whisky loves smoked salmon."
+    "why": "Smoke and malt with Britain's big cheeses. Smoky Islay whisky loves smoked salmon.",
+    "guide": "/pairings/spirits/scotch/"
    },
    {
     "name": "Sherry (fino or amontillado)",
@@ -3699,7 +3719,20 @@
      "manzanilla-olives",
      "boquerones"
     ],
-    "why": "Dry, nutty and salty: the tapas-bar drink with tapas-bar food."
+    "why": "Dry, nutty and salty: the tapas-bar drink with tapas-bar food.",
+    "guide": "/pairings/wine/sherry/"
+   },
+   {
+    "name": "Sake (chilled)",
+    "pairs": [
+     "brie",
+     "camembert",
+     "triple-creme",
+     "parmigiano-reggiano",
+     "blue-cheese"
+    ],
+    "why": "Smooth rice and gentle umami flatter creamy, savory cheese without fighting salt.",
+    "guide": "/pairings/spirits/sake/"
    }
   ],
   "faq": [
@@ -3714,6 +3747,10 @@
    {
     "q": "How strong should board cocktails be?",
     "a": "Lighter than usual. Spritzes and highballs keep the palate fresh across a long board."
+   },
+   {
+    "q": "What spirit goes best with cheese?",
+    "a": "Bourbon and Scotch with aged cheddar and blue, aged rum with aged Gouda, gin with goat cheese, tequila with Cotija and pepper jack, and chilled sake with brie."
    }
   ]
  },
@@ -3934,7 +3971,7 @@
     "heat": 4
    },
    "serve": "Neat or with a few drops of water, in a small pour. Room temperature, never over ice for a pairing.",
-   "answer": "Whisky goes best with aged cheddar, aged gouda, stilton, dark chocolate and candied pecans. Whisky is far stronger than wine, so pair it with cheese that has age, salt and crystal crunch — anything soft or delicate disappears underneath it.",
+   "answer": "Whisky goes best with aged cheddar, aged Gouda, Stilton, dark chocolate and candied pecans. Whisky is far stronger than wine, so pair it with cheese that has age, salt and crystal crunch — anything soft or delicate disappears underneath it.",
    "intro": "Whisky is the hardest drink on a board to get right, because it arrives at roughly three times the strength of wine and most cheese simply surrenders to it. The cheeses that survive have two things in common: age and salt. A two-year cheddar, an aged gouda or a hard alpine wheel all have concentrated flavor and tyrosine crystals that give the palate something to push back with, and the long finish on a good malt then has somewhere to go. Pour small — an ounce is plenty — and give people water alongside, because palate fatigue arrives much faster than it does with wine. If the whisky is peated, treat the smoke as an ingredient in its own right and pair it like you would a smoked meat.",
    "matches": [
     {

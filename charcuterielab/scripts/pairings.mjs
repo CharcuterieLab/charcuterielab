@@ -504,7 +504,7 @@ export function pairingPages(h, idx, { categoryArt, categories, boardsUsing, boa
     <section class="bl-section" aria-labelledby="drinks-h">
       <h2 id="drinks-h">Start with your drink</h2>
       <ul class="pr-tiles">
-        ${[["wine", "Wine", `${wines.length} styles, from Champagne to port`, "#7a2432"], ["beer", "Beer & Cider", `${beers.length} styles, from lager to stout`, "#c9772b"], ["cocktails", "Cocktails & Spirits", "Martinis, spritzes, whisky, sherry", "#b5651d"], ["zero-proof", "Zero-Proof", "Tea, cider, kombucha and spritzes", "#c08a4a"]].map(([u, t, s, c]) => `<li><a href="/pairings/${u}/" style="--t:${c}"><strong>${t}</strong><span>${s}</span></a></li>`).join("")}
+        ${[["wine", "Wine", `${wines.length} styles, from Champagne to port`, "#7a2432"], ["beer", "Beer & Cider", `${beers.length} styles, from lager to stout`, "#c9772b"], ["cocktails", "Cocktails & Spirits", "Martinis, spritzes, whisky, gin, tequila, rum, sake", "#b5651d"], ["zero-proof", "Zero-Proof", "Tea, cider, kombucha and spritzes", "#c08a4a"]].map(([u, t, s, c]) => `<li><a href="/pairings/${u}/" style="--t:${c}"><strong>${t}</strong><span>${s}</span></a></li>`).join("")}
       </ul>
       <p class="pr-chips">${wines.map((w) => `<a class="pr-chip" href="${w.url}"><i style="background:${w.color}"></i>${B(w.name)}</a>`).join("")}${beers.map((w) => `<a class="pr-chip" href="${w.url}"><i style="background:${w.color}"></i>${B(w.name)}</a>`).join("")}${spirits.map((w) => `<a class="pr-chip" href="${w.url}"><i style="background:${w.color}"></i>${B(w.name)}</a>`).join("")}</p>
     </section>
@@ -899,9 +899,13 @@ ${featured("pairs", 4).map((c) => comboCard(h, idx, art, c)).join("\n")}
         <p>${B(it.why)}</p>
         ${photoRow(h, idx, art, it.pairs.slice(0, 5))}
         <p class="pr-combo-items">${it.pairs.map((s) => pairLink(h, idx, s)).join(" · ")}</p>
-        <a class="pr-more" href="${builderPreset(it.pairs, 6, `pairings_${fam}_${slugify(it.name)}`)}">Build this board &rarr;</a>
+        <a class="pr-more" href="${builderPreset(it.pairs, 6, `pairings_${fam}_${slugify(it.name)}`)}">Build this board &rarr;</a>${it.guide ? ` <a class="pr-more" href="${it.guide}">Full pairing guide &rarr;</a>` : ""}
       </li>`).join("\n      ")}
     </ul>
+    ${fam === "cocktails" ? `<section class="bl-section" id="spirit-guides" aria-labelledby="sg-h">
+      <h2 id="sg-h">Spirit-by-spirit cheese pairing guides</h2>
+      <ul class="bl-list">${(idx.data.drinks.spirits || []).map((sp) => `<li><a href="${sp.merged_into || `/pairings/spirits/${sp.slug}/`}"><strong>${B(sp.name)}</strong></a>: ${B(String(sp.answer || "").split(". ")[0].replace(/\.$/, ""))}.</li>`).join("")}</ul>
+    </section>` : ""}
     ${fam === "zero" ? `<p class="pr-buy"><span>The bottle to buy:</span> <a href="/blog/best-sparkling-cider/">Martinelli's Sparkling Cider</a> <em>Our Best Buys pick</em></p>
     <p class="bl-note">More ideas for Dry January: <a href="/blog/non-alcoholic-charcuterie-pairings/">zero-proof pairings that actually work</a>, with teas, shrubs and NA wines.</p>
     <p class="bl-note">Bubbles without alcohol: <a href="/blog/sparkling-drinks-for-charcuterie-board/#sparkling-drinks-without-alcohol">sparkling cider, NA sparkling wine and which sparkling water to pour</a>.</p>
@@ -913,7 +917,7 @@ ${featured("pairs", 4).map((c) => comboCard(h, idx, art, c)).join("\n")}
     </section>` : ""}
     <section class="bl-section" id="faq" aria-labelledby="faq-h"><h2 id="faq-h">${(pageData.qa || []).length ? "More questions" : "Questions"}</h2>${faqHtml(h, pageData.faq)}</section>`
   });
-  add("pairings/cocktails/index.html", itemPage("cocktails", idx.data.drinks.cocktails, "/pairings/cocktails/", "Cocktails for a Charcuterie Board: 8 Drinks & Pairings", "pairings-cocktails"));
+  add("pairings/cocktails/index.html", itemPage("cocktails", idx.data.drinks.cocktails, "/pairings/cocktails/", `Cocktails for a Charcuterie Board: ${idx.data.drinks.cocktails.items.length} Drinks & Pairings`, "pairings-cocktails"));
   add("pairings/zero-proof/index.html", itemPage("zero", idx.data.drinks.zero, "/pairings/zero-proof/", "Non-Alcoholic Drinks for a Charcuterie Board: 11 Picks", "pairings-zero-proof"));
 
   // "What to drink with a charcuterie board": a pick-by-situation table so the

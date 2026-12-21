@@ -195,17 +195,17 @@
 
 [[redirects]]
   from = "/wine-charcuterie-pairing"
-  to = "/blog/wine-only/"
+  to = "/blog/wine-and-charcuterie-board/"
   status = 301
 
 [[redirects]]
   from = "/blog/wine-charcuterie-pairing"
-  to = "/blog/wine-only/"
+  to = "/blog/wine-and-charcuterie-board/"
   status = 301
 
 [[redirects]]
   from = "/blog/wine-charcuterie-pairing/"
-  to = "/blog/wine-only/"
+  to = "/blog/wine-and-charcuterie-board/"
   status = 301
 
 # Common guesses that used to 404.
