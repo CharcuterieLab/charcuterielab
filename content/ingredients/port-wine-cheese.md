@@ -1,6 +1,6 @@
 ---
 title: "Port Wine Cheese"
-seo_title: "What Is Port Wine Cheese? Taste & How to Serve the Spread"
+seo_title: "Port Wine Cheese (Port Cheese): What It Is & How to Serve"
 meta_description: "Port wine cheese is a pink, spreadable cold-pack cheddar flavored with port. Serve it at room temperature with butter crackers, or roll it in nuts as a ball."
 slug: "port-wine-cheese"
 section: "ingredients"

@@ -1,5 +1,6 @@
 ---
 title: "Pumpernickel"
+seo_title: "Pumpernickel Bread: What It Tastes Like & What It Is"
 slug: "pumpernickel"
 section: "ingredients"
 category: "Crackers & Breads"

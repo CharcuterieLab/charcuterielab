@@ -1,5 +1,6 @@
 ---
 title: "Black Forest Ham"
+seo_title: "Black Forest Ham (Schwarzwälder Schinken): Taste & Use"
 slug: "black-forest-ham"
 section: "ingredients"
 category: "Cured Meat & Seafood"

@@ -1,6 +1,6 @@
 ---
 title: "Prosciutto Cotto"
-seo_title: "Prosciutto Cotto: Italian Cooked Ham vs Prosciutto Crudo"
+seo_title: "Prosciutto Cotto (Cotto Ham): Italian Cooked Ham Explained"
 slug: "prosciutto-cotto"
 section: "ingredients"
 category: "Cured Meat & Seafood"

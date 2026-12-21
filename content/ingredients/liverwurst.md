@@ -1,6 +1,6 @@
 ---
 title: "Liverwurst"
-seo_title: "What Is Liverwurst? Taste, vs Braunschweiger and Pâté"
+seo_title: "Liverwurst vs Braunschweiger vs Pâté: Taste & How to Serve"
 meta_description: "Liverwurst is a cooked German liver sausage you spread, not slice. What it tastes like, how it differs from braunschweiger and pâté, and how to serve it."
 slug: "liverwurst"
 section: "ingredients"

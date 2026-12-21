@@ -1,6 +1,6 @@
 ---
 title: "Lebanon Bologna"
-seo_title: "What Is Lebanon Bologna? Taste & How to Serve It"
+seo_title: "Lebanon Bologna: Sweet Smoked PA Dutch Bologna Explained"
 meta_description: "Lebanon bologna is a tangy, smoky, semi-dry beef sausage from Pennsylvania Dutch country. Fold thin slices or roll them around cream cheese. 1.5 oz each."
 slug: "lebanon-bologna"
 section: "ingredients"

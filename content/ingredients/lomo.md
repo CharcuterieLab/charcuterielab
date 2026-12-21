@@ -1,6 +1,6 @@
 ---
 title: "Lomo"
-seo_title: "What Is Lomo Meat? Spanish Cured Pork Loin, Explained"
+seo_title: "What Is Lomo? Lomo Meat in English (Spanish Cured Pork)"
 meta_description: "Lomo is Spain's whole cured pork loin, rubbed with paprika and garlic. How it tastes, a chart against jamón and prosciutto, and the lomo worth buying."
 slug: "lomo"
 section: "ingredients"

@@ -5,6 +5,8 @@ import { outboundLinks } from "./outbound.mjs";
 import { injectBookLines } from "./book-lines.mjs";
 import { injectExplainerBuys } from "./explainer-buys.mjs";
 import { injectPartyBuys } from "./party-buys.mjs";
+import { injectIngredientBuys } from "./ing-buys.mjs";
+import { injectDietBuys } from "./diet-buys.mjs";
 import { injectPairingBuys } from "./pairing-buys.mjs";
 import { injectBookShelf } from "./book-shelf.mjs";
 import { injectTools } from "./tools-box.mjs";
@@ -4167,6 +4169,8 @@ await injectDietaryBooks(dist);
 { const s = await injectBookShelf(dist, root, (x) => thumb(x, "s")); console.log(`Book shelf: ${s.pages} pages (${Object.entries(s.bySec).map(([k, v]) => `${k} ${v}`).join(", ")}); ${s.removed} older book promos replaced; first book ${Object.entries(s.counts).map(([k, v]) => `${k} ${v}`).join(", ")}${s.off.length ? `; outside 40-60%: ${s.off.length} (${s.off.slice(0, 8).join(", ")})` : ""}${s.none.length ? `; no spot: ${s.none.join(", ")}` : ""}`); }
 { const x = await injectExplainerBuys(dist); console.log(`What-to-buy boxes: ${x.done.length} explainers, ${x.picks} picks${x.missed.length ? `; missed: ${x.missed.join(", ")}` : ""}`); }
 { const x = await injectPartyBuys(dist); console.log(`Party Planner what-to-buy boxes: ${x.done.length} count pages, ${x.picks} picks`); }
+{ const x = await injectIngredientBuys(dist); console.log(`Ingredient buy boxes: ${x.done.length} pages, ${x.picks} picks${x.none.length ? `; guide has no Amazon picks: ${x.none.length}` : ""}`); }
+{ const x = await injectDietBuys(dist); console.log(`Dietary buy boxes: ${x.done.length} pages, ${x.picks} picks${x.missed.length ? `; missed: ${x.missed.join(", ")}` : ""}`); }
 { const x = await injectPairingBuys(dist); console.log(`Buy the pair: ${x.boxes} boxes (${x.drinkBoxes} on drink pages) on ${x.pages} food pairing pages, ${x.links} "Our picks" links${x.none.length ? `; no spot: ${x.none.join(", ")}` : ""}`); }
 { const a = await injectAffiliate(dist); console.log(`Amazon: ${a.tagged} tagged links on ${a.pages} pages, notice under the H1 on ${a.notes}${a.noH1.length ? `; no H1 for the notice: ${a.noH1.slice(0, 5).join(", ")}` : ""}`); }
 { const o = await outboundLinks(dist); console.log(`Outbound: ${o.moved} inline citations moved to Sources on ${o.pages} pages; OneLink on ${o.onelink} pages; 0 Amazon search links`); }

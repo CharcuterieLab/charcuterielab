@@ -1,5 +1,6 @@
 ---
 title: "Chorizo"
+seo_title: "What Is Chorizo? Taste, Spanish vs Mexican & How to Serve"
 slug: "chorizo"
 section: "ingredients"
 category: "Cured Meat & Seafood"

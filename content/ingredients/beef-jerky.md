@@ -1,5 +1,6 @@
 ---
 title: "Beef Jerky"
+seo_title: "What Is Beef Jerky & What Does It Taste Like? Explained"
 meta_description: "On a board, pick a tender, peppery jerky and cut it into short strips: it plays the same role as bresaola at a tenth of the price."
 slug: "beef-jerky"
 section: "ingredients"

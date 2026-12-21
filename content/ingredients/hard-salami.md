@@ -1,5 +1,6 @@
 ---
 title: "Hard Salami"
+seo_title: "Hard Salami: What It's Made Of, Beef or Pork & Taste"
 slug: "hard-salami"
 section: "ingredients"
 category: "Cured Meat & Seafood"

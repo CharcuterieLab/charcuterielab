@@ -1,5 +1,6 @@
 ---
 title: "Dijon Mustard"
+seo_title: "Dijon Mustard: What It Is, What It Tastes Like & Uses"
 slug: "dijon-mustard"
 section: "ingredients"
 category: "Spreads, Jams & Honey"

@@ -1,5 +1,6 @@
 ---
 title: "Colby Jack"
+seo_title: "Colby Jack Cheese: What It Is, Taste & What's in It"
 slug: "colby-jack"
 section: "ingredients"
 category: "Cheese"

@@ -1,5 +1,6 @@
 ---
 title: "Lap Cheong"
+seo_title: "Lap Cheong (Chinese Sausage): What It Is & How to Cook It"
 slug: "lap-cheong"
 section: "ingredients"
 category: "Cured Meat & Seafood"

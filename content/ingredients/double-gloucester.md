@@ -1,6 +1,6 @@
 ---
 title: "Double Gloucester"
-seo_title: "Double Gloucester Cheese: Taste, Cheese Rolling & Pairings"
+seo_title: "Gloucester Cheese (Double Gloucester): Taste & Pairings"
 meta_description: "Double Gloucester is a mellow, buttery English cheese colored orange with annatto, and the one chased down Cooper's Hill. Serve it with chutney and apples."
 slug: "double-gloucester"
 section: "ingredients"

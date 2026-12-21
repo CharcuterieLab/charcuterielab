@@ -1,6 +1,6 @@
 ---
 title: "Genoa Salami"
-seo_title: "What Is Genoa Salami? Taste, Origin and How to Serve It"
+seo_title: "Genoa Salami: What It Is, Taste & Genoa vs Hard Salami"
 slug: "genoa-salami"
 section: "ingredients"
 category: "Cured Meat & Seafood"

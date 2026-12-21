@@ -1,6 +1,6 @@
 ---
 title: "Finocchiona"
-seo_title: "Finocchiona: Italy's Fennel Salami (How to Say It)"
+seo_title: "Finocchiona (Finnochiona): Tuscan Fennel Salami Explained"
 meta_description: "Finocchiona (fee-noh-KYOH-nah) is soft Tuscan salami with fennel seed and red wine. How it tastes, vs Genoa and soppressata, and what to pair it with."
 slug: "finocchiona"
 section: "ingredients"

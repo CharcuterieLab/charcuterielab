@@ -1,5 +1,6 @@
 ---
 title: "Meat Sticks (Beef Sticks)"
+seo_title: "Meat Sticks: What a Meat Stick Is, Taste & Best Brands"
 slug: "meat-sticks"
 section: "ingredients"
 category: "Cured Meat & Seafood"

@@ -1,5 +1,6 @@
 ---
 title: "Fig Jam"
+seo_title: "What Does Fig Jam Taste Like? Fig Jam Explained + Pairings"
 slug: "fig-jam"
 section: "ingredients"
 category: "Spreads, Jams & Honey"

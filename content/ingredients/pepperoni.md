@@ -1,5 +1,6 @@
 ---
 title: "Pepperoni"
+seo_title: "What Is Pepperoni? Taste, Is It Spicy & Is It Beef or Pork"
 slug: "pepperoni"
 section: "ingredients"
 category: "Cured Meat & Seafood"
