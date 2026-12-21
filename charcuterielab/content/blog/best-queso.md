@@ -2,7 +2,7 @@
 title: "The Best Store-Bought Queso for a Game Day Board, Ranked"
 seo_title: "Best Store-Bought Queso: 7 Dips Ranked (Walmart's Wins)"
 date: "2026-10-12"
-updated: "2026-11-09"
+updated: "2026-12-20"
 image: "/images/ingredients/tortilla-chips.jpg"
 excerpt: "The best queso for a charcuterie board, ranked: Marketside Queso Blanco is our top pick. Star ratings, a jarred pick and a budget pick, and why."
 description: "The best store-bought queso, ranked: Walmart's Marketside Queso Blanco wins, On the Border is the best jar and Great Value the budget pick, plus Queso Mama, Tostitos and Desert Pepper."
@@ -128,7 +128,7 @@ Keep it hot, at 140°F or above, or take it off the table after 2 hours.
 
 :::html
 <details class="sk-method"><summary>How we ranked these, full scores and sources</summary>
-<p>These are researched picks, not a hands-on tasting. We scored 7 widely sold options on how they work on a board, taste tests and awards, ingredients, value and how easy they are to find. Prices checked October 2026. <a href="/blog/best-charcuterie-brands/#how-we-rank">How we rank</a>.</p>
+<p>These are researched picks, not a hands-on tasting. We scored 7 widely sold options on how they work on a board, taste tests and awards, ingredients, value and how easy they are to find. Prices checked October 2026; picks and sources rechecked December 2026. <a href="/blog/best-charcuterie-brands/#how-we-rank">How we rank</a>.</p>
 <p>Each product is scored 1 to 5 on five things, then weighted: how it works on a board (30%), published taste tests and awards (25%), ingredients (15%), value (15%) and how easy it is to find (15%).</p>
 <div class="sk-table-wrap"><table class="sk-table"><thead><tr><th scope="col">Product</th><th scope="col">On the board</th><th scope="col">Reviews and awards</th><th scope="col">Ingredients</th><th scope="col">Value</th><th scope="col">Easy to find</th><th scope="col">Total</th></tr></thead><tbody><tr><td>Marketside Queso Blanco</td><td>5</td><td>4</td><td>4</td><td>5</td><td>4</td><td><strong>4.5</strong></td></tr><tr><td>On the Border Salsa Con Queso</td><td>4</td><td>4</td><td>3</td><td>5</td><td>5</td><td><strong>4.2</strong></td></tr><tr><td>Queso Mama White Queso with Diced Green Chilies</td><td>5</td><td>4</td><td>4</td><td>4</td><td>3</td><td><strong>4.2</strong></td></tr><tr><td>Great Value Salsa Con Queso</td><td>4</td><td>4</td><td>3</td><td>5</td><td>5</td><td><strong>4.2</strong></td></tr><tr><td>Casa Mamita Salsa con Queso</td><td>4</td><td>4</td><td>3</td><td>5</td><td>3</td><td><strong>3.9</strong></td></tr><tr><td>Tostitos Salsa Con Queso Medium</td><td>4</td><td>3</td><td>3</td><td>5</td><td>5</td><td><strong>3.9</strong></td></tr><tr><td>Desert Pepper Trading Company Queso Blanco</td><td>4</td><td>3</td><td>4</td><td>4</td><td>3</td><td><strong>3.6</strong></td></tr></tbody></table></div>
 <ul class="sk-src"><li><a href="https://sporked.com/article/best-store-bought-queso" target="_blank" rel="noopener">Sporked: The Best Store Bought Queso</a></li><li><a href="https://www.tastingtable.com/1678574/store-bought-queso-ranked/" target="_blank" rel="noopener">Tasting Table: 12 Store-Bought Quesos, Ranked</a></li><li><a href="https://www.aol.com/tried-10-brands-found-best-153318830.html" target="_blank" rel="noopener">Taste of Home (via AOL): We Tried 10 Brands and Found the Best Store-Bought Queso</a></li></ul>

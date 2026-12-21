@@ -2,7 +2,7 @@
 title: "The Best Kettle Chips for a Game Day Board, Ranked"
 seo_title: "Best Kettle Chips Brands, Ranked (2026)"
 date: "2026-10-12"
-updated: "2026-11-02"
+updated: "2026-12-20"
 image: "/images/50-boards-08-game-day-party.webp"
 excerpt: "The best kettle chips for a charcuterie board, ranked: Cape Cod Original Sea Salt Kettle Cooked Chips is our top pick. Star ratings, a crunchiest pick and a best value, and why."
 description: "The best kettle chips for a charcuterie board, ranked: Cape Cod Sea Salt wins, with Miss Vickie's and Lay's close behind. Scores and prices."
@@ -113,7 +113,7 @@ Utz Kettle Classics, according to Eat This, Not That. Always check the label for
 
 :::html
 <details class="sk-method"><summary>How we ranked these, full scores and sources</summary>
-<p>These are researched picks, not a hands-on tasting. We scored 6 widely sold options on how they work on a board, taste tests and awards, ingredients, value and how easy they are to find. Prices checked October 2026. <a href="/blog/best-charcuterie-brands/#how-we-rank">How we rank</a> · Amazon links are affiliate links.</p>
+<p>These are researched picks, not a hands-on tasting. We scored 6 widely sold options on how they work on a board, taste tests and awards, ingredients, value and how easy they are to find. Prices checked October 2026; picks and sources rechecked December 2026. <a href="/blog/best-charcuterie-brands/#how-we-rank">How we rank</a> · Amazon links are affiliate links.</p>
 <p>Each product is scored 1 to 5 on five things, then weighted: how it works on a board (30%), published taste tests and awards (25%), ingredients (15%), value (15%) and how easy it is to find (15%).</p>
 <div class="sk-table-wrap"><table class="sk-table"><thead><tr><th scope="col">Product</th><th scope="col">On the board</th><th scope="col">Reviews and awards</th><th scope="col">Ingredients</th><th scope="col">Value</th><th scope="col">Easy to find</th><th scope="col">Total</th></tr></thead><tbody><tr><td>Cape Cod Original Sea Salt Kettle Cooked Chips</td><td>5</td><td>5</td><td>4</td><td>4</td><td>5</td><td><strong>4.7</strong></td></tr><tr><td>Miss Vickie&#x27;s Original Kettle Cooked Chips</td><td>5</td><td>5</td><td>4</td><td>4</td><td>4</td><td><strong>4.5</strong></td></tr><tr><td>Lay&#x27;s Kettle Cooked Original</td><td>4</td><td>4</td><td>3</td><td>5</td><td>5</td><td><strong>4.2</strong></td></tr><tr><td>Kettle Brand Sea Salt</td><td>4</td><td>4</td><td>4</td><td>4</td><td>5</td><td><strong>4.2</strong></td></tr><tr><td>Deep River Original Kettle Cooked Chips</td><td>5</td><td>4</td><td>4</td><td>3</td><td>3</td><td><strong>4.0</strong></td></tr><tr><td>Zapp&#x27;s Regular Flavor</td><td>4</td><td>4</td><td>3</td><td>4</td><td>3</td><td><strong>3.7</strong></td></tr></tbody></table></div>
 <ul class="sk-src"><li><a href="https://sporked.com/article/best-kettle-cooked-potato-chips/" target="_blank" rel="noopener">Sporked: The Best Kettle Chips</a></li><li><a href="https://www.tastingtable.com/2162118/best-kettle-cooked-chip-brand-cape-cod/" target="_blank" rel="noopener">Tasting Table: The Absolute Best Kettle-Cooked Chips Come From A Popular Brand</a></li><li><a href="https://tastingtable.com/695402/best-potato-chips-taste-test" target="_blank" rel="noopener">Tasting Table: Best Potato Chip Brands Taste Test</a></li><li><a href="https://www.eatthis.com/kettle-cooked-potato-chips-taste-test" target="_blank" rel="noopener">Eat This, Not That: I Tried 9 Kettle-Cooked Potato Chips</a></li></ul>
