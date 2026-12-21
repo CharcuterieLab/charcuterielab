@@ -13,6 +13,11 @@ import { join } from "node:path";
 
 // slug: [label, insert before this h2 id, Best Buys guides (without "best-") in order of preference]
 export const EXPLAINER_BUYS = {
+  "does-salami-go-bad": ["Make salami last longer", "on-a-charcuterie-board-the-2-hour-rule", ["vacuum-sealers", "cheese-paper", "food-storage-containers"]],
+  "how-to-slice-cured-meat": ["Tools for thin, even slices", "shape-the-slices", ["meat-slicer", "carving-knives"]],
+  "how-to-cure-meat-at-home": ["Gear for your first cure", "the-5-steps", ["home-curing-kits", "kitchen-scales", "vacuum-sealers"]],
+  "fruit-platter-ideas": ["For serving the platter", "dips", ["serving-platters", "chilled-serving-trays", "caramel-sauce"]],
+  "finger-foods": ["Party shortcuts and serving gear", "how-to-set-up-the-table", ["frozen-appetizers", "slow-cookers-for-dips", "serving-platters"]],
   "charcuterie-gift-basket": ["Rather send one ready-made?", "shopping-tips", ["charcuterie-gift-baskets-amazon", "charcuterie-gift-boxes"]],
   "what-bread-for-charcuterie-board": ["Bread and crackers we'd buy", "skip", ["crackers-for-charcuterie", "crostini-toasts", "breadsticks"]],
   "make-charcuterie-board-night-before": ["What keeps a board fresh overnight", "day-of", ["cheese-paper", "chilled-serving-trays", "cheese-domes"]],
