@@ -93,6 +93,7 @@ Each guide gives you a top pick, a budget pick and a splurge.
 | [Best Meats for a Charcuterie Board](/blog/best-meats-charcuterie-board/) | Prosciutto and Genoa salami | Buyer's guide (unscored) |
 | [Best Jamón Ibérico to Buy in the US](/blog/best-jamon-iberico/) | Peregrino Sliced Ibérico de Bellota | Buyer's guide (unscored) |
 | [Best Halal Salami and Deli Meats](/blog/best-halal-salami/) | Midamar Halal Classic Salami | Buyer's guide (unscored) |
+| [Best Anchovies](/blog/best-anchovies/) | Ortiz Anchovies in Olive Oil | Buyer's guide (unscored) |
 
 ## Crackers, chips and pretzels
 
@@ -114,6 +115,7 @@ Each guide gives you a top pick, a budget pick and a splurge.
 | [Best Store-Bought Baguettes](/blog/best-store-bought-baguettes/) | La Brea Bakery French Baguette | Buyer's guide (unscored) |
 | [Best Pork Rinds for a Keto Board](/blog/best-pork-rinds/) | Rib Rack Pork Rinds | Buyer's guide (unscored) |
 | [Best Keto and Low-Carb Snacks](/blog/best-keto-snacks/) | Whisps Parmesan Cheese Crisps | Buyer's guide (unscored) |
+| [Best Bagged Popcorn](/blog/best-bagged-popcorn/) | Smartfood Delight Sea Salt Popcorn | Buyer's guide (unscored) |
 
 ## Spreads, dips, sauces, honey, mustard and glaze
 
@@ -148,6 +150,12 @@ Each guide gives you a top pick, a budget pick and a splurge.
 | [Best Store-Bought Dips for a Party](/blog/best-store-bought-dips/) | Marketside Spinach & Artichoke Dip | Buyer's guide (unscored) |
 | [Best Olive Oil for Dipping Bread](/blog/best-olive-oil-for-dipping/) | Sciabica's Mediterranean Medley Extra Virgin Olive Oil | Buyer's guide (unscored) |
 | [Best Honeycomb for a Cheese Board](/blog/best-honeycomb/) | Savannah Bee Company Raw Honeycomb | Buyer's guide (unscored) |
+| [Best Balsamic Vinegar and Glaze](/blog/best-balsamic-vinegar/) | Kirkland Signature Organic Balsamic Vinegar of Modena | Buyer's guide (unscored) |
+| [Best Hot Sauce for Snacks and Boards](/blog/best-hot-sauce/) | Frank's RedHot Original Cayenne Pepper Sauce | Buyer's guide (unscored) |
+| [Best Chili Crisp](/blog/best-chili-crisp/) | Lao Gan Ma Spicy Chili Crisp | Buyer's guide (unscored) |
+| [Best Flaky Sea Salt](/blog/best-flaky-sea-salt/) | Maldon Sea Salt Flakes | Buyer's guide (unscored) |
+| [Best Orange Marmalade for Cheese](/blog/best-orange-marmalade/) | Trappist Seville Orange Marmalade | Buyer's guide (unscored) |
+| [Best Mango Chutney](/blog/best-mango-chutney/) | The Silver Palate Mango Chutney | Buyer's guide (unscored) |
 
 ## Olives, pickles and nuts
 
@@ -164,6 +172,9 @@ Each guide gives you a top pick, a budget pick and a splurge.
 | [Best Jarred Marinated Artichoke Hearts](/blog/best-marinated-artichoke-hearts/) | Napoleon Marinated Grilled Artichokes | Buyer's guide (Sporked test) |
 | [Best Jarred Peppers for a Charcuterie Board](/blog/best-jarred-peppers/) | Peppadew Mild Whole Piquanté Peppers | Buyer's guide (unscored) |
 | [Best Smoked and Flavored Almonds](/blog/best-smoked-almonds/) | Blue Diamond Smokehouse | Buyer's guide (unscored) |
+| [Best Sun-Dried Tomatoes](/blog/best-sun-dried-tomatoes/) | California Sun Dry Sun Dried Tomatoes, Julienne Cut | Buyer's guide (unscored) |
+| [Best Capers](/blog/best-capers/) | Reese Non Pareil Capers | Buyer's guide (unscored) |
+| [Best Giardiniera](/blog/best-giardiniera/) | J.P. Graziano Hot Giardiniera | Buyer's guide (unscored) |
 
 ## Sweets
 
@@ -189,6 +200,9 @@ Each guide gives you a top pick, a budget pick and a splurge.
 | [Best Store-Bought Macarons](/blog/best-store-bought-macarons/) | Trader Joe's Macarons | Buyer's guide (unscored) |
 | [Best Chocolate Hazelnut Spreads](/blog/best-chocolate-hazelnut-spread/) | Nocciolata | Buyer's guide (unscored) |
 | [Best Store-Bought Biscotti](/blog/best-biscotti/) | Nonni's Originali Almond | Buyer's guide (unscored) |
+| [Best Cookie Butter](/blog/best-cookie-butter/) | Lotus Biscoff Cookie Butter, Crunchy | Buyer's guide (unscored) |
+| [Best Milk Chocolate Bars](/blog/best-milk-chocolate/) | Endangered Species 48% Milk Chocolate | Buyer's guide (unscored) |
+| [Best Caramel Sauce for Dipping](/blog/best-caramel-sauce/) | Trader Joe's Fleur de Sel Caramel Sauce | Buyer's guide (unscored) |
 
 ## Party food and appetizers
 
@@ -219,6 +233,9 @@ Each guide gives you a top pick, a budget pick and a splurge.
 | [Best Red Wine Under $20](/blog/best-red-wine-under-20/) | Domaine de la Madone Beaujolais-Villages | Buyer's guide (unscored) |
 | [Best Beer for a Cheese Board](/blog/best-beer-for-cheese-board/) | Allagash White | Buyer's guide (unscored) |
 | [Best Kombucha to Serve With a Cheese Board](/blog/best-kombucha/) | Health-Ade Kombucha | Buyer's guide (unscored) |
+| [Best Non-Alcoholic Spirits](/blog/best-non-alcoholic-spirits/) | Ritual Zero Proof Tequila Alternative | Buyer's guide (unscored) |
+| [Best Tonic Water](/blog/best-tonic-water/) | Fever-Tree Mediterranean Tonic Water | Buyer's guide (unscored) |
+| [Best Ginger Beer](/blog/best-ginger-beer/) | Barritt's Ginger Beer | Buyer's guide (unscored) |
 
 ## Gifts
 
