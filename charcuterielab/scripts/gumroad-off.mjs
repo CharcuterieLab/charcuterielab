@@ -1,4 +1,5 @@
 // Gumroad printables off the content pages (25 Nov 2026).
+// Exception (21 Dec 2026): the $3 plan card on its own board page (boards.mjs planBox).
 // Chris: the site's priorities are Amazon (Associates + paperbacks), book
 // sales and newsletter sign-ups. About 0.1% of visitors click a Gumroad link,
 // so the paid printable cards come off every content page. Printables stay on
@@ -88,6 +89,8 @@ function removePromoParagraphs(html) {
   let n = 0;
   html = html.replace(/<p\b[^>]*>(?:(?!<\/?p\b)[\s\S])*?gumroad\.com(?:(?!<\/?p\b)[\s\S])*?<\/p>/g, (m) => {
     if (!isPrintableLink(m)) return m;
+    // Board plan cards (21 Dec 2026): the $3 plan on its own board page stays.
+    if (m.startsWith('<p class="bl-cta-row">') && /utm_campaign=board_card_/.test(m)) return m;
     n++; return "";
   });
   return [html, n];
@@ -151,7 +154,7 @@ export async function injectGumroadOff(dist) {
         }
         if (!GUMROAD_KEEP.has(section)) {
           const m = html.indexOf("<main"), n = html.lastIndexOf("</main>");
-          if (m >= 0 && isPrintableLink(html.slice(m, n))) left.push(r);
+          if (m >= 0 && isPrintableLink(html.slice(m, n).replace(/<p class="bl-cta-row">(?:(?!<\/p>)[\s\S])*?utm_campaign=board_card_[\s\S]*?<\/p>/g, ""))) left.push(r);
         }
       }
     }

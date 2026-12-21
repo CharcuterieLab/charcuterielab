@@ -659,18 +659,30 @@ function singleOf(h, b) {
 function planPoints(b, steps) {
   const guests = b.serves === "2" ? "two" : `${b.serves} guests`;
   if (b.book === "impossible") return [
-    `The full shopping list for ${b.serves} guests, with amounts`,
     "The layout, and the one trick that makes the shape work",
-    "All eight build steps, plus the prep timeline from the day before",
+    "All eight build steps, plus the prep from the day before",
     "Easy, budget, luxe, kid-friendly and gluten-free versions"
   ];
+  // What the free shopping list doesn't have (the free list already carries
+  // amounts and the timeline, so neither is sold here).
   return [
-    `The exact shopping list for ${guests}, with an amount and an estimated price for every item${b.book === "keto" ? ", plus its net carbs" : ""}`,
-    b.book === "keto" ? "Net carbs, protein and calories per serving" : "Where every item goes on the board, step by step, and why",
-    `The full ${steps}-step timeline, from fridge to table`,
+    `A price for every item, so you know the total for ${guests} before you shop${b.book === "keto" ? ", plus net carbs" : ""}`,
+    ...(b.book === "keto" ? ["Net carbs, protein and calories per serving"] : []),
+    "Where every item goes on the board, step by step, and why",
     b.book === "two" ? "The drink to pour, and a swap for anything your store is out of" : "A swap for anything your store is out of, plus optional upgrades"
   ];
 }
+// Board cards back on (21 Dec 2026, 60-day test to Feb 21): the $3 plan after
+// the timeline, the book it comes from as a quiet text link. No sticky bar,
+// no top card: the top of the page stays the free list for an email.
+const BOOK_PAGE = {
+  main: ["/ebook/", "the book"],
+  two: ["/books/boards-for-two/", "Boards for Two"],
+  impossible: ["/books/impossible-boards/", "Impossible Boards"],
+  keto: ["/books/keto-charcuterie-boards/", "the keto book"],
+  plant: ["/books/plant-based-charcuterie-boards/", "the plant-based book"],
+  world: ["/around-the-world/", "Around the World in 16 Boards"]
+};
 function planBox(h, b, single) {
   const steps = b.timeline.length;
   const look = h.planLook ? h.planLook(b) : "";
@@ -680,12 +692,12 @@ function planBox(h, b, single) {
         <div>
           <p class="eyebrow">The full plan · ${h.escapeHtml(single.price)} · ${single.pages || 5}-page printable PDF</p>
           <h2 id="bl-plan-title">Build this exact board</h2>
-          <p>This page shows what the board is and why it works. The plan is what you take to the store and the counter:</p>
+          <p>Everything the free list leaves out:</p>
           <ul class="bl-plan-list">
             ${planPoints(b, steps).map((x) => `<li>${h.escapeHtml(x)}</li>`).join("\n            ")}
           </ul>
-          <p class="bl-cta-row"><a class="button primary" href="${h.escapeHtml(h.withTracking ? h.withTracking(single.url, `board_plan_${b.slug}`) : single.url)}" target="_blank" rel="noopener">Get the full plan · ${h.escapeHtml(single.price)}</a>
-          <span>Instant PDF · 30-day refund. ${(b.groups || []).some((g) => g.items && g.items.length) ? `<a href="#bl-on">See everything on the board &darr;</a>` : ""}</span></p>
+          <p class="bl-cta-row"><a class="button primary" href="${h.escapeHtml(h.withTracking ? h.withTracking(single.url, `board_card_${b.slug}`) : single.url)}" target="_blank" rel="noopener">Get the full plan · ${h.escapeHtml(single.price)}</a>
+          <span>Instant PDF · 30-day refund.${BOOK_PAGE[b.book] ? ` Or get <a href="${BOOK_PAGE[b.book][0]}">${BOOK_PAGE[b.book][1]}</a>, with this board and more.` : ""}</span></p>
         </div>
       </div>
     </section>`;
@@ -791,9 +803,9 @@ function boardSignup(h, b) {
     : CHEAT;
   const img = b.hasList ? "/images/leads/board-shopping-list.webp" : "/images/charcuterie-cheat-sheet.webp";
   const eyebrow = b.hasList ? "Free printable" : "Not hosting yet?";
-  const head = b.hasList ? `Get this board&rsquo;s printable plan, free` : "Get the free Charcuterie Cheat Sheet";
+  const head = b.hasList ? `Get this board&rsquo;s shopping list, free` : "Get the free Charcuterie Cheat Sheet";
   const copy = b.hasList
-    ? `A printable checklist with how much to buy, the totals for ${h.escapeHtml(b.serves || "your guest count")} guests and the full timeline. Then one board idea a week in the Lab Report.`
+    ? `A printable checklist of what to buy and how much for ${h.escapeHtml(b.serves || "your guest count")} guests, plus the timeline. Then one board idea a week in the Lab Report.`
     : "How much to buy for 4 to 50 guests, the build order and four pairing rules, on two pages. Then one board idea a week in the Lab Report, so this board is in your inbox when the party gets close.";
   return `<section class="bl-section bl-signup" aria-labelledby="bl-signup-title">
       <img class="fx-hi-img" src="${h.escapeHtml((h.thumb || ((x) => x))(img, "s"))}" alt="" width="64" height="83" loading="lazy" decoding="async">
@@ -834,7 +846,7 @@ export function boardPage(h, b, { all, bySlug, notes, blogTitles }) {
   // sits right under the hero; the item list, the printable card and the
   // newsletter are gone; the book the board is in closes the page.
   const onList = onBoard(h, b, known, single);
-  const jump = [...(planId ? [["The free plan", planId]] : []), ...(onList ? [["What's on it", "bl-on"]] : []), ["Why it works", "bl-why"], ["Timeline", "bl-when"], ["Questions", "bl-faq"]];
+  const jump = [...(planId ? [["Free list", planId]] : []), ...(onList ? [["What's on it", "bl-on"]] : []), ["Why it works", "bl-why"], ["Timeline", "bl-when"], ["Questions", "bl-faq"]];
   const lead = (t) => { const m = String(t).match(/^(.*?[.!?])(\s+[\s\S]*)?$/); return m ? `<strong>${h.escapeHtml(m[1])}</strong>${h.escapeHtml(m[2] || "")}` : h.escapeHtml(t); };
 
   return h.layout({
@@ -858,8 +870,8 @@ export function boardPage(h, b, { all, bySlug, notes, blogTitles }) {
         ${glance.filter(([, v]) => v).map(([k, v]) => `<div><dt>${k}</dt><dd>${h.escapeHtml(v)}</dd></div>`).join("\n        ")}
       </dl>
       <p class="bl-cta-row">
-        <a class="button primary" href="#bl-signup-title">Get the printable plan, free</a>
-        <span>The shopping list, how much to buy and the full timeline, for your email.</span>
+        <a class="button primary" href="#bl-signup-title">Get the shopping list, free</a>
+        <span>What to buy and how much, plus the timeline, for your email.</span>
       </p>
       <nav class="bl-jump" aria-label="On this page">${jump.map(([t, id]) => `<a href="#${id}">${t}</a>`).join("")}</nav>
     </header>
@@ -881,6 +893,8 @@ export function boardPage(h, b, { all, bySlug, notes, blogTitles }) {
         ${b.timeline.length > steps.length ? `<li class="bl-more-steps"><b>+ ${b.timeline.length - steps.length} more steps</b><span>The rest of the timeline and the step-by-step placement are in the full plan.</span></li>` : ""}
       </ol>
     </section>
+
+    ${single ? planBox(h, b, single) : ""}
 
     <section class="bl-section" aria-labelledby="bl-faq">
       <h2 id="bl-faq">Questions</h2>

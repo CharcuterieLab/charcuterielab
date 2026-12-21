@@ -44,6 +44,7 @@ import { HOLIDAY_BOOK_BOARD } from "./holidays.mjs";
 import { loadBudget, writeByPriceHub, injectBudgetBoxes } from "./budget-book.mjs";
 import { BUDGET_BOOK, GUIDE_BOOK, IMPOSSIBLE_BOOK, KETO_BOOK, PLANT_BOOK, TWO_BOOK, WORLD_BOOK, worldIsLive, BOARD_CATEGORIES, builderLink, boardCategoryPage, boardPage, boardSlugsFor, boardsHub, boardsStrip, loadBoards, placeholderSvg, plantBookBox, seriesHubBox, worldBanner, worldBookPage, worldOffer, pickFits } from "./boards.mjs";
 import { injectGumroadOff } from "./gumroad-off.mjs";
+import { injectBoardPostPlans } from "./board-post-plans.mjs";
 
 const root = dirname(dirname(fileURLToPath(import.meta.url)));
 const dist = join(root, "dist");
@@ -4236,4 +4237,6 @@ if (missingThumbs.size) console.log(`Images with no thumbnail yet (${missingThum
   const g = await injectGumroadOff(dist);
   console.log(`Gumroad off: ${g.pages} pages (${Object.entries(g.totals).map(([k, v]) => `${k} ${v}`).join(", ")})${g.left.length ? `; still linking Gumroad in the body: ${g.left.slice(0, 10).join(", ")}${g.left.length > 10 ? ` +${g.left.length - 10}` : ""}` : ""}`);
 }
+// Board-idea posts: the $3 plan of the board they're about (21 Dec 2026 test).
+{ const x = await injectBoardPostPlans(dist); console.log(`Board plan cards on posts: ${x.done.length}${x.missed.length ? `; missed: ${x.missed.join(", ")}` : ""}`); }
 console.log("Built Charcuterie Lab into dist/");

@@ -5205,7 +5205,7 @@ body.fx-slide-on .fx-sticky { display: none !important; }
 .bl-plan-look { width: 100%; height: auto; border-radius: 10px; box-shadow: 0 8px 22px rgba(0, 0, 0, 0.12); }
 .bl-plan h2 { margin: 4px 0 8px; }
 .bl-plan-list { margin: 0 0 14px; padding-left: 20px; line-height: 1.7; }
-@media (max-width: 640px) { .bl-plan-inner { grid-template-columns: 1fr; } .bl-plan { padding: 16px; } }
+@media (max-width: 640px) { .bl-plan-inner { grid-template-columns: 1fr; gap: 12px; } .bl-plan { padding: 16px; } .bl-plan-look { max-height: 150px; object-fit: cover; object-position: top; } }
 .bl-plan .eyebrow { margin: 0; font-size: 12px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--gold-dark); }
 
 /* Board ideas pages (/boards/plant-based/ etc.), 18 Oct 2026 */
