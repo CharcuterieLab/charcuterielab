@@ -137,4 +137,4 @@ Yes. Freeze it in the unopened pack, then thaw it overnight in the fridge. The t
 </details>
 :::
 
-For a New Year's board, add [the best caviar](/blog/best-caviar/), from $20 roe to Ossetra.
+For a New Year's board, add [the best caviar](/blog/best-caviar/), from $20 roe to Ossetra. For the rest of the party, see [40 New Year's Eve appetizers](/blog/new-years-eve-appetizers/).

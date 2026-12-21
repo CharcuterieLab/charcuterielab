@@ -35,10 +35,33 @@ const PRICES_CHECKED = "October 2026";
 export const GIFT_PATHS = ["/gifts/", "/gifts/charcuterie-books/", "/gifts/under-25/", "/gifts/hostess-gifts/", "/gifts/cheese-lovers/", "/gifts/stocking-stuffers/", "/gifts/white-elephant/", "/gifts/wine-and-cheese-lovers/", "/gifts/keto-gifts/", "/gifts/vegan-foodie-gifts/", "/gifts/housewarming/", "/gifts/for-him/", "/gifts/client-gifts/", "/gifts/luxury/", "/gifts/for-her/", "/gifts/ship-well/", "/gifts/under-50/", "/gifts/teacher-coworker/", "/gifts/has-everything/", "/gifts/secret-santa/", "/gifts/hanukkah/", "/gifts/wine-advent-calendars/", "/gifts/personalized-boards/", "/gifts/last-minute/", "/gifts/under-100/", "/gifts/couples/", "/gifts/in-laws/", "/gifts/subscription-gifts/", "/gifts/valentines-day/", "/gifts/galentines-day/", "/gifts/birthday/"];
 
 // Seasonal: "Gifts" sits in the top menu from Nov 1 to Dec 25 (build date).
+// 20 Dec 2026: the Gift Guide stays in the menu through Valentine's Day, so the
+// Valentine's, Galentine's and birthday guides are one click away after Christmas.
 export function giftsInNav(d = new Date()) {
   const m = d.getMonth(), day = d.getDate();
-  return m === 10 || (m === 11 && day <= 25);
+  return m === 10 || m === 11 || m === 0 || (m === 1 && day <= 14);
 }
+
+// Gift season by build date (20 Dec 2026). The Christmas blocks (order-by dates,
+// shipping strips, deadline FAQs) are built only from Oct 1 to Dec 25. From Dec 26
+// to Feb 14 the hub leads with Valentine's, Galentine's and birthday gifts; after
+// that, with year-round guides. A small script on every gift page also hides the
+// Christmas-only blocks from Dec 26 on the visitor's clock, so a page built before
+// Christmas is still right until the next deploy.
+// Preview another day: GIFT_TODAY=2026-12-26 node scripts/build.mjs
+const GIFT_DAY = /^\d{4}-\d{2}-\d{2}$/.test(process.env.GIFT_TODAY || "") ? process.env.GIFT_TODAY : new Date().toISOString().slice(0, 10);
+const GIFT_MD = GIFT_DAY.slice(5);
+const XMAS_SEASON = GIFT_MD >= "10-01" && GIFT_MD <= "12-25";
+const VDAY_SEASON = !XMAS_SEASON && (GIFT_MD >= "12-26" || GIFT_MD <= "02-14");
+const DEADLINE_Q = /Christmas 2026|\b(last day|when should I order|when is the last day)\b.*\bChristmas\b/i;
+const seasonFaq = (faq) => (XMAS_SEASON ? faq : faq.filter(([q]) => !DEADLINE_Q.test(q)));
+// Guides written for one holiday get a note pointing on once it has passed.
+const HOLIDAY_ONLY = { "last-minute": "Christmas", "stocking-stuffers": "Christmas", "secret-santa": "Christmas", "white-elephant": "Christmas", "wine-advent-calendars": "Christmas", hanukkah: "Hanukkah" };
+const NEXT_GIFTS = () => (VDAY_SEASON || XMAS_SEASON
+  ? [["Valentine's Day gifts", "/gifts/valentines-day/"], ["Galentine's Day gifts", "/gifts/galentines-day/"], ["Birthday gifts", "/gifts/birthday/"]]
+  : [["Birthday gifts", "/gifts/birthday/"], ["Housewarming gifts", "/gifts/housewarming/"], ["Gifts under $25", "/gifts/under-25/"]]);
+// Client side: data-xmas-only blocks hide and data-after-xmas blocks show from Dec 26 to Sep 30.
+const SEASON_JS = `<script>(function(){try{var t=new Date(),m=t.getMonth(),d=t.getDate(),off=(m===11&&d>=26)||m<9;if(!off)return;document.querySelectorAll("[data-xmas-only]").forEach(function(e){e.hidden=true});document.querySelectorAll("[data-after-xmas]").forEach(function(e){e.hidden=false})}catch(x){}})();</script>`;
 
 const amz = (u) => (AMAZON_TAG && /amazon\.com/.test(u) ? `${u}${u.includes("?") ? "&" : "?"}tag=${AMAZON_TAG}` : u);
 const search = (q) => amz(`https://www.amazon.com/s?k=${encodeURIComponent(q).replace(/'/g, "%27")}`);
@@ -1063,6 +1086,7 @@ const GUIDES = [
       { group: "Nothing to ship", item: "murraysClub", best: "Best gift that starts later" }
     ],
     extra: {
+      xmas: true,
       title: "How much time do you have?",
       body: "<ul><li><strong>Until Fri, Dec 11:</strong> anything, including perishable meat and cheese boxes. Amazon's free shipping without Prime ends today too.</li><li><strong>Until Fri, Dec 18:</strong> USPS Priority Mail, Amazon Prime standard shipping and Harry &amp; David standard shipping.</li><li><strong>Until Mon, Dec 21 or Tue, Dec 22:</strong> Amazon Prime two-day (Dec 21), UPS 3 Day Select and FedEx Express Saver (Dec 21), and two-day UPS, FedEx and Harry &amp; David (Dec 22).</li><li><strong>Until Wed, Dec 23:</strong> overnight. Amazon One-Day on eligible items, UPS Next Day Air, FedEx Overnight, and Harry &amp; David overnight by 10am Pacific.</li><li><strong>Christmas Eve:</strong> Amazon Same-Day in some areas, anything a store will hold for pickup, or a gift with nothing to ship.</li></ul><p class=\"gf-fine\">Dates from Amazon, Harry &amp; David, USPS, UPS and FedEx holiday pages, checked Dec 8, 2026. They're recommendations, not guarantees.</p><h3>The one-trip DIY board kit (about $40–60)</h3><p>One grocery run covers it: a wood board, two travel-friendly cheeses such as aged Gouda and Parmigiano-Reggiano, a whole dry salami, one jar of jam or honey, crackers, a bag of nuts and a small cheese knife. Wrap it in cellophane, add a ribbon, and tuck in a printed board plan. Full lists at $25, $50 and $100 are in our <a href=\"/blog/charcuterie-gift-basket/\">DIY gift basket guide</a>.</p>"
     },
@@ -1808,8 +1832,10 @@ document.querySelectorAll(".gf-fd-opt").forEach(function(b){b.addEventListener("
     ["2026-12-22", "Two-day shipping (UPS, FedEx, Harry & David) closes Tuesday, Dec 22."],
     ["2026-12-23", "Last overnight day: Amazon One-Day, UPS Next Day Air and FedEx Overnight, Wednesday, Dec 23."]
   ];
-  const shipStrip = `<p class="gf-ship" data-gf-ship data-steps="${esc(JSON.stringify(SHIP_LINES))}"><strong>Christmas 2026:</strong> ${esc((SHIP_LINES.find(([by]) => by >= new Date().toISOString().slice(0, 10)) || SHIP_LINES[SHIP_LINES.length - 1])[1])} <a href="/gifts/#order-by">Every deadline</a></p>
+  const shipStripAll = `<p class="gf-ship" data-gf-ship data-steps="${esc(JSON.stringify(SHIP_LINES))}"><strong>Christmas 2026:</strong> ${esc((SHIP_LINES.find(([by]) => by >= new Date().toISOString().slice(0, 10)) || SHIP_LINES[SHIP_LINES.length - 1])[1])} <a href="/gifts/#order-by">Every deadline</a></p>
   <script>(function(){try{var e=document.querySelector("[data-gf-ship]");if(!e)return;var S=JSON.parse(e.dataset.steps),t=new Date(),d=new Date(t.getFullYear(),t.getMonth(),t.getDate());if(t.getMonth()===11&&t.getDate()>=26||t.getMonth()===0){e.hidden=true;return}var a=' <a href="/gifts/#order-by">Every deadline</a>';for(var i=0;i<S.length;i++){var p=S[i][0].split("-"),b=new Date(+p[0],+p[1]-1,+p[2]);if(d<=b){e.innerHTML="<strong>Christmas 2026:</strong> "+S[i][1]+a;return}}e.classList.add("gf-ship-late");e.innerHTML='<strong>Too late to ship?</strong> Pick it up today or give something instant: an ebook, a <a href="/gifts/subscription-gifts/">cheese club gift</a> or a digital gift card, with our <a href="/gifts/#gift-card">free printable gift card</a>. <a href="/gifts/last-minute/">Last-minute gifts</a>'}catch(x){}})();</script>`;
+
+  const shipStrip = XMAS_SEASON ? shipStripAll : "";
 
   // "Right now" block at the top of the hub (8 Dec 2026, gift hub audit v3 #1):
   // the guides that still work for today's date, switched on the visitor's
@@ -1827,7 +1853,7 @@ document.querySelectorAll(".gf-fd-opt").forEach(function(b){b.addEventListener("
   <script>(function(){try{var e=document.querySelector("[data-gf-now]");if(!e)return;var S=JSON.parse(e.getAttribute("data-gf-now")),t=new Date(),d=t.getFullYear()+"-"+("0"+(t.getMonth()+1)).slice(-2)+"-"+("0"+t.getDate()).slice(-2);for(var i=0;i<S.length;i++){if(S[i][0]>=d){e.innerHTML=S[i][1];e.hidden=false;return}}e.hidden=true}catch(x){}})();</script>`;
 
   function calendarSection(id = "order-by") {
-    return `<section class="gf-cal" id="${id}" aria-labelledby="${id}-h">
+    return `<section class="gf-cal" id="${id}" aria-labelledby="${id}-h" data-xmas-only>
       <p class="section-kicker">Holiday timeline</p>
       <h2 id="${id}-h">When to order charcuterie gifts for Christmas 2026</h2>
       <p class="gf-cal-count" data-cal-count></p>
@@ -1893,7 +1919,7 @@ document.querySelectorAll(".gf-fd-opt").forEach(function(b){b.addEventListener("
         type: "article",
         published: GIFT_PUBLISHED[g.slug] || "2026-10-11",
         modified: giftUpdated(g.slug),
-        head: schema(picks.map((p, i) => [pickName(p), `${path}#pick-${i + 1}`]), [["Home", "/"], ["Gift guide", "/gifts/"], [g.card, path]], g.faq, { headline: g.seoTitle, description: g.description, url: path, image: g.image, published: GIFT_PUBLISHED[g.slug] || "2026-10-11", modified: giftUpdated(g.slug) }),
+        head: schema(picks.map((p, i) => [pickName(p), `${path}#pick-${i + 1}`]), [["Home", "/"], ["Gift guide", "/gifts/"], [g.card, path]], seasonFaq(g.faq), { headline: g.seoTitle, description: g.description, url: path, image: g.image, published: GIFT_PUBLISHED[g.slug] || "2026-10-11", modified: giftUpdated(g.slug) }),
         body: `<main class="gf-page gf-spoke">
   <section class="gf-hero">
     <div class="gf-inner">
@@ -1901,13 +1927,14 @@ document.querySelectorAll(".gf-fd-opt").forEach(function(b){b.addEventListener("
       <p class="section-kicker">${esc(g.kicker)}</p>
       <h1>${esc(g.h1)}</h1>
       ${giftByline(g.slug)}
-      ${g.shipNote ? `<p class="gf-ship"><strong>Order by:</strong> ${esc(g.shipNote)}</p>` : ""}${g.slug === "hanukkah" ? "" : shipStrip}
+      ${g.shipNote && XMAS_SEASON ? `<p class="gf-ship" data-xmas-only><strong>Order by:</strong> ${esc(g.shipNote)}</p>` : ""}${g.slug === "hanukkah" ? "" : shipStrip}
+      ${HOLIDAY_ONLY[g.slug] ? `<p class="gf-ship gf-season-note" data-after-xmas${XMAS_SEASON ? " hidden" : ""}><strong>Written for ${esc(HOLIDAY_ONLY[g.slug])} 2026:</strong> its shipping dates are from then, so check prices and delivery before you order. Shopping for what's next? ${NEXT_GIFTS().map(([t2, u]) => `<a href="${u}">${esc(t2)}</a>`).join(" · ")}</p>` : ""}
       <figure class="gf-spoke-fig"><img class="gf-hero-img" src="${esc(h.thumb ? h.thumb(guidePhoto(g), "m") : guidePhoto(g))}" alt="${esc(g.card)}" width="1024" height="683" fetchpriority="high" decoding="async"><figcaption>${esc(g.cardLine)}</figcaption></figure>
     </div>
   </section>
   <div class="gf-inner gf-body gf-skim">
     ${topCard(picks, campaign)}
-    <nav class="sk-jump" aria-label="On this page"><a href="#gifts">All ${picks.length} gifts</a>${g.extra ? `<a href="#gift-extra">${esc(g.extra.title)}</a>` : ""}${g.set ? `<a href="#gf-set-h">Gift set</a>` : ""}<a href="#gift-faq">FAQ</a></nav>
+    <nav class="sk-jump" aria-label="On this page"><a href="#gifts">All ${picks.length} gifts</a>${g.extra && (XMAS_SEASON || !g.extra.xmas) ? `<a href="#gift-extra">${esc(g.extra.title)}</a>` : ""}${g.set ? `<a href="#gf-set-h">Gift set</a>` : ""}<a href="#gift-faq">FAQ</a></nav>
     <p class="gf-intro">${esc(g.intro)}</p>
     ${ownerLine(g.slug)}
     <h2 id="gifts">All ${picks.length} gifts</h2>
@@ -1916,22 +1943,23 @@ document.querySelectorAll(".gf-fd-opt").forEach(function(b){b.addEventListener("
     ${picks.map((p, i) => `${p.group && p.group !== (picks[i - 1] || {}).group ? `<h3 class="gf-group-head" id="${p.group.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "")}">${esc(p.group)}</h3>` : ""}${pickCard(p, i, campaign)}`).join("\n    ")}
     </div>
     ${g.stretch ? `<p class="gf-stretch">${g.stretch}</p>` : ""}
-    ${g.extra ? `<section class="gf-extra" id="gift-extra"><h2>${esc(g.extra.title)}</h2>${g.extra.body}</section>` : ""}
-    ${g.calendar ? calendarSection("order-by") : ""}
+    ${g.extra && (XMAS_SEASON || !g.extra.xmas) ? `<section class="gf-extra" id="gift-extra"${g.extra.xmas ? " data-xmas-only" : ""}><h2>${esc(g.extra.title)}</h2>${g.extra.body}</section>` : ""}
+    ${g.calendar && XMAS_SEASON ? calendarSection("order-by") : ""}
     ${matcher(campaign, true)}
     ${g.set ? `<section class="gf-sets gf-sets-one" aria-labelledby="gf-set-h">
       <h2 id="gf-set-h">Or give it as a set</h2>
       <div class="gf-set-grid">${setCard(g.set, campaign)}</div>
     </section>` : ""}
   </div>
-  ${faqBlock(g.faq, `${g.card}: questions`)}
+  ${faqBlock(seasonFaq(g.faq), `${g.card}: questions`)}
   <div class="gf-inner gf-body">
     <section class="gf-related">
       <h2>More gift guides</h2>
       <ul>${[...g.related, ["All gift ideas", "/gifts/"]].map(([t, u]) => `<li><a href="${u}">${esc(t)}</a></li>`).join("")}</ul>
     </section>
   </div>
-</main>`
+</main>
+${SEASON_JS}`
       })
     });
   }
@@ -1941,7 +1969,10 @@ document.querySelectorAll(".gf-fd-opt").forEach(function(b){b.addEventListener("
     const path = "/gifts/";
     const main = B.main;
     // 9 Nov 2026: the eight most-shopped guides first, the rest behind "Show all".
-    const FIRST = ["cheese-lovers", "under-25", "hostess-gifts", "stocking-stuffers", "secret-santa", "white-elephant", "for-her", "for-him"];
+    // 20 Dec 2026: the order follows the season of the build (see XMAS_SEASON).
+    const FIRST = XMAS_SEASON ? ["cheese-lovers", "under-25", "hostess-gifts", "stocking-stuffers", "secret-santa", "white-elephant", "for-her", "for-him"]
+      : VDAY_SEASON ? ["valentines-day", "galentines-day", "birthday", "couples", "for-her", "for-him", "cheese-lovers", "under-25"]
+      : ["birthday", "housewarming", "cheese-lovers", "hostess-gifts", "under-25", "for-her", "for-him", "couples"];
     const rank = (g) => { const i = FIRST.indexOf(g.slug); return i < 0 ? 99 : i; };
     const personCards = [...GUIDES].sort((a, b) => rank(a) - rank(b)).map((g) => [g.card, `/gifts/${g.slug}/`, g.cardLine, g.image]);
     const GSHOW = 8;
@@ -1957,6 +1988,16 @@ document.querySelectorAll(".gf-fd-opt").forEach(function(b){b.addEventListener("
       ["The best cheese knife sets", "/blog/best-cheese-knife-sets/", "Which knives you need, from $15 to $100", "/images/best-cheese-knife-sets.jpg"],
       ["The best panettone", "/blog/best-panettone/", "The Italian Christmas cake people actually want", "/images/dessert-board.webp"]
     ];
+    // After Christmas the advent calendar and panettone cards make way for the next season's gifts.
+    if (!XMAS_SEASON) {
+      const swap = VDAY_SEASON
+        ? [["The best chocolate truffles", "/blog/best-chocolate-truffles/", "7 boxes, ranked, for Valentine's Day", "/images/pairings/pairings-bite-dark-chocolate.webp"],
+          ["Chocolate-covered strawberries", "/blog/best-chocolate-covered-strawberries/", "Delivery and grocery picks for Feb 14", "/images/ingredients/chocolate-covered-strawberries.jpg"]]
+        : [["The best wine clubs", "/blog/best-wine-clubs/", "A gift that arrives all year", "/images/50-boards-09-wine-and-cheese-pairing.webp"],
+          ["Salami of the month clubs", "/blog/best-salami-of-the-month-clubs/", "Cured meat by mail, ranked", "/images/salami-river.png"]];
+      giftCards.splice(giftCards.findIndex(([, u]) => u === "/blog/cheese-advent-calendars-2026/"), 1);
+      giftCards.splice(giftCards.findIndex(([, u]) => u === "/blog/best-panettone/"), 1, ...swap);
+    }
     const guideCards = [...personCards, ...giftCards];
     const chips = [
       ["Budget", [["Under $25", "/gifts/under-25/"], ["Under $50", "/gifts/under-50/"], ["Stocking stuffers", "/gifts/stocking-stuffers/"], ["Gift sets $35 to $95", "#sets"], ["DIY basket", "/blog/charcuterie-gift-basket/"], ["Splurge ($50+)", "/gifts/luxury/"]]],
@@ -1965,6 +2006,13 @@ document.querySelectorAll(".gf-fd-opt").forEach(function(b){b.addEventListener("
       ["Popular", [["Cheese advent calendars", "/blog/cheese-advent-calendars-2026/"], ["Wine advent calendars", "/gifts/wine-advent-calendars/"], ["Personalized boards", "/gifts/personalized-boards/"], ["Gift boxes, ranked", "/blog/best-charcuterie-gift-boxes/"], ["Cheese clubs", "/blog/best-cheese-of-the-month-clubs/"], ["Knife sets", "/blog/best-cheese-knife-sets/"]]],
       ["Tools", [["Gift finder", "#finder"], ["Compare every gift", "#compare"], ["When to order", "#order-by"], ["Shipping food safely", "#food-safety"]]]
     ];
+    if (!XMAS_SEASON) {
+      const XMAS_LINK = /\/(secret-santa|white-elephant|hanukkah|stocking-stuffers|wine-advent-calendars|last-minute)\/|advent|#order-by/;
+      for (const row of chips) row[1] = row[1].filter(([, u]) => !XMAS_LINK.test(u));
+      const occRow = chips.find(([label]) => label === "Occasion");
+      const lead = NEXT_GIFTS().map(([t2, u]) => [t2.replace(/ gifts$/, ""), u]);
+      occRow[1] = [...lead, ...occRow[1].filter(([, u]) => !lead.some(([, v]) => v === u))];
+    }
     const faq = [
       ["What do you get someone who loves charcuterie?", "A board book that tells them exactly what to buy and how much, paired with one tool or one jar: a cheese knife set, fig spread, hot honey or honeycomb. Our top pick is 50 Boards, Built by Science ($25.99 paperback) with a jar of fig spread."],
       ["What goes in a charcuterie gift basket?", "A whole dry salami, crackers, a jar of fig spread, nuts, a small knife and one or two cheeses. The salami, crackers, jam and nuts are shelf-stable; add the cheese right before you hand it over and tell them to refrigerate it. Our DIY gift basket guide has full lists at $25, $50 and $100."],
@@ -1975,13 +2023,20 @@ document.querySelectorAll(".gf-fd-opt").forEach(function(b){b.addEventListener("
       ["Can you mail cheese and salami as a gift?", "Yes. Whole hard salami and hard aged cheese ship without ice; the USDA suggests them for that reason. Soft cheese and sliced meat need frozen gel packs or dry ice, a Keep Refrigerated label and shipping early in the week. If a perishable gift arrives above 40°F, don't eat it."],
       ["What is a good charcuterie gift for a man?", "A board book with a whole dry salami and a jar of whole-grain mustard, or a tool he'll use every time, like a cheese knife set or the Wüsthof cheese plane. Our gifts for him guide has 12 ideas."]
     ];
+    if (!XMAS_SEASON) {
+      const i = faq.findIndex(([q]) => DEADLINE_Q.test(q));
+      const next = VDAY_SEASON
+        ? ["What's a good Valentine's Day gift for a charcuterie lover?", "A night in they don't have to plan. Our top pick is the Mark & Graham oak board and wine decanter set ($55 to $68). For something personal, a custom map board of where you met ($55 to $75; order by about Feb 1 for engraving). Valentine's Day 2027 is Sunday, Feb 14."]
+        : ["What's a good birthday gift for a charcuterie lover?", "Under $20, a boxed honeycomb or a jar of hot honey. Under $75, a Boska cheese knife set or a glass cheese dome with a slate board. Our birthday guide has 20 ideas by budget."];
+      if (i >= 0) faq.splice(i, 1, next);
+    }
     pages.push({
       path,
       html: h.layout({
         title: "Charcuterie Gift Ideas 2026: 30 Guides by Budget and Person",
         canonical: path,
         image: "/images/charcuterie-gift-basket.jpg",
-        description: "Charcuterie gift ideas for 2026, sorted by budget ($25, $50, $100, luxury) and by person: cheese lovers, hosts, him, her, keto, vegan and clients. With order-by dates for Christmas.",
+        description: `Charcuterie gift ideas for 2026, sorted by budget ($25, $50, $100, luxury) and by person: cheese lovers, hosts, him, her, keto, vegan and clients. ${XMAS_SEASON ? "With order-by dates for Christmas." : VDAY_SEASON ? "Plus Valentine's Day and Galentine's Day gifts." : "Plus birthday and housewarming gifts."}`,
         type: "article",
         published: "2026-10-11",
         modified: giftUpdated(),
@@ -2044,13 +2099,14 @@ document.querySelectorAll(".gf-fd-opt").forEach(function(b){b.addEventListener("
 
     ${fold("compare", "Compare every gift by price", "Every gift from our guides in one table, cheapest first, with a budget filter.", compareSection())}
 
-    ${fold("order-by", "When to order charcuterie gifts for Christmas 2026", "Perishable boxes by Dec 11, Priority Mail and Amazon Prime by Dec 18, overnight until Dec 23, then pickup and instant gifts.", calendarSection("order-by-cal"))}
+    ${!XMAS_SEASON ? "" : fold("order-by", "When to order charcuterie gifts for Christmas 2026", "Perishable boxes by Dec 11, Priority Mail and Amazon Prime by Dec 18, overnight until Dec 23, then pickup and instant gifts.", calendarSection("order-by-cal")).replace('<details class="gf-fold" id="order-by">', '<details class="gf-fold" id="order-by" data-xmas-only>')}
 
     ${fold("food-safety", "How to ship and receive cheese and cured meat safely", "Hard salami and aged cheese ship without ice; soft cheese and sliced meat need cold packs.", safetySection)}
     <script>(function(){function o(){var h=location.hash.slice(1);if(!h)return;var d=document.getElementById(h);if(d&&d.tagName==="DETAILS")d.open=true}o();addEventListener("hashchange",o);document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener("click",function(){var d=document.getElementById(a.getAttribute("href").slice(1));if(d&&d.tagName==="DETAILS")d.open=true})})})();</script>
   </div>
   ${faqBlock(faq, "Charcuterie gift questions")}
-</main>`
+</main>
+${SEASON_JS}`
       })
     });
   }

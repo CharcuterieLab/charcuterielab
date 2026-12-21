@@ -9,10 +9,10 @@
   "season": "Winter",
   "status": "published",
   "date": "2026-10-05",
-  "updated": "2026-10-25",
+  "updated": "2026-12-20",
   "h1": "New Year's Eve Charcuterie Board Ideas",
-  "seo_title": "New Year's Eve Charcuterie Board Ideas: 9 Boards",
-  "description": "9 New Year's Eve charcuterie board ideas: Champagne, caviar and chips, a luxury board, skewers, whiskey and cheese, New Year's Day brunch and a midnight plan.",
+  "seo_title": "New Year's Eve Charcuterie Board Ideas: 11 Boards",
+  "description": "11 New Year's Eve charcuterie board ideas: Champagne, caviar and chips, a lucky foods board, a zero-proof toast board, a luxury board, skewers, whiskey and cheese, and a midnight plan.",
   "image": "/images/50-boards-22-new-years-eve.webp",
   "answer": "It has to last until midnight, so plan about 3 oz each of cheese and meat per guest. Pour Champagne or Prosecco, and save half the food for a second round around 10 pm.",
   "ideas": [
@@ -63,6 +63,21 @@
       "guests": 20
     },
     {
+      "title": "The Lucky Foods Board",
+      "for": "Midnight traditions · 8–12 guests",
+      "text": "A board built around the foods people eat for luck at midnight: a cup of 12 grapes per guest to eat on the chimes, as in Spain, pomegranate seeds for a lucky year, as in Greece, and cured pork, because a pig roots forward. Manchego, jamón serrano and Marcona almonds make the rest of it a Spanish board.",
+      "items": [
+        "grapes",
+        "pomegranate",
+        "manchego",
+        "jamon-serrano",
+        "marcona-almonds",
+        "castelvetrano-olives",
+        "water-crackers"
+      ],
+      "guests": 10
+    },
+    {
       "title": "The New Year's Eve Board",
       "for": "The main party board · 12–16 guests",
       "board": "new-years-eve-charcuterie-board",
@@ -95,6 +110,14 @@
       "link_text": "Which cheeses go with which whiskey",
       "text": "Three or four cheeses matched to whiskey styles, with dark chocolate, nuts and dried fruit. A good fit for a quieter night in.",
       "on_it": "Aged cheddar · aged Gouda · blue cheese · dark chocolate · pecans · dried apricots"
+    },
+    {
+      "title": "The Zero-Proof Toast Board",
+      "for": "Non-drinkers and Dry January · 8–12 guests",
+      "post": "non-alcoholic-charcuterie-pairings",
+      "link_text": "What to pour instead of Champagne",
+      "text": "The same salty, crisp board, built for a midnight toast with non-alcoholic sparkling wine or sparkling cider. Bubbles and acidity cut through salt and fat with or without alcohol, so aged cheese and prosciutto still work. Dry January starts the next morning, so plenty of guests will want it.",
+      "on_it": "Aged Gouda · Parmigiano-Reggiano · prosciutto · apples · Marcona almonds · NA sparkling wine"
     },
     {
       "title": "New Year's Day Bagel Board",
@@ -171,6 +194,7 @@
   "blog": [
     "new-years-eve-appetizers",
     "sparkling-drinks-for-charcuterie-board",
+    "non-alcoholic-charcuterie-pairings",
     "whiskey-and-cheese-pairing",
     "charcuterie-skewers"
   ],
@@ -190,6 +214,14 @@
     {
       "q": "How much charcuterie do I need for a New Year's Eve party?",
       "a": "If the board is the party food, plan about 3 oz each of cheese and meat per guest and 10 to 12 crackers; if there's dinner first, 2 oz of each is enough. From 20 guests, add 10%."
+    },
+    {
+      "q": "What lucky foods can I put on a New Year's Eve board?",
+      "a": "Grapes, pomegranate and cured pork go straight on the board. In Spain people eat 12 grapes at midnight, one per chime, for 12 lucky months; in Greece pomegranate stands for luck in the new year; and pork means moving forward because a pig roots ahead. Black-eyed peas, for luck in the American South, work as a dip."
+    },
+    {
+      "q": "What do I serve for a non-alcoholic New Year's Eve toast?",
+      "a": "Non-alcoholic sparkling wine or a dry sparkling cider. Like Champagne, they have bubbles and acidity, so the same salty board of aged cheese, prosciutto and almonds pairs well. Our zero-proof pairing guide has the full list."
     },
     {
       "q": "What can I serve instead of expensive caviar?",

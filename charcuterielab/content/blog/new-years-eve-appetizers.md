@@ -2,6 +2,7 @@
 title: "40 New Year's Eve Appetizers (Easy, Fancy + Make-Ahead)"
 seo_title: "40 Easy New Year's Eve Appetizers (Make-Ahead + Fancy Ideas)"
 date: "2026-11-08"
+updated: "2026-12-20"
 image: "/images/50-boards-22-new-years-eve.webp"
 excerpt: "40 New Year's Eve appetizers sorted the way hosts plan: cold bites, warm bites from the freezer, dips, boards and midnight snacks. Each has a make-ahead note, plus how many to make, lucky foods, what goes with Champagne, three menus and a countdown to midnight."
 description: "40 easy New Year's Eve appetizers, from fancy caviar chips to make-ahead freezer bites, dips, boards and midnight snacks, with how many to make per guest, lucky New Year's foods, Champagne pairings, menus and a countdown."
@@ -23,7 +24,7 @@ tags: "["new years eve appetizers","new years eve appetizers easy","make ahead n
 <div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Midnight</p><span class="sk-top-name">Twelve Grapes at Midnight</span><p class="sk-top-line">Spain's tradition: one grape for each chime.</p></div><div class="sk-top-buy"><a class="sk-price" href="#ny-38">#38 below</a></div></div>
 </div>
 <p class="tc-jump-label">Jump to a section</p>
-<nav class="sk-jump" data-tc-jump aria-label="Jump to a section"><a href="#picker">Pick your appetizers</a><a href="#how-many">How many to make</a><a href="#cold">Cold bites</a><a href="#warm">Warm bites</a><a href="#dips">Dips and spreads</a><a href="#boards">Boards and showstoppers</a><a href="#midnight">Midnight snacks</a><a href="#lucky">Lucky foods</a><a href="#bubbly">What goes with Champagne</a><a href="#menus">3 ready menus</a><a href="#countdown">Countdown to midnight</a><a href="#safety">Keeping it safe</a><a href="#faq">FAQ</a></nav>
+<nav class="sk-jump" data-tc-jump aria-label="Jump to a section"><a href="#picker">Pick your appetizers</a><a href="#how-many">How many to make</a><a href="#cold">Cold bites</a><a href="#warm">Warm bites</a><a href="#dips">Dips and spreads</a><a href="#boards">Boards and showstoppers</a><a href="#midnight">Midnight snacks</a><a href="#lucky">Lucky foods</a><a href="#bubbly">What goes with Champagne</a><a href="#menus">3 ready menus</a><a href="#countdown">Countdown to midnight</a><a href="#shortcuts">Store-bought shortcuts</a><a href="#safety">Keeping it safe</a><a href="#faq">FAQ</a></nav>
 :::
 
 Every appetizer below has a **make-ahead** note and tags like *Freezes* or *Gluten-free*, so you can do most of the work the week before and spend the night with your guests.
@@ -487,6 +488,19 @@ Shopping for bottles? See [the best Champagne under $30](/blog/best-champagne-un
 | **12:01 am** | Chocolate strawberries, then put leftovers in the fridge within 2 hours. |
 
 :::html
+<h2 id="shortcuts">Short on time? Store-bought shortcuts</h2>
+<p>If it's Dec 31 and you haven't cooked, buy the hard parts and make the rest. Mix store-bought with two or three homemade bites from the list above and nobody will know which is which. Each shortcut below links to our ranked picks.</p>
+<div class="tc-tablewrap"><table class="tc-table"><thead><tr><th>Buy this</th><th>Instead of making</th><th>Our ranked picks</th></tr></thead><tbody>
+<tr><td>Frozen appetizers: mini quiches, spanakopita, pigs in a blanket</td><td><a href="#ny-18 and #ny-19">Everything Pigs in a Blanket and Mini Quiches</a></td><td><a href="/blog/best-frozen-appetizers/">The best frozen appetizers</a></td></tr>
+<tr><td>Frozen meatballs warmed in a jar of sauce</td><td><a href="#ny-17">Cocktail Meatballs</a></td><td><a href="/blog/best-frozen-meatballs/">The best frozen meatballs</a></td></tr>
+<tr><td>A ready shrimp ring with a jar of cocktail sauce</td><td><a href="#ny-6">Shrimp Cocktail Cups</a></td><td><a href="/blog/best-shrimp-cocktail/">The best shrimp cocktail</a>, <a href="/blog/best-cocktail-sauce/">the best cocktail sauce</a></td></tr>
+<tr><td>Store-bought blini topped with smoked salmon or roe</td><td><a href="#ny-9">Smoked Salmon Blini</a></td><td><a href="/blog/best-blini/">The best blini</a>, <a href="/blog/best-smoked-salmon/">the best smoked salmon</a>, <a href="/blog/best-caviar/">the best caviar</a></td></tr>
+<tr><td>A tub of crab dip or spinach dip, baked until bubbling</td><td><a href="#ny-21">Hot Crab Dip</a></td><td><a href="/blog/best-crab-dip/">The best crab dip</a>, <a href="/blog/best-spinach-dip/">the best spinach dip</a></td></tr>
+<tr><td>French onion dip from the deli case with kettle chips</td><td><a href="#ny-25">Caramelized French Onion Dip</a></td><td><a href="/blog/best-french-onion-dip/">The best French onion dip</a></td></tr>
+<tr><td>A cheese ball in the middle of the board</td><td><a href="#ny-28">The New Year's Eve Charcuterie Board</a></td><td><a href="/blog/best-store-bought-cheese-balls/">The best store-bought cheese balls</a></td></tr>
+<tr><td>Non-alcoholic sparkling wine or sparkling cider for the toast</td><td><a href="#bubbly">What goes with Champagne</a></td><td><a href="/blog/best-non-alcoholic-wine/">The best non-alcoholic wine</a>, <a href="/blog/best-sparkling-cider/">the best sparkling cider</a></td></tr>
+</tbody></table></div>
+<p>Warm frozen bites in batches through the night rather than all at once, and keep the second round in the freezer until about 10 pm.</p>
 <h2 id="safety">Keeping it safe on a long night</h2>
 :::
 
