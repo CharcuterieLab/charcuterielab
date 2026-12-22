@@ -2,7 +2,7 @@
 title: "Infused Honey Recipe: Hot Honey and Spiced Honey, Made Safely"
 seo_title: "Infused Honey Recipe: Hot Honey in 20 Minutes"
 date: "2026-12-21"
-image: "/images/ingredients/hot-honey.jpg"
+image: "/images/infused-honey-recipe.jpg"
 excerpt: "Homemade hot honey from two ingredients in about 20 minutes, plus a warm chai-spiced version for cheese. Why dried chiles and spices are the safe choice, why fresh garlic and herbs need care, how long it keeps and how to give it as a gift."
 description: "Infused honey recipe: hot honey with dried chile flakes in 20 minutes, plus a chai-spiced version, with the food-safety rules for gifts and cheese pairings."
 tags: "["infused honey recipe", "hot honey recipe", "homemade hot honey", "spiced honey", "honey for cheese board", "homemade food gifts"]"

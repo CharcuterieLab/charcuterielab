@@ -2012,7 +2012,7 @@ ${SEASON_JS}`
       ["Charcuterie gift baskets on Amazon", "/blog/best-charcuterie-gift-baskets-amazon/", "The ones worth it, compared", "/images/best-charcuterie-gift-baskets-amazon.jpg"],
       ["Cheese-of-the-month clubs", "/blog/best-cheese-of-the-month-clubs/", "A gift that arrives all year", "/images/charcuterie-gift-basket-packing.jpg"],
       ["DIY charcuterie gift basket", "/blog/charcuterie-gift-basket/", "What to pack at $25, $50 and $100, plus a no-fridge basket", "/images/charcuterie-gift-box-50.jpg"],
-      ["Homemade food gifts", "/blog/homemade-food-gifts/", "Jam, candied nuts and hot honey, and which need a fridge", "/images/candied-pecans-recipe.jpg"],
+      ["Homemade food gifts", "/blog/homemade-food-gifts/", "Jam, candied nuts and hot honey, and which need a fridge", "/images/homemade-food-gifts.jpg"],
       ["The best charcuterie boards to buy", "/blog/best-charcuterie-boards/", "8 picks from $20 bamboo to a marble splurge", "/images/best-charcuterie-boards.jpg"],
       ["The best cheese knife sets", "/blog/best-cheese-knife-sets/", "Which knives you need, from $15 to $100", "/images/best-cheese-knife-sets.jpg"],
       ["The best panettone", "/blog/best-panettone/", "The Italian Christmas cake people actually want", "/images/dessert-board.webp"]

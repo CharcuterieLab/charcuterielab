@@ -2,7 +2,7 @@
 title: "Homemade Food Gifts for Cheese Lovers: 8 to Make, and Which Need a Fridge"
 seo_title: "Homemade Food Gifts: 8 to Make for Cheese Lovers"
 date: "2026-12-21"
-image: "/images/candied-pecans-recipe.jpg"
+image: "/images/homemade-food-gifts.jpg"
 excerpt: "Eight homemade food gifts built from our own recipes: candied pecans, hot honey, fig jam, pepper jelly, membrillo, beer mustard, crackers and bacon jam. How long each keeps, which need a fridge, what to write on the label and three gift sets to put together."
 description: "8 homemade food gifts for cheese lovers: candied nuts, hot honey, fig jam, pepper jelly and more. Which need a fridge, how long each keeps and what to label."
 tags: "["homemade food gifts", "homemade gifts for foodies", "edible gifts", "food gifts in jars", "cheap food gifts", "homemade christmas food gifts"]"
