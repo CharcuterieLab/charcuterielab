@@ -2739,6 +2739,1044 @@
     }
    ],
    "updated": "2026-11-29"
+  },
+  {
+   "slug": "tempranillo-rioja",
+   "family": "wine",
+   "name": "Tempranillo & Rioja",
+   "color": "#7c1f2b",
+   "seo_title": "Rioja Cheese Pairing: Manchego, Chorizo & Tempranillo",
+   "seo_description": "Rioja and other Tempranillo go best with Manchego, jamón, chorizo and Marcona almonds. 12 ranked matches, 3 to skip, and Crianza vs Reserva explained.",
+   "h1": "Rioja and Tempranillo pairings: Manchego, jamón and more",
+   "profile": {
+    "body": 4,
+    "tannin": 3,
+    "acid": 3,
+    "sweet": 1
+   },
+   "serve": "60–65°F; 15 minutes in the fridge if the bottle is warm",
+   "answer": "Rioja and other Tempranillo wines go best with Manchego, jamón, chorizo and Marcona almonds. The wine has cherry fruit, some oak and enough tannin for firm sheep's cheese and cured pork.",
+   "intro": "Tempranillo is the main red grape of Rioja and Ribera del Duero in Spain. It tastes of cherry, leather and tobacco, with vanilla from oak. If you're building a Spanish board, this is the red to open.",
+   "matches": [
+    {
+     "s": "manchego",
+     "why": "Spain's best-known sheep's cheese with its best-known red. Firm, nutty and salty enough for the tannin.",
+     "rule": "place"
+    },
+    {
+     "s": "jamon-iberico",
+     "why": "Nutty, silky ham fat softens the wine's grip.",
+     "rule": "fat-tannin"
+    },
+    {
+     "s": "jamon-serrano",
+     "why": "Salty ham, cherry fruit: the tapas bar plate.",
+     "rule": "place"
+    },
+    {
+     "s": "chorizo",
+     "why": "Paprika, garlic and pork fat meet red fruit and oak.",
+     "rule": "fat-tannin"
+    },
+    {
+     "s": "idiazabal",
+     "why": "A lightly smoky Basque sheep's cheese for an oak-aged red.",
+     "rule": "weight"
+    },
+    {
+     "s": "roncal",
+     "why": "Firm, savory sheep's cheese from Navarre, next door to Rioja.",
+     "rule": "place"
+    },
+    {
+     "s": "mahon",
+     "why": "Buttery, tangy cow's cheese from Menorca; pick an aged one.",
+     "rule": "fat-tannin"
+    },
+    {
+     "s": "lomo",
+     "why": "Lean cured loin suits a lighter, younger Rioja.",
+     "rule": "weight"
+    },
+    {
+     "s": "marcona-almonds",
+     "why": "Buttery, salty crunch between sips.",
+     "rule": "texture"
+    },
+    {
+     "s": "membrillo",
+     "why": "A little quince on the cheese brings out the wine's fruit.",
+     "rule": "salt-sweet"
+    },
+    {
+     "s": "piquillo-peppers",
+     "why": "Sweet, roasted pepper for a smoky, oaky wine.",
+     "rule": "weight"
+    },
+    {
+     "s": "aged-gouda",
+     "why": "Not Spanish, but its caramel notes suit an older Reserva.",
+     "rule": "weight"
+    }
+   ],
+   "avoid": [
+    {
+     "s": "brie",
+     "why": "The tannin and oak bury a mild, creamy cheese."
+    },
+    {
+     "s": "fresh-chevre",
+     "why": "Tangy fresh goat cheese makes the wine taste harsh."
+    },
+    {
+     "s": "smoked-salmon",
+     "why": "Oily fish and tannin can taste metallic."
+    }
+   ],
+   "swap": "A bottle marked Crianza is the usual sweet spot of price and flavor. No Rioja? Look for Ribera del Duero, or a Garnacha for something softer.",
+   "faq": [
+    {
+     "q": "What cheese goes with Rioja?",
+     "a": "Manchego first. Roncal, Idiazábal, aged Mahón and aged Gouda also work, because all are firm, salty and aged."
+    },
+    {
+     "q": "Is Rioja the same as Tempranillo?",
+     "a": "Not quite. Tempranillo is a grape and Rioja is a region in Spain. Most red Rioja is mainly Tempranillo, often blended with Garnacha."
+    },
+    {
+     "q": "Does Rioja go with a charcuterie board?",
+     "a": "Yes, above all a Spanish one with [jamón](/pairings/food/jamon-serrano/), [chorizo](/pairings/food/chorizo/) and [Manchego](/pairings/food/manchego/). For a board of soft cheeses, choose a lighter wine such as [Pinot Noir](/pairings/wine/pinot-noir/)."
+    }
+   ],
+   "sections": [
+    {
+     "id": "styles",
+     "h": "Crianza, Reserva or Gran Reserva?",
+     "p": "These words tell you how long a red Rioja was aged before sale. They are not quality grades.",
+     "table": {
+      "head": [
+       "Label",
+       "Minimum aging",
+       "What it tastes like",
+       "Best on the board"
+      ],
+      "rows": [
+       [
+        "Joven or Genérico",
+        "No set minimum",
+        "Fresh cherry, little oak",
+        "[Lomo](/pairings/food/lomo/), young Manchego, olives"
+       ],
+       [
+        "Crianza",
+        "2 years, at least 1 in oak",
+        "Red fruit, vanilla, medium body",
+        "[Manchego](/pairings/food/manchego/), [chorizo](/pairings/food/chorizo/), Marcona almonds"
+       ],
+       [
+        "Reserva",
+        "3 years, at least 1 in oak",
+        "Deeper, leathery, smoother",
+        "Aged Manchego, [jamón Ibérico](/pairings/food/jamon-iberico/), Idiazábal"
+       ],
+       [
+        "Gran Reserva",
+        "5 years, at least 2 in oak",
+        "Dried fruit, tobacco, soft tannin",
+        "Aged Gouda, Roncal, simple cured ham"
+       ]
+      ]
+     },
+     "after": "For a ready-made plan, see the [Spanish tapas board](/boards/spanish-tapas-board/) or [Spanish tapas for two](/boards/spanish-tapas-for-two/)."
+    }
+   ],
+   "sources": [
+    [
+     "The Wine Society: Rioja aging categories",
+     "https://www.thewinesociety.com/discover/explore/regional-guides/rioja-ultimate-guide"
+    ]
+   ],
+   "updated": "2026-12-21"
+  },
+  {
+   "slug": "syrah-shiraz",
+   "family": "wine",
+   "name": "Syrah & Shiraz",
+   "color": "#3f1330",
+   "seo_title": "Syrah & Shiraz Cheese Pairing: 11 Matches + 3 to Skip",
+   "seo_description": "Syrah and Shiraz go best with aged Gouda, aged cheddar, Comté, soppressata and smoked meats. 11 ranked matches, 3 to skip, and how the two styles differ.",
+   "h1": "Syrah and Shiraz pairings: peppery reds for bold boards",
+   "profile": {
+    "body": 5,
+    "tannin": 4,
+    "acid": 3,
+    "sweet": 1
+   },
+   "serve": "60–65°F",
+   "answer": "Syrah and Shiraz go best with aged Gouda, aged cheddar, Comté, soppressata and smoked meat. The wine is dark, peppery and full-bodied, so it needs firm cheese and fatty, well-seasoned charcuterie.",
+   "intro": "Syrah and Shiraz are the same grape. Bottles labeled Syrah, often from France's Rhône Valley, tend to be savory and peppery. Shiraz, the Australian name, is usually riper, with blackberry and sweet spice.",
+   "matches": [
+    {
+     "s": "aged-gouda",
+     "why": "Caramel and crunchy crystals against dark fruit and pepper.",
+     "rule": "weight"
+    },
+    {
+     "s": "aged-cheddar",
+     "why": "Sharp, fatty cheddar softens a firm red.",
+     "rule": "fat-tannin"
+    },
+    {
+     "s": "comte",
+     "why": "A long-aged Comté is nutty enough for a savory Syrah.",
+     "rule": "fat-tannin"
+    },
+    {
+     "s": "soppressata",
+     "why": "Peppery salami for a peppery wine.",
+     "rule": "fat-tannin"
+    },
+    {
+     "s": "smoked-gouda",
+     "why": "Smoke meets black fruit, especially with Shiraz.",
+     "rule": "weight"
+    },
+    {
+     "s": "pecorino-romano",
+     "why": "Salty, hard sheep's cheese holds its own against the tannin.",
+     "rule": "fat-tannin"
+    },
+    {
+     "s": "smoked-duck-breast",
+     "why": "Rich, smoky duck matches the wine's meaty side.",
+     "rule": "weight"
+    },
+    {
+     "s": "nicoise-olives",
+     "why": "Rhône Syrah often tastes a little of black olive.",
+     "rule": "weight"
+    },
+    {
+     "s": "cacciatorini",
+     "why": "Small, garlicky salami with enough fat for the tannin.",
+     "rule": "fat-tannin"
+    },
+    {
+     "s": "smoked-almonds",
+     "why": "Smoke, salt and crunch.",
+     "rule": "texture"
+    },
+    {
+     "s": "dark-chocolate",
+     "why": "Bitter cocoa with ripe Shiraz fruit.",
+     "rule": "weight"
+    }
+   ],
+   "avoid": [
+    {
+     "s": "fresh-mozzarella",
+     "why": "Milky, delicate cheese vanishes."
+    },
+    {
+     "s": "brie",
+     "why": "A big red flattens it and can taste bitter."
+    },
+    {
+     "s": "smoked-salmon",
+     "why": "Tannin and oily fish clash."
+    }
+   ],
+   "swap": "Rhône blends labeled Côtes du Rhône often mix Syrah with Grenache, cost less and suit a mixed board better.",
+   "faq": [
+    {
+     "q": "What cheese goes with Syrah?",
+     "a": "Aged Gouda, aged cheddar, long-aged Comté and pecorino. Hard, salty cheeses stand up to the wine's tannin."
+    },
+    {
+     "q": "What is the difference between Syrah and Shiraz?",
+     "a": "The grape is the same. Syrah is the usual name in France and much of the world, and those wines lean savory. Shiraz is the Australian name, and those wines lean ripe and jammy."
+    },
+    {
+     "q": "Is Shiraz good with charcuterie?",
+     "a": "Yes, with fatty, spiced or smoked meats. Skip it with delicate [prosciutto](/pairings/food/prosciutto-di-parma/), which suits a lighter wine."
+    }
+   ],
+   "sections": [
+    {
+     "id": "styles",
+     "h": "Savory Syrah or ripe Shiraz?",
+     "table": {
+      "head": [
+       "Style",
+       "What it tastes like",
+       "Best cheeses",
+       "Also on the board"
+      ],
+      "rows": [
+       [
+        "Rhône-style Syrah",
+        "Black pepper, olive, smoke, dark berries",
+        "[Comté](/pairings/food/comte/), pecorino, [aged cheddar](/pairings/food/aged-cheddar/)",
+        "Niçoise olives, [soppressata](/pairings/food/soppressata/), smoked duck"
+       ],
+       [
+        "Australian Shiraz",
+        "Blackberry jam, sweet spice, chocolate",
+        "[Aged Gouda](/pairings/food/aged-gouda/), [smoked Gouda](/pairings/food/smoked-gouda/)",
+        "Smoked almonds, [dark chocolate](/pairings/food/dark-chocolate/), jerky"
+       ],
+       [
+        "Grenache-Syrah blend",
+        "Softer, more red fruit",
+        "Manchego, aged cheddar",
+        "[Saucisson sec](/pairings/food/saucisson-sec/), fig jam"
+       ]
+      ]
+     },
+     "after": "Building a smoky board? Try the [whiskey and smoke board](/boards/whiskey-and-smoke-board/) and pour Shiraz for the wine drinkers."
+    }
+   ],
+   "sources": [
+    [
+     "Total Wine: Syrah and Shiraz guide",
+     "https://www.totalwine.com/wine-guide/red-grape-varietals/shiraz-syrah"
+    ],
+    [
+     "Wine Folly: Syrah food pairing advice",
+     "https://winefolly.com/tips/syrah-food-pairing/"
+    ]
+   ],
+   "updated": "2026-12-21"
+  },
+  {
+   "slug": "lambrusco",
+   "family": "wine",
+   "name": "Lambrusco",
+   "color": "#8c1d40",
+   "seo_title": "Lambrusco Pairing: Parmigiano, Mortadella & 10 More",
+   "seo_description": "Lambrusco goes best with Parmigiano-Reggiano, mortadella and prosciutto, the foods of its home region. 12 matches, 3 to skip, and dry vs sweet styles.",
+   "h1": "Lambrusco pairings: the sparkling red for a salumi board",
+   "profile": {
+    "body": 2,
+    "tannin": 2,
+    "acid": 4,
+    "sweet": 2
+   },
+   "serve": "50–55°F, well chilled; ordinary wine glasses are fine",
+   "answer": "Lambrusco goes best with Parmigiano-Reggiano, mortadella, prosciutto and salami. It's a chilled, fizzy red with bright acid, and it comes from the same part of Italy as those foods.",
+   "intro": "Lambrusco is a family of grapes and a lightly sparkling red wine from Emilia-Romagna in northern Italy. Good modern bottles are dry, tart and full of cherry. If one wine was made for a plate of Italian cured meat, it's this one.",
+   "matches": [
+    {
+     "s": "parmigiano-reggiano",
+     "why": "Made in the same region. Fizz and acid lift the salt and fat.",
+     "rule": "place"
+    },
+    {
+     "s": "mortadella",
+     "why": "Bologna's silky, fatty sausage with a cold, tart red.",
+     "rule": "place"
+    },
+    {
+     "s": "prosciutto-di-parma",
+     "why": "Bubbles rinse away sweet ham fat.",
+     "rule": "place"
+    },
+    {
+     "s": "culatello",
+     "why": "Emilia's most prized ham deserves its local wine.",
+     "rule": "place"
+    },
+    {
+     "s": "salame-felino",
+     "why": "Soft, mild salami from near Parma.",
+     "rule": "place"
+    },
+    {
+     "s": "finocchiona",
+     "why": "Fennel salami with cherry fruit and fizz.",
+     "rule": "acid"
+    },
+    {
+     "s": "balsamic-glaze",
+     "why": "Sweet-sour balsamic echoes the wine's dark cherry.",
+     "rule": "acid"
+    },
+    {
+     "s": "grana-padano",
+     "why": "Milder and cheaper than Parmigiano, and it works the same way.",
+     "rule": "acid"
+    },
+    {
+     "s": "coppa",
+     "why": "Marbled pork needs bright acid.",
+     "rule": "acid"
+    },
+    {
+     "s": "focaccia",
+     "why": "Soft, oily bread soaks up a tart red.",
+     "rule": "texture"
+    },
+    {
+     "s": "cherries",
+     "why": "Fresh cherries beside a wine that tastes of them.",
+     "rule": "weight"
+    },
+    {
+     "s": "pistachios",
+     "why": "Toasty crunch, and a natural beside mortadella.",
+     "rule": "texture"
+    }
+   ],
+   "avoid": [
+    {
+     "s": "stilton",
+     "why": "A dry Lambrusco tastes thin next to strong blue."
+    },
+    {
+     "s": "epoisses",
+     "why": "The pungent rind overwhelms light fruit."
+    },
+    {
+     "s": "smoked-trout",
+     "why": "Red fruit and smoked fish rarely agree."
+    }
+   ],
+   "swap": "Check the label: secco is dry, amabile is lightly sweet and dolce is sweet. No Lambrusco? A chilled [Beaujolais](/pairings/wine/beaujolais/) is the closest easy swap, without the bubbles.",
+   "faq": [
+    {
+     "q": "What cheese goes with Lambrusco?",
+     "a": "Parmigiano-Reggiano is the classic. Grana Padano, young pecorino and fresh mozzarella also work with a dry bottle."
+    },
+    {
+     "q": "Is Lambrusco sweet or dry?",
+     "a": "Both exist. Secco is dry, amabile is off-dry and dolce is sweet. For cured meat and aged cheese, start with secco."
+    },
+    {
+     "q": "Should Lambrusco be served cold?",
+     "a": "Yes, chilled to about 50 to 55°F. An hour or so in the fridge is enough."
+    }
+   ],
+   "sections": [
+    {
+     "id": "styles",
+     "h": "Three kinds of Lambrusco to know",
+     "p": "The name on the label tells you how light or bold the wine will be.",
+     "table": {
+      "head": [
+       "Name",
+       "What it tastes like",
+       "Best on the board"
+      ],
+      "rows": [
+       [
+        "Lambrusco di Sorbara",
+        "Pale, tart and delicate",
+        "[Prosciutto](/pairings/food/prosciutto-di-parma/), [mortadella](/pairings/food/mortadella/), fresh mozzarella"
+       ],
+       [
+        "Lambrusco Salamino",
+        "In the middle: juicy, some body",
+        "[Parmigiano-Reggiano](/pairings/food/parmigiano-reggiano/), salami, focaccia"
+       ],
+       [
+        "Lambrusco Grasparossa",
+        "Darkest and fullest, with some tannin",
+        "Aged Parmigiano, [soppressata](/pairings/food/soppressata/), coppa"
+       ]
+      ]
+     },
+     "after": "It's a natural for the [Italian salumeria board](/boards/italian-salumeria-board/) or a simple [antipasto board](/boards/italian-antipasto-board/)."
+    }
+   ],
+   "sources": [
+    [
+     "Decanter: Food matching lessons in Lambrusco",
+     "https://www.decanter.com/wine/food-matching-lessons-in-lambrusco-525636/"
+    ],
+    [
+     "Vinous: Emilia-Romagna and its Lambrusco grapes",
+     "https://vinous.com/articles/italy-s-food-and-wine-epicenter-emilia-romagna-nov-2021"
+    ]
+   ],
+   "updated": "2026-12-21"
+  },
+  {
+   "slug": "gewurztraminer",
+   "family": "wine",
+   "name": "Gewürztraminer",
+   "color": "#d9a441",
+   "seo_title": "Gewürztraminer Cheese Pairing: Munster & 10 More",
+   "seo_description": "Gewürztraminer goes best with washed-rind cheese such as Munster, Époisses and Taleggio, plus pâté and spicy food. 11 ranked matches and 3 to skip.",
+   "h1": "Gewürztraminer pairings: the wine for stinky cheese",
+   "profile": {
+    "body": 4,
+    "tannin": 1,
+    "acid": 2,
+    "sweet": 3
+   },
+   "serve": "45–50°F",
+   "answer": "Gewürztraminer goes best with washed-rind cheeses such as Munster, Époisses and Taleggio, plus pâté and smoky ham. Its rose and lychee scent and touch of sweetness stand up to pungent, salty food.",
+   "intro": "Say it guh-VURTS-truh-mee-ner. It's a strongly scented white, most famous in Alsace in eastern France, that smells of rose and lychee. It ranges from dry to sweet, and it's the bottle to open when the cheese is the loudest thing in the room.",
+   "matches": [
+    {
+     "s": "muenster",
+     "why": "The Alsace classic, with French Munster (not mild American Muenster). Locals add cumin seed.",
+     "rule": "place"
+    },
+    {
+     "s": "epoisses",
+     "why": "Pungent and salty meets perfumed and off-dry.",
+     "rule": "salt-sweet"
+    },
+    {
+     "s": "taleggio",
+     "why": "A gentler washed rind; good if you're new to stinky cheese.",
+     "rule": "weight"
+    },
+    {
+     "s": "limburger",
+     "why": "Big smell, big scent: neither gets lost.",
+     "rule": "weight"
+    },
+    {
+     "s": "pate-de-campagne",
+     "why": "Rich, spiced pork with a rich, spiced white.",
+     "rule": "weight"
+    },
+    {
+     "s": "black-forest-ham",
+     "why": "Smoke and salt with a little sweetness.",
+     "rule": "salt-sweet"
+    },
+    {
+     "s": "gorgonzola",
+     "why": "Salty blue against an off-dry or sweet bottle.",
+     "rule": "salt-sweet"
+    },
+    {
+     "s": "mango-chutney",
+     "why": "Fruit and spice echo the wine.",
+     "rule": "weight"
+    },
+    {
+     "s": "fresh-apricots",
+     "why": "Ripe stone fruit with floral wine.",
+     "rule": "weight"
+    },
+    {
+     "s": "candied-ginger",
+     "why": "Warm spice for a spicy-scented wine.",
+     "rule": "weight"
+    },
+    {
+     "s": "pistachios",
+     "why": "Toasty, slightly sweet nuts with a floral white.",
+     "rule": "texture"
+    }
+   ],
+   "avoid": [
+    {
+     "s": "parmigiano-reggiano",
+     "why": "Hard, salty cheese can make the wine taste bitter."
+    },
+    {
+     "s": "fresh-mozzarella",
+     "why": "Too mild; all you taste is perfume."
+    },
+    {
+     "s": "kalamata-olives",
+     "why": "Sharp brine fights the floral notes."
+    }
+   ],
+   "swap": "Read the back label for sweetness. Can't find it? An off-dry [Riesling](/pairings/wine/riesling/) does much the same job with more acid and less perfume.",
+   "holidays": [
+    "thanksgiving"
+   ],
+   "faq": [
+    {
+     "q": "What cheese goes with Gewürztraminer?",
+     "a": "Washed-rind cheeses: French Munster, Époisses, Taleggio and Limburger. A sweeter bottle also suits blue cheese."
+    },
+    {
+     "q": "Is Gewürztraminer sweet?",
+     "a": "It can be dry, off-dry or sweet. Even dry bottles can seem sweet because they smell of roses and lychee."
+    },
+    {
+     "q": "Is Gewürztraminer good for Thanksgiving?",
+     "a": "Yes. Its spice and touch of sweetness suit smoked turkey, ham and stuffing flavors. See the [Thanksgiving charcuterie board](/boards/thanksgiving-charcuterie-board/)."
+    }
+   ],
+   "sections": [
+    {
+     "id": "styles",
+     "h": "Dry, off-dry or sweet?",
+     "table": {
+      "head": [
+       "Style",
+       "What it tastes like",
+       "Best on the board"
+      ],
+      "rows": [
+       [
+        "Dry",
+        "Rose, lychee, a slightly bitter finish",
+        "[Taleggio](/pairings/food/taleggio/), Munster, [pâté](/pairings/food/pate-de-campagne/)"
+       ],
+       [
+        "Off-dry",
+        "The same scents, softer and rounder",
+        "Époisses, spicy salami, smoked ham"
+       ],
+       [
+        "Sweet, or late harvest (Vendanges Tardives)",
+        "Honey, apricot, spice",
+        "[Gorgonzola](/pairings/food/gorgonzola/), [Roquefort](/pairings/food/roquefort/), dried apricots"
+       ]
+      ]
+     },
+     "after": "American Muenster is a mild sandwich cheese and a different thing. The [Muenster guide](/ingredients/muenster/) explains the two."
+    }
+   ],
+   "sources": [
+    [
+     "Decanter: What is Gewurztraminer like?",
+     "https://www.decanter.com/learn/what-is-gewurztraminer-like-300561/"
+    ],
+    [
+     "culture: Cheese and Gewürztraminer",
+     "https://culturecheesemag.com/?p=25705"
+    ]
+   ],
+   "updated": "2026-12-21"
+  },
+  {
+   "slug": "grenache-garnacha",
+   "family": "wine",
+   "name": "Grenache & Garnacha",
+   "color": "#a3283a",
+   "seo_title": "Grenache Cheese Pairing: Manchego, Salami & 9 More",
+   "seo_description": "Grenache, or Garnacha, goes best with Manchego, saucisson sec, chorizo and aged goat cheese. 11 matches for a soft, fruity red, and 3 to skip.",
+   "h1": "Grenache and Garnacha pairings: a soft red for mixed boards",
+   "profile": {
+    "body": 3,
+    "tannin": 2,
+    "acid": 2,
+    "sweet": 1
+   },
+   "serve": "58–62°F, slightly cool",
+   "answer": "Grenache goes best with Manchego, saucisson sec, chorizo and aged goat cheese. It's fruity and low in tannin, so it's one of the easier reds for a mixed charcuterie board.",
+   "intro": "Grenache is the French name and Garnacha the Spanish one. The wine tastes of strawberry and warm spice, with soft tannin and fairly high alcohol. It's the main grape in many Côtes du Rhône reds and a lot of good-value Spanish wine.",
+   "matches": [
+    {
+     "s": "manchego",
+     "why": "A soft Spanish red with a nutty Spanish cheese.",
+     "rule": "place"
+    },
+    {
+     "s": "saucisson-sec",
+     "why": "Garlicky French sausage with a southern French red.",
+     "rule": "weight"
+    },
+    {
+     "s": "chorizo",
+     "why": "Ripe fruit cools paprika heat; low tannin keeps it friendly.",
+     "rule": "weight"
+    },
+    {
+     "s": "garrotxa",
+     "why": "Firm, mild aged goat cheese from Catalonia.",
+     "rule": "weight"
+    },
+    {
+     "s": "ossau-iraty",
+     "why": "Nutty sheep's cheese and red berry fruit.",
+     "rule": "weight"
+    },
+    {
+     "s": "fuet",
+     "why": "Thin, mild Catalan salami for a light-hearted red.",
+     "rule": "place"
+    },
+    {
+     "s": "soppressata",
+     "why": "Spice without a fight: the tannin is low.",
+     "rule": "weight"
+    },
+    {
+     "s": "pate-de-campagne",
+     "why": "Country pâté with a rustic red.",
+     "rule": "weight"
+    },
+    {
+     "s": "dried-figs",
+     "why": "Sweet, dense fruit for a ripe, spicy wine.",
+     "rule": "weight"
+    },
+    {
+     "s": "romesco",
+     "why": "Roasted pepper and almond sauce from Catalonia.",
+     "rule": "place"
+    },
+    {
+     "s": "rosemary-crackers",
+     "why": "Herbs echo the wine's dried-herb side.",
+     "rule": "weight"
+    }
+   ],
+   "avoid": [
+    {
+     "s": "roquefort",
+     "why": "A sharp, salty blue makes the wine taste hot and thin."
+    },
+    {
+     "s": "cocktail-shrimp",
+     "why": "Delicate seafood is lost."
+    },
+    {
+     "s": "dill-pickles",
+     "why": "Vinegar makes a low-acid red taste flat."
+    }
+   ],
+   "swap": "Spanish Garnacha is often the best value. A basic Côtes du Rhône gives you Grenache with a little extra structure.",
+   "faq": [
+    {
+     "q": "What cheese goes with Grenache?",
+     "a": "Manchego, Garrotxa, Ossau-Iraty and other nutty, firm cheeses. Skip strong blues."
+    },
+    {
+     "q": "Is Garnacha the same as Grenache?",
+     "a": "Yes. It's one grape with two names: Garnacha in Spain, Grenache in France and most other places."
+    },
+    {
+     "q": "Is Grenache good with charcuterie?",
+     "a": "Yes. Low tannin and ripe fruit suit salami, chorizo and pâté without turning bitter."
+    }
+   ],
+   "sections": [
+    {
+     "id": "styles",
+     "h": "Which bottle of Grenache?",
+     "table": {
+      "head": [
+       "Bottle",
+       "What it tastes like",
+       "Best on the board"
+      ],
+      "rows": [
+       [
+        "Spanish Garnacha",
+        "Ripe strawberry, warm and easy",
+        "[Manchego](/pairings/food/manchego/), [chorizo](/pairings/food/chorizo/), fuet"
+       ],
+       [
+        "Côtes du Rhône",
+        "Red fruit, pepper, a bit more grip",
+        "[Saucisson sec](/pairings/food/saucisson-sec/), Ossau-Iraty, pâté"
+       ],
+       [
+        "Châteauneuf-du-Pape",
+        "Rich, spicy, higher price",
+        "Aged Comté, [soppressata](/pairings/food/soppressata/), dried figs"
+       ],
+       [
+        "Grenache rosé",
+        "Dry, fresh, strawberry",
+        "[Feta](/pairings/food/feta/), goat cheese, ham; see [rosé pairings](/pairings/wine/rose/)"
+       ]
+      ]
+     }
+    }
+   ],
+   "sources": [
+    [
+     "Coravin: Types of red wine to know",
+     "https://www.coravin.com/blogs/community/types-of-red-wine-to-know"
+    ],
+    [
+     "Capstone California: Grenache and food pairing",
+     "https://capstonecalifornia.com/study-guides/varieties/red/grenache/food_and_wine_pairing"
+    ]
+   ],
+   "updated": "2026-12-21"
+  },
+  {
+   "slug": "albarino",
+   "family": "wine",
+   "name": "Albariño",
+   "color": "#d8c25a",
+   "seo_title": "Albariño Pairing: Best Cheese, Seafood & Tapas Matches",
+   "seo_description": "Albariño goes best with tinned octopus and mussels, fresh goat cheese, burrata and olives. 11 matches for a crisp Spanish white, plus 3 to skip.",
+   "h1": "Albariño pairings: seafood, fresh cheese and tapas",
+   "profile": {
+    "body": 2,
+    "tannin": 1,
+    "acid": 5,
+    "sweet": 1
+   },
+   "serve": "45–50°F",
+   "answer": "Albariño goes best with seafood such as tinned octopus, mussels and anchovies, plus fresh goat cheese, burrata and green olives. It's a crisp, citrusy white with a lightly salty edge.",
+   "intro": "Albariño comes from Rías Baixas on the Atlantic coast of Galicia, in northwest Spain. In Portugal the same grape is called Alvarinho. It tastes of lemon, peach and sea air, which makes it the first white to reach for with a tinned fish board.",
+   "matches": [
+    {
+     "s": "tinned-octopus",
+     "why": "Octopus with paprika and olive oil is Galicia's signature dish.",
+     "rule": "place"
+    },
+    {
+     "s": "smoked-mussels",
+     "why": "Shellfish with a wine grown beside the sea.",
+     "rule": "place"
+    },
+    {
+     "s": "boquerones",
+     "why": "Vinegary white anchovies need a wine this sharp.",
+     "rule": "acid"
+    },
+    {
+     "s": "fresh-chevre",
+     "why": "Tangy cheese, tangy wine.",
+     "rule": "acid"
+    },
+    {
+     "s": "burrata",
+     "why": "Bright citrus cuts the cream.",
+     "rule": "acid"
+    },
+    {
+     "s": "feta",
+     "why": "Salt and brine with lemon and peach.",
+     "rule": "acid"
+    },
+    {
+     "s": "cocktail-shrimp",
+     "why": "Like a squeeze of lemon.",
+     "rule": "acid"
+    },
+    {
+     "s": "manchego",
+     "why": "Pick a young one; aged Manchego wants a red.",
+     "rule": "weight"
+    },
+    {
+     "s": "castelvetrano-olives",
+     "why": "Buttery green olives with crisp fruit.",
+     "rule": "acid"
+    },
+    {
+     "s": "jamon-serrano",
+     "why": "Salty ham, cold white wine, no tannin in the way.",
+     "rule": "acid"
+    },
+    {
+     "s": "marcona-almonds",
+     "why": "Salty crunch for an aperitif.",
+     "rule": "texture"
+    }
+   ],
+   "avoid": [
+    {
+     "s": "stilton",
+     "why": "Strong blue flattens a light white."
+    },
+    {
+     "s": "dark-chocolate",
+     "why": "The wine tastes sour."
+    },
+    {
+     "s": "smoked-gouda",
+     "why": "Smoke covers the fruit."
+    }
+   ],
+   "swap": "Portuguese Vinho Verde is lighter and usually cheaper. [Sauvignon Blanc](/pairings/wine/sauvignon-blanc/) is the easy substitute, with more of a grassy note.",
+   "faq": [
+    {
+     "q": "What cheese goes with Albariño?",
+     "a": "Fresh goat cheese, burrata, feta and young Manchego. In Galicia it's also poured with soft local cow's cheese such as Tetilla."
+    },
+    {
+     "q": "What food is Albariño best with?",
+     "a": "Seafood. Octopus, mussels, shrimp and white anchovies are the natural matches."
+    },
+    {
+     "q": "Is Albariño dry?",
+     "a": "Yes, almost always. It can smell of ripe peach, but the taste is dry and crisp."
+    }
+   ],
+   "sections": [
+    {
+     "id": "tinned-fish",
+     "h": "Build an Albariño and tinned fish board",
+     "list": [
+      "Fish: tinned octopus, smoked mussels, boquerones and good tuna in olive oil",
+      "Cheese: [fresh goat cheese](/pairings/food/fresh-chevre/) or young [Manchego](/pairings/food/manchego/)",
+      "Briny: [Castelvetrano olives](/pairings/food/castelvetrano-olives/) and piquillo peppers",
+      "Crunch: toasted baguette and Marcona almonds",
+      "More: [the best tinned fish](/blog/best-tinned-fish/) and the [seafood board](/boards/seafood-charcuterie-board/)"
+     ]
+    }
+   ],
+   "sources": [
+    [
+     "Wine Folly: Albariño guide",
+     "https://winefolly.com/deep-dive/albarino/"
+    ],
+    [
+     "Paradores: Albariño, a Spanish white wine",
+     "https://paradores.es/en/blog/albarino-internationally-acclaimed-spanish-white-wine"
+    ]
+   ],
+   "updated": "2026-12-21"
+  },
+  {
+   "slug": "chenin-blanc",
+   "family": "wine",
+   "name": "Chenin Blanc",
+   "color": "#dcb84f",
+   "seo_title": "Chenin Blanc Cheese Pairing: Goat Cheese & 10 More",
+   "seo_description": "Chenin Blanc goes best with goat cheese, Brie, pâté and apples. Dry to sweet: which style to pour, 11 ranked matches and 3 to skip.",
+   "h1": "Chenin Blanc pairings: goat cheese, pâté and fruit",
+   "profile": {
+    "body": 3,
+    "tannin": 1,
+    "acid": 5,
+    "sweet": 2
+   },
+   "serve": "45–50°F; sweet styles a little colder",
+   "answer": "Chenin Blanc goes best with goat cheese, Brie, pâté and apples. It has very bright acid and comes dry, off-dry, sweet or sparkling, so there's a bottle for almost any board.",
+   "intro": "Chenin Blanc's home is France's Loire Valley, where bottles are usually labeled by place, such as Vouvray or Savennières. South Africa grows a lot of it too, sometimes under the old name Steen. Expect apple, quince and honey, always with sharp acid.",
+   "matches": [
+    {
+     "s": "sainte-maure",
+     "why": "A goat cheese log from Touraine, the same district as Vouvray.",
+     "rule": "place"
+    },
+    {
+     "s": "valencay",
+     "why": "Ash-dusted Loire goat cheese with a dry Loire white.",
+     "rule": "place"
+    },
+    {
+     "s": "fresh-chevre",
+     "why": "Bright wine for tangy, chalky cheese.",
+     "rule": "acid"
+    },
+    {
+     "s": "brie",
+     "why": "Acid cuts through the cream; a sparkling Chenin is even better.",
+     "rule": "acid"
+    },
+    {
+     "s": "rillettes",
+     "why": "Soft, rich pork needs a sharp white.",
+     "rule": "acid"
+    },
+    {
+     "s": "pate-de-campagne",
+     "why": "An off-dry bottle balances salt and spice.",
+     "rule": "acid"
+    },
+    {
+     "s": "apples",
+     "why": "Apple flavors on both sides.",
+     "rule": "weight"
+    },
+    {
+     "s": "pears",
+     "why": "Ripe pear with honeyed Chenin.",
+     "rule": "weight"
+    },
+    {
+     "s": "membrillo",
+     "why": "Quince paste for a wine that often tastes of quince.",
+     "rule": "weight"
+    },
+    {
+     "s": "taleggio",
+     "why": "A sweet or off-dry Chenin handles the funk.",
+     "rule": "weight"
+    },
+    {
+     "s": "gorgonzola",
+     "why": "Pour a sweet Chenin and treat it like dessert.",
+     "rule": "salt-sweet"
+    }
+   ],
+   "avoid": [
+    {
+     "s": "pepperoni",
+     "why": "Smoky, spicy meat overpowers a dry bottle."
+    },
+    {
+     "s": "smoked-cheddar",
+     "why": "Heavy smoke hides the fruit."
+    },
+    {
+     "s": "kalamata-olives",
+     "why": "Bitter brine and high acid taste sour together."
+    }
+   ],
+   "swap": "Dry South African Chenin is usually the best value. For bubbles, look for Crémant de Loire, which often includes Chenin.",
+   "faq": [
+    {
+     "q": "What cheese goes with Chenin Blanc?",
+     "a": "Goat cheese first, especially Loire cheeses such as Sainte-Maure and Valençay. Brie also works, and a sweet Chenin suits blue cheese."
+    },
+    {
+     "q": "Is Chenin Blanc sweet or dry?",
+     "a": "It can be either. On Vouvray, sec means dry, demi-sec means off-dry and moelleux means sweet."
+    },
+    {
+     "q": "Is Chenin Blanc like Sauvignon Blanc?",
+     "a": "Both are high in acid and both love goat cheese. Chenin is rounder, with apple and honey; [Sauvignon Blanc](/pairings/wine/sauvignon-blanc/) is grassier."
+    }
+   ],
+   "sections": [
+    {
+     "id": "styles",
+     "h": "Read the label: sec to moelleux",
+     "table": {
+      "head": [
+       "Style",
+       "What it tastes like",
+       "Best on the board"
+      ],
+      "rows": [
+       [
+        "Dry (sec)",
+        "Green apple, lemon, chalk",
+        "[Goat cheese](/pairings/food/fresh-chevre/), apples, rillettes"
+       ],
+       [
+        "Off-dry (demi-sec)",
+        "Ripe apple, honey, a hint of sweetness",
+        "[Pâté](/pairings/food/pate-de-campagne/), [Taleggio](/pairings/food/taleggio/), pears"
+       ],
+       [
+        "Sweet (moelleux)",
+        "Quince, honey, ginger",
+        "[Gorgonzola](/pairings/food/gorgonzola/), blue cheese, dried apricots"
+       ],
+       [
+        "Sparkling",
+        "Crisp and toasty",
+        "[Brie](/pairings/food/brie/), [triple-crème](/pairings/food/triple-creme/), salted almonds"
+       ]
+      ]
+     },
+     "after": "Try it with the [French bistro board for two](/boards/french-bistro-board-for-two/)."
+    }
+   ],
+   "sources": [
+    [
+     "Decanter: Loire Valley Chenin Blanc style guide",
+     "https://www.decanter.com/premium/loire-valley-chenin-blanc-a-style-guide-456936/"
+    ],
+    [
+     "Wine Folly: Chenin Blanc guide",
+     "https://winefolly.com/review/chenin-blanc-wine-guide/"
+    ]
+   ],
+   "updated": "2026-12-21"
   }
  ],
  "beers": [
@@ -3859,7 +4897,8 @@
      "dark-chocolate",
      "candied-pecans"
     ],
-    "why": "Roasty and bitter like a stout, for dessert boards."
+    "why": "Roasty and bitter like a stout, for dessert boards.",
+    "guide": "/pairings/zero-proof/coffee/"
    },
    {
     "name": "Hot chocolate",
@@ -3900,6 +4939,10 @@
    {
     "q": "Does non-alcoholic wine go with cheese?",
     "a": "Yes, if it's dry. A brut-style non-alcoholic sparkling wine pairs like Champagne: its acid and bubbles cut through brie, triple crème and salty prosciutto. Sweet NA wines taste flat next to cheese."
+   },
+   {
+    "q": "Does coffee go with cheese?",
+    "a": "Yes. Aged Gouda, mascarpone and mild Brie are good places to start. The [coffee pairing guide](/pairings/zero-proof/coffee/) matches cheeses to each roast."
    }
   ],
   "h1": "Non-alcoholic drinks for a charcuterie board",
@@ -5186,6 +6229,194 @@
     }
    ],
    "updated": "2026-12-20"
+  }
+ ],
+ "coffee": [
+  {
+   "slug": "coffee",
+   "family": "coffee",
+   "name": "Coffee",
+   "color": "#5a3825",
+   "seo_title": "Coffee and Cheese Pairing: Best Cheese for Every Roast",
+   "seo_description": "Coffee goes best with aged Gouda, mascarpone, bread cheese, dark chocolate and nuts. Which cheese suits light, medium and dark roast, and what to skip.",
+   "h1": "Coffee and cheese pairing: what to serve with every roast",
+   "profile": {
+    "body": 3,
+    "bitter": 4,
+    "acid": 3,
+    "sweet": 1
+   },
+   "serve": "Hot, black or with a little milk; let it cool for a few minutes before you taste",
+   "answer": "Coffee goes best with aged Gouda, mascarpone, bread cheese, dark chocolate, biscotti and candied nuts. Its roasted, bitter flavor suits caramel, cream and cocoa, so it's an easy pour for brunch and dessert boards.",
+   "intro": "Coffee has a lot in common with wine: acid, bitterness and hundreds of aromas. Match the strength, too. Light roasts suit mild, creamy cheese, and dark roasts want something aged or sweet. In northern Sweden and Finland, people even drop cubes of cheese in the cup.",
+   "matches": [
+    {
+     "s": "aged-gouda",
+     "why": "Butterscotch cheese with toasty coffee. The best place to start.",
+     "rule": "weight"
+    },
+    {
+     "s": "juustoleipa",
+     "why": "The cheese of kaffeost: cubes go in the cup and hot coffee goes on top.",
+     "rule": "place"
+    },
+    {
+     "s": "mascarpone",
+     "why": "Cream softens the bitterness, as in tiramisu.",
+     "rule": "fat-tannin"
+    },
+    {
+     "s": "stroopwafels",
+     "why": "Rest one on the hot mug until the caramel softens, as the Dutch do.",
+     "rule": "place"
+    },
+    {
+     "s": "biscotti",
+     "why": "Made to be dunked.",
+     "rule": "texture"
+    },
+    {
+     "s": "dark-chocolate",
+     "why": "Roasted and bitter on both sides, with cocoa butter to smooth it.",
+     "rule": "weight"
+    },
+    {
+     "s": "brie",
+     "why": "Mild, buttery cheese for a light roast.",
+     "rule": "weight"
+    },
+    {
+     "s": "aged-cheddar",
+     "why": "Sharp cheddar suits a medium roast or an espresso.",
+     "rule": "weight"
+    },
+    {
+     "s": "candied-pecans",
+     "why": "Sugar and toast against a dark brew.",
+     "rule": "weight"
+    },
+    {
+     "s": "brunost",
+     "why": "Caramel-like Norwegian brown cheese.",
+     "rule": "weight"
+    },
+    {
+     "s": "ricotta",
+     "why": "Fresh and milky with espresso; add honey.",
+     "rule": "fat-tannin"
+    },
+    {
+     "s": "medjool-dates",
+     "why": "Sticky caramel fruit beside a black coffee.",
+     "rule": "weight"
+    }
+   ],
+   "avoid": [
+    {
+     "s": "kalamata-olives",
+     "why": "Bitter on bitter, plus brine."
+    },
+    {
+     "s": "smoked-salmon",
+     "why": "Fish and roasted coffee clash; pour it after the bagels."
+    },
+    {
+     "s": "dill-pickles",
+     "why": "Vinegar makes coffee taste sour."
+    }
+   ],
+   "swap_h": "Make it easy",
+   "swap": "Brew one medium roast and one decaf. A medium roast is the safest single choice for a mixed board, and decaf pairs the same way after dinner.",
+   "faq": [
+    {
+     "q": "What cheese goes with coffee?",
+     "a": "Aged Gouda is the easiest match. Mascarpone, ricotta, Brie, bread cheese and aged cheddar also work, depending on the roast."
+    },
+    {
+     "q": "What is kaffeost?",
+     "a": "A northern Scandinavian drink of hot coffee poured over cubes of bread cheese, also called [juustoleipä](/ingredients/juustoleipa/). The cheese softens without melting, and you eat it with a spoon."
+    },
+    {
+     "q": "Can you serve coffee with a charcuterie board?",
+     "a": "Yes, best with a brunch or dessert board. With a meat-heavy board, serve it at the end instead."
+    },
+    {
+     "q": "Does iced coffee or cold brew work too?",
+     "a": "Yes. Cold brew tastes smoother and less acidic, so treat it like a medium or dark roast."
+    }
+   ],
+   "qa": [
+    {
+     "k": "meat",
+     "q": "What charcuterie goes with coffee?",
+     "a": [
+      "Best match: smoky or sweet meats, such as [honey ham](/pairings/food/honey-ham/), [smoked turkey](/pairings/food/smoked-turkey/) or bacon",
+      "Easy brunch plate: ham, aged cheddar and toast",
+      "Skip: garlicky salami and anything briny"
+     ]
+    },
+    {
+     "q": "What goes on a coffee and dessert board?",
+     "a": [
+      "Cheese: aged Gouda and mascarpone or ricotta with honey",
+      "Sweet: dark chocolate, stroopwafels, dates and berries",
+      "Crunch: biscotti and candied pecans",
+      "Plans: the [dessert board](/boards/dessert-charcuterie-board/) and the [brunch board](/boards/brunch-charcuterie-board/)"
+     ]
+    }
+   ],
+   "sections": [
+    {
+     "id": "roasts",
+     "h": "Match the cheese to the roast",
+     "table": {
+      "head": [
+       "Coffee",
+       "What it tastes like",
+       "Best cheeses",
+       "Also on the board"
+      ],
+      "rows": [
+       [
+        "Light roast",
+        "Bright, fruity, more acid",
+        "[Brie](/pairings/food/brie/), young Gouda, [Colby Jack](/pairings/food/colby-jack/)",
+        "Berries, shortbread"
+       ],
+       [
+        "Medium roast",
+        "Balanced, nutty",
+        "[Aged cheddar](/pairings/food/aged-cheddar/), Gruyère, [Emmental](/pairings/food/emmental/)",
+        "Biscotti, almonds, apples"
+       ],
+       [
+        "Dark roast",
+        "Bitter, smoky, chocolate",
+        "[Aged Gouda](/pairings/food/aged-gouda/), blue cheese in small bites",
+        "[Dark chocolate](/pairings/food/dark-chocolate/), candied pecans"
+       ],
+       [
+        "Espresso",
+        "Strong and concentrated",
+        "[Ricotta](/pairings/food/ricotta/), [mascarpone](/pairings/food/mascarpone/), fresh goat cheese",
+        "Honey, amaretti"
+       ]
+      ]
+     },
+     "after": "Roast advice follows culture magazine and The Nibble, listed below."
+    }
+   ],
+   "sources": [
+    [
+     "culture: Cheese and coffee",
+     "https://culturecheesemag.com/?p=23975"
+    ],
+    [
+     "The Nibble: Pairing coffee and cheese",
+     "https://blog.thenibble.com/2013/01/20/tip-of-the-day-pairing-coffee-and-cheese/"
+    ]
+   ],
+   "updated": "2026-12-21"
   }
  ]
 }

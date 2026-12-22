@@ -1,0 +1,44 @@
+{
+ "_note": "Pairing basis labels (21 Dec 2026). A pairing is marked Tradition only when it is listed here with a source. foods: [a, b, label, url]. drinks: [drink, food, label, url]. Food science is worked out in scripts/pairings.mjs (basisFor). Everything else is Our judgment.",
+ "foods": [
+  ["manchego", "membrillo", "Speciality Food: classic cheese pairings", "https://www.specialityfoodmagazine.com/content/news/paxton_whitfield_7_cheese_pairings_you_need_to_know"],
+  ["manchego", "jamon-iberico", "Institute of Culinary Education: cheese pairings", "https://ice.edu/blog/understanding-cheese-pairings"],
+  ["manchego", "manzanilla-olives", "Institute of Culinary Education: cheese pairings", "https://ice.edu/blog/understanding-cheese-pairings"],
+  ["aged-cheddar", "whole-grain-mustard", "Institute of Culinary Education: cheese pairings", "https://ice.edu/blog/understanding-cheese-pairings"],
+  ["comte", "apples", "Formaggio Kitchen: cheese pairings", "https://www.formaggiokitchen.com/blog/creative-cheese-pairings"],
+  ["raclette", "cornichons", "Swiss government: Swiss specialities", "https://www.dfae.admin.ch/aboutswitzerland/en/home/gesellschaft/schweizer-kueche/schweizer-spezialitaeten.html"],
+  ["speck", "rye-crispbread", "Speck Alto Adige consortium: the Marende", "https://www.speck.it/en/tips-serving-recommendations/south-tyrolean-marende"],
+  ["speck", "cornichons", "Speck Alto Adige consortium: the Marende", "https://www.speck.it/en/tips-serving-recommendations/south-tyrolean-marende"],
+  ["speck", "apples", "Speck Alto Adige consortium: a Marende recipe", "https://speck.it/en/recipes/the-marende-a-traditional-south-tyrolean-snack"],
+  ["pate-de-campagne", "cornichons", "KQED, Essential Pépin: pork liver pâté", "https://kqed.org/bayareabites/138138/pork-liver-pate"],
+  ["pate-de-campagne", "dijon-mustard", "KQED, Essential Pépin: pork liver pâté", "https://kqed.org/bayareabites/138138/pork-liver-pate"],
+  ["prosciutto-di-parma", "melon", "Italy Segreta: the history of prosciutto e melone", "https://italysegreta.com/prosciutto-e-melone/"],
+  ["pecorino-toscano", "pears", "The Medieval Review: Montanari, Cheese, Pears, and History", "https://scholarworks.iu.edu/journals/index.php/tmr/article/view/17157"],
+  ["smoked-salmon", "cream-cheese", "KUNC/NPR: a brief history of bagels and lox", "https://www.kunc.org/npr-news/2013-09-21/no-schmear-job-a-brief-history-of-bagels-and-lox"],
+  ["mortadella", "pistachios", "Fine Dining Lovers: how mortadella is made", "https://finedininglovers.com/node/98621"]
+ ],
+ "drinks": [
+  ["tempranillo-rioja", "manchego", "Institute of Culinary Education: cheese pairings", "https://ice.edu/blog/understanding-cheese-pairings"],
+  ["sherry", "manchego", "Decanter: cheese and wine guide", "https://www.decanter.com/learn/food/cheese-and-wine-the-ultimate-guide-245661/"],
+  ["port", "stilton", "Decanter: cheese and wine guide", "https://www.decanter.com/learn/food/cheese-and-wine-the-ultimate-guide-245661/"],
+  ["sauvignon-blanc", "fresh-chevre", "Institute of Culinary Education: cheese pairings", "https://ice.edu/blog/understanding-cheese-pairings"],
+  ["sauvignon-blanc", "sainte-maure", "Touraine Loire Valley: food and wine pairing", "https://www.tourainevaldeloire.com/en/discover/beautiful-vineyards-beautiful-dishes/welcome-to-the-touraine-vineyards/loire-wines/accords-mets-et-vins/"],
+  ["chardonnay", "brie", "Formaggio Kitchen: cheese pairings", "https://www.formaggiokitchen.com/blog/creative-cheese-pairings"],
+  ["lambrusco", "parmigiano-reggiano", "Decanter: food matching lessons in Lambrusco", "https://www.decanter.com/wine/food-matching-lessons-in-lambrusco-525636/"],
+  ["lambrusco", "prosciutto-di-parma", "Decanter: food matching lessons in Lambrusco", "https://www.decanter.com/wine/food-matching-lessons-in-lambrusco-525636/"],
+  ["lambrusco", "mortadella", "Decanter: food matching lessons in Lambrusco", "https://www.decanter.com/wine/food-matching-lessons-in-lambrusco-525636/"],
+  ["lambrusco", "culatello", "Decanter: food matching lessons in Lambrusco", "https://www.decanter.com/wine/food-matching-lessons-in-lambrusco-525636/"],
+  ["gewurztraminer", "muenster", "culture: cheese and Gewürztraminer", "https://culturecheesemag.com/?p=25705"],
+  ["albarino", "tinned-octopus", "Paradores: Albariño and pulpo a feira", "https://paradores.es/en/blog/albarino-internationally-acclaimed-spanish-white-wine"],
+  ["chenin-blanc", "sainte-maure", "Wine Folly: goat cheese and Loire wines", "https://winefolly.com/deep-dive/goat-cheese-wine-pairing/"],
+  ["chenin-blanc", "valencay", "Wine Folly: goat cheese and Loire wines", "https://winefolly.com/deep-dive/goat-cheese-wine-pairing/"],
+  ["coffee", "juustoleipa", "Atlas Obscura: kaffeost", "https://www.atlasobscura.com/foods/kaffeost"],
+  ["coffee", "stroopwafels", "The Nibble: how to eat a stroopwafel", "https://blog.thenibble.com/?p=127412"]
+ ],
+ "science": {
+  "fat-tannin": ["Cell Press, 2012: astringent drinks counter the feel of fat", "https://www.eurekalert.org/news-releases/902038"],
+  "salt-sweet": ["Breslin & Beauchamp, Nature, 1997: salt and sweetness", "https://www.nature.com/articles/42388"],
+  "taste-mix": ["Taste interactions in mixtures (PMC2975745)", "https://pmc.ncbi.nlm.nih.gov/articles/PMC2975745"],
+  "texture": ["Flavour journal, 2017: pairing principles, including dynamic contrast", "https://flavourjournal.biomedcentral.com/track/pdf/10.1186/s13411-017-0053-0"]
+ }
+}

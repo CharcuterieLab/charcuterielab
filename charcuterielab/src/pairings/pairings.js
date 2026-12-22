@@ -328,7 +328,7 @@ async function finder() {
     const pairs = [];
     for (let a = 0; a < picks.length; a++) for (let b = a + 1; b < picks.length; b++) pairs.push([picks[a], picks[b], linked(picks[a], picks[b])]);
     const ok = pairs.filter((p) => p[2]).length;
-    const verdict = ok === pairs.length ? ["yes", "Yes, these all go together."] : ok >= pairs.length / 2 ? ["mostly", `Mostly: ${ok} of ${pairs.length} pairs are proven matches.`] : ok ? ["maybe", `A stretch: only ${ok} of ${pairs.length} pairs are proven matches.`] : ["no", "No proven match here. See the fixes below."];
+    const verdict = ok === pairs.length ? ["yes", "Yes, these all go together."] : ok >= pairs.length / 2 ? ["mostly", `Mostly: ${ok} of ${pairs.length} pairs are listed in our guides.`] : ok ? ["maybe", `A stretch: only ${ok} of ${pairs.length} pairs are listed in our guides.`] : ["no", "No listed match here. See the fixes below."];
     // fixes: for each food pair that doesn't match, a food that goes with both
     const fixes = [];
     for (const [a, b, why] of pairs) {
@@ -338,7 +338,7 @@ async function finder() {
         .sort((x, y) => (reason(A.n, y.n) ? 1 : 0) + (reason(Bf.n, y.n) ? 1 : 0) - (reason(A.n, x.n) ? 1 : 0) - (reason(Bf.n, x.n) ? 1 : 0) || (y.page - x.page))[0];
       fixes.push([A, Bf, bridge]);
     }
-    const fixHtml = fixes.length ? `<h3>How to fix it</h3><ul class="pr-fixes">${fixes.slice(0, 3).map(([A, Bf, br]) => `<li><strong>${esc(A.title)} + ${esc(Bf.title)}</strong> ${br ? `has no proven match. <button type="button" class="pr-chip" data-add="${esc(br.slug)}">+ ${esc(br.title)}</button> goes with both and bridges them, or <button type="button" class="pr-chip" data-remove="${esc(Bf.slug)}">drop ${esc(Bf.title)}</button>.` : `has no proven match and nothing bridges them. <button type="button" class="pr-chip" data-remove="${esc(Bf.slug)}">Drop ${esc(Bf.title)}</button>`}</li>`).join("")}</ul>` : "";
+    const fixHtml = fixes.length ? `<h3>How to fix it</h3><ul class="pr-fixes">${fixes.slice(0, 3).map(([A, Bf, br]) => `<li><strong>${esc(A.title)} + ${esc(Bf.title)}</strong> ${br ? `isn't a match we list. <button type="button" class="pr-chip" data-add="${esc(br.slug)}">+ ${esc(br.title)}</button> goes with both and bridges them, or <button type="button" class="pr-chip" data-remove="${esc(Bf.slug)}">drop ${esc(Bf.title)}</button>.` : `isn't a match we list, and nothing bridges them. <button type="button" class="pr-chip" data-remove="${esc(Bf.slug)}">Drop ${esc(Bf.title)}</button>`}</li>`).join("")}</ul>` : "";
     result.innerHTML = `
       <ul class="pr-picks">${chips}</ul>
       <p class="pr-verdict pr-verdict-${verdict[0]}">${verdict[1]}</p>
@@ -551,7 +551,7 @@ function mcChart() {
       $$(`[data-mcol="${c}"]`, t).forEach((el) => el.classList.add("is-hl"));
       $(`tr[data-mrow="${m}"]`, t)?.classList.add("is-hl");
       if (d && panel) {
-        panel.innerHTML = `<p class="mc-panel-h"><span class="mc-chip ${b.className.match(/mc-s\d/)[0]}">${esc(d.s)}</span> <strong>${esc(d.t)}</strong></p><p>${esc(d.w)}</p>${d.p.length ? `<p class="mc-proven">Proven in our ingredient guides: ${d.p.map(esc).join(", ")}${d.q ? ` · <a href="${esc(d.q)}">Check or complete this bite &rarr;</a>` : ""}</p>` : ""}<p><a class="pr-more" href="#mc-${esc(m)}">All cheeses for this meat &darr;</a></p>`;
+        panel.innerHTML = `<p class="mc-panel-h"><span class="mc-chip ${b.className.match(/mc-s\d/)[0]}">${esc(d.s)}</span> <strong>${esc(d.t)}</strong></p><p>${esc(d.w)}</p>${d.p.length ? `<p class="mc-proven">From our ingredient guides: ${d.p.map(esc).join(", ")}${d.q ? ` · <a href="${esc(d.q)}">Check or complete this bite &rarr;</a>` : ""}</p>` : ""}<p><a class="pr-more" href="#mc-${esc(m)}">All cheeses for this meat &darr;</a></p>`;
         panel.hidden = false;
       }
     }

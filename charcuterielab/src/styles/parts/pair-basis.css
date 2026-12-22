@@ -1,0 +1,23 @@
+/* Where a pairing comes from: Tradition, Food science or Our judgment (21 Dec 2026) */
+.pr-basis { display: inline-block; padding: 1px 8px; border-radius: 999px; border: 1px solid currentColor; font-size: 12px; font-weight: 700; line-height: 1.5; white-space: nowrap; text-decoration: none; vertical-align: baseline; }
+.pr-basis.pb-t, .pr-table a.pr-basis.pb-t { color: #7a2432; background: #fbeeee; }
+.pr-basis.pb-s, .pr-table a.pr-basis.pb-s { color: #1f5a4a; background: #ebf5f0; }
+.pr-basis.pb-p, .pr-table a.pr-basis.pb-p { color: #6b5a4c; background: #f7f1e8; font-weight: 600; }
+a.pr-basis:hover, a.pr-basis:focus-visible { text-decoration: underline; }
+.pr-podium-card .pr-podium-b { margin-top: 6px; }
+.pr-basis-key { list-style: none; margin: 10px 0; padding: 0; display: grid; gap: 8px; }
+.pr-basis-key li { line-height: 1.55; }
+.pr-basis-key b { font-variant-numeric: tabular-nums; }
+.pr-src { margin: 12px 0; padding-left: 20px; font-size: 15px; }
+.pr-src li { margin: 5px 0; overflow-wrap: anywhere; }
+.pr-evidence { padding: 10px 14px; border-left: 3px solid #1f5a4a; background: #f1f7f4; border-radius: 0 8px 8px 0; font-size: 15.5px; }
+/* text links in the ranked lists get a 44px tap height; the label stays small */
+.pr-main a.pr-basis { min-height: 0; padding: 1px 8px; }
+/* coffee has a mug, not a wine glass, until its photo lands */
+.pr-mug { position: relative; display: inline-block; width: 46px; height: 40px; border: 3px solid var(--d, #5a3825); border-radius: 4px 4px 14px 14px; background: linear-gradient(to bottom, #fffaf1 22%, var(--d, #5a3825) 22%); }
+.pr-mug::after { content: ""; position: absolute; right: -15px; top: 6px; width: 10px; height: 15px; border: 3px solid var(--d, #5a3825); border-left: 0; border-radius: 0 10px 10px 0; }
+.pr-drink-card:has(.pr-mug) { column-gap: 26px; }
+.pr-drink-card:has(.pr-mug) { --d: #5a3825; }
+/* 24 wines on the wine and cheese chart: narrower columns so a laptop and a printed page fit them all */
+#pr-chart td, #pr-chart thead th[data-col] { padding-left: 4px; padding-right: 4px; }
+@media print { #pr-chart td, #pr-chart thead th[data-col] { padding: 3px 1px; } }

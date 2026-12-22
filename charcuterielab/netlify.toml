@@ -741,46 +741,6 @@
   to = "/boards/for-two/"
   status = 301
 
-[[redirects]]
-  from = "/pairings/food/chorizo/"
-  to = "/ingredients/chorizo/"
-  status = 301
-
-[[redirects]]
-  from = "/pairings/food/chorizo"
-  to = "/ingredients/chorizo/"
-  status = 301
-
-[[redirects]]
-  from = "/pairings/food/gruyere/"
-  to = "/ingredients/gruyere/"
-  status = 301
-
-[[redirects]]
-  from = "/pairings/food/gruyere"
-  to = "/ingredients/gruyere/"
-  status = 301
-
-[[redirects]]
-  from = "/pairings/food/fig-jam/"
-  to = "/ingredients/fig-jam/"
-  status = 301
-
-[[redirects]]
-  from = "/pairings/food/fig-jam"
-  to = "/ingredients/fig-jam/"
-  status = 301
-
-[[redirects]]
-  from = "/pairings/food/burrata/"
-  to = "/ingredients/burrata/"
-  status = 301
-
-[[redirects]]
-  from = "/pairings/food/burrata"
-  to = "/ingredients/burrata/"
-  status = 301
-
 # One page per food + merged dropped posts (10 Nov 2026)
 [[redirects]]
   from = "/blog/taleggio/"

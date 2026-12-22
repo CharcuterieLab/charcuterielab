@@ -51,6 +51,7 @@ function namesPartner(slug, partner, pick) {
 // mostly cheeses Amazon doesn't sell, so the box leads with what you pour or
 // pour into, then adds one food partner that has a pick (17 Dec 2026).
 const DRINK_GEAR = [
+  [/^\/pairings\/zero-proof\/coffee\/$/, []], // food partners only (21 Dec 2026)
   [/^\/pairings\/zero-proof\/$/, ["non-alcoholic-wine", "non-alcoholic-beer", "sparkling-cider"], "Bottles to try for Dry January"],
   [/^\/pairings\/wine\/(champagne-prosecco|moscato)\/$/, ["champagne-glasses", "ice-buckets-and-wine-chillers", "wine-preservers"]],
   [/^\/pairings\/wine\/mulled-wine\/$/, ["mulled-wine", "hot-cocoa-mix"]],

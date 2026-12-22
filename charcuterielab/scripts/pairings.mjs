@@ -1,7 +1,8 @@
 // Pairings Hub: /pairings/ plus drink, food, combo, rules and chart pages.
 //
 // Content lives in content/pairings/:
-//   drinks.json  - 12 wines, 6 beers, cocktails, zero-proof (source: make_drinks.py)
+//   basis.json   - sources for pairings marked Tradition, and the studies behind the science label
+//   drinks.json  - wines, 6 beers, cocktails, zero-proof (source: make_drinks.py)
 //   foods.json   - editorial layer for the 25 "What goes with X" pages (make_foods.py)
 //   combos.json  - Perfect Pairs, Trios, Quartets, Perfect Plates and Ladders (edit the JSON; make_combos.py is stale since 15 Nov 2026)
 //   rules.json   - the six pairing rules
@@ -16,7 +17,8 @@ import { pickFits } from "./boards.mjs";
 
 // Pairing pages folded into their ingredient pages on Nov 1, 2026 (301s in netlify.toml).
 // 6 Dec 2026: link these straight to /ingredients/{slug}/ instead of through the redirect.
-export const FOLDED_FOODS = new Set(["chorizo", "gruyere", "fig-jam", "burrata"]);
+// 21 Dec 2026: chorizo, gruyere, fig-jam and burrata are full guides again; add a slug here (and a 301) to fold one.
+export const FOLDED_FOODS = new Set([]);
 
 // The bottle to buy for a drink page, from the Best Buys wine guides (8 Nov 2026).
 // Names and prices are copied from those posts; update them together.
@@ -54,7 +56,9 @@ export async function loadPairings(root) {
     const diets = await readFile(join(root, "content", "dietary", "ingredient-diets.json"), "utf8").then(JSON.parse, () => ({}));
     // meat x cheese families for /pairings/meat-and-cheese-chart/ (optional)
     const mc = await read("meat-cheese.json").catch(() => null);
-    return { drinks, foods, combos, rules, diets, mc };
+    // where each pairing comes from: tradition (with a source), food science or our judgment (21 Dec 2026)
+    const basis = await read("basis.json");
+    return { drinks, foods, combos, rules, diets, mc, basis };
   } catch {
     return null;
   }
@@ -79,7 +83,15 @@ const DRINK_WORDS = [
   [/sauvignon blanc|sancerre/i, "sauvignon-blanc"],
   [/chardonnay|chablis/i, "chardonnay"],
   [/ros[eé]\b/i, "rose"],
-  [/riesling|gew[uü]rz/i, "riesling"],
+  [/gew[uü]rz/i, "gewurztraminer"],
+  [/riesling/i, "riesling"],
+  [/rioja|tempranillo|ribera del duero/i, "tempranillo-rioja"],
+  [/syrah|shiraz/i, "syrah-shiraz"],
+  [/lambrusco/i, "lambrusco"],
+  [/grenache|garnacha|c[oô]tes du rh[oô]ne/i, "grenache-garnacha"],
+  [/albari[nñ]o|alvarinho/i, "albarino"],
+  [/chenin|vouvray/i, "chenin-blanc"],
+  [/\bcoffee\b(?! stout)|espresso/i, "coffee"],
   [/merlot/i, "merlot"],
   [/malbec/i, "malbec"],
   [/chianti|sangiovese/i, "chianti-sangiovese"],
@@ -113,7 +125,7 @@ function pairsTable(body = "") {
   return m[1]
     .split("\n")
     .filter((l) => /^\|/.test(l) && !/^\|\s*-/.test(l) && !/Pair it with/i.test(l))
-    .map((l) => l.split("|").slice(1, -1).map((c) => c.replace(/\*\*/g, "").trim()))
+    .map((l) => l.split("|").slice(1, -1).map((c) => c.replace(/\*+/g, "").trim()))
     .filter((c) => c.length >= 2 && c[0] && c[1])
     .map(([label, why]) => ({ label, why }));
 }
@@ -135,6 +147,7 @@ export function pairingsIndex(data, ingredients, { blogSlugs = new Set() } = {})
   for (const b of data.drinks.beers) drinks.push({ ...b, url: `/pairings/beer/${b.slug}/`, familyLabel: b.slug === "hard-cider" ? "Cider" : "Beer" });
   // merged_into (23 Nov 2026): whisky folded into /blog/whiskey-and-cheese-pairing/; links point there and no page is built
   for (const s of data.drinks.spirits || []) drinks.push({ ...s, url: s.merged_into || `/pairings/spirits/${s.slug}/`, familyLabel: "Spirits" });
+  for (const c of data.drinks.coffee || []) drinks.push({ ...c, url: `/pairings/zero-proof/${c.slug}/`, familyLabel: "Coffee" });
   const drinkBySlug = new Map(drinks.map((d) => [d.slug, d]));
   // cocktail and zero-proof items act as drinks too (anchored on their page)
   const extras = [];
@@ -193,7 +206,11 @@ export function pairingsIndex(data, ingredients, { blogSlugs = new Set() } = {})
   // Perfect Plates (five foods) and ladders (pair -> trio -> quartet -> plate), 15 Nov 2026
   const plates = (data.combos.plates || []).map((c) => ({ ...c, kind: "plates", kindLabel: "Perfect Plates" }));
   const ladders = data.combos.ladders || [];
-  const idx = { data, bySlug, graph, drinks, extras, drinkBySlug, drinksFor, reasons, explainedBy, foods, foodPage, combos, plates, ladders, rules, ruleById, blogSlugs };
+  const tradition = new Map([
+    ...data.basis.foods.map(([a, b, label, url]) => [key(a, b), { label, url }]),
+    ...data.basis.drinks.map(([d, f, label, url]) => [key(`drink:${d}`, f), { label, url }])
+  ]);
+  const idx = { data, tradition, bySlug, graph, drinks, extras, drinkBySlug, drinksFor, reasons, explainedBy, foods, foodPage, combos, plates, ladders, rules, ruleById, blogSlugs };
   validate(idx);
   return idx;
 }
@@ -228,6 +245,8 @@ function validate(idx) {
   const ids = new Set([...idx.combos.map((c) => c.id), ...idx.plates.map((c) => `plate:${c.id}`)]);
   for (const l of idx.ladders) for (const s of [...l.steps, ...(l.branches || []).flatMap((b) => [b.id, b.from])]) if (!ids.has(s)) errors.push(`ladder ${l.name}: unknown step ${s}`);
   for (const c of [...idx.combos, ...idx.plates]) if (c.drink && !idx.drinkBySlug.has(c.drink)) errors.push(`combo ${c.id}: unknown drink ${c.drink}`);
+  for (const [a, b] of idx.data.basis.foods) if (!idx.graph.get(a)?.has(b)) errors.push(`basis: ${a} and ${b} are not paired in the ingredient data`);
+  for (const [d, f] of idx.data.basis.drinks) if (!idx.drinkBySlug.get(d)?.matches.some((m) => m.s === f)) errors.push(`basis: ${d} does not list ${f}`);
   mcValidate(idx, errors);
   if (errors.length) throw new Error(`Pairings data check failed:\n  ${errors.join("\n  ")}`);
 }
@@ -256,6 +275,62 @@ export function pairingsClientData(idx, categoryArt, categories) {
     k: [...idx.combos, ...idx.plates].map((c) => [c.foods.map((s) => pos.get(s)), c.name, c.why, c.kind, labId(c), [c.drink, c.beer, c.zero && `zero-${slugify(c.zero)}`].map((x) => (x ? dpos.get(x) : null)).filter((x) => x != null)]),
     top: Object.fromEntries(idx.foods.map((f) => [pos.get(f.slug), f.top.map((s) => pos.get(s))]))
   });
+}
+
+// ---------------------------------------------------------------- basis ---
+// Where a pairing comes from (21 Dec 2026). Three labels, kept strict:
+//   tradition - listed in basis.json, with a link to a source
+//   science   - rests on a taste effect researchers have measured (fat against
+//               tannin, salt with sweet, crisp with creamy). The effect was
+//               studied, not this exact pair.
+//   pick      - our own judgment. The default.
+// "Acid cuts richness", "match the weight" and unsourced regional matches stay
+// our picks: we know of no study that tests them directly.
+export const BASIS = {
+  tradition: { label: "Tradition", cls: "pb-t" },
+  science: { label: "Food science", cls: "pb-s" },
+  pick: { label: "Our judgment", cls: "pb-p" }
+};
+const FATTY = new Set(["Cheese", "Cured Meat & Seafood"]);
+const SAVORY_SPREADS = new Set(["dijon-mustard", "whole-grain-mustard", "spicy-brown-mustard", "harissa", "ajvar", "tapenade", "pesto", "hummus", "guacamole", "queso", "salsa", "black-garlic", "yuzu-kosho", "romesco", "muhammara", "baba-ganoush", "tzatziki", "ranch-dip", "french-onion-dip", "spinach-artichoke-dip", "crab-dip", "pickle-dip", "buffalo-chicken-dip", "beer-cheese"]);
+const isSweet = (i) => (i.category === "Fruit" || i.category === "Spreads, Jams & Honey") && !SAVORY_SPREADS.has(i.slug);
+function foodBasis(idx, a, b, why = "") {
+  const t = idx.tradition.get(key(a, b));
+  if (t) return { k: "tradition", src: t };
+  const A = idx.bySlug.get(a), C = idx.bySlug.get(b);
+  if (!A || !C) return { k: "pick" };
+  const salty = (i) => FATTY.has(i.category) || i.category === "Pickles, Olives & Briny";
+  if (((salty(A) && isSweet(C)) || (salty(C) && isSweet(A))) && /\bsalt|\bbrin/i.test(why) && /sweet|sugar|honey|caramel|\bjam/i.test(why)) return { k: "science", rule: "salt-sweet" };
+  if (/crunch|crisp|\bsnap/i.test(why) && /\bsoft|cream|silk|\bmelt/i.test(why)) return { k: "science", rule: "texture" };
+  return { k: "pick" };
+}
+function drinkBasis(idx, d, slug, rule = "") {
+  const t = idx.tradition.get(key(`drink:${d.slug}`, slug));
+  if (t) return { k: "tradition", src: t };
+  const i = idx.bySlug.get(slug);
+  const p = d.profile || {};
+  if (i && rule === "fat-tannin" && FATTY.has(i.category) && ((p.tannin || 0) >= 3 || d.slug === "coffee")) return { k: "science", rule: "fat-tannin" };
+  if (i && rule === "salt-sweet" && FATTY.has(i.category) && (p.sweet || 0) >= 3) return { k: "science", rule: "salt-sweet" };
+  return { k: "pick" };
+}
+const basisBadge = (b) => `<a class="pr-basis ${BASIS[b.k].cls}" href="${b.k === "tradition" ? "#basis-h" : "/pairings/how-pairing-works/#basis"}">${BASIS[b.k].label}</a>`;
+// The key and the sources, once per guide. list: [{ name, b }]
+function basisSection(h, idx, list, extra = []) {
+  const n = (k) => list.filter((x) => x.b.k === k).length;
+  const trad = list.filter((x) => x.b.k === "tradition");
+  const rules = [...new Set(list.filter((x) => x.b.k === "science").map((x) => x.b.rule))];
+  const ext = (label, url) => `<a href="${h.escapeHtml(url)}" target="_blank" rel="noopener">${h.escapeHtml(label)}</a>`;
+  const sci = idx.data.basis.science;
+  return `<section class="bl-section pr-basis-sec" aria-labelledby="basis-h">
+      <h2 id="basis-h">Where these pairings come from</h2>
+      <ul class="pr-basis-key">
+        <li><span class="pr-basis pb-t">Tradition</span> <b>${n("tradition")}</b> A long-standing pairing, with a source below.</li>
+        <li><span class="pr-basis pb-s">Food science</span> <b>${n("science")}</b> Uses a taste effect researchers have measured. The effect was studied, not this exact pair.</li>
+        <li><span class="pr-basis pb-p">Our judgment</span> <b>${n("pick")}</b> What we recommend, or a custom we haven't found a source for yet. Taste it and see if you agree.</li>
+      </ul>
+      ${trad.length || rules.length || extra.length ? `<ul class="pr-src">${trad.map((x) => `<li><b>${h.escapeHtml(x.name)}:</b> ${ext(x.b.src.label, x.b.src.url)}</li>`).join("")}${rules.map((r) => `<li><b>${h.escapeHtml(idx.ruleById.get(r)?.name || r)}:</b> ${ext(...sci[r])}</li>`).join("")}${extra.map(([l, u]) => `<li><b>About the drink:</b> ${ext(l, u)}</li>`).join("")}</ul>` : ""}
+      <p class="bl-note"><a href="/pairings/how-pairing-works/#basis">How we label pairings</a></p>
+    </section>`;
 }
 
 // ------------------------------------------------------------- snippets ---
@@ -330,6 +405,8 @@ function profileDots(d) {
   const p = d.profile || {};
   const rows = d.family === "beer"
     ? [["Body", p.body], ["Bitterness", p.bitter], ["Bubbles", p.carb], ["Sweetness", p.sweet]]
+    : d.family === "coffee"
+    ? [["Body", p.body], ["Bitterness", p.bitter], ["Acidity", p.acid], ["Sweetness", p.sweet]]
     : d.family === "spirits"
     ? [["Body", p.body], ["Smoke", p.smoke], ["Sweetness", p.sweet], ["Strength", p.heat]]
     : [["Body", p.body], ["Tannin", p.tannin], ["Acidity", p.acid], ["Sweetness", p.sweet]];
@@ -346,7 +423,7 @@ function comboCard(h, idx, art, c) {
     ${photoRow(h, idx, art, c.foods)}
     <p class="pr-combo-kind">${h.escapeHtml(c.kindLabel.replace(/s$/, ""))}${rule ? ` · ${h.escapeHtml(rule.name)}` : ""}</p>
     <h3>${h.escapeHtml(c.name)}</h3>
-    <p class="pr-combo-why">${h.escapeHtml(c.why)}</p>
+    <p class="pr-combo-why">${h.escapeHtml(c.why)}${c.foods.length === 2 && idx.tradition.has(key(...c.foods)) ? ` <a class="pr-basis pb-t" href="/pairings/how-pairing-works/#basis">Tradition</a>` : ""}</p>
     <p class="pr-combo-items">${c.foods.map((s) => pairLink(h, idx, s)).join(" + ")}</p>
     <p class="pr-combo-links"><a class="pr-more" href="${builderPreset(c.foods, 6, `pairings_combo_${c.id}`)}">Build a board with this &rarr;</a>${post ? ` <a class="pr-more" href="/blog/${post}/">Why it works</a>` : ""}</p>
   </li>`;
@@ -504,7 +581,7 @@ export function pairingPages(h, idx, { categoryArt, categories, boardsUsing, boa
     <section class="bl-section" aria-labelledby="drinks-h">
       <h2 id="drinks-h">Start with your drink</h2>
       <ul class="pr-tiles">
-        ${[["wine", "Wine", `${wines.length} styles, from Champagne to port`, "#7a2432"], ["beer", "Beer & Cider", `${beers.length} styles, from lager to stout`, "#c9772b"], ["cocktails", "Cocktails & Spirits", "Martinis, spritzes, whisky, gin, tequila, rum, sake", "#b5651d"], ["zero-proof", "Zero-Proof", "Tea, cider, kombucha and spritzes", "#c08a4a"]].map(([u, t, s, c]) => `<li><a href="/pairings/${u}/" style="--t:${c}"><strong>${t}</strong><span>${s}</span></a></li>`).join("")}
+        ${[["wine", "Wine", `${wines.length} wines, from Champagne to port`, "#7a2432"], ["beer", "Beer & Cider", `${beers.length} styles, from lager to stout`, "#c9772b"], ["cocktails", "Cocktails & Spirits", "Martinis, spritzes, whisky, gin, tequila, rum, sake", "#b5651d"], ["zero-proof", "Zero-Proof", "Tea, cider, kombucha and spritzes", "#c08a4a"], ["zero-proof/coffee", "Coffee", "Cheese for every roast, from light to espresso", "#5a3825"]].map(([u, t, s, c]) => `<li><a href="/pairings/${u}/" style="--t:${c}"><strong>${t}</strong><span>${s}</span></a></li>`).join("")}
       </ul>
       <p class="pr-chips">${wines.map((w) => `<a class="pr-chip" href="${w.url}"><i style="background:${w.color}"></i>${B(w.name)}</a>`).join("")}${beers.map((w) => `<a class="pr-chip" href="${w.url}"><i style="background:${w.color}"></i>${B(w.name)}</a>`).join("")}${spirits.map((w) => `<a class="pr-chip" href="${w.url}"><i style="background:${w.color}"></i>${B(w.name)}</a>`).join("")}</p>
     </section>
@@ -527,7 +604,7 @@ export function pairingPages(h, idx, { categoryArt, categories, boardsUsing, boa
 
     <section class="bl-section" aria-labelledby="combos-h">
       <h2 id="combos-h">Build it up: from a pair to a whole plate</h2>
-      <p class="bl-note">Start with two foods that work, then add one at a time. Every step stays a tested match with everything before it. These are ${hubLadders.length} of our ${idx.ladders.length} ladders.</p>
+      <p class="bl-note">Start with two foods that work, then add one at a time. Every step pairs with everything before it. These are ${hubLadders.length} of our ${idx.ladders.length} ladders.</p>
       <ul class="lab-ladders">
 ${hubLadders.map((l) => ladderRow(h, idx, l, "/pairings/classics/")).join("\n")}
       </ul>
@@ -675,10 +752,11 @@ ${featured("pairs", 4).map((c) => comboCard(h, idx, art, c)).join("\n")}
       .sort((a, b) => b[1] - a[1])
       .slice(0, 4)
       .map(([x]) => x);
-    const fam = d.family === "wine" ? ["Wine", "/pairings/wine/"] : d.family === "spirits" ? ["Cocktails & Spirits", "/pairings/cocktails/"] : ["Beer & Cider", "/pairings/beer/"];
+    const fam = d.family === "wine" ? ["Wine", "/pairings/wine/"] : d.family === "spirits" ? ["Cocktails & Spirits", "/pairings/cocktails/"] : d.family === "coffee" ? ["Zero-Proof", "/pairings/zero-proof/"] : ["Beer & Cider", "/pairings/beer/"];
     const boards = boardsFor(d.matches.map((m) => m.s));
     const rulesUsed = [...new Set(d.matches.map((m) => m.rule))].map((r) => idx.ruleById.get(r)).filter(Boolean);
     const qa = drinkAnswers(d, matches);
+    for (const m of matches) m.b = drinkBasis(idx, d, m.s, m.rule);
     const faqRest = drinkFaqLeft(d.faq, qa);
     return page(h, {
       url: d.url,
@@ -696,7 +774,7 @@ ${featured("pairs", 4).map((c) => comboCard(h, idx, art, c)).join("\n")}
       script,
       body: `
     <header class="pr-drink-hero" style="--d:${d.color}">
-      ${photo(`pairings-${d.family}-${d.slug}`) ? `<img class="pr-drink-photo" src="${photo(`pairings-${d.family}-${d.slug}`)}" alt="A glass of ${B(d.name)} with ${B(top[0].item.title)}" width="800" height="1000" fetchpriority="high">` : `<div class="pr-drink-card" aria-hidden="true"><span class="pr-glass"></span><strong>${B(d.name)}</strong><span>${B(d.familyLabel)}</span></div>`}
+      ${photo(`pairings-${d.family}-${d.slug}`) ? `<img class="pr-drink-photo" src="${photo(`pairings-${d.family}-${d.slug}`)}" alt="${d.family === "coffee" ? "A cup" : "A glass"} of ${B(d.name)} with ${B(top[0].item.title)}" width="800" height="1000" fetchpriority="high">` : `<div class="pr-drink-card" aria-hidden="true"><span class="${d.family === "coffee" ? "pr-mug" : "pr-glass"}"></span><strong>${B(d.name)}</strong><span>${B(d.familyLabel)}</span></div>`}
       <div>
         <p class="section-kicker">${B(d.familyLabel)} pairing guide</p>
         <h1>${d.h1 ? B(d.h1) : `${B(d.name)} pairings: cheese, charcuterie &amp; more`}</h1>
@@ -719,11 +797,11 @@ ${featured("pairs", 4).map((c) => comboCard(h, idx, art, c)).join("\n")}
       <table class="pr-table${matches.length > 7 ? " pr-table-short" : ""}">
         <thead><tr><th>Pair it with</th><th>Why it works</th><th>Rule</th></tr></thead>
         <tbody>
-        ${matches.map((m) => `<tr><td>${thumb(h, m.item, art, " pr-thumb-sm")}${pairLink(h, idx, m.s)}<span class="pr-cat">${B(m.item.category)}</span></td><td>${B(m.why)}</td><td><a href="/pairings/how-pairing-works/#${m.rule}">${B(idx.ruleById.get(m.rule)?.name || "")}</a></td></tr>`).join("\n        ")}
+        ${matches.map((m) => `<tr><td>${thumb(h, m.item, art, " pr-thumb-sm")}${pairLink(h, idx, m.s)}<span class="pr-cat">${B(m.item.category)}</span></td><td>${B(m.why)} ${basisBadge(m.b)}</td><td><a href="/pairings/how-pairing-works/#${m.rule}">${B(idx.ruleById.get(m.rule)?.name || "")}</a></td></tr>`).join("\n        ")}
         </tbody>
       </table>
       ${matches.length > 7 ? `<button type="button" class="button pr-table-all" onclick="this.previousElementSibling.classList.remove('pr-table-short');this.remove()">Show all ${matches.length} pairings</button>` : ""}
-      <p class="bl-cta-row"><a class="button primary" href="${builderPreset(d.matches.slice(0, 8).map((m) => m.s), 6, `pairings_${d.slug}`)}">Build a board for this bottle</a> <a class="button" href="/pairings/?q=drink:${d.slug}">Open in the Pairing Finder</a></p>
+      <p class="bl-cta-row"><a class="button primary" href="${builderPreset(d.matches.slice(0, 8).map((m) => m.s), 6, `pairings_${d.slug}`)}">Build a board ${d.family === "coffee" ? "to go with coffee" : "for this bottle"}</a> <a class="button" href="/pairings/?q=drink:${d.slug}">Open in the Pairing Finder</a></p>
     </section>
 
     ${(d.sections || []).map((x) => guideSection(x)).join("\n")}
@@ -741,8 +819,8 @@ ${featured("pairs", 4).map((c) => comboCard(h, idx, art, c)).join("\n")}
       <div${BOTTLES[d.slug] ? ` class="pr-buy-box"` : ""}>
         ${BOTTLES[d.slug] ? `<h2>The bottle to buy</h2>
         <ul class="pr-bottles">${BOTTLES[d.slug].map(([n, p, u, k]) => `<li><span class="pr-bottle-k">${B(k)}</span><a href="${u}">${B(n)}</a>${p ? ` <span class="pr-bottle-p">${B(p)}</span>` : ""}</li>`).join("")}</ul>
-        <p><strong>Budget swap:</strong> ${B(d.swap)}</p>` : `<h2>Budget swap</h2>
-        <p>${B(d.swap)}</p>`.replace("<h2>Budget swap</h2>", `<h2>${B(d.swap_h || "Budget swap")}</h2>`)}
+        <p><strong>Budget swap:</strong> ${faqLinks(h, d.swap)}</p>` : `<h2>Budget swap</h2>
+        <p>${faqLinks(h, d.swap)}</p>`.replace("<h2>Budget swap</h2>", `<h2>${B(d.swap_h || "Budget swap")}</h2>`)}
         ${cheeses.length ? `<p class="bl-note">Cheeses on this page: ${cheeses.map((m) => pairLink(h, idx, m.s)).join(", ")}.</p>` : ""}
       </div>
     </section>
@@ -752,9 +830,11 @@ ${featured("pairs", 4).map((c) => comboCard(h, idx, art, c)).join("\n")}
     <section class="bl-section" aria-labelledby="why-h">
       <h2 id="why-h">Why these work</h2>
       <ul class="pr-rulelinks">${rulesUsed.map((r) => `<li><a href="/pairings/how-pairing-works/#${r.id}"><strong>${B(r.name)}</strong></a> ${B(r.line)}</li>`).join("")}</ul>
-      ${similar.length ? `<p class="bl-note">Similar bottles: ${similar.map((x) => `<a href="${x.url}">${B(x.name)}</a>`).join(" · ")}</p>` : ""}
+      ${similar.length ? `<p class="bl-note">Similar ${d.family === "coffee" ? "drinks" : "bottles"}: ${similar.map((x) => `<a href="${x.url}">${B(x.name)}</a>`).join(" · ")}</p>` : ""}
       ${(d.holidays || []).filter((x) => ["halloween", "thanksgiving", "christmas"].includes(x)).map((x) => `<p class="bl-note">Planning ${B(HOLIDAY_CALENDAR.find((c) => c.slug === x)?.name || x)}? <a href="/holidays/${x}/">See the full board plan</a>.</p>`).join("")}
     </section>
+
+    ${basisSection(h, idx, matches.map((m) => ({ name: `${d.name} + ${m.item.title}`, b: m.b })), d.sources || [])}
 
     <section class="bl-section" id="faq" aria-labelledby="faq-h">
       <h2 id="faq-h">More ${B(d.name)} questions</h2>
@@ -822,20 +902,23 @@ ${featured("pairs", 4).map((c) => comboCard(h, idx, art, c)).join("\n")}
   add("pairings/wine/index.html", familyLanding("Wine", wines, {
     url: "/pairings/wine/",
     img: "pairings-wine",
-    title: "Wine and Cheese Pairing Guide: 12 Wines, Best Matches",
+    title: `Wine and Cheese Pairing Guide: ${wines.length} Wines, Best Matches`,
     h1: "Wine and cheese pairings, wine by wine",
     answer: "The easiest wines for a cheese board are Champagne, dry rosé and Pinot Noir. Match light wines with fresh, soft cheeses and bold reds with hard, aged cheeses; sweet port belongs with blue cheese.",
     intro: "Pick your bottle to see the cheeses, meats and extras that suit it, and the ones to skip.",
     // 16 Nov 2026: the full charcuterie guide owns "wine with charcuterie"; this page is the by-bottle index
     note: `Pouring for a whole charcuterie board? Start with the <a href="/blog/wine-and-charcuterie-board/">charcuterie board wine pairing guide</a>: one, two or three bottles, meat by meat and cheese by cheese.`,
-    updated: "2026-11-22",
-    description: "Wine and cheese pairing, wine by wine: 12 bottles from Champagne to port, the cheeses and meats each suits, a pick-by-board table and how much to buy.",
+    updated: "2026-12-21",
+    description: "Wine and cheese pairing, wine by wine: bottles from Champagne to port, the cheeses and meats each suits, a pick-by-board table and how much to buy.",
     extra: situationTable("Wine", [
       ["A mixed charcuterie board", "[Champagne & Prosecco](/pairings/wine/champagne-prosecco/) or [Pinot Noir](/pairings/wine/pinot-noir/)", "Bubbles and acid handle salt and fat; Pinot is light enough for soft and hard cheese alike"],
       ["Brie, Camembert, triple-crème", "[Champagne](/pairings/wine/champagne-prosecco/) or an oaked [Chardonnay](/pairings/wine/chardonnay/)", "Acid cuts the cream, or buttery wine matches it"],
-      ["Goat cheese and feta", "[Sauvignon Blanc](/pairings/wine/sauvignon-blanc/) or dry [rosé](/pairings/wine/rose/)", "Tangy wine meets tangy cheese"],
+      ["Goat cheese and feta", "[Sauvignon Blanc](/pairings/wine/sauvignon-blanc/), [Chenin Blanc](/pairings/wine/chenin-blanc/) or dry [rosé](/pairings/wine/rose/)", "Tangy wine meets tangy cheese"],
       ["Aged cheddar, Gouda, Manchego", "[Cabernet Sauvignon](/pairings/wine/cabernet-sauvignon/), [Malbec](/pairings/wine/malbec/) or [Merlot](/pairings/wine/merlot/)", "Fat and protein soften a red's tannin"],
-      ["Parmigiano, pecorino, Italian salumi", "[Chianti & Sangiovese](/pairings/wine/chianti-sangiovese/)", "High acid made for salty Italian food"],
+      ["Manchego, jamón, chorizo", "[Rioja & Tempranillo](/pairings/wine/tempranillo-rioja/) or a softer [Garnacha](/pairings/wine/grenache-garnacha/)", "Spanish reds with enough fruit and grip for cured pork and sheep's cheese"],
+      ["Parmigiano, pecorino, Italian salumi", "[Lambrusco](/pairings/wine/lambrusco/) or [Chianti](/pairings/wine/chianti-sangiovese/)", "Bright acid for salty, fatty Italian food"],
+      ["Stinky washed-rind cheese", "[Gewürztraminer](/pairings/wine/gewurztraminer/)", "A perfumed white that pungent cheese can't bury"],
+      ["Tinned fish and shellfish", "[Albariño](/pairings/wine/albarino/)", "Crisp, citrusy and from the Atlantic coast"],
       ["Blue cheese and dessert", "[Port](/pairings/wine/port/) or a sweet [Riesling](/pairings/wine/riesling/)", "Salt and sweetness balance each other"],
       ["Spicy salami and chorizo", "Off-dry [Riesling](/pairings/wine/riesling/) or [Beaujolais](/pairings/wine/beaujolais/)", "Low tannin and a touch of sweetness keep the heat in check"],
       ["A Thanksgiving board", "[Beaujolais](/pairings/wine/beaujolais/) or [Pinot Noir](/pairings/wine/pinot-noir/)", "Light reds that suit turkey, cranberry and stuffing flavors"]
@@ -932,6 +1015,7 @@ ${featured("pairs", 4).map((c) => comboCard(h, idx, art, c)).join("\n")}
     ["Blue cheese or a dessert board", "Port, or a stout for beer drinkers", [["Port", dUrl("port")], ["Stout & Porter", dUrl("stout-porter")]], "Sweet and roasty drinks balance salty blue cheese and dark chocolate."],
     ["Beer drinkers", "Pilsner, lager or dry hard cider", [["Lager & Pilsner", dUrl("lager-pilsner")], ["Hard Cider", dUrl("hard-cider")]], "Crisp and bubbly, they scrub fat between bites."],
     ["A cocktail party", "Aperol spritz, dry martini or an old fashioned", [["Cocktails", "/pairings/cocktails/"]], "Bitter, dry and spirit-forward drinks stand up to cured meat."],
+    ["Brunch or a dessert board", "Coffee", [["Coffee", dUrl("coffee")]], "Roasted, bitter coffee suits aged Gouda, mascarpone, chocolate and nuts."],
     ["No alcohol", "Sparkling apple cider, black iced tea or kombucha", [["Zero-proof", "/pairings/zero-proof/"]], "Acid, bubbles and tannin do the same job as wine."]
   ];
   const drinksFaq = [
@@ -942,7 +1026,7 @@ ${featured("pairs", 4).map((c) => comboCard(h, idx, art, c)).join("\n")}
   ];
   add("pairings/drinks/index.html", page(h, {
     url: "/pairings/drinks/",
-    title: "What to Drink With a Charcuterie Board: 9 Easy Picks",
+    title: `What to Drink With a Charcuterie Board: ${SITUATIONS.length} Easy Picks`,
     name: "What to drink with a charcuterie board",
     description: "What to drink with a charcuterie board: dry sparkling wine for a mixed board, Pinot Noir for red drinkers, rosé in summer, port with blue cheese, pilsner or cider for beer drinkers, and sparkling cider without alcohol.",
     crumbs: [["Pairings", "/pairings/"], ["Drinks", "/pairings/drinks/"]],
@@ -977,6 +1061,7 @@ ${featured("pairs", 4).map((c) => comboCard(h, idx, art, c)).join("\n")}
       ${[["wine", "Wine", wines], ["beer", "Beer & Cider", beers]].map(([u, t, list]) => `<li><a href="/pairings/${u}/" style="--t:${list[0].color}"><strong>${t}</strong><span>${list.map((d) => B(d.name)).join(" · ")}</span></a></li>`).join("")}
       <li><a href="/pairings/cocktails/" style="--t:#b5651d"><strong>Cocktails &amp; Spirits</strong><span>${idx.data.drinks.cocktails.items.map((i) => B(i.name)).join(" · ")}</span></a></li>
       ${spirits.map((d) => `<li><a href="${d.url}" style="--t:${d.color}"><strong>${B(d.name)}</strong><span>${d.matches.slice(0, 4).map((m) => B(idx.bySlug.get(m.s)?.title || m.s)).join(" · ")}</span></a></li>`).join("")}
+      <li><a href="/pairings/zero-proof/coffee/" style="--t:#5a3825"><strong>Coffee</strong><span>Light roast · Medium roast · Dark roast · Espresso</span></a></li>
       <li><a href="/pairings/zero-proof/" style="--t:#c08a4a"><strong>Zero-Proof</strong><span>${idx.data.drinks.zero.items.map((i) => B(i.name)).join(" · ")}</span></a></li>
       </ul>
       <p class="bl-note">One drink for the whole board? See <a href="/blog/sparkling-drinks-for-charcuterie-board/">sparkling drinks for a charcuterie board</a>, from Champagne and Lambrusco to sparkling water. Hosting Christmas? <a href="/blog/christmas-wine-and-cheese-pairing/">Christmas wine and cheese pairings</a>.</p>
@@ -999,6 +1084,7 @@ ${featured("pairs", 4).map((c) => comboCard(h, idx, art, c)).join("\n")}
     { id: "crunch", label: "Something crunchy", hint: "Crackers, bread and nuts carry it and add texture.", cats: ["Crackers & Breads", "Nuts & Seeds"] },
     { id: "salty", label: "Something salty or briny", hint: "Cured meat, olives and pickles bring salt and acid.", cats: ["Cured Meat & Seafood", "Pickles, Olives & Briny"] },
     { id: "cheese", label: "Another cheese", hint: "Cheeses that sit well next to it on the same board.", cats: ["Cheese"] },
+    { id: "savory", label: "A savory spread", hint: "Mustard, pesto and dips add sharpness or richness.", cats: [] },
     { id: "finish", label: "Finishing touches", hint: "Small extras that lift the bite.", cats: ["Finishing Touches"] }
   ];
   const TIERS = [
@@ -1094,17 +1180,22 @@ ${featured("pairs", 4).map((c) => comboCard(h, idx, art, c)).join("\n")}
     const ranked = all
       .map((p) => ({ p, score: pairScore(f, p) }))
       .sort((a, b) => b.score - a.score || a.p.title.localeCompare(b.p.title))
-      .map((r) => ({ ...r, tier: tierOf(r.score), why: whyOf(f, r.p) }));
+      .map((r) => ({ ...r, tier: tierOf(r.score), why: whyOf(f, r.p) }))
+      .map((r) => ({ ...r, b: foodBasis(idx, f.slug, r.p.slug, r.why) }));
     const topPicks = f.top.map((s) => ranked.find((r) => r.p.slug === s)).filter(Boolean);
     for (const r of ranked) { if (topPicks.length >= 5) break; if (!topPicks.includes(r)) topPicks.push(r); }
-    const groups = ROLE_GROUPS.map((g) => ({ ...g, items: ranked.filter((r) => g.cats.includes(r.p.category)) })).filter((g) => g.items.length);
-    const other = ranked.filter((r) => !ROLE_GROUPS.some((g) => g.cats.includes(r.p.category)));
+    const groups = ROLE_GROUPS.map((g) => ({ ...g, items: ranked.filter((r) => (SAVORY_SPREADS.has(r.p.slug) ? g.id === "savory" : g.cats.includes(r.p.category))) })).filter((g) => g.items.length);
+    const other = ranked.filter((r) => !SAVORY_SPREADS.has(r.p.slug) && !ROLE_GROUPS.some((g) => g.cats.includes(r.p.category)));
     if (other.length) groups.push({ id: "other", label: "More ideas", hint: "", items: other });
-    const drinks = (idx.drinksFor.get(f.slug) || []);
+    // foods.json "pour" pins the first drink (so it matches the bite photo); then drinks with a documented tradition
+    const drinks = (idx.drinksFor.get(f.slug) || []).map((x) => ({ ...x, b: drinkBasis(idx, x.d, f.slug, x.rule) }))
+      .sort((a, b) => (b.d.slug === f.pour ? 2 : b.b.k === "tradition" ? 1 : 0) - (a.d.slug === f.pour ? 2 : a.b.k === "tradition" ? 1 : 0));
     // one best pick per job: the "perfect bite"
     // foods.json "bite" pins a pick so the plate keeps matching its perfect-bite photo
-    const pick = (id) => (f.bite && f.bite[id] && groups.find((g) => g.id === id)?.items.find((r) => r.p.slug === f.bite[id])?.p) || groups.find((g) => g.id === id)?.items[0]?.p;
-    const plate = ["sweet", "crunch", "salty"].map((id) => ({ id, p: pick(id), g: ROLE_GROUPS.find((g) => g.id === id) })).filter((x) => x.p);
+    // a pin set to "" leaves that job out (nothing sweet belongs with cornichons)
+    const pick = (id) => f.bite && f.bite[id] === "" ? undefined : (f.bite && f.bite[id] && groups.find((g) => g.id === id)?.items.find((r) => r.p.slug === f.bite[id])?.p) || groups.find((g) => g.id === id)?.items[0]?.p;
+    // a savory spread joins the plate only when foods.json pins one (mustard with summer sausage)
+    const plate = ["sweet", ...(f.bite?.savory ? ["savory"] : []), "crunch", "salty"].map((id) => ({ id, p: pick(id), g: ROLE_GROUPS.find((g) => g.id === id) })).filter((x) => x.p);
     // up to 6 combos: featured first, then pairs before trios before quartets (15 Nov 2026, 126 combos)
     const combosAll = idx.combos.filter((c) => c.foods.includes(f.slug));
     const kindRank = (c) => COMBO_KINDS.findIndex((k) => k.key === c.kind);
@@ -1119,8 +1210,8 @@ ${featured("pairs", 4).map((c) => comboCard(h, idx, art, c)).join("\n")}
     const qa = quickAnswers(f, it, ranked, drinks);
     const faqRest = faqLeft(f.faq, qa);
     const SHOW = 4;
-    const row = (r, n) => `<li class="pr-rank-row"><span class="pr-rank-n">${n}</span>${thumb(h, r.p, art, " pr-thumb-sm")}<div class="pr-rank-body"><p class="pr-rank-name">${pairLink(h, idx, r.p.slug)} ${stars(r.tier.stars)}<span class="pr-tier">${r.tier.label}</span></p>${r.why ? `<p class="pr-rank-why">${B(r.why)}</p>` : ""}</div></li>`;
-    const chip = (r) => `<li><a href="${idx.foodPage.has(r.p.slug) ? `/pairings/food/${r.p.slug}/` : `/ingredients/${r.p.slug}/`}">${thumb(h, r.p, art, " pr-thumb-xs")}<span>${B(r.p.title)}</span>${stars(r.tier.stars)}</a></li>`;
+    const row = (r, n) => `<li class="pr-rank-row"><span class="pr-rank-n">${n}</span>${thumb(h, r.p, art, " pr-thumb-sm")}<div class="pr-rank-body"><p class="pr-rank-name">${pairLink(h, idx, r.p.slug)} ${stars(r.tier.stars)}<span class="pr-tier">${r.tier.label}</span> ${basisBadge(r.b)}</p>${r.why ? `<p class="pr-rank-why">${B(r.why)}</p>` : ""}</div></li>`;
+    const chip = (r) => `<li><a href="${idx.foodPage.has(r.p.slug) ? `/pairings/food/${r.p.slug}/` : `/ingredients/${r.p.slug}/`}">${thumb(h, r.p, art, " pr-thumb-xs")}<span>${B(r.p.title)}</span>${stars(r.tier.stars)}${r.b.k === "tradition" ? `<span class="pr-basis pb-t">Tradition</span>` : ""}</a></li>`;
     return page(h, {
       url: f.url,
       // foods.json seo_title / seo_description win when set (CTR round 3, 10 Nov 2026).
@@ -1148,7 +1239,7 @@ ${featured("pairs", 4).map((c) => comboCard(h, idx, art, c)).join("\n")}
     <section class="bl-section" aria-labelledby="top-h">
       <h2 id="top-h">The ${topPicks.length} best pairings for ${B(it.title)}</h2>
       <ol class="pr-podium">
-        ${topPicks.map((r, i) => `<li class="pr-podium-card"><span class="pr-podium-n">#${i + 1}</span>${thumb(h, r.p, art, " pr-thumb-big")}<h3>${pairLink(h, idx, r.p.slug)}</h3><p class="pr-cat">${B(r.p.category)}</p>${r.why ? `<p>${B(r.why)}</p>` : ""}</li>`).join("\n        ")}
+        ${topPicks.map((r, i) => `<li class="pr-podium-card"><span class="pr-podium-n">#${i + 1}</span>${thumb(h, r.p, art, " pr-thumb-big")}<h3>${pairLink(h, idx, r.p.slug)}</h3><p class="pr-cat">${B(r.p.category)}</p>${r.why ? `<p>${B(r.why)}</p>` : ""}<p class="pr-podium-b">${basisBadge(r.b)}</p></li>`).join("\n        ")}
       </ol>
     </section>
 
@@ -1174,7 +1265,7 @@ ${featured("pairs", 4).map((c) => comboCard(h, idx, art, c)).join("\n")}
 
     <section class="bl-section" aria-labelledby="all-h">
       <h2 id="all-h">All ${all.length} pairings, ranked by type</h2>
-      <p class="pr-sub">${stars(3)} excellent &nbsp; ${stars(2)} great &nbsp; ${stars(1)} good. Each list starts with the strongest matches. Stars show how well backed a pairing is: a named top pick, explained on both ingredient pages, or part of a proven combination.</p>
+      <p class="pr-sub">${stars(3)} excellent &nbsp; ${stars(2)} great &nbsp; ${stars(1)} good. Each list starts with the strongest matches. Stars show how strongly we rate a match: a named top pick, explained on both ingredient pages, or part of one of our combinations. The label says <a href="#basis-h">where it comes from</a>.</p>
       <p class="pr-jump pr-jump-groups">${groups.map((g) => `<a href="#g-${g.id}">${B(g.label)} (${g.items.length})</a>`).join("")}</p>
       ${groups.map((g) => `<div class="pr-group" id="g-${g.id}">
         <h3>${B(g.label)} <span class="pr-count">${g.items.length}</span></h3>
@@ -1186,8 +1277,10 @@ ${featured("pairs", 4).map((c) => comboCard(h, idx, art, c)).join("\n")}
 
     ${drinks.length ? `<section class="bl-section" aria-labelledby="drinks-h">
       <h2 id="drinks-h">Drinks that go with ${B(it.title)}</h2>
-      <div class="pr-drink-table-wrap"><table class="pr-drink-table"><thead><tr><th scope="col">Drink</th><th scope="col">Why it works</th></tr></thead><tbody>${drinks.map((x) => `<tr style="--d:${x.d.color}"><th scope="row"><a href="${x.d.url}"><span class="pr-drink-swatch" aria-hidden="true"></span>${B(x.d.name)}</a></th><td>${B(x.why)}</td></tr>`).join("")}</tbody></table></div>
+      <div class="pr-drink-table-wrap"><table class="pr-drink-table"><thead><tr><th scope="col">Drink</th><th scope="col">Why it works</th></tr></thead><tbody>${drinks.map((x) => `<tr style="--d:${x.d.color}"><th scope="row"><a href="${x.d.url}"><span class="pr-drink-swatch" aria-hidden="true"></span>${B(x.d.name)}</a></th><td>${B(x.why)} ${basisBadge(x.b)}</td></tr>`).join("")}</tbody></table></div>
     </section>` : ""}
+
+    ${basisSection(h, idx, [...ranked.map((r) => ({ name: `${it.title} + ${r.p.title}`, b: r.b })), ...drinks.map((x) => ({ name: `${it.title} + ${x.d.name}`, b: x.b }))])}
 
     ${it.avoidWith.length ? `<section class="bl-section" aria-labelledby="skip-h"><h2 id="skip-h">Skip these with ${B(it.title)}</h2>${skipList(h, idx, f.slug, it.avoidWith)}</section>` : ""}
 
@@ -1199,7 +1292,7 @@ ${featured("pairs", 4).map((c) => comboCard(h, idx, art, c)).join("\n")}
       const starts = idx.ladders.filter((l) => stepFoods(l.steps[0]).includes(f.slug));
       const reaches = idx.ladders.filter((l) => !starts.includes(l) && l.steps.some((st) => stepFoods(st).includes(f.slug)));
       const ls = [...starts, ...reaches].slice(0, 3);
-      return ls.length ? `<section class="bl-section" aria-labelledby="ladder-h"><h2 id="ladder-h">Build it up from ${B(it.title)}</h2><p class="bl-note">Add one food at a time; every step is a tested match. Tap a step for its card in the <a href="/pairings/classics/">Combination Lab</a>.</p><ul class="lab-ladders">${ls.map((l) => ladderRow(h, idx, l, "/pairings/classics/")).join("")}</ul></section>` : "";
+      return ls.length ? `<section class="bl-section" aria-labelledby="ladder-h"><h2 id="ladder-h">Build it up from ${B(it.title)}</h2><p class="bl-note">Add one food at a time; every step pairs with the ones before it. Tap a step for its card in the <a href="/pairings/classics/">Combination Lab</a>.</p><ul class="lab-ladders">${ls.map((l) => ladderRow(h, idx, l, "/pairings/classics/")).join("")}</ul></section>` : "";
     })()}
 
     ${boards.length ? `<section class="bl-section" aria-labelledby="boards-h"><h2 id="boards-h">Boards that use ${B(it.title)}</h2>${boardList(boards)}</section>` : ""}
@@ -1265,9 +1358,24 @@ ${featured("pairs", 4).map((c) => comboCard(h, idx, art, c)).join("\n")}
       <p>${B(r.line)}</p>
       ${drinkEx.length ? `<ul class="pr-examples">${drinkEx.map(({ d, m }) => `<li><a href="${d.url}">${B(d.name)}</a> + ${pairLink(h, idx, m.s)}: ${B(m.why)}</li>`).join("")}</ul>` : ""}
       ${comboEx.length ? `<ul class="pr-combos pr-combos-sm">${comboEx.map((c) => comboCard(h, idx, art, c)).join("\n")}</ul>` : ""}
-      <p>${r.post ? `<a class="pr-more" href="/blog/${r.post}/">Read the full science &rarr;</a> ` : ""}<a class="pr-more" href="/pairings/classics/?rule=${r.id}#lab-find">All ${[...idx.combos, ...idx.plates].filter((c) => c.rule === r.id).length} combinations built on this rule &rarr;</a></p>
+      ${r.evidence ? `<p class="pr-evidence"><strong>${B(r.evidence.level)}.</strong> ${B(r.evidence.text)}${(r.evidence.links || []).map(([l, u]) => ` <a href="${B(u)}" target="_blank" rel="noopener">${B(l)}</a>`).join(" ·")}</p>` : ""}
+      ${(() => {
+        const n = [...idx.combos, ...idx.plates].filter((c) => c.rule === r.id).length;
+        // tannin comes from the drink, so no food-with-food combination uses rule 1
+        return `<p>${r.post ? `<a class="pr-more" href="/blog/${r.post}/">${B(r.post_label || "Read the full science")} &rarr;</a> ` : ""}${n ? `<a class="pr-more" href="/pairings/classics/?rule=${r.id}#lab-find">All ${n} combinations built on this rule &rarr;</a>` : `<a class="pr-more" href="/pairings/wine-and-cheese-chart/">See it on the wine and cheese chart &rarr;</a>`}</p>`;
+      })()}
     </section>`;
-    }).join("\n    ")}`
+    }).join("\n    ")}
+    <section class="bl-section" id="basis" aria-labelledby="basis-h">
+      <h2 id="basis-h">How we label pairings</h2>
+      <p>No lab has tested every cheese with every jam. So each pairing on our food and drink guides says where it comes from.</p>
+      <ul class="pr-basis-key">
+        <li><span class="pr-basis pb-t">Tradition</span> People in a place have long eaten these together, and we link a source that says so. ${idx.tradition.size} pairings have this label so far.</li>
+        <li><span class="pr-basis pb-s">Food science</span> The match uses an effect researchers have measured, such as salt making sweet flavors stand out. They studied the effect, not our exact pair.</li>
+        <li><span class="pr-basis pb-p">Our judgment</span> What we recommend, from how the foods taste and what a board needs. It also covers local customs we haven't found a source for yet. Most pairings are this kind.</li>
+      </ul>
+      <p>Stars are different. They show how strongly we rate a match, whatever its label.</p>
+    </section>`
   }));
 
   // ------------------------------------------------------------- chart ---
@@ -1287,7 +1395,7 @@ ${featured("pairs", 4).map((c) => comboCard(h, idx, art, c)).join("\n")}
     ["washed", "Washed-rind", "What wine goes with stinky washed-rind cheese?", "Pungent rind, sweet and meaty inside. Off-dry Riesling is the most reliable match; a light red like Pinot Noir or Beaujolais suits the milder ones."],
     ["blue", "Blue cheese", "What wine goes with blue cheese?", "Salty and sharp. Sweet wine is the answer: port with Stilton and gorgonzola. Most dry wines taste thin or bitter next to a strong blue."]
   ];
-  const WC_EXTRA = { epoisses: "washed", limburger: "washed", taleggio: "washed", morbier: "washed", muenster: "washed", cabrales: "blue", mimolette: "aged", "pecorino-toscano": "aged", feta: "fresh", "whipped-feta": "fresh", "crottin-de-chavignol": "goat", "sainte-maure": "goat" };
+  const WC_EXTRA = { epoisses: "washed", limburger: "washed", taleggio: "washed", morbier: "washed", muenster: "washed", cabrales: "blue", mimolette: "aged", "pecorino-toscano": "aged", feta: "fresh", "whipped-feta": "fresh", "crottin-de-chavignol": "goat", "sainte-maure": "goat", valencay: "goat", garrotxa: "goat", "grana-padano": "aged", mahon: "aged", roncal: "aged", "ossau-iraty": "aged", "blue-cheese": "blue" };
   const wcStyleOf = (slug) => WC_EXTRA[slug] || (idx.data.mc ? idx.data.mc.cheeses.find((c) => c.foods.includes(slug))?.id : "") || "";
   const wcYes = (slug) => [...wines, ...beers].flatMap((w) => w.matches.filter((m) => m.s === slug).map((m) => ({ w, why: m.why })));
   const wcNo = (slug) => wines.flatMap((w) => (w.avoid || []).filter((a) => a.s === slug).map((a) => ({ w, why: a.why })));
@@ -1340,7 +1448,7 @@ ${featured("pairs", 4).map((c) => comboCard(h, idx, art, c)).join("\n")}
       </table>
     </div>
     <div class="mc-panel" id="wc-panel" aria-live="polite" hidden></div>
-    <p class="bl-note">Tap a wine or a cheese to highlight its matches, and tap a dot to read why it works. <a href="/images/wine-and-cheese-chart.png">Save the chart as an image</a> for your phone or Pinterest.</p>
+    <p class="bl-note">Tap a wine or a cheese to highlight its matches, and tap a dot to read why it works. A dot is our recommendation; each wine's page says whether it rests on tradition, food science or our own judgment. <a href="/images/wine-and-cheese-chart.png">Save the chart as an image</a> for your phone or Pinterest.</p>
     ${h.printCard ? h.printCard("wine-cheese-pairing-guide", "pairings_chart_print", { lead: "The free chart shows which wines match. The 3-page guide adds 20 wine styles, the cheeses to avoid with each, serving temperatures and a craft beer section. Designed to print." }) : ""}
     <section class="bl-section" aria-labelledby="how-h">
       <h2 id="how-h">How to read it</h2>
@@ -1364,7 +1472,7 @@ ${featured("pairs", 4).map((c) => comboCard(h, idx, art, c)).join("\n")}
         <thead><tr><th scope="col">Wine</th><th scope="col">Serve at</th><th scope="col">Best cheeses</th></tr></thead>
         <tbody>${wines.map((w) => `<tr><th scope="row"><a href="${w.url}">${B(w.name)}</a></th><td>${B(w.serve || "")}</td><td>${w.matches.filter((m) => idx.bySlug.get(m.s)?.category === "Cheese").slice(0, 3).map((m) => pairLink(h, idx, m.s)).join(", ")}</td></tr>`).join("")}</tbody>
       </table></div>
-      <p class="bl-note">Take the cheese out of the fridge ahead of time; our <a href="/blog/temperature-guide/">temperature guide</a> has the timings. For meats, see the <a href="/pairings/meat-and-cheese-chart/">meat and cheese pairing chart</a>. Need a bottle? Our tested picks: <a href="/blog/best-champagne-under-30/">Champagne under $30</a> and <a href="/blog/best-prosecco/">the best Prosecco</a>.</p>
+      <p class="bl-note">Take the cheese out of the fridge ahead of time; our <a href="/blog/temperature-guide/">temperature guide</a> has the timings. For meats, see the <a href="/pairings/meat-and-cheese-chart/">meat and cheese pairing chart</a>. Need a bottle? Our picks: <a href="/blog/best-champagne-under-30/">Champagne under $30</a> and <a href="/blog/best-prosecco/">the best Prosecco</a>.</p>
     </section>
 
     <section class="bl-section" id="faq" aria-labelledby="faq-h">
@@ -1438,7 +1546,7 @@ function labCard(h, idx, art, c) {
     ${photoRow(h, idx, art, c.foods)}
     <p class="pr-combo-kind">${B(kindWord)}${rule ? ` · ${B(rule.name)}` : ""}</p>
     <h3>${B(c.name)}</h3>
-    <p class="pr-combo-why">${B(c.why)}</p>
+    <p class="pr-combo-why">${B(c.why)}${c.foods.length === 2 && idx.tradition.has(key(...c.foods)) ? ` <a class="pr-basis pb-t" href="/pairings/how-pairing-works/#basis">Tradition</a>` : ""}</p>
     <p class="pr-combo-items">${c.foods.map((s) => pairLink(h, idx, s)).join(" + ")}</p>
     ${c.bite ? `<p class="lab-bite"><b>Build the bite:</b> ${B(c.bite)}</p>` : ""}
     <p class="lab-badges">${badges}</p>
@@ -1561,7 +1669,7 @@ function labPage(h, idx, art, script, { image = "", hero = "" } = {}) {
       <ul class="lab-stats">
         <li><b>${n("pairs")}</b> pairs</li><li><b>${n("trios")}</b> trios</li><li><b>${n("quartets")}</b> quartets</li><li><b>${n("plates")}</b> Perfect Plates</li><li><b>${idx.ladders.length}</b> ladders</li>
       </ul>
-      <p class="bl-note">Every food in every combination is a tested pairing with the others, taken from our ingredient pages. Each card has how to build the bite, amounts for 8, a wine, a beer and a no-alcohol drink.</p>
+      <p class="bl-note">Every food in a combination pairs with the others on our ingredient pages. These are our judgment unless a card is marked <a href="/pairings/how-pairing-works/#basis">Tradition</a>. Each card has how to build the bite, amounts for 8, a wine, a beer and a no-alcohol drink.</p>
       </div>
       ${hero}
     </header>
@@ -1576,7 +1684,7 @@ function labPage(h, idx, art, script, { image = "", hero = "" } = {}) {
 
     <section class="bl-section" id="lab-ladders" aria-labelledby="lab-ladders-h">
       <h2 id="lab-ladders-h">Build it up: ${idx.ladders.length} ladders</h2>
-      <p class="bl-note">Start with a pair, then add one food at a time. Each step stays a tested match with everything before it. Tap a step to jump to its card.</p>
+      <p class="bl-note">Start with a pair, then add one food at a time. Each step pairs with everything before it. Tap a step to jump to its card.</p>
       <ul class="lab-ladders">
 ${idx.ladders.slice(0, 9).map((l) => ladderRow(h, idx, l)).join("\n")}
       </ul>
@@ -1705,7 +1813,7 @@ function mcPage(h, idx, script) {
     ${legend}
     ${table}
     <div class="mc-panel" id="mc-panel" aria-live="polite" hidden></div>
-    <p class="bl-note">Tap any square for the reason and the exact pairs our ingredient guides back up. Rows are families of cured meat; columns are families of cheese.</p>
+    <p class="bl-note">Tap any square for the reason and the exact pairs from our ingredient guides. The ratings are our judgment; see <a href="/pairings/how-pairing-works/#basis">how we label pairings</a>. Rows are families of cured meat; columns are families of cheese.</p>
 
     <section class="bl-section" aria-labelledby="mc-quick-h">
       <h2 id="mc-quick-h">The classic pairings at a glance</h2>
@@ -1721,7 +1829,7 @@ function mcPage(h, idx, script) {
       <ul class="mc-rows">${rows.map((c) => {
         const [n, why] = cell(m, c);
         const proven = mcProven(idx, m, c);
-        return `<li class="${MC_SCORE[n].cls}-row"><span class="mc-chip ${MC_SCORE[n].cls}">${MC_SCORE[n].word}</span> <strong>${B(c.name)}</strong> <em>(${B(c.short)})</em>: ${B(why)}${proven.length ? ` <span class="mc-proven">Proven: ${proven.map((x) => `<a href="/pairings/?check=${x.a},${x.b}#finder">${B(title(x.a))} + ${B(title(x.b))}</a>`).join(", ")}</span>` : ""}</li>`;
+        return `<li class="${MC_SCORE[n].cls}-row"><span class="mc-chip ${MC_SCORE[n].cls}">${MC_SCORE[n].word}</span> <strong>${B(c.name)}</strong> <em>(${B(c.short)})</em>: ${B(why)}${proven.length ? ` <span class="mc-proven">Try: ${proven.map((x) => `<a href="/pairings/?check=${x.a},${x.b}#finder">${B(title(x.a))} + ${B(title(x.b))}</a>`).join(", ")}</span>` : ""}</li>`;
       }).join("")}</ul>
     </section>`;
     }).join("\n    ")}
@@ -1753,7 +1861,7 @@ function mcPage(h, idx, script) {
 
 export function ingredientPairingBlock(h, idx, item) {
   if (!idx) return "";
-  const drinks = (idx.drinksFor.get(item.slug) || []).filter((x) => x.d.family === "wine" || x.d.family === "beer" || x.d.family === "spirits").slice(0, 6);
+  const drinks = (idx.drinksFor.get(item.slug) || []).filter((x) => x.d.family === "wine" || x.d.family === "beer" || x.d.family === "spirits" || x.d.family === "coffee").slice(0, 6);
   const full = idx.foodPage.has(item.slug) ? `/pairings/food/${item.slug}/` : `/pairings/?q=${item.slug}`;
   return `<section class="ing-related pr-ing">
       <h2>Drinks that match</h2>
@@ -1807,7 +1915,7 @@ const PAIR_IMG = new URL("../public/images/pairings/", import.meta.url);
 function drinkCardImage(d) {
   const own = ["webp", "jpg", "png"].map((e) => `pairings-${d.family}-${d.slug}.${e}`).find((f) => existsSync(new URL(f, PAIR_IMG)));
   if (own) return `/images/pairings/${own}`;
-  return `/images/pairings/${d.family === "beer" ? "pairings-beer" : d.family === "wine" ? "pairings-wine" : "pairings-cocktails"}.webp`;
+  return `/images/pairings/${d.family === "beer" ? "pairings-beer" : d.family === "wine" ? "pairings-wine" : d.family === "coffee" ? "pairings-zero-proof" : "pairings-cocktails"}.webp`;
 }
 
 export function postPairingLinks(idx, { title, text, mentions }, max = 4) {
@@ -1829,6 +1937,7 @@ export function postPairingLinks(idx, { title, text, mentions }, max = 4) {
     });
   const drinkCount = new Map();
   for (const [re, slug] of DRINK_WORDS) {
+    if (slug === "coffee" && !re.test(t)) continue; // posts mention coffee in passing
     const n = (String(text).match(new RegExp(re.source, "gi")) || []).length + (re.test(t) ? 100 : 0);
     if (n) drinkCount.set(slug, (drinkCount.get(slug) || 0) + n);
   }
@@ -1836,7 +1945,7 @@ export function postPairingLinks(idx, { title, text, mentions }, max = 4) {
     .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))
     .map(([slug]) => idx.drinkBySlug.get(slug))
     .filter(Boolean)
-    .map((d) => ({ url: d.url, label: `${d.name} and cheese`, kicker: d.familyLabel === "Wine" ? "Wine pairing" : d.familyLabel === "Spirits" ? "Spirits pairing" : "Beer pairing", image: drinkCardImage(d) }));
+    .map((d) => ({ url: d.url, label: `${d.name} and cheese`, kicker: d.familyLabel === "Coffee" ? "Coffee pairing" : d.familyLabel === "Wine" ? "Wine pairing" : d.familyLabel === "Spirits" ? "Spirits pairing" : "Beer pairing", image: drinkCardImage(d) }));
   hubs.slice(0, 2).forEach(add);
   foods.slice(0, 2).forEach(add);
   drinks.slice(0, 1).forEach(add);

@@ -1,8 +1,107 @@
 [
-  {"id": "fat-tannin", "name": "Fat tames tannin", "line": "Tannin grips your tongue; fat and protein give it something softer to grab, so a firm red tastes smoother next to aged cheese or salami.", "posts": ["fat-tannin", "wine-charcuterie-pairing"]},
-  {"id": "acid", "name": "Acid cuts richness", "line": "Bright acid in wine, fruit or pickles rinses butterfat off your palate, so the next bite of a creamy cheese tastes as good as the first.", "posts": ["acid-rule", "acid-contrast"]},
-  {"id": "salt-sweet", "name": "Salt loves sweet", "line": "Salt makes sweetness taste rounder and sweetness makes salt taste less harsh, which is why ham and melon or blue cheese and honey work.", "posts": ["salt-sweet-principle", "pairing-by-contrast"]},
-  {"id": "weight", "name": "Match the weight", "line": "Light with light, bold with bold. A delicate cheese disappears next to a heavy red; a pungent one flattens a crisp white.", "posts": ["wine-charcuterie-pairing", "pairing-by-contrast"]},
-  {"id": "place", "name": "What grows together goes together", "line": "Foods and drinks from the same region grew up on the same tables, so Manchego and Rioja or Parmigiano and Lambrusco rarely miss.", "posts": ["chorizo-manchego-pairing", "wine-charcuterie-pairing"]},
-  {"id": "texture", "name": "Contrast the texture", "line": "Crisp against creamy and chewy against crunchy keeps every bite interesting; bubbles do the same job in a glass.", "posts": ["texture-contrast", "color-and-flavor"]}
+ {
+  "id": "fat-tannin",
+  "name": "Fat tames tannin",
+  "line": "Tannin grips your tongue; fat and protein give it something softer to grab, so a firm red tastes smoother next to aged cheese or salami.",
+  "posts": [
+   "fat-tannin",
+   "wine-charcuterie-pairing"
+  ],
+  "evidence": {
+   "level": "Good evidence",
+   "text": "In a 2012 study, mildly astringent drinks built up a drying feel with each sip. Taken with dried meat, they countered the slippery feel of fat. Tannin makes red wine astringent in the same way.",
+   "links": [
+    [
+     "Read the summary",
+     "https://www.eurekalert.org/news-releases/902038"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "acid",
+  "name": "Acid cuts richness",
+  "line": "Bright acid in wine, fruit or pickles rinses butterfat off your palate, so the next bite of a creamy cheese tastes as good as the first.",
+  "posts": [
+   "acid-rule",
+   "acid-contrast"
+  ],
+  "evidence": {
+   "level": "Some evidence",
+   "text": "The same researchers suggest it may explain why acid and oil work together in salad dressing. We haven't found a study that tests acidic wine with cheese, so these pairings are labeled Our judgment or Tradition.",
+   "links": []
+  }
+ },
+ {
+  "id": "salt-sweet",
+  "name": "Salt loves sweet",
+  "line": "Salt makes sweetness taste rounder and sweetness makes salt taste less harsh, which is why ham and melon or blue cheese and honey work.",
+  "posts": [
+   "salt-sweet-principle",
+   "pairing-by-contrast"
+  ],
+  "evidence": {
+   "level": "Good evidence",
+   "text": "In taste tests, salt cut bitterness far more than it cut sweetness, so sweet-and-bitter mixtures tasted sweeter with salt. Sweetness can also soften saltiness.",
+   "links": [
+    [
+     "Nature, 1997",
+     "https://www.nature.com/articles/42388"
+    ],
+    [
+     "Taste mixtures study",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC2975745"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "weight",
+  "name": "Match the weight",
+  "line": "Light with light, bold with bold. A delicate cheese disappears next to a heavy red; a pungent one flattens a crisp white.",
+  "posts": [
+   "wine-charcuterie-pairing",
+   "pairing-by-contrast"
+  ],
+  "evidence": {
+   "level": "A rule of thumb",
+   "text": "Sommeliers and cheesemongers use it all the time, but we haven't found a study that tests it. We label these pairings Our judgment.",
+   "links": []
+  },
+  "post_label": "Related: pairing by contrast"
+ },
+ {
+  "id": "place",
+  "name": "What grows together goes together",
+  "line": "Foods and drinks from the same region grew up on the same tables, so Manchego and Rioja or Parmigiano and Lambrusco rarely miss.",
+  "posts": [
+   "chorizo-manchego-pairing",
+   "wine-charcuterie-pairing"
+  ],
+  "evidence": {
+   "level": "History, not chemistry",
+   "text": "Foods from one region were eaten together because they were close by. We use the Tradition label only when we can link a source.",
+   "links": []
+  },
+  "post_label": "An example: chorizo and Manchego"
+ },
+ {
+  "id": "texture",
+  "name": "Contrast the texture",
+  "line": "Crisp against creamy and chewy against crunchy keeps every bite interesting; bubbles do the same job in a glass.",
+  "posts": [
+   "texture-contrast",
+   "color-and-flavor"
+  ],
+  "evidence": {
+   "level": "Some evidence",
+   "text": "Researchers call it dynamic contrast: foods that change in the mouth, such as crisp then creamy, tend to be more pleasing. Their examples are everyday foods like ice cream and chips, not boards.",
+   "links": [
+    [
+     "Review in the journal Flavour, 2017",
+     "https://flavourjournal.biomedcentral.com/track/pdf/10.1186/s13411-017-0053-0"
+    ]
+   ]
+  }
+ }
 ]
