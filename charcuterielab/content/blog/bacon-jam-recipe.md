@@ -71,6 +71,7 @@ Bacon jam is a low-acid meat mixture, so it's handled like leftovers, not like f
 ## Related Reading
 
 - [All Charcuterie Recipes](/blog/charcuterie-recipes/)
+- [Homemade Food Gifts, and Which Need a Fridge](/blog/homemade-food-gifts/)
 - [The Best Bacon Jam Brands](/blog/best-bacon-jam/)
 - [Baked Brie Recipe](/blog/baked-brie-recipe/)
 - [Charcuterie Board Dips](/blog/charcuterie-board-dips/)

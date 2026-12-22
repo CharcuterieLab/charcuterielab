@@ -63,6 +63,7 @@ Building the board around it? See [the best summer sausage](/blog/best-summer-sa
 ## Related Reading
 
 - [All Charcuterie Recipes](/blog/charcuterie-recipes/)
+- [Homemade Food Gifts, and Which Need a Fridge](/blog/homemade-food-gifts/)
 - [The Best Mustard for Charcuterie](/blog/best-mustard-for-charcuterie/)
 - [The Best Summer Sausage](/blog/best-summer-sausage/)
 - [Quick Pickled Red Onions](/blog/pickled-red-onions-recipe/)

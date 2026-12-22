@@ -19,6 +19,7 @@
 
 export { AMAZON_TAG } from "./affiliate.mjs";
 import { AMAZON_TAG } from "./affiliate.mjs";
+import { occasionGuides, SKIP_IF } from "./gift-occasions.mjs";
 import { existsSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 
@@ -32,7 +33,7 @@ function guidePhoto(g) {
 }
 const PRICES_CHECKED = "October 2026";
 
-export const GIFT_PATHS = ["/gifts/", "/gifts/charcuterie-books/", "/gifts/under-25/", "/gifts/hostess-gifts/", "/gifts/cheese-lovers/", "/gifts/stocking-stuffers/", "/gifts/white-elephant/", "/gifts/wine-and-cheese-lovers/", "/gifts/keto-gifts/", "/gifts/vegan-foodie-gifts/", "/gifts/housewarming/", "/gifts/for-him/", "/gifts/client-gifts/", "/gifts/luxury/", "/gifts/for-her/", "/gifts/ship-well/", "/gifts/under-50/", "/gifts/teacher-coworker/", "/gifts/has-everything/", "/gifts/secret-santa/", "/gifts/hanukkah/", "/gifts/wine-advent-calendars/", "/gifts/personalized-boards/", "/gifts/last-minute/", "/gifts/under-100/", "/gifts/couples/", "/gifts/in-laws/", "/gifts/subscription-gifts/", "/gifts/valentines-day/", "/gifts/galentines-day/", "/gifts/birthday/"];
+export const GIFT_PATHS = ["/gifts/", "/gifts/charcuterie-books/", "/gifts/under-25/", "/gifts/hostess-gifts/", "/gifts/cheese-lovers/", "/gifts/stocking-stuffers/", "/gifts/white-elephant/", "/gifts/wine-and-cheese-lovers/", "/gifts/keto-gifts/", "/gifts/vegan-foodie-gifts/", "/gifts/housewarming/", "/gifts/for-him/", "/gifts/client-gifts/", "/gifts/luxury/", "/gifts/for-her/", "/gifts/ship-well/", "/gifts/under-50/", "/gifts/teacher-coworker/", "/gifts/has-everything/", "/gifts/secret-santa/", "/gifts/hanukkah/", "/gifts/wine-advent-calendars/", "/gifts/personalized-boards/", "/gifts/last-minute/", "/gifts/under-100/", "/gifts/couples/", "/gifts/in-laws/", "/gifts/subscription-gifts/", "/gifts/valentines-day/", "/gifts/galentines-day/", "/gifts/birthday/", "/gifts/wedding/", "/gifts/thank-you/", "/gifts/mothers-day/", "/gifts/fathers-day/", "/gifts/sympathy/", "/gifts/get-well/"];
 
 // Seasonal: "Gifts" sits in the top menu from Nov 1 to Dec 25 (build date).
 // 20 Dec 2026: the Gift Guide stays in the menu through Valentine's Day, so the
@@ -53,13 +54,18 @@ const GIFT_DAY = /^\d{4}-\d{2}-\d{2}$/.test(process.env.GIFT_TODAY || "") ? proc
 const GIFT_MD = GIFT_DAY.slice(5);
 const XMAS_SEASON = GIFT_MD >= "10-01" && GIFT_MD <= "12-25";
 const VDAY_SEASON = !XMAS_SEASON && (GIFT_MD >= "12-26" || GIFT_MD <= "02-14");
+// 21 Dec 2026: Mother's Day leads from Feb 15 to May 9, Father's Day from May 10 to June 20.
+const MOM_SEASON = GIFT_MD >= "02-15" && GIFT_MD <= "05-09";
+const DAD_SEASON = GIFT_MD >= "05-10" && GIFT_MD <= "06-20";
 const DEADLINE_Q = /Christmas 2026|\b(last day|when should I order|when is the last day)\b.*\bChristmas\b/i;
 const seasonFaq = (faq) => (XMAS_SEASON ? faq : faq.filter(([q]) => !DEADLINE_Q.test(q)));
 // Guides written for one holiday get a note pointing on once it has passed.
 const HOLIDAY_ONLY = { "last-minute": "Christmas", "stocking-stuffers": "Christmas", "secret-santa": "Christmas", "white-elephant": "Christmas", "wine-advent-calendars": "Christmas", hanukkah: "Hanukkah" };
 const NEXT_GIFTS = () => (VDAY_SEASON || XMAS_SEASON
   ? [["Valentine's Day gifts", "/gifts/valentines-day/"], ["Galentine's Day gifts", "/gifts/galentines-day/"], ["Birthday gifts", "/gifts/birthday/"]]
-  : [["Birthday gifts", "/gifts/birthday/"], ["Housewarming gifts", "/gifts/housewarming/"], ["Gifts under $25", "/gifts/under-25/"]]);
+  : MOM_SEASON ? [["Mother's Day gifts", "/gifts/mothers-day/"], ["Wedding gifts", "/gifts/wedding/"], ["Birthday gifts", "/gifts/birthday/"]]
+  : DAD_SEASON ? [["Father's Day gifts", "/gifts/fathers-day/"], ["Wedding gifts", "/gifts/wedding/"], ["Birthday gifts", "/gifts/birthday/"]]
+  : [["Birthday gifts", "/gifts/birthday/"], ["Housewarming gifts", "/gifts/housewarming/"], ["Thank-you gifts", "/gifts/thank-you/"]]);
 // Client side: data-xmas-only blocks hide and data-after-xmas blocks show from Dec 26 to Sep 30.
 const SEASON_JS = `<script>(function(){try{var t=new Date(),m=t.getMonth(),d=t.getDate(),off=(m===11&&d>=26)||m<9;if(!off)return;document.querySelectorAll("[data-xmas-only]").forEach(function(e){e.hidden=true});document.querySelectorAll("[data-after-xmas]").forEach(function(e){e.hidden=false})}catch(x){}})();</script>`;
 
@@ -1395,6 +1401,15 @@ const GUIDES = [
   }
 ];
 
+// 21 Dec 2026: year-round occasions (wedding, thank-you, Mother's and Father's Day,
+// sympathy, get-well) live in gift-occasions.mjs.
+GUIDES.push(...occasionGuides(PRICES_CHECKED));
+const skipIf = (p) => p.skip || (p.book ? SKIP_IF.book[p.book] : p.item ? SKIP_IF.item[p.item] : SKIP_IF.other[p.other]) || "";
+{ // Every pick needs a "Skip it if" line; the build stops if a new gift has none.
+  const none = GUIDES.flatMap((g) => g.picks.filter((p) => !skipIf(p)).map((p) => `${g.slug}: ${p.item || p.book || p.other}`));
+  if (none.length) throw new Error(`Gift picks without a SKIP_IF line (gift-occasions.mjs): ${none.join(", ")}`);
+}
+
 // 9 Nov 2026: other brands lead every guide, the same mix as the gift finder:
 // two non-book picks, then one of our books, repeated (from 30 Nov: five first). The books guide and
 // last-minute (whose first pick is the instant ebook) keep their order.
@@ -1451,11 +1466,11 @@ const SETS = {
 // dateModified). Published = the day each guide first went live; UPDATED is
 // the last full pass over every guide. Bump it when the guides are rechecked.
 const GIFTS_UPDATED = "2026-11-10";
-const GIFT_PUBLISHED = { "charcuterie-books": "2026-10-11", "under-25": "2026-10-11", "hostess-gifts": "2026-10-11", "cheese-lovers": "2026-10-11", "stocking-stuffers": "2026-10-11", "white-elephant": "2026-10-11", "wine-and-cheese-lovers": "2026-10-11", "keto-gifts": "2026-10-11", "vegan-foodie-gifts": "2026-10-11", "housewarming": "2026-10-11", "for-him": "2026-10-19", "client-gifts": "2026-10-19", "luxury": "2026-11-08", "last-minute": "2026-11-08", "for-her": "2026-11-09", "ship-well": "2026-11-09", "under-50": "2026-11-09", "teacher-coworker": "2026-11-09", "has-everything": "2026-11-09", "secret-santa": "2026-11-09", "hanukkah": "2026-11-09", "wine-advent-calendars": "2026-11-09", "personalized-boards": "2026-11-09", "under-100": "2026-11-29", "couples": "2026-11-29", "in-laws": "2026-11-29", "subscription-gifts": "2026-11-29" , "valentines-day": "2026-12-01", "galentines-day": "2026-12-01", "birthday": "2026-12-01" };
+const GIFT_PUBLISHED = { "charcuterie-books": "2026-10-11", "under-25": "2026-10-11", "hostess-gifts": "2026-10-11", "cheese-lovers": "2026-10-11", "stocking-stuffers": "2026-10-11", "white-elephant": "2026-10-11", "wine-and-cheese-lovers": "2026-10-11", "keto-gifts": "2026-10-11", "vegan-foodie-gifts": "2026-10-11", "housewarming": "2026-10-11", "for-him": "2026-10-19", "client-gifts": "2026-10-19", "luxury": "2026-11-08", "last-minute": "2026-11-08", "for-her": "2026-11-09", "ship-well": "2026-11-09", "under-50": "2026-11-09", "teacher-coworker": "2026-11-09", "has-everything": "2026-11-09", "secret-santa": "2026-11-09", "hanukkah": "2026-11-09", "wine-advent-calendars": "2026-11-09", "personalized-boards": "2026-11-09", "under-100": "2026-11-29", "couples": "2026-11-29", "in-laws": "2026-11-29", "subscription-gifts": "2026-11-29" , "valentines-day": "2026-12-01", "galentines-day": "2026-12-01", "birthday": "2026-12-01", "wedding": "2026-12-21", "thank-you": "2026-12-21", "mothers-day": "2026-12-21", "fathers-day": "2026-12-21", "sympathy": "2026-12-21", "get-well": "2026-12-21" };
 const GIFT_AUTHOR = { "@type": "Person", "@id": "https://charcuterielab.com/about/#jimmy-wilson", name: "Jimmy Wilson", url: "https://charcuterielab.com/about/" };
 const giftLongDate = (d) => new Intl.DateTimeFormat("en", { month: "long", day: "numeric", year: "numeric", timeZone: "UTC" }).format(new Date(`${d}T00:00:00Z`));
 // A guide first published after the last full pass shows its own date (29 Nov 2026).
-const GIFT_REFRESHED = { "cheese-lovers": "2026-12-01", "hostess-gifts": "2026-12-01", "for-him": "2026-12-01", "for-her": "2026-12-01", "has-everything": "2026-11-30", "housewarming": "2026-11-30", "client-gifts": "2026-12-01", "vegan-foodie-gifts": "2026-11-30", "charcuterie-books": "2026-11-30", "under-25": "2026-12-01", "white-elephant": "2026-12-01", "wine-and-cheese-lovers": "2026-12-01", "keto-gifts": "2026-12-01", "couples": "2026-12-01" , "under-50": "2026-12-01", "luxury": "2026-12-01", "under-100": "2026-12-01", "last-minute": "2026-12-08", "stocking-stuffers": "2026-12-08", "secret-santa": "2026-12-08", "teacher-coworker": "2026-12-08", "ship-well": "2026-12-08", "wine-advent-calendars": "2026-12-08", "keto-gifts": "2026-12-08", "subscription-gifts": "2026-12-08", hub: "2026-12-08"};
+const GIFT_REFRESHED = { "cheese-lovers": "2026-12-01", "hostess-gifts": "2026-12-01", "for-him": "2026-12-01", "for-her": "2026-12-01", "has-everything": "2026-11-30", "housewarming": "2026-11-30", "client-gifts": "2026-12-01", "vegan-foodie-gifts": "2026-11-30", "charcuterie-books": "2026-11-30", "under-25": "2026-12-01", "white-elephant": "2026-12-01", "wine-and-cheese-lovers": "2026-12-01", "keto-gifts": "2026-12-01", "couples": "2026-12-01" , "under-50": "2026-12-01", "luxury": "2026-12-01", "under-100": "2026-12-01", "last-minute": "2026-12-08", "stocking-stuffers": "2026-12-08", "secret-santa": "2026-12-08", "teacher-coworker": "2026-12-08", "ship-well": "2026-12-08", "wine-advent-calendars": "2026-12-08", "keto-gifts": "2026-12-08", "subscription-gifts": "2026-12-08", hub: "2026-12-21"};
 const giftUpdated = (slug) => [GIFTS_UPDATED, slug && GIFT_PUBLISHED[slug], GIFT_REFRESHED[slug || "hub"]].filter(Boolean).sort().at(-1);
 const giftByline = (slug) => `<p class="gf-byline"><span class="byline">By <a href="/about/">Jimmy Wilson</a> · Updated ${giftLongDate(giftUpdated(slug))}</span></p>`;
 
@@ -1471,7 +1486,8 @@ const GIFT_OWNER = {
   "hostess-gifts": ["basket"], "in-laws": ["basket", "boxes"], "keto-gifts": ["basket"], "vegan-foodie-gifts": ["basket"], "wine-and-cheese-lovers": ["basket", "clubs"], "under-50": ["basket", "amazon"], "under-100": ["basket", "boxes"], "housewarming": ["basket"], "couples": ["basket"],
   "luxury": ["boxes", "clubs"], "client-gifts": ["boxes"], "for-him": ["boxes", "amazon"], "ship-well": ["boxes", "basket"], "last-minute": ["boxes", "clubs"],
   "under-25": ["amazon"], "secret-santa": ["amazon"], "teacher-coworker": ["amazon"], "white-elephant": ["amazon"], "for-her": ["amazon", "clubs"], "stocking-stuffers": ["amazon"],
-  "cheese-lovers": ["clubs", "boxes"], "subscription-gifts": ["clubs"], "has-everything": ["clubs"], "valentines-day": ["clubs", "basket"], "galentines-day": ["basket"], "birthday": ["boxes", "clubs"]
+  "cheese-lovers": ["clubs", "boxes"], "subscription-gifts": ["clubs"], "has-everything": ["clubs"], "valentines-day": ["clubs", "basket"], "galentines-day": ["basket"], "birthday": ["boxes", "clubs"],
+  "wedding": ["clubs"], "thank-you": ["basket", "boxes"], "mothers-day": ["basket", "clubs"], "fathers-day": ["boxes", "clubs"], "sympathy": ["boxes"]
 };
 const ownerLine = (slug) => {
   const posts = (GIFT_OWNER[slug] || []).map((k) => OWNER_POSTS[k]).filter(Boolean);
@@ -1561,6 +1577,8 @@ export function giftPages(h, books) {
     return `<section class="gf-ladder" aria-labelledby="gf-ladder-h"><div class="gf-inner"><h2 id="gf-ladder-h">Shop by budget</h2><div class="gf-rungs">${cards}</div></div></section>`;
   }
 
+  const skipLine = (p) => `<p class="gf-skip"><strong>Skip it if</strong> ${esc(skipIf(p))}</p>`;
+
   function pickCard(p, i, campaign) {
     const n = i + 1;
     if (p.book) {
@@ -1573,6 +1591,7 @@ export function giftPages(h, books) {
         <h3>${n}. ${esc(b.title.replace(/^Charcuterie Lab: /, ""))}</h3>
         <dl class="sk-facts sk-facts-2"><div><dt>Price</dt><dd>${b.paperbackUrl ? `Paperback ${esc(b.paperbackPrice)} · ebook ${esc(b.ebookPrice)}` : `Ebook ${esc(b.ebookPrice)}`}</dd></div><div><dt>Get it</dt><dd>${esc(pickWhere(p))}</dd></div></dl>
         <p>${esc(p.why)} <a href="${b.path}">More about the book</a></p>
+        ${skipLine(p)}
         ${bookButtons(b, `${campaign}_pick${n}`, true)}
       </div>
     </article>`;
@@ -1587,6 +1606,7 @@ export function giftPages(h, books) {
         <h3>${n}. ${esc(it.name)}${it.by ? ` <span class="gf-by">by ${esc(it.by)}</span>` : ""}</h3>
         <dl class="sk-facts sk-facts-2"><div><dt>Price</dt><dd>${esc(price)}</dd></div><div><dt>Get it</dt><dd>${esc(pickWhere(p))}</dd></div></dl>
         <p>${esc(p.why || it.note)}${it.guide ? ` <a href="${it.guide[1]}">${esc(it.guide[0])}</a>` : ""}</p>
+        ${skipLine(p)}
         ${it.buy ? `<a class="button gf-btn-shop" href="${esc(it.buy[1])}" target="_blank" rel="noopener">${esc(it.buy[0])}</a>` : it.href ? `<a class="button gf-btn-shop" href="${it.href}">${esc(it.hrefLabel || "See the printable")}</a>` : `<a class="button gf-btn-shop" href="${esc(buyUrl(it))}" target="_blank" rel="noopener nofollow">See it on Amazon</a>`}
       </div>
     </article>`;
@@ -1678,8 +1698,12 @@ export function giftPages(h, books) {
     ["wine", "Wine lover", "wine-and-cheese-lovers"],
     ["host", "The host", "hostess-gifts"],
     ["him", "Meat lover / for him", "for-him"],
-    ["her", "For her / mom", "for-her"],
+    ["her", "For her", "for-her"],
     ["beginner", "Beginner", "charcuterie-books"],
+    ["mom", "Mom", "mothers-day"],
+    ["dad", "Dad", "fathers-day"],
+    ["wedding", "Wedding couple", "wedding"],
+    ["thanks", "Thank-you", "thank-you"],
     ["home", "New home", "housewarming"],
     ["keto", "Keto", "keto-gifts"],
     ["vegan", "Vegan", "vegan-foodie-gifts"],
@@ -1836,6 +1860,8 @@ document.querySelectorAll(".gf-fd-opt").forEach(function(b){b.addEventListener("
   <script>(function(){try{var e=document.querySelector("[data-gf-ship]");if(!e)return;var S=JSON.parse(e.dataset.steps),t=new Date(),d=new Date(t.getFullYear(),t.getMonth(),t.getDate());if(t.getMonth()===11&&t.getDate()>=26||t.getMonth()===0){e.hidden=true;return}var a=' <a href="/gifts/#order-by">Every deadline</a>';for(var i=0;i<S.length;i++){var p=S[i][0].split("-"),b=new Date(+p[0],+p[1]-1,+p[2]);if(d<=b){e.innerHTML="<strong>Christmas 2026:</strong> "+S[i][1]+a;return}}e.classList.add("gf-ship-late");e.innerHTML='<strong>Too late to ship?</strong> Pick it up today or give something instant: an ebook, a <a href="/gifts/subscription-gifts/">cheese club gift</a> or a digital gift card, with our <a href="/gifts/#gift-card">free printable gift card</a>. <a href="/gifts/last-minute/">Last-minute gifts</a>'}catch(x){}})();</script>`;
 
   const shipStrip = XMAS_SEASON ? shipStripAll : "";
+  // Guides for another day of the year skip the Christmas deadline line.
+  const NO_SHIP_STRIP = new Set(["hanukkah", "wedding", "mothers-day", "fathers-day", "sympathy", "get-well"]);
 
   // "Right now" block at the top of the hub (8 Dec 2026, gift hub audit v3 #1):
   // the guides that still work for today's date, switched on the visitor's
@@ -1927,7 +1953,7 @@ document.querySelectorAll(".gf-fd-opt").forEach(function(b){b.addEventListener("
       <p class="section-kicker">${esc(g.kicker)}</p>
       <h1>${esc(g.h1)}</h1>
       ${giftByline(g.slug)}
-      ${g.shipNote && XMAS_SEASON ? `<p class="gf-ship" data-xmas-only><strong>Order by:</strong> ${esc(g.shipNote)}</p>` : ""}${g.slug === "hanukkah" ? "" : shipStrip}
+      ${g.shipNote && XMAS_SEASON ? `<p class="gf-ship" data-xmas-only><strong>Order by:</strong> ${esc(g.shipNote)}</p>` : ""}${NO_SHIP_STRIP.has(g.slug) ? "" : shipStrip}
       ${HOLIDAY_ONLY[g.slug] ? `<p class="gf-ship gf-season-note" data-after-xmas${XMAS_SEASON ? " hidden" : ""}><strong>Written for ${esc(HOLIDAY_ONLY[g.slug])} 2026:</strong> its shipping dates are from then, so check prices and delivery before you order. Shopping for what's next? ${NEXT_GIFTS().map(([t2, u]) => `<a href="${u}">${esc(t2)}</a>`).join(" · ")}</p>` : ""}
       <figure class="gf-spoke-fig"><img class="gf-hero-img" src="${esc(h.thumb ? h.thumb(guidePhoto(g), "m") : guidePhoto(g))}" alt="${esc(g.card)}" width="1024" height="683" fetchpriority="high" decoding="async"><figcaption>${esc(g.cardLine)}</figcaption></figure>
     </div>
@@ -1945,7 +1971,7 @@ document.querySelectorAll(".gf-fd-opt").forEach(function(b){b.addEventListener("
     ${g.stretch ? `<p class="gf-stretch">${g.stretch}</p>` : ""}
     ${g.extra && (XMAS_SEASON || !g.extra.xmas) ? `<section class="gf-extra" id="gift-extra"${g.extra.xmas ? " data-xmas-only" : ""}><h2>${esc(g.extra.title)}</h2>${g.extra.body}</section>` : ""}
     ${g.calendar && XMAS_SEASON ? calendarSection("order-by") : ""}
-    ${matcher(campaign, true)}
+    ${g.quiet ? "" : matcher(campaign, true)}
     ${g.set ? `<section class="gf-sets gf-sets-one" aria-labelledby="gf-set-h">
       <h2 id="gf-set-h">Or give it as a set</h2>
       <div class="gf-set-grid">${setCard(g.set, campaign)}</div>
@@ -1972,7 +1998,9 @@ ${SEASON_JS}`
     // 20 Dec 2026: the order follows the season of the build (see XMAS_SEASON).
     const FIRST = XMAS_SEASON ? ["cheese-lovers", "under-25", "hostess-gifts", "stocking-stuffers", "secret-santa", "white-elephant", "for-her", "for-him"]
       : VDAY_SEASON ? ["valentines-day", "galentines-day", "birthday", "couples", "for-her", "for-him", "cheese-lovers", "under-25"]
-      : ["birthday", "housewarming", "cheese-lovers", "hostess-gifts", "under-25", "for-her", "for-him", "couples"];
+      : MOM_SEASON ? ["mothers-day", "wedding", "birthday", "for-her", "hostess-gifts", "housewarming", "cheese-lovers", "under-25"]
+      : DAD_SEASON ? ["fathers-day", "wedding", "for-him", "birthday", "hostess-gifts", "housewarming", "thank-you", "under-25"]
+      : ["birthday", "housewarming", "wedding", "thank-you", "cheese-lovers", "hostess-gifts", "under-25", "couples"];
     const rank = (g) => { const i = FIRST.indexOf(g.slug); return i < 0 ? 99 : i; };
     const personCards = [...GUIDES].sort((a, b) => rank(a) - rank(b)).map((g) => [g.card, `/gifts/${g.slug}/`, g.cardLine, g.image]);
     const GSHOW = 8;
@@ -1983,7 +2011,8 @@ ${SEASON_JS}`
       ["Meat and cheese gift boxes, ranked", "/blog/best-charcuterie-gift-boxes/", "Ten boxes from $25 to $190, with the one we'd send", "/images/charcuterie-gift-basket.jpg"],
       ["Charcuterie gift baskets on Amazon", "/blog/best-charcuterie-gift-baskets-amazon/", "The ones worth it, compared", "/images/best-charcuterie-gift-baskets-amazon.jpg"],
       ["Cheese-of-the-month clubs", "/blog/best-cheese-of-the-month-clubs/", "A gift that arrives all year", "/images/charcuterie-gift-basket-packing.jpg"],
-      ["DIY charcuterie gift basket", "/blog/charcuterie-gift-basket/", "What to pack at $25, $50 and $100", "/images/charcuterie-gift-box-50.jpg"],
+      ["DIY charcuterie gift basket", "/blog/charcuterie-gift-basket/", "What to pack at $25, $50 and $100, plus a no-fridge basket", "/images/charcuterie-gift-box-50.jpg"],
+      ["Homemade food gifts", "/blog/homemade-food-gifts/", "Jam, candied nuts and hot honey, and which need a fridge", "/images/candied-pecans-recipe.jpg"],
       ["The best charcuterie boards to buy", "/blog/best-charcuterie-boards/", "8 picks from $20 bamboo to a marble splurge", "/images/best-charcuterie-boards.jpg"],
       ["The best cheese knife sets", "/blog/best-cheese-knife-sets/", "Which knives you need, from $15 to $100", "/images/best-cheese-knife-sets.jpg"],
       ["The best panettone", "/blog/best-panettone/", "The Italian Christmas cake people actually want", "/images/dessert-board.webp"]
@@ -2000,9 +2029,9 @@ ${SEASON_JS}`
     }
     const guideCards = [...personCards, ...giftCards];
     const chips = [
-      ["Budget", [["Under $25", "/gifts/under-25/"], ["Under $50", "/gifts/under-50/"], ["Stocking stuffers", "/gifts/stocking-stuffers/"], ["Gift sets $35 to $95", "#sets"], ["DIY basket", "/blog/charcuterie-gift-basket/"], ["Splurge ($50+)", "/gifts/luxury/"]]],
+      ["Budget", [["Under $25", "/gifts/under-25/"], ["Under $50", "/gifts/under-50/"], ["Stocking stuffers", "/gifts/stocking-stuffers/"], ["Gift sets $35 to $95", "#sets"], ["DIY basket", "/blog/charcuterie-gift-basket/"], ["Homemade", "/blog/homemade-food-gifts/"], ["Splurge ($50+)", "/gifts/luxury/"]]],
       ["Person", [["Cheese lover", "/gifts/cheese-lovers/"], ["Wine lover", "/gifts/wine-and-cheese-lovers/"], ["Host", "/gifts/hostess-gifts/"], ["For him", "/gifts/for-him/"], ["For her", "/gifts/for-her/"], ["Has everything", "/gifts/has-everything/"], ["Book lover", "/gifts/charcuterie-books/"], ["Keto", "/gifts/keto-gifts/"], ["Vegan", "/gifts/vegan-foodie-gifts/"]]],
-      ["Occasion", [["Hostess gift", "/gifts/hostess-gifts/"], ["Secret Santa", "/gifts/secret-santa/"], ["White elephant", "/gifts/white-elephant/"], ["Hanukkah", "/gifts/hanukkah/"], ["Stocking stuffer", "/gifts/stocking-stuffers/"], ["Housewarming", "/gifts/housewarming/"], ["Client gifts", "/gifts/client-gifts/"], ["Teacher & coworker", "/gifts/teacher-coworker/"], ["Ships well", "/gifts/ship-well/"], ["Last minute", "/gifts/last-minute/"]]],
+      ["Occasion", [["Hostess gift", "/gifts/hostess-gifts/"], ["Wedding", "/gifts/wedding/"], ["Thank-you", "/gifts/thank-you/"], ["Birthday", "/gifts/birthday/"], ["Mother's Day", "/gifts/mothers-day/"], ["Father's Day", "/gifts/fathers-day/"], ["Sympathy", "/gifts/sympathy/"], ["Get well", "/gifts/get-well/"], ["Secret Santa", "/gifts/secret-santa/"], ["White elephant", "/gifts/white-elephant/"], ["Hanukkah", "/gifts/hanukkah/"], ["Stocking stuffer", "/gifts/stocking-stuffers/"], ["Housewarming", "/gifts/housewarming/"], ["Client gifts", "/gifts/client-gifts/"], ["Teacher & coworker", "/gifts/teacher-coworker/"], ["Ships well", "/gifts/ship-well/"], ["Last minute", "/gifts/last-minute/"]]],
       ["Popular", [["Cheese advent calendars", "/blog/cheese-advent-calendars-2026/"], ["Wine advent calendars", "/gifts/wine-advent-calendars/"], ["Personalized boards", "/gifts/personalized-boards/"], ["Gift boxes, ranked", "/blog/best-charcuterie-gift-boxes/"], ["Cheese clubs", "/blog/best-cheese-of-the-month-clubs/"], ["Knife sets", "/blog/best-cheese-knife-sets/"]]],
       ["Tools", [["Gift finder", "#finder"], ["Compare every gift", "#compare"], ["When to order", "#order-by"], ["Shipping food safely", "#food-safety"]]]
     ];
@@ -2033,14 +2062,14 @@ ${SEASON_JS}`
     pages.push({
       path,
       html: h.layout({
-        title: "Charcuterie Gift Ideas 2026: 30 Guides by Budget and Person",
+        title: `Charcuterie Gift Ideas 2026: ${GUIDES.length} Guides by Budget and Person`,
         canonical: path,
         image: "/images/charcuterie-gift-basket.jpg",
         description: `Charcuterie gift ideas for 2026, sorted by budget ($25, $50, $100, luxury) and by person: cheese lovers, hosts, him, her, keto, vegan and clients. ${XMAS_SEASON ? "With order-by dates for Christmas." : VDAY_SEASON ? "Plus Valentine's Day and Galentine's Day gifts." : "Plus birthday and housewarming gifts."}`,
         type: "article",
         published: "2026-10-11",
         modified: giftUpdated(),
-        head: schema(guideCards.map(([t, u]) => [t, u]), [["Home", "/"], ["Gift guide", path]], faq, { headline: "Charcuterie Gift Ideas 2026: 30 Guides by Budget and Person", description: "Charcuterie gift ideas for 2026 for every board lover and every budget.", url: path, image: "/images/charcuterie-gift-basket.jpg", published: "2026-10-11", modified: giftUpdated() }),
+        head: schema(guideCards.map(([t, u]) => [t, u]), [["Home", "/"], ["Gift guide", path]], faq, { headline: `Charcuterie Gift Ideas 2026: ${GUIDES.length} Guides by Budget and Person`, description: "Charcuterie gift ideas for 2026 for every board lover and every budget.", url: path, image: "/images/charcuterie-gift-basket.jpg", published: "2026-10-11", modified: giftUpdated() }),
         body: `<main class="gf-page gf-hub">
   <section class="gf-hero">
     <div class="gf-inner">

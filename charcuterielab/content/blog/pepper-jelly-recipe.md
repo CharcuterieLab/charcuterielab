@@ -63,6 +63,7 @@ Unwrap an 8 oz block of [cream cheese](/ingredients/cream-cheese/), set it on a 
 ## Related Reading
 
 - [All Charcuterie Recipes](/blog/charcuterie-recipes/)
+- [Homemade Food Gifts, and Which Need a Fridge](/blog/homemade-food-gifts/)
 - [The Best Pepper Jelly](/blog/best-pepper-jelly/)
 - [Cheese Ball Recipe](/blog/cheese-ball-recipe/)
 - [Fig Jam Recipe](/blog/fig-jam-recipe/)

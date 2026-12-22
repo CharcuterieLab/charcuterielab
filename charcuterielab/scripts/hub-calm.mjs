@@ -72,7 +72,7 @@ async function* pages(dir, rel = "") {
 // Gift posts (9 Nov 2026): every post a gift shopper lands on gets a slim
 // "Shopping for a gift?" strip into the gift guide, before its FAQ, so the
 // ranked posts and the /gifts/ guides tie together both ways.
-const GIFT_POSTS = new Set(["cheese-advent-calendars-2026", "cheese-advent-calendar-australia-canada", "best-charcuterie-gift-boxes", "best-charcuterie-gift-baskets-amazon", "charcuterie-gift-basket", "best-cheese-of-the-month-clubs", "best-cheese-knife-sets", "best-charcuterie-boards", "best-charcuterie-board-accessories", "amazon-charcuterie-board-sets-reviewed", "best-panettone", "best-hot-cocoa-mix", "best-store-bought-christmas-cookies"]);
+const GIFT_POSTS = new Set(["cheese-advent-calendars-2026", "cheese-advent-calendar-australia-canada", "best-charcuterie-gift-boxes", "best-charcuterie-gift-baskets-amazon", "charcuterie-gift-basket", "homemade-food-gifts", "best-cheese-of-the-month-clubs", "best-cheese-knife-sets", "best-charcuterie-boards", "best-charcuterie-board-accessories", "amazon-charcuterie-board-sets-reviewed", "best-panettone", "best-hot-cocoa-mix", "best-store-bought-christmas-cookies"]);
 // 9 Nov 2026: the newest gift guide that fits each post leads the strip's links.
 const GIFT_LEAD = {
   "cheese-advent-calendars-2026": ["Wine advent calendars", "/gifts/wine-advent-calendars/"],
@@ -86,7 +86,8 @@ const GIFT_LEAD = {
   "best-cheese-of-the-month-clubs": ["Has everything", "/gifts/has-everything/"],
   "best-charcuterie-gift-boxes": ["Ships well", "/gifts/ship-well/"],
   "best-charcuterie-gift-baskets-amazon": ["Ships well", "/gifts/ship-well/"],
-  "best-panettone": ["Secret Santa", "/gifts/secret-santa/"]
+  "best-panettone": ["Secret Santa", "/gifts/secret-santa/"],
+  "homemade-food-gifts": ["Thank-you gifts", "/gifts/thank-you/"]
 };
 function giftStrip(slug) {
   const us = slug !== "cheese-advent-calendar-australia-canada";

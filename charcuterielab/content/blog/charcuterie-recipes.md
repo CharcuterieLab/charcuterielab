@@ -1,10 +1,10 @@
 ---
 title: "Charcuterie Recipes: Homemade Jams, Dips, Pickles and Bites for Your Board"
-seo_title: "Charcuterie Board Recipes: 23 Homemade Additions"
+seo_title: "Charcuterie Board Recipes: 24 Homemade Additions"
 date: "2026-12-07"
 image: "/images/homemade-crackers-for-charcuterie.jpg"
 excerpt: "Every Charcuterie Lab recipe in one place, sorted by the job it does on a board: sweet jams, creamy dips, sharp pickles and mustard, crunchy crackers and nuts, warm cheese, homemade rillettes and gravlax, shaped meats and a drink. With a make-ahead timeline and a homemade board plan for 8."
-description: "23 homemade charcuterie board recipes by job: jams, dips, pickles, mustard, crackers, rillettes, gravlax, warm cheese and drinks, plus a make-ahead plan."
+description: "24 homemade charcuterie board recipes by job: jams, dips, pickles, mustard, crackers, rillettes, gravlax, warm cheese and drinks, plus a make-ahead plan."
 slug: "charcuterie-recipes"
 tags: "["charcuterie recipes", "charcuterie board recipes", "homemade charcuterie board", "charcuterie board ideas", "make ahead appetizers", "what to put on a charcuterie board"]"
 faq: "[{"question": "What homemade things can you put on a charcuterie board?", "answer": "Something sweet (fig jam or bacon jam), something creamy (whipped feta, whipped ricotta or a cheese ball), something sharp (pickled red onions or marinated olives), something crunchy (crostini, homemade crackers or candied pecans) and something warm (baked brie or cranberry brie bites). Buy the cured meat and most of the cheese."}, {"question": "What can you make ahead for a charcuterie board?", "answer": "Fig jam (up to 3 weeks in the fridge), bacon jam and pickled red onions (up to 2 weeks), candied pecans (2 weeks airtight), homemade crackers (about a week), crostini and a cheese ball (3 days), and whipped feta or ricotta bases (2 days). Bake brie and build the board on the day."}, {"question": "What is the easiest homemade addition to a charcuterie board?", "answer": "Whipped ricotta (5 minutes) or whipped feta (10 minutes). Quick pickled red onions take 10 minutes of work and are ready in 30."}, {"question": "Should you make or buy the meat for a charcuterie board?", "answer": "Buy the salami and prosciutto: dry-cured meats take weeks to months and a controlled curing setup. If you want something homemade, pork rillettes (slow-cooked) and gravlax (cured in the fridge for 2 to 3 days) need no special gear."}, {"question": "How many homemade items should a charcuterie board have?", "answer": "Two or three is plenty for most boards: one spread, one dip or warm cheese, and one pickle or crunchy item. The rest can be good store-bought meat, cheese and crackers."}]"
@@ -26,6 +26,7 @@ Sweet against salty is the oldest trick on a board. A spoonful of jam next to bl
 | [Bacon jam](/blog/bacon-jam-recipe/) | 1 hour | Aged cheddar, goat cheese, baked brie |
 | [Quince paste (membrillo)](/blog/quince-paste-recipe/) | 2 hours + setting | Manchego, jamón, blue cheese |
 | [Hot pepper jelly](/blog/pepper-jelly-recipe/) | 50 min | Cream cheese, sharp cheddar, salami |
+| [Hot honey and spiced honey](/blog/infused-honey-recipe/) | 20 min | Aged cheddar, goat cheese, soppressata |
 
 Buying instead? See [the best fig jam](/blog/best-fig-jam/), [the best bacon jam](/blog/best-bacon-jam/), [the best quince paste](/blog/best-quince-paste/), [the best pepper jelly](/blog/best-pepper-jelly/) and [the best honey for cheese](/blog/best-honey-for-cheese/).
 
@@ -124,6 +125,8 @@ The best thing about these recipes is that most of the work happens before the p
 | On the day | [Baked brie](/blog/baked-brie-recipe/), [mulled wine](/blog/mulled-wine-recipe/), the board itself | Serve warm |
 
 Once the board is out, the usual rule applies: perishable food shouldn't sit out more than 2 hours, or 1 hour above 90°F.
+
+Making these to give away? See [homemade food gifts, and which need a fridge](/blog/homemade-food-gifts/).
 
 ## A homemade board for 8
 

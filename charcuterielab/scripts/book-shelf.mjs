@@ -255,7 +255,7 @@ export function placeShelf(html, shelf, { from = 0.4, to = 0.6, aim = 0.48 } = {
 
 // --------------------------------------------------------------- pages ---
 
-const SKIP = /^(shop|ebook|books|around-the-world|thanks|search|privacy|about|newsletter|404|downloads|assets|images|fonts|gifts\/charcuterie-books)(\/|$)/;
+const SKIP = /^(shop|ebook|books|around-the-world|thanks|search|privacy|about|newsletter|404|downloads|assets|images|fonts|gifts\/charcuterie-books|gifts\/sympathy)(\/|$)/;
 
 const HOLIDAY = { christmas: "impossible", halloween: "impossible", "new-years-eve": "impossible", "super-bowl": "impossible", easter: "impossible", "valentines-day": "two", thanksgiving: "main" };
 const BOARD_CATS = { "by-price": "budget", "keto-low-carb": "keto", "plant-based": "plant", "around-the-world": "world", "for-two": "two", showpiece: "impossible", "seasonal-holiday": "impossible" };

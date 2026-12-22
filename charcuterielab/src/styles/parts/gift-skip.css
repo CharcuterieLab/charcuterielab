@@ -1,0 +1,17 @@
+/* "Skip it if" line on every gift pick, and the get-well table (21 Dec 2026) */
+.gf-pick p.gf-skip { margin: 8px 0 12px; padding: 8px 12px; border-left: 3px solid rgba(143, 68, 34, 0.45); background: var(--cream); border-radius: 0 6px 6px 0; font-size: 15px; line-height: 1.5; }
+.gf-skip strong { color: var(--green-deep); }
+.gf-extra table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 15.5px; background: #fff; }
+.gf-extra th, .gf-extra td { text-align: left; vertical-align: top; padding: 10px 12px; border: 1px solid rgba(169, 87, 43, 0.18); line-height: 1.5; }
+.gf-extra th { background: var(--cream); }
+@media (max-width: 560px) {
+  .gf-extra table, .gf-extra tbody, .gf-extra tr, .gf-extra td { display: block; }
+  .gf-extra thead { display: none; }
+  .gf-extra tr { border: 1px solid rgba(169, 87, 43, 0.18); border-radius: 8px; margin: 0 0 12px; padding: 6px 0; }
+  .gf-extra td { border: 0; padding: 6px 12px; }
+  .gf-extra td:nth-child(1)::before { content: "If they "; font-weight: 700; }
+  .gf-extra td:nth-child(2)::before { content: "Don't send: "; font-weight: 700; }
+  .gf-extra td:nth-child(3)::before { content: "Safer: "; font-weight: 700; }
+}
+/* The first button in the gift strip had dark text on a dark fill */
+.gift-strip-links a:first-child strong { color: #fff !important; }

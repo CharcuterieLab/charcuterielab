@@ -38,6 +38,12 @@ const G = {
   valentine: ["valentines-day", "Valentine's Day charcuterie gifts"],
   galentine: ["galentines-day", "Galentine's Day gifts"],
   birthday: ["birthday", "birthday gifts for charcuterie lovers"],
+  wedding: ["wedding", "wedding gifts for food lovers"],
+  thanks: ["thank-you", "thank-you food gifts"],
+  mom: ["mothers-day", "Mother's Day charcuterie gifts"],
+  dad: ["fathers-day", "Father's Day charcuterie gifts"],
+  sympathy: ["sympathy", "sympathy food gifts"],
+  getwell: ["get-well", "get-well food gifts"],
   inlaws: ["in-laws", "gifts for in-laws and parents"],
   clubs: ["subscription-gifts", "charcuterie and cheese club gifts"]
 };
@@ -48,7 +54,7 @@ const MAP = {
   "/holidays/thanksgiving/": ["Going as a guest? Bring one of our", ["hostess", "u25"]],
   "/holidays/hanukkah/": ["Shopping for the holiday? See our", ["hanukkah"]],
   "/holidays/valentines-day/": ["Giving a gift too? See our", ["her", "him"]],
-  "/holidays/mothers-day/": ["For the gift itself, see our", ["her"]],
+  "/holidays/mothers-day/": ["For the gift itself, see our", ["mom", "her"]],
   "/boards/keto-low-carb/": ["Shopping for a keto friend? See our", ["keto"]],
   "/boards/keto-charcuterie-board/": ["Shopping for a keto friend? See our", ["keto"]],
   "/blog/best-cheese-crisps/": ["Giving them as a gift? See our", ["keto", "teacher"]],
@@ -169,6 +175,23 @@ Object.assign(EXTRA, {
   "/blog/charcuterie-board-birthday/": ["Giving a birthday gift? See our", ["birthday"]],
   "/books/boards-for-two/": ["", ["valentine"]]
 });
+// 21 Dec 2026: lines for the wedding, thank-you, Mother's Day, Father's Day, sympathy and get-well guides.
+const add = (src, lead, keys) => { if (EXTRA[src]) EXTRA[src][1].push(...keys); else EXTRA[src] = [lead, keys]; };
+add("/blog/wedding-charcuterie-grazing-table/", "Giving a wedding gift? See our", ["wedding"]);
+add("/boards/wedding-shower-charcuterie-board/", "Giving a wedding gift? See our", ["wedding", "couples"]);
+add("/boards/anniversary-charcuterie-board/", "Giving a gift too? See our", ["couples", "wedding"]);
+add("/boards/brunch-charcuterie-board/", "Making it for Mom? See our", ["mom"]);
+add("/boards/meat-lovers-charcuterie-board/", "", ["dad"]);
+add("/blog/best-meat-sticks/", "", ["dad"]);
+add("/blog/best-beef-jerky/", "", ["dad"]);
+add("/blog/best-summer-sausage/", "", ["dad", "thanks"]);
+add("/blog/whiskey-and-cheese-pairing/", "", ["dad"]);
+add("/blog/best-honey-for-cheese/", "", ["mom", "thanks"]);
+add("/blog/best-fig-jam/", "", ["thanks"]);
+add("/blog/best-dark-chocolate/", "", ["getwell"]);
+add("/blog/best-charcuterie-gift-boxes/", "", ["thanks", "sympathy"]);
+add("/blog/pregnancy-safe-charcuterie-board/", "Sending food to someone who's unwell? See our", ["getwell"]);
+add("/blog/charcuterie-gift-basket/", "", ["thanks", "getwell"]);
 for (const [src, [lead, keys]] of Object.entries(EXTRA)) {
   if (MAP[src]) MAP[src][1] = [...MAP[src][1], ...keys.filter((k) => !MAP[src][1].includes(k))];
   else if (lead) MAP[src] = [lead, keys];
@@ -180,8 +203,8 @@ for (const [src, [lead, keys]] of Object.entries(EXTRA)) {
 // Each gets a "Gift guides for this" box pointing down to the narrower guides,
 // and each guide points back up to its post (gifts.mjs GIFT_OWNER).
 const POST_BOX = {
-  "/blog/charcuterie-gift-basket/": [["hostess", "a basket to bring to a party"], ["inlaws", "a safe, classic basket"], ["keto", "a low-carb basket"], ["vegan", "a plant-based basket"], ["wine", "a wine-night basket"], ["u50", "basket fillers under $50"], ["u100", "a $50 to $100 basket"], ["ship", "what survives the mail"]],
-  "/blog/best-charcuterie-gift-boxes/": [["luxury", "boxes over $100"], ["client", "boxes for clients and teams"], ["inlaws", "a box for the in-laws"], ["him", "a meat lover's box"], ["u100", "boxes from $50 to $100"], ["ship", "boxes that ship without ice"], ["lastmin", "if it's too late to ship"], ["clubs", "a box every month"]],
+  "/blog/charcuterie-gift-basket/": [["hostess", "a basket to bring to a party"], ["inlaws", "a safe, classic basket"], ["keto", "a low-carb basket"], ["vegan", "a plant-based basket"], ["wine", "a wine-night basket"], ["u50", "basket fillers under $50"], ["u100", "a $50 to $100 basket"], ["ship", "what survives the mail"], ["thanks", "small thank-you gifts"]],
+  "/blog/best-charcuterie-gift-boxes/": [["luxury", "boxes over $100"], ["client", "boxes for clients and teams"], ["inlaws", "a box for the in-laws"], ["him", "a meat lover's box"], ["u100", "boxes from $50 to $100"], ["ship", "boxes that ship without ice"], ["lastmin", "if it's too late to ship"], ["clubs", "a box every month"], ["thanks", "a thank-you box"], ["sympathy", "a box for a grieving family"]],
   "/blog/best-charcuterie-gift-baskets-amazon/": [["u25", "under $25"], ["u50", "under $50"], ["u100", "$50 to $100"], ["him", "for him"], ["her", "for her"], ["keto", "for a keto friend"], ["ship", "baskets that ship well"], ["lastmin", "last-minute options"]],
   "/blog/best-cheese-of-the-month-clubs/": [["clubs", "every meat, cheese and food club"], ["cheese", "one-time gifts for cheese lovers"], ["her", "for her"], ["everything", "for someone who has everything"], ["luxury", "a bigger splurge"], ["wine", "for a wine and cheese lover"], ["lastmin", "how to give a club on Christmas morning"]]
 };
@@ -199,7 +222,7 @@ async function injectPostBoxes(dist) {
     const items = rows.filter(([k]) => G[k] && existsSync(join(dist, "gifts", G[k][0], "index.html")))
       .map(([k, why]) => `<li><a href="/gifts/${G[k][0]}/">${G[k][1].charAt(0).toUpperCase() + G[k][1].slice(1)}</a>: ${why}</li>`);
     if (!items.length) continue;
-    const block = `<aside class="gift-box" aria-label="Gift guides for this"><h2>Gift guides for this</h2><p>Narrower guides with ranked picks, prices and order-by dates:</p><ul>${items.join("")}</ul><p><a href="/gifts/">All 30 gift guides</a></p></aside>\n`;
+    const block = `<aside class="gift-box" aria-label="Gift guides for this"><h2>Gift guides for this</h2><p>Narrower guides with ranked picks, prices and order-by dates:</p><ul>${items.join("")}</ul><p><a href="/gifts/">All gift guides</a></p></aside>\n`;
     const faq = main.search(/<h2[^>]*(id="[^"]*(faq|questions)[^"]*"|>[^<]*(FAQ|[Qq]uestions))/);
     const at = faq >= 0 ? start + faq : end;
     html = html.slice(0, at) + block + html.slice(at);

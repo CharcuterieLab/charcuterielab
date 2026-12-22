@@ -75,6 +75,7 @@ This is a refrigerator jam, not a canned one: it isn't shelf-stable.
 ## Related Reading
 
 - [All Charcuterie Recipes](/blog/charcuterie-recipes/)
+- [Homemade Food Gifts, and Which Need a Fridge](/blog/homemade-food-gifts/)
 - [The Best Fig Jam Brands](/blog/best-fig-jam/)
 - [Gorgonzola and Fig Jam](/blog/gorgonzola-fig-jam-pairing/)
 - [Baked Brie Recipe](/blog/baked-brie-recipe/)

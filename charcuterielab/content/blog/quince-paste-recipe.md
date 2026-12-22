@@ -66,6 +66,7 @@ Membrillo is high in sugar, so it keeps well:
 ## Related Reading
 
 - [All Charcuterie Recipes](/blog/charcuterie-recipes/)
+- [Homemade Food Gifts, and Which Need a Fridge](/blog/homemade-food-gifts/)
 - [The Best Quince Paste](/blog/best-quince-paste/)
 - [The Best Manchego Brands](/blog/best-manchego-brands/)
 - [Fig Jam Recipe](/blog/fig-jam-recipe/)
