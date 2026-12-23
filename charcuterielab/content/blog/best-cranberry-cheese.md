@@ -14,10 +14,10 @@ tags: "["best cranberry cheese", "wensleydale with cranberries", "cranberry goat
 
 # The Best Cranberry Cheese for a Holiday Board
 
-> **Quick Answer:** The classic: **Wensleydale with cranberries** (Costco has it seasonally for about $5 for 14 oz). Creamy: **Aldi Cranberry Cinnamon Goat Cheese** or **Trader Joe's Cranberry Chèvre** ($3.99).
+> **Quick Answer:** The classic: **Wensleydale with cranberries** (Costco has it seasonally for about $5 for 14 oz). Creamy: **Aldi Cranberry Cinnamon Goat Cheese** or **Trader Joe's Cranberry Chèvre** ($5.99).
 
 :::html
-<div class="sk-top"><p class="sk-top-label">Our top picks</p><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best overall</p><a class="sk-top-name" href="#pick-1">Wensleydale with Cranberries</a><p class="sk-top-line">Crumbly, sweet and tangy</p></div><div class="sk-top-buy"><span class="sk-price">About $5 for 14 oz at Costco</span><a class="button sk-buy-sm" href="https://www.costco.com/s?keyword=wensleydale%20cranberry" target="_blank" rel="noopener">See it at Costco</a></div></div><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best goat cheese</p><a class="sk-top-name" href="#pick-2">Aldi Cranberry Cinnamon Goat Cheese</a><p class="sk-top-line">Real cinnamon and chewy cranberries</p></div><div class="sk-top-buy"><span class="sk-price">Price varies</span><a class="button sk-buy-sm" href="https://www.aldi.us/results?q=cranberry%20goat%20cheese" target="_blank" rel="noopener">See it at Aldi</a></div></div><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best at Trader Joe&#x27;s</p><a class="sk-top-name" href="#pick-3">Trader Joe&#x27;s Cranberry Chèvre</a><p class="sk-top-line">Tangy goat cheese with cranberry</p></div><div class="sk-top-buy"><span class="sk-price">About $3.99</span><a class="button sk-buy-sm" href="https://www.traderjoes.com/home/search?q=cranberry%20chevre&amp;section=products" target="_blank" rel="noopener">See it at TJ&#x27;s</a></div></div></div>
+<div class="sk-top"><p class="sk-top-label">Our top picks</p><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best overall</p><a class="sk-top-name" href="#pick-1">Wensleydale with Cranberries</a><p class="sk-top-line">Crumbly, sweet and tangy</p></div><div class="sk-top-buy"><span class="sk-price">About $5 for 14 oz at Costco</span><a class="button sk-buy-sm" href="https://www.costco.com/s?keyword=wensleydale%20cranberry" target="_blank" rel="noopener">See it at Costco</a></div></div><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best goat cheese</p><a class="sk-top-name" href="#pick-2">Aldi Cranberry Cinnamon Goat Cheese</a><p class="sk-top-line">Real cinnamon and chewy cranberries</p></div><div class="sk-top-buy"><span class="sk-price">Price varies</span><a class="button sk-buy-sm" href="https://www.aldi.us/store/aldi/s?k=cranberry+goat+cheese" target="_blank" rel="noopener">See it at Aldi</a></div></div><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best at Trader Joe&#x27;s</p><a class="sk-top-name" href="#pick-3">Trader Joe&#x27;s Cranberry Chèvre</a><p class="sk-top-line">Tangy goat cheese with cranberry</p></div><div class="sk-top-buy"><span class="sk-price">About $5.99</span><a class="button sk-buy-sm" href="https://www.traderjoes.com/home/search?q=cranberry%20chevre&amp;section=products" target="_blank" rel="noopener">See it at TJ&#x27;s</a></div></div></div>
 <nav class="sk-jump" aria-label="On this page"><a href="#picks">All 6 picks</a><a href="#how-to-choose">Serving cranberry cheese</a><a href="#cranberry-cheese-questions">FAQ</a></nav>
 :::
 
@@ -40,13 +40,13 @@ Cranberry cheese is the easy holiday win: red and white on the board, and sweet-
 <dl class="sk-facts"><div><dt>Ranked</dt><dd>#5 of 14 Aldi cheeses</dd></div><div><dt>Style</dt><dd>Fresh goat log</dd></div><div><dt>Where</dt><dd>Aldi</dd></div></dl>
 <p class="sk-why"><strong>Why it's here:</strong> Tasting Table liked the real cinnamon and the chewy cranberry pieces against creamy goat cheese.</p>
 <p class="sk-mind"><strong>Watch out:</strong> Seasonal at Aldi; buy two when you see it.</p>
-<div class="sk-actions"><a class="button primary sk-buy" href="https://www.aldi.us/results?q=cranberry%20goat%20cheese" target="_blank" rel="noopener">See it at Aldi</a></div>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.aldi.us/store/aldi/s?k=cranberry+goat+cheese" target="_blank" rel="noopener">See it at Aldi</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p>Tasting Table's Aldi cheese ranking (<a href="https://www.tastingtable.com/1926655/aldi-cheeses-ranked/" target="_blank" rel="noopener">Tasting Table</a>).</p></details>
 </article>
 <article class="sk-card" id="pick-3">
 <div class="sk-card-head"><span class="sk-num" aria-hidden="true">3</span><div><p class="sk-pill">Best at Trader Joe&#x27;s</p><h3>Trader Joe&#x27;s Cranberry Chèvre</h3></div></div>
-<dl class="sk-facts"><div><dt>Style</dt><dd>Fresh goat cheese</dd></div><div><dt>Price</dt><dd>About $3.99</dd></div><div><dt>Use</dt><dd>Crackers, salads</dd></div></dl>
-<p class="sk-why"><strong>Why it's here:</strong> Smooth, tangy goat cheese with cranberry for about $4, a reviewer favorite for the holidays.</p>
+<dl class="sk-facts"><div><dt>Style</dt><dd>Fresh goat cheese</dd></div><div><dt>Price</dt><dd>About $5.99</dd></div><div><dt>Use</dt><dd>Crackers, salads</dd></div></dl>
+<p class="sk-why"><strong>Why it's here:</strong> Smooth, tangy goat cheese with cranberry for about $6, a reviewer favorite for the holidays.</p>
 <p class="sk-mind"><strong>Watch out:</strong> Soft; set it out just before guests arrive.</p>
 <div class="sk-actions"><a class="button primary sk-buy" href="https://www.traderjoes.com/home/search?q=cranberry%20chevre&amp;section=products" target="_blank" rel="noopener">See it at Trader Joe&#x27;s</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p>Become Betty's review (<a href="https://www.becomebetty.com/trader-joes-cranberry-chevre/" target="_blank" rel="noopener">Become Betty</a>).</p></details>
@@ -64,7 +64,7 @@ Cranberry cheese is the easy holiday win: red and white on the board, and sweet-
 <dl class="sk-facts"><div><dt>Ranked</dt><dd>#6 of 14 Aldi cheeses</dd></div><div><dt>Style</dt><dd>White cheddar with cranberries</dd></div><div><dt>Where</dt><dd>Aldi</dd></div></dl>
 <p class="sk-why"><strong>Why it's here:</strong> Tart cranberries against neutral, creamy white cheddar; it cubes neatly for a big board.</p>
 <p class="sk-mind"><strong>Watch out:</strong> Less special than the goat cheese, per Tasting Table.</p>
-<div class="sk-actions"><a class="button primary sk-buy" href="https://www.aldi.us/results?q=cranberry%20white%20cheddar" target="_blank" rel="noopener">See it at Aldi</a></div>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.aldi.us/store/aldi/s?k=cranberry+white+cheddar" target="_blank" rel="noopener">See it at Aldi</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p>Tasting Table's Aldi cheese ranking (<a href="https://www.tastingtable.com/1926655/aldi-cheeses-ranked/" target="_blank" rel="noopener">Tasting Table</a>).</p></details>
 </article>
 <article class="sk-card" id="pick-6">

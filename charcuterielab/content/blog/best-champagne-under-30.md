@@ -80,7 +80,7 @@ Real Champagne under $30 is rare, so we split this list: two true Champagnes, th
 <dl class="sk-facts"><div><dt>Region</dt><dd>Napa Valley</dd></div><div><dt>Method</dt><dd>Traditional</dd></div><div><dt>Rating</dt><dd>7.0, Recommended Buy</dd></div></dl>
 <p class="sk-why"><strong>Why it's here:</strong> If Aldi is your store, this is its Champagne-method bottle: citrus, green apple and fresh bread.</p>
 <p class="sk-mind"><strong>Watch out:</strong> Noticeably sweet, and the reviewer prefers Trader Joe&#x27;s Sonoma sparklers for $3 less.</p>
-<div class="sk-actions"><a class="button primary sk-buy" href="https://www.aldi.us/results?q=napa%20valley%20brut" target="_blank" rel="noopener">See it at Aldi</a></div>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.aldi.us/store/aldi/s?k=napa+valley+brut" target="_blank" rel="noopener">See it at Aldi</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p>Reverse Wine Snob lists $17.99 and rates it 7.0 (<a href="https://www.reversewinesnob.com/aldi-specially-selected-napa-valley-methode-champenoise-brut/" target="_blank" rel="noopener">Reverse Wine Snob</a>).</p></details>
 </article>
 </div>

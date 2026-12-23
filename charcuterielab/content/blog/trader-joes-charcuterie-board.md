@@ -46,7 +46,7 @@ Trader Joe's pack sizes vary and change, so read the weight on each label and ke
 
 | Trader Joe's item | Use on the board | Price seen |
 |---|---|---|
-| Unexpected Cheddar | 8 oz | $3.99 |
+| Unexpected Cheddar | 8 oz (two 5 oz blocks) | $3.99 each |
 | Manchego, sliced | 7 oz | $9.48 |
 | Double Cream Brie | 8 oz | $4.49 |
 | Creamy Toscano Cheese Soaked in Syrah | 7 oz | $4.80 |

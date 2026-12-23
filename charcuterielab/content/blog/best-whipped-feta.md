@@ -65,7 +65,7 @@ Whipped feta went from restaurant appetizer to grocery staple in about two years
 <dl class="sk-facts"><div><dt>Size</dt><dd>8 oz</dd></div><div><dt>Where</dt><dd>Aldi, seasonal</dd></div><div><dt>Taste</dt><dd>Thick, garlicky, savory</dd></div></dl>
 <p class="sk-why"><strong>Why it's here:</strong> The cheapest here, and Aldi shoppers love it.</p>
 <p class="sk-mind"><strong>Watch out:</strong> It&#x27;s seasonal: it vanished in late 2025 and was back by September 2026.</p>
-<div class="sk-actions"><a class="button primary sk-buy" href="https://www.aldi.us/results?q=feta%20dip" target="_blank" rel="noopener">Find it at Aldi</a></div>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.aldi.us/store/aldi/s?k=feta+dip" target="_blank" rel="noopener">Find it at Aldi</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p>Tasting Table found it at $2.79 for 8 oz (<a href="https://www.tastingtable.com/2247149/forget-mayo-elevate-grilled-chicken-sandwiches-aldi-dip-feta/" target="_blank" rel="noopener">Tasting Table</a>); Chowhound noted it went missing after summer 2025 (<a href="https://www.chowhound.com/2086014/aldi-seasonal-dip-needs-comeback" target="_blank" rel="noopener">Chowhound</a>).</p></details>
 </article>
 </div>

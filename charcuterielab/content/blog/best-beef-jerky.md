@@ -80,7 +80,7 @@ Jerky belongs on game-day and snack boards next to meat sticks and summer sausag
 <dl class="sk-facts"><div><dt>Style</dt><dd>South African biltong</dd></div><div><dt>Cut</dt><dd>Very thin flats</dd></div><div><dt>Where</dt><dd>Aldi</dd></div></dl>
 <p class="sk-why"><strong>Why it's here:</strong> Thin, delicate slices of dried beef that Sporked compared to bresaola: easier to graze on than thick jerky, and they look elegant on a board.</p>
 <p class="sk-mind"><strong>Watch out:</strong> Sporked gave it 7/10; it&#x27;s pure beef and pepper, not sweet like American jerky.</p>
-<div class="sk-actions"><a class="button primary sk-buy" href="https://www.aldi.us/en/products/snacks/chips-crackers-popcorn/detail/ps/p/simms-beef-biltong-assorted-varieties/" target="_blank" rel="noopener">See it at Aldi</a></div>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.aldi.us/store/aldi/s?k=biltong" target="_blank" rel="noopener">See it at Aldi</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p>Sporked's ranking (<a href="https://sporked.com/article/best-beef-jerky-brands/" target="_blank" rel="noopener">Sporked</a>).</p></details>
 </article>
 <article class="sk-card" id="pick-8">

@@ -30,7 +30,7 @@ Trader Joe's cheese case is small, cheap and full of cheeses you can't buy anywh
 <article class="sk-card" id="pick-1">
 <div class="sk-card-head"><span class="sk-num" aria-hidden="true">1</span><div><p class="sk-pill">Best overall</p><h3>Trader Joe&#x27;s Unexpected Cheddar</h3></div></div>
 <div class="sk-score" aria-label="Our score: 4.7 out of 5"><span class="sk-label">Our score</span><b>4.7</b><span class="sk-of">/ 5</span><span class="sk-bar" aria-hidden="true"><i style="width:94%"></i></span></div>
-<dl class="sk-facts"><div><dt>Best for</dt><dd>Everyone at the table</dd></div><div><dt>Price</dt><dd>$ budget</dd></div><div><dt>Where</dt><dd>Trader Joe&#x27;s cheese case, about $3.99 for 7 oz.</dd></div></dl>
+<dl class="sk-facts"><div><dt>Best for</dt><dd>Everyone at the table</dd></div><div><dt>Price</dt><dd>$ budget</dd></div><div><dt>Where</dt><dd>Trader Joe&#x27;s cheese case, about $3.99 for 5 oz.</dd></div></dl>
 <p class="sk-why"><strong>Why it's here:</strong> Liked by almost everyone, and about $4 a block.</p>
 <p class="sk-mind"><strong>Watch out:</strong> <a href="https://www.cheapism.com/trader-joes-most-popular-cheeses/" target="_blank" rel="noopener">Cheapism</a> was less excited and called it fine rather than special.</p>
 

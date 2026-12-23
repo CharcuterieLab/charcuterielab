@@ -64,7 +64,7 @@ Crab dip is the party dip that feels like a splurge. The catch is that most supe
 <dl class="sk-facts"><div><dt>Ranked</dt><dd>#4 of 9 at Tasting Table</dd></div><div><dt>Crab</dt><dd>Surimi with a little snow crab</dd></div><div><dt>Where</dt><dd>Aldi</dd></div></dl>
 <p class="sk-why"><strong>Why it's here:</strong> Asian-inspired and meaty with a slightly sharp citrus finish, and Tasting Table called it good value.</p>
 <p class="sk-mind"><strong>Watch out:</strong> Mostly surimi (pollock and whiting), with 2% or less snow crab. Aldi stock varies.</p>
-<div class="sk-actions"><a class="button primary sk-buy" href="https://www.aldi.us/results?q=crab+rangoon+dip" target="_blank" rel="noopener">Find it at Aldi</a></div>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.aldi.us/store/aldi/s?k=crab+rangoon+dip" target="_blank" rel="noopener">Find it at Aldi</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p>Fourth of nine at Tasting Table (<a href="https://www.tastingtable.com/1990659/store-bought-crab-dips-ranked" target="_blank" rel="noopener">Tasting Table</a>).</p></details>
 </article>
 </div>

@@ -1,0 +1,24 @@
+/* 23 Dec 2026: Best Buys comparison table (scripts/best-table.mjs) */
+.bt-wrap { margin: 10px 0 8px; }
+.post-body table.bt { display: table; width: 100%; min-width: 0; margin: 0; border-collapse: separate; border-spacing: 0; background: #fff; border: 1px solid rgba(169, 87, 43, 0.2); border-radius: 12px; overflow: hidden; font-size: 15px; line-height: 1.35; }
+.post-body table.bt thead th { padding: 9px 12px; background: var(--green-deep); color: #fff9eb; font-size: 13px; font-weight: 700; letter-spacing: 0; text-transform: none; text-align: left; white-space: nowrap; }
+.post-body table.bt tbody th, .post-body table.bt tbody td { padding: 10px 12px; border: 0; border-top: 1px solid rgba(169, 87, 43, 0.14); background: none; color: var(--ink); font-size: 15px; font-weight: 400; text-align: left; vertical-align: top; }
+.post-body table.bt tbody tr:first-child th, .post-body table.bt tbody tr:first-child td { border-top: 0; }
+.post-body table.bt tbody th { font-weight: 700; text-transform: none; letter-spacing: 0; }
+.post-body table.bt tbody tr.bt-low { background: #f3f6ea; }
+.post-body table.bt tbody th a { color: var(--green-deep); }
+.bt small { display: block; margin-top: 2px; font-size: 13px; font-weight: 400; color: var(--muted); }
+.bt small.bt-phone { display: none; }
+.bt .bt-none { color: var(--muted); }
+.post-body .bt-typ { margin: 0 0 12px; padding: 10px 14px; border-radius: 10px; background: var(--cream); line-height: 1.45; }
+.bt-typ span { font-weight: 800; color: #9b2f22; margin-right: 4px; }
+.post-body .bt-note { margin: 0 0 28px; font-size: 14px; color: var(--muted); }
+@media (max-width: 640px) {
+  .post-body table.bt { table-layout: fixed; }
+  .post-body table.bt thead th { padding: 8px; white-space: normal; }
+  .post-body table.bt tbody th, .post-body table.bt tbody td { padding: 9px 8px; font-size: 14px; overflow-wrap: break-word; hyphens: auto; }
+  .post-body table.bt .bt-wide { display: none; }
+  .post-body table.bt thead th:first-child { width: 40%; }
+  .post-body table.bt:not(.bt-oz) thead th:first-child { width: 33%; }
+  .bt small.bt-phone { display: block; }
+}

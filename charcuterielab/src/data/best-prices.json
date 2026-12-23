@@ -1,0 +1,3510 @@
+{
+ "_note": "Prices for the Best Buys comparison tables (scripts/best-table.mjs). shelf = seen on the store's own site on that date (Kroger LaPorte IN; Walmart and Aldi Sheboygan WI; Trader Joe's Milwaukee). card = read off the pick's own card in the guide. oz is fluid ounces when fl is set; per:1 = sold by the pound. typical = low/middle/high price per ounce across the store's own search page. say = a price already named in the pick's own write-up, without a size. each:1 = the source gave a price per ounce.",
+ "checked": "2026-12-23",
+ "notFood": [
+  "amazon-charcuterie-board-sets-reviewed",
+  "best-bar-tools",
+  "best-beer-for-cheese-board",
+  "best-beer-glasses",
+  "best-bento-snack-boxes",
+  "best-bread-knives",
+  "best-budget-meat-slicers",
+  "best-carving-knives",
+  "best-cast-iron-skillets",
+  "best-cava-under-20",
+  "best-chafing-dishes-and-buffet-servers",
+  "best-champagne-glasses",
+  "best-champagne-under-30",
+  "best-charcuterie-board-accessories",
+  "best-charcuterie-boxes",
+  "best-charcuterie-gift-baskets-amazon",
+  "best-charcuterie-gift-boxes",
+  "best-cheese-domes",
+  "best-cheese-graters",
+  "best-cheese-knife-sets",
+  "best-cheese-making-kits",
+  "best-cheese-markers",
+  "best-cheese-of-the-month-clubs",
+  "best-cheese-paper",
+  "best-cheese-slicers",
+  "best-cheese-storage-containers",
+  "best-chilled-serving-trays",
+  "best-chocolate-covered-strawberries",
+  "best-cold-smokers",
+  "best-curing-chamber-setup",
+  "best-cutting-board-oil",
+  "best-end-grain-cutting-boards",
+  "best-fondue-sets",
+  "best-food-dehydrators",
+  "best-food-processors",
+  "best-food-storage-containers",
+  "best-ginger-beer",
+  "best-grazing-table-supplies",
+  "best-home-curing-kits",
+  "best-ice-buckets-and-wine-chillers",
+  "best-ice-cube-molds",
+  "best-instant-read-thermometers",
+  "best-kitchen-scales",
+  "best-knife-sharpeners",
+  "best-kombucha",
+  "best-lazy-susans",
+  "best-mandolines",
+  "best-marble-and-slate-cheese-boards",
+  "best-meat-slicer",
+  "best-meats-charcuterie-board",
+  "best-mulled-wine",
+  "best-non-alcoholic-beer",
+  "best-non-alcoholic-spirits",
+  "best-non-alcoholic-wine",
+  "best-picnic-baskets",
+  "best-port-wine",
+  "best-prosecco",
+  "best-raclette-grills",
+  "best-red-wine-under-20",
+  "best-rose-under-20",
+  "best-salami-of-the-month-clubs",
+  "best-sausage-stuffers",
+  "best-serving-platters",
+  "best-slow-cookers-for-dips",
+  "best-small-bowls-for-charcuterie",
+  "best-smoke-infusers",
+  "best-soft-coolers",
+  "best-tonic-water",
+  "best-vacuum-sealers",
+  "best-whiskey-glasses",
+  "best-wine-aerators",
+  "best-wine-clubs",
+  "best-wine-decanters",
+  "best-wine-for-charcuterie-board",
+  "best-wine-fridges",
+  "best-wine-glasses",
+  "best-wine-openers",
+  "best-wine-preservers",
+  "charcuterie-cup-supplies",
+  "charcuterie-price-index",
+  "cheese-advent-calendars-2026"
+ ],
+ "guides": {
+  "aldi-holiday-charcuterie-items": {
+   "picks": {
+    "1": {
+     "p": 16.99,
+     "oz": 12.7
+    },
+    "2": {
+     "p": 3.29,
+     "oz": 8.0,
+     "shelf": "Aldi"
+    },
+    "3": {
+     "p": 4.49,
+     "oz": 6.0
+    },
+    "5": {
+     "p": 3.95,
+     "oz": 6.0
+    },
+    "6": {
+     "p": 10.99,
+     "oz": 18.0
+    },
+    "7": {
+     "p": 4.19,
+     "oz": 13.1
+    },
+    "9": {
+     "p": 9.99,
+     "oz": 10.5
+    }
+   }
+  },
+  "best-aldi-charcuterie-items": {
+   "picks": {
+    "2": {
+     "p": 5.85,
+     "oz": 8.0,
+     "shelf": "Aldi"
+    },
+    "3": {
+     "p": 6.95,
+     "oz": 6.0,
+     "shelf": "Aldi"
+    },
+    "4": {
+     "p": 4.39,
+     "oz": 7.0,
+     "shelf": "Aldi"
+    },
+    "5": {
+     "p": 3.59,
+     "oz": 4.0,
+     "shelf": "Aldi"
+    },
+    "6": {
+     "p": 4.59,
+     "oz": 7.0,
+     "shelf": "Aldi"
+    },
+    "8": {
+     "p": 4.39,
+     "oz": 9.0,
+     "shelf": "Aldi"
+    },
+    "9": {
+     "p": 6.95,
+     "oz": 6.0,
+     "shelf": "Aldi"
+    },
+    "10": {
+     "p": 4.19,
+     "oz": 13.1,
+     "shelf": "Aldi"
+    },
+    "11": {
+     "p": 6.59,
+     "oz": 12.0,
+     "shelf": "Aldi"
+    }
+   }
+  },
+  "best-anchovies": {
+   "picks": {
+    "4": {
+     "p": 2.47,
+     "oz": 2.0,
+     "shelf": "Walmart"
+    }
+   }
+  },
+  "best-asiago-brands": {
+   "picks": {
+    "3": {
+     "p": 5.84,
+     "oz": 8.0,
+     "shelf": "Walmart"
+    },
+    "5": {
+     "p": 21.91,
+     "oz": 16,
+     "per": 1
+    }
+   }
+  },
+  "best-bacon-jam": {
+   "picks": {
+    "1": {
+     "p": 16.99,
+     "oz": 4.0
+    },
+    "2": {
+     "p": 10.0,
+     "oz": 9.0
+    },
+    "4": {
+     "p": 13.99,
+     "oz": 12.75
+    },
+    "5": {
+     "p": 4.99,
+     "oz": 10.0
+    }
+   }
+  },
+  "best-bagged-popcorn": {
+   "typical": {
+    "store": "Walmart",
+    "lo": 0.31,
+    "mid": 0.61,
+    "hi": 1.24,
+    "n": 23
+   },
+   "picks": {
+    "3": {
+     "p": 3.97,
+     "oz": 6.0,
+     "shelf": "Walmart"
+    },
+    "4": {
+     "p": 3.5,
+     "oz": 4.4
+    }
+   }
+  },
+  "best-balsamic-glaze": {
+   "typical": {
+    "store": "Walmart",
+    "lo": 0.46,
+    "mid": 0.69,
+    "hi": 0.84,
+    "n": 6
+   },
+   "picks": {
+    "1": {
+     "p": 4.08,
+     "oz": 6.8,
+     "shelf": "Walmart"
+    }
+   }
+  },
+  "best-balsamic-vinegar": {
+   "picks": {
+    "1": {
+     "p": 14.0,
+     "oz": 33.8
+    }
+   }
+  },
+  "best-beef-jerky": {
+   "typical": {
+    "store": "Kroger",
+    "lo": 1.17,
+    "mid": 1.59,
+    "hi": 2.25,
+    "n": 15
+   },
+   "picks": {
+    "1": {
+     "p": 17.98,
+     "oz": 8.0,
+     "shelf": "Kroger"
+    }
+   }
+  },
+  "best-beer-cheese": {
+   "picks": {
+    "1": {
+     "p": 13.99,
+     "oz": 24.0
+    }
+   }
+  },
+  "best-biscotti": {
+   "picks": {
+    "4": {
+     "p": 28.0,
+     "oz": 32.0
+    }
+   }
+  },
+  "best-bjs-charcuterie-items": {
+   "picks": {
+    "1": {
+     "p": 9.99,
+     "oz": 32.0
+    },
+    "3": {
+     "p": 12.49,
+     "oz": 16.3
+    }
+   }
+  },
+  "best-blini": {
+   "picks": {
+    "1": {
+     "p": 6.0,
+     "oz": 4.75
+    }
+   }
+  },
+  "best-blue-cheese-brands": {
+   "picks": {
+    "3": {
+     "p": 5.5,
+     "oz": 5.0
+    }
+   }
+  },
+  "best-breadsticks": {
+   "typical": {
+    "note": "bettergoods Parmigiano Reggiano breadstick bites were $4.87 for 5 oz at Walmart",
+    "mid": 0.97
+   }
+  },
+  "best-bresaola": {
+   "picks": {
+    "1": {
+     "p": 11.79,
+     "oz": 4.0
+    }
+   }
+  },
+  "best-brie-brands": {
+   "picks": {
+    "1": {
+     "p": 21.0,
+     "oz": 16,
+     "per": 1
+    },
+    "2": {
+     "p": 5.87,
+     "oz": 8.0,
+     "shelf": "Walmart"
+    },
+    "3": {
+     "p": 8.0,
+     "oz": 4.0,
+     "hi": 12.0
+    },
+    "4": {
+     "p": 7.5,
+     "oz": 7.0
+    },
+    "5": {
+     "p": 8.49,
+     "oz": 16.0,
+     "per": 1,
+     "shelf": "Trader Joe's"
+    },
+    "6": {
+     "p": 14.0,
+     "oz": 16,
+     "per": 1
+    },
+    "7": {
+     "p": 23.0,
+     "oz": 16,
+     "per": 1
+    }
+   }
+  },
+  "best-buffalo-chicken-dip": {
+   "picks": {
+    "2": {
+     "p": 4.79,
+     "oz": 10.0
+    },
+    "3": {
+     "p": 4.99,
+     "oz": 12.0,
+     "shelf": "Trader Joe's"
+    }
+   }
+  },
+  "best-burrata": {
+   "picks": {
+    "2": {
+     "p": 5.85,
+     "oz": 8.0,
+     "shelf": "Aldi"
+    },
+    "3": {
+     "p": 4.99,
+     "oz": 8.0,
+     "shelf": "Trader Joe's"
+    }
+   }
+  },
+  "best-butter-for-butter-board": {
+   "typical": {
+    "store": "Walmart",
+    "lo": 0.23,
+    "mid": 0.3,
+    "hi": 0.5,
+    "n": 44
+   },
+   "picks": {
+    "3": {
+     "p": 4.87,
+     "oz": 16.0,
+     "shelf": "Walmart"
+    },
+    "5": {
+     "p": 3.84,
+     "oz": 16.0,
+     "shelf": "Walmart"
+    },
+    "6": {
+     "p": 4.46,
+     "oz": 16.0,
+     "shelf": "Walmart"
+    }
+   }
+  },
+  "best-camembert-brands": {
+   "typical": {
+    "note": "Aldi's Emporium Selection Camembert was $4.39 for 7 oz",
+    "mid": 0.63
+   }
+  },
+  "best-candied-pecans": {
+   "picks": {
+    "1": {
+     "p": 18.0,
+     "oz": 40.0
+    },
+    "3": {
+     "p": 5.99,
+     "oz": 12.0
+    },
+    "6": {
+     "p": 4.99,
+     "oz": 5.0,
+     "shelf": "Trader Joe's"
+    }
+   }
+  },
+  "best-capers": {
+   "picks": {
+    "1": {
+     "p": 4.0,
+     "oz": 3.5
+    }
+   }
+  },
+  "best-capicola-coppa": {
+   "picks": {
+    "3": {
+     "p": 8.99,
+     "oz": 9.0,
+     "shelf": "Trader Joe's"
+    }
+   }
+  },
+  "best-caramel-sauce": {
+   "picks": {
+    "1": {
+     "p": 3.99,
+     "oz": 10.0,
+     "shelf": "Trader Joe's"
+    }
+   }
+  },
+  "best-caviar": {
+   "picks": {
+    "3": {
+     "p": 32.0,
+     "oz": 1.06
+    },
+    "6": {
+     "p": 129.0,
+     "oz": 1.06
+    }
+   }
+  },
+  "best-charcuterie-trays": {
+   "picks": {
+    "1": {
+     "p": 14.97,
+     "oz": 12.5
+    },
+    "3": {
+     "p": 9.89,
+     "oz": 12.0
+    }
+   }
+  },
+  "best-cheddar-brands": {
+   "typical": {
+    "store": "Walmart",
+    "lo": 0.22,
+    "mid": 0.24,
+    "hi": 0.4,
+    "n": 40
+   },
+   "picks": {
+    "1": {
+     "p": 5.97,
+     "oz": 7.0,
+     "shelf": "Walmart"
+    },
+    "2": {
+     "p": 3.99,
+     "oz": 5,
+     "shelf": "Trader Joe's"
+    },
+    "3": {
+     "p": 13.0,
+     "oz": 16,
+     "hi": 17.0,
+     "per": 1
+    },
+    "5": {
+     "p": 4.94,
+     "oz": 7.0,
+     "shelf": "Walmart"
+    },
+    "6": {
+     "p": 4.0,
+     "oz": 8.0
+    },
+    "7": {
+     "p": 9.0,
+     "oz": 16,
+     "hi": 11.0,
+     "per": 1
+    }
+   }
+  },
+  "best-cheese-crisps": {
+   "picks": {
+    "1": {
+     "p": 2.98,
+     "oz": 1.95,
+     "shelf": "Walmart"
+    },
+    "2": {
+     "p": 4.88,
+     "oz": 2.25
+    },
+    "4": {
+     "p": 2.98,
+     "oz": 1.75,
+     "shelf": "Walmart"
+    },
+    "7": {
+     "p": 4.97,
+     "oz": 9.5
+    }
+   }
+  },
+  "best-cheese-curds": {
+   "picks": {
+    "1": {
+     "p": 4.75,
+     "oz": 12.0,
+     "shelf": "Aldi"
+    },
+    "3": {
+     "p": 3.99,
+     "oz": 5.0,
+     "shelf": "Kroger"
+    },
+    "5": {
+     "p": 4.75,
+     "oz": 12.0,
+     "shelf": "Aldi"
+    },
+    "7": {
+     "p": 2.99,
+     "oz": 10.0,
+     "shelf": "Kroger"
+    }
+   }
+  },
+  "best-cheese-straws": {
+   "picks": {
+    "1": {
+     "p": 3.99,
+     "oz": 4.5,
+     "hi": 4.99
+    },
+    "3": {
+     "p": 14.99,
+     "oz": 8.0
+    }
+   }
+  },
+  "best-chili-crisp": {
+   "picks": {
+    "4": {
+     "p": 9.98,
+     "oz": 6.0,
+     "shelf": "Walmart"
+    }
+   }
+  },
+  "best-chocolate-covered-pretzels": {
+   "picks": {
+    "4": {
+     "p": 4.29,
+     "oz": 12.0,
+     "shelf": "Trader Joe's"
+    }
+   }
+  },
+  "best-chocolate-hazelnut-spread": {
+   "typical": {
+    "store": "Walmart",
+    "lo": 0.24,
+    "mid": 0.34,
+    "hi": 0.54,
+    "n": 12
+   },
+   "picks": {
+    "2": {
+     "p": 4.45,
+     "oz": 13.0,
+     "shelf": "Walmart"
+    },
+    "3": {
+     "p": 6.27,
+     "oz": 12.7,
+     "shelf": "Walmart"
+    },
+    "6": {
+     "p": 3.14,
+     "oz": 13.0,
+     "shelf": "Walmart"
+    }
+   }
+  },
+  "best-chocolate-truffles": {
+   "typical": {
+    "store": "Walmart",
+    "lo": 1.16,
+    "mid": 1.33,
+    "hi": 1.35,
+    "n": 23
+   }
+  },
+  "best-cocktail-cherries": {
+   "typical": {
+    "store": "Walmart",
+    "lo": 0.15,
+    "mid": 0.3,
+    "hi": 0.3,
+    "n": 14
+   }
+  },
+  "best-cocktail-sauce": {
+   "picks": {
+    "1": {
+     "p": 3.29,
+     "oz": 10.0
+    },
+    "3": {
+     "p": 2.5,
+     "oz": 10.0
+    },
+    "4": {
+     "p": 4.79,
+     "oz": 8.0
+    }
+   }
+  },
+  "best-comte": {
+   "picks": {
+    "1": {
+     "p": 2.18,
+     "oz": 1,
+     "each": 1
+    }
+   }
+  },
+  "best-cookie-butter": {
+   "picks": {
+    "2": {
+     "p": 4.49,
+     "oz": 14.1,
+     "shelf": "Trader Joe's"
+    }
+   }
+  },
+  "best-cornichons": {
+   "picks": {
+    "1": {
+     "p": 5.89,
+     "oz": 13.5
+    },
+    "4": {
+     "p": 10.0,
+     "oz": 6.7
+    },
+    "7": {
+     "p": 5.48,
+     "oz": 12.5
+    },
+    "8": {
+     "p": 4.95,
+     "oz": 7.1
+    }
+   }
+  },
+  "best-costco-charcuterie-items": {
+   "picks": {
+    "1": {
+     "p": 10.99,
+     "oz": 28.0
+    },
+    "11": {
+     "p": 14.0,
+     "oz": 40.0
+    }
+   }
+  },
+  "best-cottage-cheese": {
+   "typical": {
+    "store": "Kroger",
+    "lo": 0.12,
+    "mid": 0.15,
+    "hi": 0.28,
+    "n": 15
+   },
+   "picks": {
+    "1": {
+     "p": 4.0,
+     "oz": 16.0,
+     "hi": 5.0
+    },
+    "2": {
+     "p": 4.0,
+     "oz": 16.0,
+     "hi": 5.0
+    },
+    "3": {
+     "p": 5.49,
+     "oz": 24.0,
+     "shelf": "Kroger"
+    }
+   }
+  },
+  "best-crab-dip": {
+   "picks": {
+    "1": {
+     "p": 6.98,
+     "oz": 13.0
+    }
+   }
+  },
+  "best-crackers-for-charcuterie": {
+   "picks": {
+    "1": {
+     "p": 4.5,
+     "oz": 4.25
+    },
+    "2": {
+     "p": 4.5,
+     "oz": 8.4
+    },
+    "3": {
+     "p": 8.0,
+     "oz": 6.0
+    },
+    "4": {
+     "p": 7.0,
+     "oz": 5.3,
+     "hi": 9.0
+    },
+    "6": {
+     "p": 3.5,
+     "oz": 7.0,
+     "hi": 4.2
+    },
+    "7": {
+     "p": 8.0,
+     "oz": 6.0
+    }
+   }
+  },
+  "best-cranberry-cheese": {
+   "picks": {
+    "1": {
+     "p": 5.0,
+     "oz": 14.0
+    },
+    "2": {
+     "p": 3.85,
+     "oz": 6.0,
+     "shelf": "Aldi"
+    },
+    "3": {
+     "p": 5.99,
+     "oz": 8.0,
+     "shelf": "Trader Joe's"
+    },
+    "4": {
+     "p": 7.99,
+     "oz": 8.0
+    },
+    "5": {
+     "p": 3.29,
+     "oz": 8.0,
+     "shelf": "Aldi"
+    }
+   }
+  },
+  "best-cranberry-sauce": {
+   "typical": {
+    "store": "Walmart",
+    "lo": 0.12,
+    "mid": 0.14,
+    "hi": 0.14,
+    "n": 5
+   },
+   "picks": {
+    "1": {
+     "p": 1.95,
+     "oz": 14.0,
+     "shelf": "Walmart"
+    },
+    "6": {
+     "p": 1.95,
+     "oz": 14.0,
+     "shelf": "Walmart"
+    }
+   }
+  },
+  "best-cream-cheese": {
+   "typical": {
+    "store": "Kroger",
+    "lo": 0.2,
+    "mid": 0.4,
+    "hi": 0.52,
+    "n": 18
+   },
+   "picks": {
+    "1": {
+     "p": 3.19,
+     "oz": 8.0,
+     "shelf": "Kroger"
+    },
+    "3": {
+     "p": 1.59,
+     "oz": 8.0,
+     "shelf": "Kroger"
+    },
+    "5": {
+     "p": 1.99,
+     "oz": 8.0,
+     "shelf": "Trader Joe's"
+    }
+   }
+  },
+  "best-crostini-toasts": {
+   "picks": {
+    "1": {
+     "p": 3.0,
+     "oz": 3.5
+    }
+   }
+  },
+  "best-dark-chocolate": {
+   "typical": {
+    "store": "Walmart",
+    "lo": 0.54,
+    "mid": 1.28,
+    "hi": 1.75,
+    "n": 47
+   },
+   "picks": {
+    "1": {
+     "p": 5.97,
+     "oz": 6.35,
+     "shelf": "Walmart"
+    },
+    "6": {
+     "p": 8.99,
+     "oz": 17.6,
+     "shelf": "Trader Joe's"
+    }
+   }
+  },
+  "best-deli-meat-brands": {
+   "typical": {
+    "store": "Walmart",
+    "lo": 0.37,
+    "mid": 0.5,
+    "hi": 0.69,
+    "n": 32
+   },
+   "picks": {
+    "5": {
+     "p": 5.67,
+     "oz": 4.0,
+     "shelf": "Walmart"
+    },
+    "6": {
+     "p": 3.97,
+     "oz": 9.0,
+     "shelf": "Walmart"
+    }
+   }
+  },
+  "best-dried-fruit-for-charcuterie": {
+   "picks": {
+    "3": {
+     "p": 3.99,
+     "oz": 7.0
+    },
+    "4": {
+     "p": 2.89,
+     "oz": 6.0
+    },
+    "5": {
+     "p": 14.79,
+     "oz": 40.0,
+     "hi": 15.69
+    },
+    "7": {
+     "p": 26.0,
+     "oz": 14.0
+    },
+    "8": {
+     "p": 8.97,
+     "oz": 30.0
+    }
+   }
+  },
+  "best-eggnog": {
+   "typical": {
+    "note": "Aldi's Friendly Farms eggnog was $3.85 for 32 fl oz",
+    "mid": 0.12
+   },
+   "picks": {
+    "1": {
+     "p": 3.99,
+     "oz": 32.0,
+     "fl": 1,
+     "shelf": "Trader Joe's"
+    }
+   }
+  },
+  "best-feta-brands": {
+   "typical": {
+    "store": "Kroger",
+    "lo": 0.75,
+    "mid": 0.83,
+    "hi": 0.92,
+    "n": 7
+   }
+  },
+  "best-fig-jam": {
+   "picks": {
+    "1": {
+     "p": 8.5,
+     "oz": 8.5
+    },
+    "2": {
+     "p": 9.0,
+     "oz": 12.5
+    },
+    "3": {
+     "p": 6.5,
+     "oz": 13.0
+    },
+    "4": {
+     "p": 2.99,
+     "oz": 11.0,
+     "shelf": "Trader Joe's"
+    }
+   }
+  },
+  "best-flaky-sea-salt": {
+   "typical": {
+    "note": "Flaky salt ran from $1.17 to $2.61 an ounce at Walmart",
+    "mid": 1.17
+   }
+  },
+  "best-fondue-cheese": {
+   "picks": {
+    "2": {
+     "p": 10.0,
+     "oz": 14.0,
+     "hi": 14.0
+    },
+    "3": {
+     "p": 8.99,
+     "oz": 17.9,
+     "shelf": "Trader Joe's"
+    },
+    "4": {
+     "p": 15.0,
+     "oz": 16,
+     "hi": 25.0,
+     "per": 1
+    }
+   }
+  },
+  "best-fontina-brands": {
+   "picks": {
+    "1": {
+     "p": 20.0,
+     "oz": 16,
+     "hi": 30.0,
+     "per": 1
+    },
+    "2": {
+     "p": 7.0,
+     "oz": 8.0
+    }
+   }
+  },
+  "best-french-onion-dip": {
+   "typical": {
+    "store": "Walmart",
+    "lo": 0.14,
+    "mid": 0.19,
+    "hi": 0.33,
+    "n": 13
+   },
+   "picks": {
+    "1": {
+     "p": 1.97,
+     "oz": 12.0,
+     "shelf": "Walmart"
+    },
+    "2": {
+     "p": 2.98,
+     "oz": 16.0,
+     "shelf": "Walmart"
+    }
+   }
+  },
+  "best-fresh-mozzarella": {
+   "typical": {
+    "store": "Kroger",
+    "lo": 0.5,
+    "mid": 0.55,
+    "hi": 0.69,
+    "n": 7
+   },
+   "picks": {
+    "3": {
+     "p": 3.99,
+     "oz": 8.0,
+     "shelf": "Trader Joe's"
+    }
+   }
+  },
+  "best-frozen-appetizers": {
+   "picks": {
+    "1": {
+     "p": 5.49,
+     "oz": 8.5,
+     "shelf": "Trader Joe's"
+    },
+    "2": {
+     "p": 4.79,
+     "oz": 8.9,
+     "shelf": "Trader Joe's"
+    },
+    "3": {
+     "p": 4.99,
+     "oz": 7.5,
+     "shelf": "Trader Joe's"
+    },
+    "7": {
+     "p": 4.49,
+     "oz": 9.0,
+     "shelf": "Trader Joe's"
+    }
+   }
+  },
+  "best-frozen-chicken-wings": {
+   "typical": {
+    "store": "Walmart",
+    "lo": 0.18,
+    "mid": 0.4,
+    "hi": 0.48,
+    "n": 39
+   },
+   "picks": {
+    "6": {
+     "p": 6.99,
+     "oz": 16.0,
+     "shelf": "Trader Joe's"
+    },
+    "7": {
+     "p": 7.84,
+     "oz": 22.0,
+     "shelf": "Walmart"
+    }
+   }
+  },
+  "best-frozen-meatballs": {
+   "typical": {
+    "store": "Walmart",
+    "lo": 0.27,
+    "mid": 0.37,
+    "hi": 0.45,
+    "n": 40
+   },
+   "picks": {
+    "3": {
+     "p": 6.49,
+     "oz": 16.0,
+     "shelf": "Trader Joe's"
+    },
+    "4": {
+     "p": 8.44,
+     "oz": 22.0,
+     "shelf": "Walmart"
+    }
+   }
+  },
+  "best-fruit-and-nut-crisps": {
+   "picks": {
+    "1": {
+     "p": 7.0,
+     "oz": 5.29
+    },
+    "2": {
+     "p": 7.0,
+     "oz": 5.29
+    },
+    "3": {
+     "p": 7.0,
+     "oz": 5.29
+    }
+   }
+  },
+  "best-fruitcake": {
+   "picks": {
+    "1": {
+     "p": 37.95,
+     "oz": 16.0
+    },
+    "3": {
+     "p": 44.35,
+     "oz": 40.0
+    },
+    "4": {
+     "p": 16.99,
+     "oz": 16.0
+    }
+   }
+  },
+  "best-giardiniera": {
+   "typical": {
+    "store": "Walmart",
+    "lo": 0.17,
+    "mid": 0.27,
+    "hi": 0.56,
+    "n": 12
+   },
+   "picks": {
+    "4": {
+     "p": 4.33,
+     "oz": 16.0,
+     "fl": 1,
+     "shelf": "Walmart"
+    }
+   }
+  },
+  "best-gluten-free-crackers": {
+   "typical": {
+    "store": "Walmart",
+    "lo": 0.29,
+    "mid": 0.95,
+    "hi": 1.17,
+    "n": 30
+   },
+   "picks": {
+    "1": {
+     "p": 3.37,
+     "oz": 4.5,
+     "shelf": "Walmart"
+    },
+    "2": {
+     "p": 3.97,
+     "oz": 4.25,
+     "shelf": "Walmart"
+    },
+    "5": {
+     "p": 4.68,
+     "oz": 4.25,
+     "shelf": "Walmart"
+    }
+   }
+  },
+  "best-goat-cheese-brands": {
+   "typical": {
+    "store": "Kroger",
+    "lo": 1.25,
+    "mid": 1.25,
+    "hi": 1.45,
+    "n": 6
+   },
+   "picks": {
+    "1": {
+     "p": 20.0,
+     "oz": 11.0
+    },
+    "2": {
+     "p": 5.79,
+     "oz": 4.0,
+     "shelf": "Kroger"
+    },
+    "3": {
+     "p": 30.0,
+     "oz": 16,
+     "hi": 39.0,
+     "per": 1
+    },
+    "4": {
+     "p": 23.0,
+     "oz": 16,
+     "per": 1
+    },
+    "5": {
+     "p": 2.99,
+     "oz": 5.0,
+     "shelf": "Trader Joe's"
+    }
+   }
+  },
+  "best-gorgonzola": {
+   "picks": {
+    "1": {
+     "p": 18.0,
+     "oz": 16,
+     "per": 1
+    },
+    "3": {
+     "p": 5.4,
+     "oz": 16,
+     "per": 1
+    },
+    "4": {
+     "p": 24.1,
+     "oz": 16,
+     "per": 1
+    },
+    "6": {
+     "p": 15.99,
+     "oz": 16.0,
+     "per": 1,
+     "shelf": "Trader Joe's"
+    }
+   }
+  },
+  "best-gouda-brands": {
+   "typical": {
+    "store": "Walmart",
+    "lo": 0.56,
+    "mid": 0.61,
+    "hi": 1.13,
+    "n": 12
+   },
+   "picks": {
+    "1": {
+     "p": 13.0,
+     "oz": 16,
+     "per": 1
+    },
+    "2": {
+     "p": 6.0,
+     "oz": 6.35
+    }
+   }
+  },
+  "best-green-olives": {
+   "typical": {
+    "store": "Walmart",
+    "lo": 0.31,
+    "mid": 0.55,
+    "hi": 0.63,
+    "n": 32
+   },
+   "picks": {
+    "2": {
+     "p": 6.26,
+     "oz": 10.0,
+     "shelf": "Walmart"
+    },
+    "5": {
+     "p": 6.26,
+     "oz": 10.0,
+     "shelf": "Walmart"
+    }
+   }
+  },
+  "best-gruyere-brands": {
+   "typical": {
+    "note": "Aldi's Le Gruyère was $6.95 for 6 oz",
+    "mid": 1.16
+   },
+   "picks": {
+    "1": {
+     "p": 23.0,
+     "oz": 16,
+     "per": 1
+    },
+    "2": {
+     "p": 7.97,
+     "oz": 6.0,
+     "shelf": "Walmart"
+    }
+   }
+  },
+  "best-guacamole": {
+   "typical": {
+    "store": "Walmart",
+    "lo": 0.33,
+    "mid": 0.36,
+    "hi": 0.42,
+    "n": 36
+   },
+   "picks": {
+    "5": {
+     "p": 5.37,
+     "oz": 15.0,
+     "shelf": "Walmart"
+    }
+   }
+  },
+  "best-halal-salami": {
+   "picks": {
+    "1": {
+     "p": 2.69,
+     "oz": 4.0,
+     "hi": 3.99
+    },
+    "5": {
+     "p": 28.99,
+     "oz": 16,
+     "per": 1
+    }
+   }
+  },
+  "best-halloumi": {
+   "picks": {
+    "1": {
+     "p": 6.0,
+     "oz": 8.8
+    },
+    "2": {
+     "p": 7.5,
+     "oz": 17.6
+    },
+    "3": {
+     "p": 6.0,
+     "oz": 7.9,
+     "hi": 7.0
+    },
+    "4": {
+     "p": 6.5,
+     "oz": 7.9,
+     "hi": 8.5
+    }
+   }
+  },
+  "best-harris-teeter-charcuterie-items": {
+   "picks": {
+    "1": {
+     "p": 17,
+     "oz": 12,
+     "hi": 19
+    },
+    "2": {
+     "p": 17.0,
+     "oz": 12.0
+    },
+    "3": {
+     "p": 10.0,
+     "oz": 6.0
+    },
+    "4": {
+     "p": 6.0,
+     "oz": 8.0
+    },
+    "6": {
+     "p": 18.99,
+     "oz": 16,
+     "per": 1
+    }
+   }
+  },
+  "best-havarti-brands": {
+   "typical": {
+    "store": "Kroger",
+    "lo": 0.5,
+    "mid": 0.69,
+    "hi": 0.81,
+    "n": 5
+   },
+   "picks": {
+    "4": {
+     "p": 8.99,
+     "oz": 16.0,
+     "per": 1,
+     "shelf": "Kroger"
+    }
+   }
+  },
+  "best-heb-charcuterie-items": {
+   "picks": {
+    "1": {
+     "p": 5.74,
+     "oz": 7.0
+    },
+    "2": {
+     "p": 17.98,
+     "oz": 16,
+     "per": 1
+    },
+    "5": {
+     "p": 7.98,
+     "oz": 9.0
+    },
+    "7": {
+     "p": 10.48,
+     "oz": 16,
+     "per": 1
+    },
+    "8": {
+     "p": 24.98,
+     "oz": 16,
+     "per": 1
+    },
+    "9": {
+     "p": 14.49,
+     "oz": 16,
+     "per": 1
+    }
+   }
+  },
+  "best-herb-cheese-spreads": {
+   "picks": {
+    "1": {
+     "p": 6.29,
+     "oz": 5.3,
+     "shelf": "Kroger"
+    },
+    "2": {
+     "p": 5.99,
+     "oz": 6.5,
+     "shelf": "Kroger"
+    },
+    "3": {
+     "p": 3.29,
+     "oz": 6.5
+    },
+    "4": {
+     "p": 5.99,
+     "oz": 6.5
+    },
+    "5": {
+     "p": 4.49,
+     "oz": 7.5
+    },
+    "6": {
+     "p": 5.99,
+     "oz": 6.0,
+     "shelf": "Kroger"
+    },
+    "8": {
+     "p": 9.69,
+     "oz": 10.6
+    }
+   }
+  },
+  "best-honey-for-cheese": {
+   "picks": {
+    "1": {
+     "p": 8.0,
+     "oz": 16.0,
+     "hi": 12.0
+    },
+    "3": {
+     "p": 3.99,
+     "oz": 12.0,
+     "shelf": "Trader Joe's"
+    },
+    "4": {
+     "p": 13.0,
+     "oz": 10.5
+    },
+    "5": {
+     "p": 20.0,
+     "oz": 12.0,
+     "hi": 24.0
+    },
+    "6": {
+     "p": 17.0,
+     "oz": 10.5
+    }
+   }
+  },
+  "best-honeycomb": {
+   "picks": {
+    "1": {
+     "p": 14.5,
+     "oz": 5.6
+    }
+   }
+  },
+  "best-hot-cocoa-mix": {
+   "typical": {
+    "store": "Walmart",
+    "lo": 0.2,
+    "mid": 0.39,
+    "hi": 0.7,
+    "n": 27
+   },
+   "picks": {
+    "2": {
+     "p": 5.68,
+     "oz": 8
+    },
+    "5": {
+     "p": 8.67,
+     "oz": 6.0,
+     "shelf": "Walmart"
+    },
+    "7": {
+     "p": 2.69,
+     "oz": 11.3
+    }
+   }
+  },
+  "best-hot-honey": {
+   "picks": {
+    "1": {
+     "p": 10.5,
+     "oz": 12.0
+    },
+    "2": {
+     "p": 13.0,
+     "oz": 13.5
+    },
+    "3": {
+     "p": 9.0,
+     "oz": 16.0
+    }
+   }
+  },
+  "best-hot-sauce": {
+   "typical": {
+    "store": "Walmart",
+    "lo": 0.19,
+    "mid": 0.5,
+    "hi": 0.79,
+    "n": 44
+   },
+   "picks": {
+    "1": {
+     "p": 3.97,
+     "oz": 12.0,
+     "fl": 1,
+     "shelf": "Walmart"
+    },
+    "2": {
+     "p": 3.97,
+     "oz": 5.0,
+     "fl": 1,
+     "shelf": "Walmart"
+    }
+   }
+  },
+  "best-hummus": {
+   "typical": {
+    "store": "Kroger",
+    "lo": 0.35,
+    "mid": 0.42,
+    "hi": 0.6,
+    "n": 20
+   },
+   "picks": {
+    "7": {
+     "p": 3.39,
+     "oz": 8.0,
+     "shelf": "Kroger"
+    }
+   }
+  },
+  "best-jamon-iberico": {
+   "picks": {
+    "1": {
+     "p": 39.0,
+     "oz": 2.0,
+     "hi": 42.0
+    },
+    "2": {
+     "p": 49.0,
+     "oz": 3.0,
+     "hi": 55.0
+    },
+    "3": {
+     "p": 31.99,
+     "oz": 2.0
+    },
+    "5": {
+     "p": 29.0,
+     "oz": 2.5,
+     "hi": 35.0
+    }
+   }
+  },
+  "best-jamon-serrano": {
+   "picks": {
+    "1": {
+     "p": 11.0,
+     "oz": 3.0
+    },
+    "2": {
+     "p": 8.97,
+     "oz": 2.0
+    },
+    "3": {
+     "p": 16.0,
+     "oz": 4.0
+    },
+    "5": {
+     "p": 31.99,
+     "oz": 2.0
+    },
+    "6": {
+     "p": 7.0,
+     "oz": 16,
+     "per": 1
+    }
+   }
+  },
+  "best-jarred-peppers": {
+   "picks": {
+    "2": {
+     "p": 8.0,
+     "oz": 12.0
+    },
+    "3": {
+     "p": 3.99,
+     "oz": 16.0
+    },
+    "4": {
+     "p": 3.16,
+     "oz": 16,
+     "fl": 1
+    },
+    "5": {
+     "p": 4.94,
+     "oz": 8.0
+    },
+    "6": {
+     "p": 3.16,
+     "oz": 16,
+     "fl": 1
+    }
+   }
+  },
+  "best-keto-snacks": {
+   "picks": {
+    "1": {
+     "p": 2.98,
+     "oz": 1.95,
+     "shelf": "Walmart"
+    },
+    "2": {
+     "p": 2.88,
+     "oz": 4.0,
+     "shelf": "Walmart"
+    },
+    "4": {
+     "p": 16.44,
+     "oz": 9.2,
+     "shelf": "Walmart"
+    }
+   }
+  },
+  "best-kettle-chips": {
+   "typical": {
+    "store": "Walmart",
+    "lo": 0.36,
+    "mid": 0.41,
+    "hi": 0.71,
+    "n": 30
+   },
+   "picks": {
+    "1": {
+     "p": 4.98,
+     "oz": 14.0,
+     "shelf": "Walmart"
+    },
+    "2": {
+     "p": 3.97,
+     "oz": 7.5,
+     "shelf": "Walmart"
+    }
+   }
+  },
+  "best-kielbasa": {
+   "typical": {
+    "store": "Walmart",
+    "lo": 0.2,
+    "mid": 0.31,
+    "hi": 0.41,
+    "n": 13
+   },
+   "picks": {
+    "2": {
+     "p": 6.0,
+     "oz": 12.0
+    },
+    "6": {
+     "p": 3.97,
+     "oz": 13.0,
+     "shelf": "Walmart"
+    }
+   }
+  },
+  "best-kroger-charcuterie-items": {
+   "picks": {
+    "1": {
+     "p": 24.99,
+     "oz": 16,
+     "per": 1
+    },
+    "4": {
+     "p": 13.99,
+     "oz": 16,
+     "per": 1
+    },
+    "5": {
+     "p": 18.99,
+     "oz": 16,
+     "per": 1
+    },
+    "6": {
+     "p": 23.99,
+     "oz": 16,
+     "per": 1
+    },
+    "8": {
+     "p": 3.49,
+     "oz": 4.4
+    },
+    "9": {
+     "p": 9.99,
+     "oz": 16,
+     "per": 1
+    },
+    "10": {
+     "p": 7.99,
+     "oz": 12.0,
+     "hi": 8.99
+    }
+   }
+  },
+  "best-lidl-charcuterie-items": {
+   "picks": {
+    "4": {
+     "p": 3.35,
+     "oz": 7.0
+    }
+   }
+  },
+  "best-manchego-brands": {
+   "typical": {
+    "note": "Aldi's DOP Manchego was $6.95 for 6 oz",
+    "mid": 1.16
+   },
+   "picks": {
+    "2": {
+     "p": 22.0,
+     "oz": 16,
+     "hi": 25.0,
+     "per": 1
+    },
+    "3": {
+     "p": 14.99,
+     "oz": 16.0,
+     "per": 1,
+     "shelf": "Trader Joe's"
+    },
+    "4": {
+     "p": 9.0,
+     "oz": 5.28
+    }
+   }
+  },
+  "best-mango-chutney": {
+   "picks": {
+    "1": {
+     "p": 5.0,
+     "oz": 15.0
+    }
+   }
+  },
+  "best-marcona-almonds": {
+   "picks": {
+    "1": {
+     "p": 5.99,
+     "oz": 6.0,
+     "shelf": "Trader Joe's"
+    },
+    "2": {
+     "p": 2,
+     "oz": 1,
+     "each": 1
+    }
+   }
+  },
+  "best-marinated-artichoke-hearts": {
+   "picks": {
+    "1": {
+     "p": 7.79,
+     "oz": 12.0
+    },
+    "3": {
+     "p": 8.17,
+     "oz": 14.75
+    },
+    "4": {
+     "p": 11.0,
+     "oz": 66.0
+    },
+    "5": {
+     "p": 5.99,
+     "oz": 14.5
+    },
+    "6": {
+     "p": 2.92,
+     "oz": 12.0
+    },
+    "7": {
+     "p": 6.12,
+     "oz": 24.0
+    },
+    "8": {
+     "p": 1.49,
+     "oz": 1.58,
+     "shelf": "Trader Joe's"
+    }
+   }
+  },
+  "best-marrons-glaces": {
+   "picks": {
+    "3": {
+     "p": 29.95,
+     "oz": 14.8
+    },
+    "4": {
+     "p": 110.34,
+     "oz": 38.88
+    },
+    "5": {
+     "p": 13.59,
+     "oz": 17.5
+    }
+   }
+  },
+  "best-mascarpone": {
+   "picks": {
+    "1": {
+     "p": 6.0,
+     "oz": 8.8
+    },
+    "2": {
+     "p": 4.99,
+     "oz": 8.0,
+     "shelf": "Kroger"
+    }
+   }
+  },
+  "best-meat-sticks": {
+   "typical": {
+    "store": "Walmart",
+    "lo": 0.78,
+    "mid": 1.64,
+    "hi": 1.8,
+    "n": 24
+   },
+   "picks": {
+    "1": {
+     "p": 16.44,
+     "oz": 9.2,
+     "shelf": "Walmart"
+    },
+    "2": {
+     "p": 16.44,
+     "oz": 9.2,
+     "shelf": "Walmart"
+    }
+   }
+  },
+  "best-medjool-dates": {
+   "picks": {
+    "1": {
+     "p": 9.0,
+     "oz": 32.0,
+     "hi": 11.0
+    },
+    "2": {
+     "p": 8.48,
+     "oz": 16.0
+    },
+    "3": {
+     "p": 4.99,
+     "oz": 16.0,
+     "shelf": "Trader Joe's"
+    },
+    "5": {
+     "p": 8.59,
+     "oz": 12.0
+    },
+    "6": {
+     "p": 23.99,
+     "oz": 80.0
+    },
+    "8": {
+     "p": 19.95,
+     "oz": 16.0,
+     "hi": 37.95
+    }
+   }
+  },
+  "best-meijer-charcuterie-items": {
+   "picks": {
+    "1": {
+     "p": 8.0,
+     "oz": 6.0
+    },
+    "3": {
+     "p": 7.0,
+     "oz": 3.0
+    },
+    "4": {
+     "p": 4.0,
+     "oz": 3.0,
+     "hi": 5.0
+    }
+   }
+  },
+  "best-mexican-cheeses": {
+   "picks": {
+    "2": {
+     "p": 3.0,
+     "oz": 10.0
+    }
+   }
+  },
+  "best-milk-chocolate": {
+   "typical": {
+    "store": "Walmart",
+    "lo": 0.53,
+    "mid": 0.85,
+    "hi": 1.17,
+    "n": 46
+   },
+   "picks": {
+    "2": {
+     "p": 5.97,
+     "oz": 6.35,
+     "shelf": "Walmart"
+    },
+    "3": {
+     "p": 2.48,
+     "oz": 3.3,
+     "shelf": "Walmart"
+    }
+   }
+  },
+  "best-mixed-nuts": {
+   "typical": {
+    "store": "Walmart",
+    "lo": 0.36,
+    "mid": 0.53,
+    "hi": 0.81,
+    "n": 30
+   },
+   "picks": {
+    "1": {
+     "p": 18.0,
+     "oz": 40.0
+    }
+   }
+  },
+  "best-mortadella-brands": {
+   "typical": {
+    "note": "Trader Joe's mortadella was $3.49 for 5.5 oz",
+    "mid": 0.63
+   }
+  },
+  "best-mustard-for-charcuterie": {
+   "picks": {
+    "3": {
+     "p": 4.25,
+     "oz": 8.0
+    },
+    "4": {
+     "p": 16.0,
+     "oz": 8.82
+    }
+   }
+  },
+  "best-nduja": {
+   "picks": {
+    "1": {
+     "p": 15.0,
+     "oz": 4.5
+    },
+    "2": {
+     "p": 7.0,
+     "oz": 4.0
+    }
+   }
+  },
+  "best-olive-oil-for-dipping": {
+   "picks": {
+    "4": {
+     "p": 24.0,
+     "oz": 25.4
+    }
+   }
+  },
+  "best-olive-tapenade": {
+   "picks": {
+    "1": {
+     "p": 7.95,
+     "oz": 6.7
+    },
+    "3": {
+     "p": 3.49,
+     "oz": 7.0
+    },
+    "4": {
+     "p": 6.99,
+     "oz": 4.6
+    },
+    "6": {
+     "p": 2.85,
+     "oz": 10.0,
+     "shelf": "Aldi"
+    }
+   }
+  },
+  "best-olives-for-charcuterie": {
+   "picks": {
+    "1": {
+     "p": 6.25,
+     "oz": 10.0
+    },
+    "2": {
+     "p": 14.0,
+     "oz": 12.0
+    },
+    "4": {
+     "p": 3.49,
+     "oz": 12.35,
+     "shelf": "Trader Joe's"
+    },
+    "5": {
+     "p": 8.5,
+     "oz": 6.7
+    }
+   }
+  },
+  "best-orange-marmalade": {
+   "typical": {
+    "note": "Supermarket marmalade was 15¢ to 22¢ an ounce at Walmart",
+    "mid": 0.18
+   },
+   "picks": {
+    "2": {
+     "p": 3.94,
+     "oz": 18.0,
+     "shelf": "Walmart"
+    },
+    "4": {
+     "p": 2.72,
+     "oz": 18.0,
+     "shelf": "Walmart"
+    }
+   }
+  },
+  "best-panettone": {
+   "typical": {
+    "note": "Bauducco's classic 16 oz panettone was $5.00 at Walmart",
+    "mid": 0.31
+   }
+  },
+  "best-parmesan-brands": {
+   "picks": {
+    "1": {
+     "p": 13.0,
+     "oz": 7.0
+    },
+    "2": {
+     "p": 5.94,
+     "oz": 5.3,
+     "shelf": "Walmart"
+    },
+    "3": {
+     "p": 18.0,
+     "oz": 16,
+     "per": 1
+    },
+    "5": {
+     "p": 5.84,
+     "oz": 8.0,
+     "shelf": "Walmart"
+    }
+   }
+  },
+  "best-pecorino-romano": {
+   "picks": {
+    "3": {
+     "p": 11.0,
+     "oz": 16,
+     "per": 1
+    }
+   }
+  },
+  "best-pepper-jack": {
+   "typical": {
+    "store": "Kroger",
+    "lo": 0.22,
+    "mid": 0.56,
+    "hi": 0.69,
+    "n": 6
+   }
+  },
+  "best-pepper-jelly": {
+   "picks": {
+    "1": {
+     "p": 4.3,
+     "oz": 10.5
+    },
+    "2": {
+     "p": 5.3,
+     "oz": 10.0
+    },
+    "4": {
+     "p": 7.0,
+     "oz": 13.0
+    }
+   }
+  },
+  "best-peppermint-bark": {
+   "picks": {
+    "1": {
+     "p": 34.95,
+     "oz": 16.0
+    },
+    "2": {
+     "p": 14.99,
+     "oz": 21.0
+    },
+    "5": {
+     "p": 4.0,
+     "oz": 5.0
+    }
+   }
+  },
+  "best-pepperoni-brands": {
+   "typical": {
+    "store": "Kroger",
+    "lo": 0.48,
+    "mid": 0.77,
+    "hi": 1.2,
+    "n": 13
+   },
+   "picks": {
+    "1": {
+     "p": 5.0,
+     "oz": 6.0
+    }
+   }
+  },
+  "best-pesto": {
+   "typical": {
+    "store": "Walmart",
+    "lo": 0.51,
+    "mid": 0.52,
+    "hi": 0.54,
+    "n": 15
+   }
+  },
+  "best-pickle-dip": {
+   "picks": {
+    "1": {
+     "p": 4.72,
+     "oz": 10.0
+    },
+    "2": {
+     "p": 6.49,
+     "oz": 7.0
+    },
+    "3": {
+     "p": 4.39,
+     "oz": 14.0,
+     "shelf": "Aldi"
+    }
+   }
+  },
+  "best-pickles-for-charcuterie": {
+   "typical": {
+    "store": "Walmart",
+    "lo": 0.07,
+    "mid": 0.13,
+    "hi": 0.31,
+    "n": 47
+   },
+   "picks": {
+    "1": {
+     "p": 2.98,
+     "oz": 24.0,
+     "fl": 1,
+     "shelf": "Walmart"
+    },
+    "4": {
+     "p": 1.47,
+     "oz": 3.25,
+     "shelf": "Walmart"
+    },
+    "6": {
+     "p": 2.97,
+     "oz": 24.0,
+     "fl": 1,
+     "shelf": "Walmart"
+    }
+   }
+  },
+  "best-pimento-cheese": {
+   "picks": {
+    "2": {
+     "p": 7.99,
+     "oz": 10.0,
+     "shelf": "Kroger"
+    }
+   }
+  },
+  "best-pistachios": {
+   "picks": {
+    "2": {
+     "p": 4.99,
+     "oz": 5.5
+    }
+   }
+  },
+  "best-pita-chips": {
+   "typical": {
+    "store": "Walmart",
+    "lo": 0.42,
+    "mid": 0.49,
+    "hi": 0.57,
+    "n": 10
+   },
+   "picks": {
+    "1": {
+     "p": 4.16,
+     "oz": 7.33,
+     "shelf": "Walmart"
+    },
+    "2": {
+     "p": 4.16,
+     "oz": 7.33,
+     "shelf": "Walmart"
+    }
+   }
+  },
+  "best-pork-rinds": {
+   "typical": {
+    "store": "Walmart",
+    "lo": 0.39,
+    "mid": 0.72,
+    "hi": 1.3,
+    "n": 20
+   },
+   "picks": {
+    "2": {
+     "p": 2.88,
+     "oz": 4.0,
+     "shelf": "Walmart"
+    }
+   }
+  },
+  "best-port-wine-cheese": {
+   "picks": {
+    "1": {
+     "p": 5.48,
+     "oz": 12.9
+    },
+    "3": {
+     "p": 4.99,
+     "oz": 8.0
+    },
+    "5": {
+     "p": 8.99,
+     "oz": 7.6
+    }
+   }
+  },
+  "best-pretzels-for-charcuterie": {
+   "typical": {
+    "store": "Walmart",
+    "lo": 0.15,
+    "mid": 0.24,
+    "hi": 0.71,
+    "n": 40
+   },
+   "picks": {
+    "1": {
+     "p": 5.76,
+     "oz": 14.0,
+     "shelf": "Walmart"
+    },
+    "2": {
+     "p": 2.5,
+     "oz": 16.0,
+     "shelf": "Walmart"
+    }
+   }
+  },
+  "best-prosciutto-brands": {
+   "picks": {
+    "1": {
+     "p": 3.59,
+     "oz": 4.0,
+     "shelf": "Aldi"
+    },
+    "2": {
+     "p": 6.5,
+     "oz": 2.0
+    },
+    "3": {
+     "p": 10.5,
+     "oz": 3.0
+    },
+    "4": {
+     "p": 4.29,
+     "oz": 4.0,
+     "shelf": "Trader Joe's"
+    }
+   }
+  },
+  "best-provolone-brands": {
+   "typical": {
+    "store": "Walmart",
+    "lo": 0.2,
+    "mid": 0.37,
+    "hi": 0.43,
+    "n": 13
+   }
+  },
+  "best-puff-pastry": {
+   "picks": {
+    "1": {
+     "p": 10.0,
+     "oz": 14.0,
+     "hi": 13.0
+    },
+    "2": {
+     "p": 5.99,
+     "oz": 18.3,
+     "shelf": "Trader Joe's"
+    },
+    "3": {
+     "p": 6.0,
+     "oz": 20.0
+    },
+    "4": {
+     "p": 5.99,
+     "oz": 17.3
+    }
+   }
+  },
+  "best-queso": {
+   "typical": {
+    "store": "Walmart",
+    "lo": 0.19,
+    "mid": 0.25,
+    "hi": 0.33,
+    "n": 44
+   },
+   "picks": {
+    "1": {
+     "p": 4.96,
+     "oz": 16.0,
+     "shelf": "Walmart"
+    },
+    "2": {
+     "p": 3.94,
+     "oz": 15.5,
+     "shelf": "Walmart"
+    },
+    "4": {
+     "p": 2.87,
+     "oz": 15.0,
+     "shelf": "Walmart"
+    },
+    "6": {
+     "p": 4.97,
+     "oz": 15.0,
+     "shelf": "Walmart"
+    }
+   }
+  },
+  "best-ranch-dip": {
+   "typical": {
+    "store": "Walmart",
+    "lo": 0.12,
+    "mid": 0.26,
+    "hi": 0.5,
+    "n": 36
+   },
+   "picks": {
+    "2": {
+     "p": 2.62,
+     "oz": 16.0,
+     "shelf": "Walmart"
+    },
+    "3": {
+     "p": 4.22,
+     "oz": 12.0,
+     "shelf": "Walmart"
+    },
+    "4": {
+     "p": 6.12,
+     "oz": 20.0,
+     "fl": 1,
+     "shelf": "Walmart"
+    },
+    "7": {
+     "p": 3.99,
+     "oz": 11.0,
+     "fl": 1,
+     "shelf": "Trader Joe's"
+    }
+   }
+  },
+  "best-ricotta-brands": {
+   "picks": {
+    "1": {
+     "p": 4.0,
+     "oz": 16.0
+    },
+    "4": {
+     "p": 6.99,
+     "oz": 32.0,
+     "shelf": "Kroger"
+    }
+   }
+  },
+  "best-salami-brands": {
+   "typical": {
+    "store": "Kroger",
+    "lo": 0.48,
+    "mid": 0.77,
+    "hi": 1.1,
+    "n": 13
+   },
+   "picks": {
+    "1": {
+     "p": 15.0,
+     "oz": 12.0,
+     "hi": 19.0
+    },
+    "2": {
+     "p": 6.0,
+     "oz": 4.0,
+     "hi": 7.5
+    },
+    "3": {
+     "p": 6.0,
+     "oz": 5.0
+    },
+    "4": {
+     "p": 6.0,
+     "oz": 2.5
+    },
+    "5": {
+     "p": 11.0,
+     "oz": 5.5,
+     "hi": 13.0
+    },
+    "6": {
+     "p": 12.0,
+     "oz": 16,
+     "hi": 15.0,
+     "per": 1
+    },
+    "7": {
+     "p": 5.67,
+     "oz": 4.0,
+     "shelf": "Walmart"
+    }
+   }
+  },
+  "best-salsa": {
+   "typical": {
+    "store": "Kroger",
+    "lo": 0.14,
+    "mid": 0.22,
+    "hi": 0.36,
+    "n": 20
+   },
+   "picks": {
+    "2": {
+     "p": 3.69,
+     "oz": 16.0,
+     "shelf": "Kroger"
+    },
+    "7": {
+     "p": 5.29,
+     "oz": 16.0,
+     "shelf": "Kroger"
+    }
+   }
+  },
+  "best-sams-club-charcuterie-items": {
+   "picks": {
+    "1": {
+     "p": 11.57,
+     "oz": 16,
+     "per": 1
+    },
+    "7": {
+     "p": 7.84,
+     "oz": 19.6
+    }
+   }
+  },
+  "best-shoprite-charcuterie-items": {
+   "picks": {
+    "1": {
+     "p": 9.99,
+     "oz": 6.0
+    },
+    "2": {
+     "p": 16.99,
+     "oz": 12.0
+    },
+    "3": {
+     "p": 14.99,
+     "oz": 12.0
+    },
+    "4": {
+     "p": 5.99,
+     "oz": 8.0
+    },
+    "7": {
+     "p": 7.99,
+     "oz": 16,
+     "per": 1
+    },
+    "5": {
+     "p": 4.99,
+     "oz": 8
+    }
+   }
+  },
+  "best-shortbread": {
+   "typical": {
+    "store": "Walmart",
+    "lo": 0.23,
+    "mid": 0.37,
+    "hi": 0.69,
+    "n": 23
+   },
+   "picks": {
+    "2": {
+     "p": 3.99,
+     "oz": 7.75,
+     "shelf": "Trader Joe's"
+    },
+    "4": {
+     "p": 5.87,
+     "oz": 10.0,
+     "shelf": "Walmart"
+    },
+    "5": {
+     "p": 3.62,
+     "oz": 11.2,
+     "shelf": "Walmart"
+    }
+   }
+  },
+  "best-shrimp-cocktail": {
+   "typical": {
+    "store": "Walmart",
+    "lo": 0.55,
+    "mid": 0.62,
+    "hi": 0.66,
+    "n": 10
+   },
+   "picks": {
+    "3": {
+     "p": 12.97,
+     "oz": 20.0,
+     "shelf": "Walmart"
+    }
+   }
+  },
+  "best-smoked-almonds": {
+   "typical": {
+    "store": "Walmart",
+    "lo": 0.44,
+    "mid": 0.5,
+    "hi": 0.65,
+    "n": 5
+   },
+   "picks": {
+    "1": {
+     "p": 3.87,
+     "oz": 6.0,
+     "shelf": "Walmart"
+    }
+   }
+  },
+  "best-smoked-oysters": {
+   "picks": {
+    "6": {
+     "p": 13.0,
+     "oz": 3.0
+    }
+   }
+  },
+  "best-smoked-salmon": {
+   "picks": {
+    "1": {
+     "p": 1,
+     "oz": 1,
+     "each": 1
+    },
+    "2": {
+     "p": 6.47,
+     "oz": 4.0,
+     "shelf": "Walmart"
+    },
+    "6": {
+     "p": 5.49,
+     "oz": 4.0,
+     "shelf": "Trader Joe's"
+    }
+   }
+  },
+  "best-soppressata-brands": {
+   "picks": {
+    "2": {
+     "p": 6.0,
+     "oz": 2.5
+    },
+    "4": {
+     "p": 11.0,
+     "oz": 5.0
+    }
+   }
+  },
+  "best-spanish-chorizo": {
+   "typical": {
+    "note": "Walmart's Marketside dry chorizo was 92¢ to $1.19 an ounce",
+    "mid": 1.05
+   }
+  },
+  "best-sparkling-cider": {
+   "picks": {
+    "1": {
+     "p": 3.98,
+     "oz": 25.4,
+     "fl": 1,
+     "shelf": "Walmart"
+    }
+   }
+  },
+  "best-speck": {
+   "typical": {
+    "note": "Aldi's Priano Speck Italiano was $3.55 for 3 oz",
+    "mid": 1.18
+   }
+  },
+  "best-spinach-dip": {
+   "typical": {
+    "store": "Walmart",
+    "lo": 0.29,
+    "mid": 0.33,
+    "hi": 0.39,
+    "n": 6
+   },
+   "picks": {
+    "1": {
+     "p": 6.26,
+     "oz": 16.0,
+     "shelf": "Walmart"
+    },
+    "3": {
+     "p": 5.26,
+     "oz": 16.0,
+     "shelf": "Walmart"
+    }
+   }
+  },
+  "best-spiral-ham": {
+   "picks": {
+    "3": {
+     "p": 3.1,
+     "oz": 16,
+     "hi": 4.0,
+     "per": 1
+    },
+    "2": {
+     "p": 1.49,
+     "oz": 16,
+     "per": 1,
+     "shelf": "Aldi"
+    }
+   }
+  },
+  "best-stilton": {
+   "typical": {
+    "note": "Aldi's Emporium Selection Blue Stilton was $4.19 for 5.3 oz",
+    "mid": 0.79
+   },
+   "picks": {
+    "1": {
+     "p": 48.0,
+     "oz": 16,
+     "per": 1
+    },
+    "2": {
+     "p": 58.0,
+     "oz": 16,
+     "per": 1
+    },
+    "3": {
+     "p": 14.0,
+     "oz": 16,
+     "per": 1
+    },
+    "4": {
+     "p": 4.19,
+     "oz": 5.3,
+     "shelf": "Aldi"
+    },
+    "5": {
+     "p": 10.56,
+     "oz": 16.0
+    }
+   }
+  },
+  "best-store-bought-baguettes": {
+   "typical": {
+    "note": "A take-and-bake baguette was $1.95 for 9.5 oz at Aldi and $1.97 for 10 oz at Walmart",
+    "mid": 0.21
+   }
+  },
+  "best-store-bought-cheese-balls": {
+   "picks": {
+    "2": {
+     "p": 3.46,
+     "oz": 6.0
+    },
+    "3": {
+     "p": 37.99,
+     "oz": 27
+    },
+    "4": {
+     "p": 4.99,
+     "oz": 9.0
+    },
+    "5": {
+     "p": 2.49,
+     "oz": 6.0,
+     "shelf": "Aldi"
+    }
+   }
+  },
+  "best-store-bought-christmas-cookies": {
+   "picks": {
+    "8": {
+     "p": 17.0,
+     "oz": 49.4,
+     "hi": 23.0
+    },
+    "2": {
+     "p": 11.99,
+     "oz": 35.2
+    }
+   }
+  },
+  "best-store-bought-dips": {
+   "picks": {
+    "1": {
+     "p": 6.26,
+     "oz": 16.0,
+     "shelf": "Walmart"
+    },
+    "2": {
+     "p": 1.97,
+     "oz": 12.0,
+     "shelf": "Walmart"
+    },
+    "3": {
+     "p": 4.96,
+     "oz": 16.0,
+     "shelf": "Walmart"
+    },
+    "7": {
+     "p": 3.99,
+     "oz": 8.0,
+     "shelf": "Trader Joe's"
+    }
+   }
+  },
+  "best-store-bought-macarons": {
+   "picks": {
+    "1": {
+     "p": 5.99,
+     "oz": 4.2,
+     "shelf": "Trader Joe's"
+    }
+   }
+  },
+  "best-strawberry-jam": {
+   "typical": {
+    "store": "Walmart",
+    "lo": 0.15,
+    "mid": 0.22,
+    "hi": 0.5,
+    "n": 24
+   },
+   "picks": {
+    "1": {
+     "p": 6.48,
+     "oz": 13.0,
+     "shelf": "Walmart"
+    },
+    "2": {
+     "p": 5.68,
+     "oz": 16.5,
+     "shelf": "Walmart"
+    },
+    "3": {
+     "p": 3.87,
+     "oz": 17.25,
+     "shelf": "Walmart"
+    }
+   }
+  },
+  "best-string-cheese": {
+   "typical": {
+    "store": "Kroger",
+    "lo": 0.27,
+    "mid": 0.45,
+    "hi": 0.61,
+    "n": 15
+   },
+   "picks": {
+    "1": {
+     "p": 5.39,
+     "oz": 12.0,
+     "shelf": "Kroger"
+    },
+    "3": {
+     "p": 3.49,
+     "oz": 12.0,
+     "shelf": "Kroger"
+    },
+    "4": {
+     "p": 6.19,
+     "oz": 8.0,
+     "shelf": "Kroger"
+    },
+    "6": {
+     "p": 3.99,
+     "oz": 12.0,
+     "shelf": "Trader Joe's"
+    },
+    "7": {
+     "p": 5.49,
+     "oz": 12.0,
+     "shelf": "Kroger"
+    }
+   }
+  },
+  "best-summer-sausage": {
+   "typical": {
+    "store": "Kroger",
+    "lo": 0.54,
+    "mid": 0.57,
+    "hi": 0.8,
+    "n": 17
+   },
+   "picks": {
+    "2": {
+     "p": 8.5,
+     "oz": 8.0
+    },
+    "4": {
+     "p": 5.0,
+     "oz": 12.0
+    }
+   }
+  },
+  "best-sun-dried-tomatoes": {
+   "typical": {
+    "store": "Walmart",
+    "lo": 0.6,
+    "mid": 0.69,
+    "hi": 1.16,
+    "n": 11
+   },
+   "picks": {
+    "1": {
+     "p": 5.48,
+     "oz": 8.0,
+     "shelf": "Walmart"
+    }
+   }
+  },
+  "best-swiss-cheese": {
+   "typical": {
+    "store": "Walmart",
+    "lo": 0.22,
+    "mid": 0.38,
+    "hi": 0.54,
+    "n": 18
+   }
+  },
+  "best-target-charcuterie-items": {
+   "picks": {
+    "2": {
+     "p": 4.29,
+     "oz": 5.3
+    },
+    "4": {
+     "p": 5.89,
+     "oz": 9.0
+    },
+    "6": {
+     "p": 2.99,
+     "oz": 7.0
+    },
+    "8": {
+     "p": 6.99,
+     "oz": 13.0
+    }
+   }
+  },
+  "best-tinned-fish": {
+   "typical": {
+    "store": "Walmart",
+    "lo": 0.47,
+    "mid": 0.66,
+    "hi": 1.18,
+    "n": 28
+   }
+  },
+  "best-toffee": {
+   "picks": {
+    "1": {
+     "p": 32.99,
+     "oz": 16.0
+    },
+    "3": {
+     "p": 7.99,
+     "oz": 10.0
+    }
+   }
+  },
+  "best-tortilla-chips": {
+   "typical": {
+    "store": "Walmart",
+    "lo": 0.19,
+    "mid": 0.29,
+    "hi": 0.54,
+    "n": 48
+   },
+   "picks": {
+    "1": {
+     "p": 3.57,
+     "oz": 16.5,
+     "shelf": "Walmart"
+    },
+    "2": {
+     "p": 4.34,
+     "oz": 10.1,
+     "shelf": "Walmart"
+    },
+    "6": {
+     "p": 4.44,
+     "oz": 7.5,
+     "shelf": "Walmart"
+    }
+   }
+  },
+  "best-trader-joes-charcuterie-items": {
+   "picks": {
+    "1": {
+     "p": 5.99,
+     "oz": 4.0,
+     "shelf": "Trader Joe's"
+    },
+    "2": {
+     "p": 2.99,
+     "oz": 11.0,
+     "shelf": "Trader Joe's"
+    },
+    "3": {
+     "p": 5.99,
+     "oz": 6.0,
+     "shelf": "Trader Joe's"
+    },
+    "5": {
+     "p": 5.99,
+     "oz": 6.0,
+     "shelf": "Trader Joe's"
+    },
+    "7": {
+     "p": 4.29,
+     "oz": 4.0,
+     "shelf": "Trader Joe's"
+    },
+    "8": {
+     "p": 6.99,
+     "oz": 3.0,
+     "shelf": "Trader Joe's"
+    },
+    "10": {
+     "p": 3.29,
+     "oz": 5.29,
+     "shelf": "Trader Joe's"
+    },
+    "11": {
+     "p": 3.49,
+     "oz": 12.35,
+     "shelf": "Trader Joe's"
+    },
+    "12": {
+     "p": 4.29,
+     "oz": 17.5,
+     "shelf": "Trader Joe's"
+    }
+   }
+  },
+  "best-trader-joes-cheeses": {
+   "picks": {
+    "1": {
+     "p": 3.99,
+     "oz": 5.0,
+     "shelf": "Trader Joe's"
+    },
+    "3": {
+     "p": 11.99,
+     "oz": 16.0,
+     "per": 1,
+     "shelf": "Trader Joe's"
+    },
+    "8": {
+     "p": 14.99,
+     "oz": 16.0,
+     "per": 1,
+     "shelf": "Trader Joe's"
+    },
+    "9": {
+     "p": 2.99,
+     "oz": 5.0,
+     "shelf": "Trader Joe's"
+    },
+    "7": {
+     "p": 12.99,
+     "oz": 16,
+     "per": 1
+    }
+   }
+  },
+  "best-triple-creme-cheese": {
+   "picks": {
+    "5": {
+     "p": 3.24,
+     "oz": 4.0,
+     "shelf": "Walmart"
+    },
+    "6": {
+     "p": 14.99,
+     "oz": 16.0,
+     "per": 1,
+     "shelf": "Trader Joe's"
+    }
+   }
+  },
+  "best-truffle-cheese": {
+   "picks": {
+    "1": {
+     "p": 35.0,
+     "oz": 16,
+     "per": 1
+    },
+    "2": {
+     "p": 50.0,
+     "oz": 16,
+     "per": 1
+    },
+    "3": {
+     "p": 45.0,
+     "oz": 16,
+     "per": 1
+    },
+    "4": {
+     "p": 37.0,
+     "oz": 16,
+     "per": 1
+    },
+    "5": {
+     "p": 14.99,
+     "oz": 16.0,
+     "per": 1,
+     "shelf": "Trader Joe's"
+    }
+   }
+  },
+  "best-truffle-honey": {
+   "picks": {
+    "1": {
+     "p": 9.99,
+     "oz": 4.5
+    },
+    "2": {
+     "p": 29.99,
+     "oz": 2.1
+    }
+   }
+  },
+  "best-turron": {
+   "picks": {
+    "1": {
+     "p": 36.0,
+     "oz": 10.6
+    },
+    "2": {
+     "p": 17.0,
+     "oz": 4.9
+    }
+   }
+  },
+  "best-tzatziki": {
+   "typical": {
+    "note": "Aldi's Cucumber Dill Tzatziki was $3.29 for 10 oz",
+    "mid": 0.33
+   },
+   "picks": {
+    "1": {
+     "p": 5.99,
+     "oz": 12.0
+    },
+    "7": {
+     "p": 4.29,
+     "oz": 8.0,
+     "shelf": "Trader Joe's"
+    }
+   }
+  },
+  "best-vegan-cheese": {
+   "typical": {
+    "store": "Kroger",
+    "lo": 0.44,
+    "mid": 0.63,
+    "hi": 1.16,
+    "n": 17
+   },
+   "picks": {
+    "1": {
+     "p": 5.99,
+     "oz": 6.0,
+     "shelf": "Kroger"
+    },
+    "3": {
+     "p": 4.99,
+     "oz": 7.05,
+     "shelf": "Kroger"
+    },
+    "5": {
+     "p": 6.29,
+     "oz": 4.5,
+     "shelf": "Kroger"
+    }
+   }
+  },
+  "best-walmart-charcuterie-items": {
+   "picks": {
+    "3": {
+     "p": 3.24,
+     "oz": 4.0,
+     "shelf": "Walmart"
+    },
+    "5": {
+     "p": 3.87,
+     "oz": 4.0,
+     "shelf": "Walmart"
+    },
+    "9": {
+     "p": 4.47,
+     "oz": 3.0
+    }
+   }
+  },
+  "best-water-crackers": {
+   "picks": {
+    "1": {
+     "p": 4.5,
+     "oz": 4.25
+    },
+    "2": {
+     "p": 4.5,
+     "oz": 4.25
+    },
+    "4": {
+     "p": 2.7,
+     "oz": 4.4
+    },
+    "6": {
+     "p": 4.0,
+     "oz": 3.5
+    }
+   }
+  },
+  "best-wegmans-charcuterie-items": {
+   "picks": {
+    "4": {
+     "p": 11.99,
+     "oz": 16,
+     "per": 1
+    }
+   }
+  },
+  "best-whipped-feta": {
+   "picks": {
+    "1": {
+     "p": 3.99,
+     "oz": 8.0,
+     "shelf": "Trader Joe's"
+    },
+    "3": {
+     "p": 7.99,
+     "oz": 16.0
+    },
+    "4": {
+     "p": 4.97,
+     "oz": 16.0,
+     "hi": 8.99
+    },
+    "5": {
+     "p": 2.79,
+     "oz": 8.0
+    }
+   }
+  },
+  "best-whole-foods-charcuterie-items": {
+   "picks": {
+    "2": {
+     "p": 6.99,
+     "oz": 4.0
+    }
+   }
+  },
+  "costco-holiday-charcuterie": {
+   "picks": {
+    "1": {
+     "p": 25.0,
+     "oz": 26.55
+    },
+    "2": {
+     "p": 12.0,
+     "oz": 21.16
+    },
+    "3": {
+     "p": 8.49,
+     "oz": 16.0
+    },
+    "4": {
+     "p": 11.99,
+     "oz": 22.0,
+     "hi": 12.99
+    },
+    "5": {
+     "p": 11.89,
+     "oz": 15.87
+    },
+    "6": {
+     "p": 10.89,
+     "oz": 24.0,
+     "hi": 14.99
+    }
+   }
+  },
+  "trader-joes-holiday-charcuterie-items": {
+   "picks": {
+    "1": {
+     "p": 11.99,
+     "oz": 16.0,
+     "per": 1,
+     "shelf": "Trader Joe's"
+    },
+    "2": {
+     "p": 13.99,
+     "oz": 16.0,
+     "per": 1,
+     "shelf": "Trader Joe's"
+    },
+    "4": {
+     "p": 5.99,
+     "oz": 8.0,
+     "shelf": "Trader Joe's"
+    },
+    "5": {
+     "p": 6.99,
+     "oz": 7.0,
+     "shelf": "Trader Joe's"
+    },
+    "8": {
+     "p": 2.99,
+     "oz": 10.0
+    },
+    "10": {
+     "p": 3.99,
+     "oz": 8.5,
+     "shelf": "Trader Joe's"
+    }
+   }
+  },
+  "best-quince-paste": {
+   "picks": {
+    "1": {
+     "p": 7.98,
+     "oz": 10
+    }
+   }
+  }
+ },
+ "say": {
+  "aldi-holiday-charcuterie-items": {
+   "8": "$8.25",
+   "10": "$59.99"
+  },
+  "best-aldi-charcuterie-items": {
+   "7": "About $3.29",
+   "12": "About $7.69"
+  },
+  "best-bjs-charcuterie-items": {
+   "6": "About $8"
+  },
+  "best-champagne-under-30": {
+   "4": "$10.99",
+   "5": "About $20",
+   "6": "$16.99",
+   "7": "$17.99"
+  },
+  "best-cheese-domes": {
+   "2": "$54.99"
+  },
+  "best-cheese-of-the-month-clubs": {
+   "3": "From $134.99",
+   "5": "$99 a month"
+  },
+  "best-cheese-paper": {
+   "2": "$8.99"
+  },
+  "best-chocolate-gift-boxes": {
+   "4": "$34"
+  },
+  "best-cocktail-cherries": {
+   "3": "$21",
+   "4": "$19"
+  },
+  "best-costco-charcuterie-items": {
+   "2": "About $9",
+   "3": "$20–23",
+   "5": "About $11",
+   "6": "$13–14",
+   "7": "$8–9",
+   "9": "About $13",
+   "10": "About $80",
+   "12": "$12–17"
+  },
+  "best-dried-fruit-for-charcuterie": {
+   "2": "$18.95"
+  },
+  "best-eggnog": {
+   "3": "Under $6"
+  },
+  "best-fruitcake": {
+   "5": "$3.98"
+  },
+  "best-grazing-table-supplies": {
+   "4": "$29.95"
+  },
+  "best-heb-charcuterie-items": {
+   "10": "About $9.98"
+  },
+  "best-hot-cocoa-mix": {
+   "3": "$9.68",
+   "4": "$3.99"
+  },
+  "best-hy-vee-charcuterie-items": {
+   "7": "$100"
+  },
+  "best-jamon-iberico": {
+   "6": "$1,499–1,599"
+  },
+  "best-kroger-charcuterie-items": {
+   "11": "About $15.49"
+  },
+  "best-lidl-charcuterie-items": {
+   "5": "About $2"
+  },
+  "best-marinated-artichoke-hearts": {
+   "2": "$5.29"
+  },
+  "best-mixed-nuts": {
+   "5": "Under $6"
+  },
+  "best-panettone": {
+   "1": "$90–105",
+   "2": "Under $30",
+   "3": "About $21",
+   "6": "$34",
+   "7": "$55",
+   "8": "$58"
+  },
+  "best-peppermint-bark": {
+   "4": "$12.99"
+  },
+  "best-port-wine": {
+   "5": "$29.99–30.99"
+  },
+  "best-prosecco": {
+   "6": "Under $20"
+  },
+  "best-red-wine-under-20": {
+   "5": "Under $20",
+   "6": "Under $20"
+  },
+  "best-rose-under-20": {
+   "7": "Under $15",
+   "8": "Under $15"
+  },
+  "best-sams-club-charcuterie-items": {
+   "3": "About $29.14",
+   "4": "About $5.98",
+   "5": "About $11.88",
+   "8": "About $12.48",
+   "9": "About $11.94",
+   "10": "About $9.50"
+  },
+  "best-slow-cookers-for-dips": {
+   "6": "About $15 for two"
+  },
+  "best-spiral-ham": {
+   "6": "$54"
+  },
+  "best-store-bought-cheese-balls": {
+   "6": "$4.49–5.99",
+   "7": "$5.98"
+  },
+  "best-store-bought-christmas-cookies": {
+   "4": "$2.99",
+   "6": "$3.97"
+  },
+  "best-target-charcuterie-items": {
+   "5": "About $6.99",
+   "7": "About $5.29"
+  },
+  "best-tinned-fish": {
+   "7": "Under $3"
+  },
+  "best-walmart-charcuterie-items": {
+   "1": "About $7.96",
+   "4": "About $5.48",
+   "6": "About $3.58",
+   "7": "About $4.94",
+   "8": "About $4.96",
+   "10": "About $4.24"
+  },
+  "best-wine-decanters": {
+   "6": "$35–45"
+  },
+  "best-wine-for-charcuterie-board": {
+   "2": "$13.99",
+   "7": "$14.99",
+   "8": "$22–27"
+  },
+  "costco-holiday-charcuterie": {
+   "7": "$39.99"
+  },
+  "trader-joes-holiday-charcuterie-items": {
+   "6": "$3.99",
+   "7": "$3.99",
+   "3": "$4.99"
+  }
+ }
+}
