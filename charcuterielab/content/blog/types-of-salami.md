@@ -120,7 +120,7 @@ Match the rest of the board to the salami's country. Chorizo and fuet with Manch
 
 A whole dry salami is shelf-stable in the fridge. The [University of Minnesota Extension](https://extension.umn.edu/preserving-and-preparing/storage-times-food-refrigerator-and-freezer) puts hard or dry sausage at indefinitely unopened in the refrigerator, 3 weeks once opened, and 1-2 months in the freezer.
 
-Salami sliced for you at the deli counter counts as deli meat: use it within 3-5 days.
+Salami sliced for you at the deli counter counts as deli meat: use it within 3-5 days. If you buy whole ones often, [a home meat slicer](/blog/best-meat-slicer/) lets you cut only what you need.
 
 :::html
 <h2 id="faq">Common questions</h2>

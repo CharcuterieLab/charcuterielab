@@ -97,6 +97,8 @@ The best prosciutto of all is Prosciutto di Parma or San Daniele sliced to order
 :::
 
 **More:** [Prosciutto: pairings and serving tips](/ingredients/prosciutto-di-parma/) · [Best bresaola](/blog/best-bresaola/) · [Best breadsticks for wrapping](/blog/best-breadsticks/) · [All buying guides](/blog/best-charcuterie-brands/)
+Thinking of slicing it yourself? Most home machines tear prosciutto, so buy it sliced and save [a home meat slicer](/blog/best-meat-slicer/) for salami and ham.
+
 Serving guests who don't eat pork? See [bresaola vs. prosciutto](/blog/bresaola-vs-prosciutto/) for the beef alternative.
 
 

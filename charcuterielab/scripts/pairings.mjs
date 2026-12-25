@@ -1814,6 +1814,7 @@ function mcPage(h, idx, script) {
     ${table}
     <div class="mc-panel" id="mc-panel" aria-live="polite" hidden></div>
     <p class="bl-note">Tap any square for the reason and the exact pairs from our ingredient guides. The ratings are our judgment; see <a href="/pairings/how-pairing-works/#basis">how we label pairings</a>. Rows are families of cured meat; columns are families of cheese.</p>
+    <p class="bl-note">Slicing whole salami or blocks of cheese for a board? See <a href="/blog/best-meat-slicer/">the best meat slicers for home</a> and <a href="/blog/best-cheese-slicers/">the best cheese slicers</a>.</p>
 
     <section class="bl-section" aria-labelledby="mc-quick-h">
       <h2 id="mc-quick-h">The classic pairings at a glance</h2>

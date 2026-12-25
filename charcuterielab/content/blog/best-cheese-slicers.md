@@ -13,17 +13,17 @@ tags: "["best cheese slicer", "cheese plane", "wire cheese slicer", "cheese slic
 
 # The Best Cheese Slicers and Cheese Planes
 
-> **Quick Answer:** Best cheese plane: **Wüsthof Gourmet 4¾-inch** (America's Test Kitchen's winner, about $20). Cheapest good plane: **Fox Run** (about $7). Best board slicer: **Westmark Multipurpose**. Best handheld wire: **Westmark Heavy Duty** or **OXO with replaceable wires**. Prettiest: **Prodyne beechwood** or **Fox Run marble**.
+> **Quick Answer:** Best cheese plane: **Wüsthof Gourmet 4¾-inch** (America's Test Kitchen's winner, about $35 to $45). Cheapest good plane: **Fox Run** (about $7). Best board slicer: **Westmark Multipurpose**. Best handheld wire: **Westmark Heavy Duty** or **OXO with replaceable wires**. Prettiest: **Prodyne beechwood** or **Fox Run marble**.
 
 :::html
-<div class="sk-top"><p class="sk-top-label">Our top picks</p><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best cheese plane</p><a class="sk-top-name" href="#pick-1">Wüsthof Gourmet 4¾-inch Cheese Plane</a><p class="sk-top-line">ATK&#x27;s winner: perfect 0.08-inch slices</p></div><div class="sk-top-buy"><span class="sk-price">About $20</span><a class="button sk-buy-sm" href="https://www.amazon.com/dp/B08XK14FNK" target="_blank" rel="noopener">Check price on Amazon</a></div></div><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best budget plane</p><a class="sk-top-name" href="#pick-2">Fox Run Cheese Plane</a><p class="sk-top-line">ATK recommended; about $7</p></div><div class="sk-top-buy"><span class="sk-price">About $7</span><a class="button sk-buy-sm" href="https://www.amazon.com/dp/B003C5M4LS" target="_blank" rel="noopener">Check price on Amazon</a></div></div><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best board slicer</p><a class="sk-top-name" href="#pick-3">Westmark Multipurpose Cheese and Food Slicer</a><p class="sk-top-line">Bob Vila and BestReviews&#x27; best overall</p></div><div class="sk-top-buy"><span class="sk-price">Price varies</span><a class="button sk-buy-sm" href="https://www.amazon.com/dp/B004W7GRG8" target="_blank" rel="noopener">Check price on Amazon</a></div></div><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best handheld wire</p><a class="sk-top-name" href="#pick-4">Westmark Heavy Duty Wire Cheese Slicer</a><p class="sk-top-line">Bob Vila&#x27;s best value</p></div><div class="sk-top-buy"><span class="sk-price">Price varies</span><a class="button sk-buy-sm" href="https://www.amazon.com/dp/B000VJ81QK" target="_blank" rel="noopener">Check price on Amazon</a></div></div></div>
-<nav class="sk-jump" aria-label="On this page"><a href="#picks">All 8 picks</a><a href="#how-to-choose">Buying tips</a><a href="#cheese-slicer-questions">FAQ</a></nav>
+<div class="sk-top"><p class="sk-top-label">Our top picks</p><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best cheese plane</p><a class="sk-top-name" href="#pick-1">Wüsthof Gourmet 4¾-inch Cheese Plane</a><p class="sk-top-line">ATK&#x27;s winner: perfect 0.08-inch slices</p></div><div class="sk-top-buy"><span class="sk-price">About $35–45</span><a class="button sk-buy-sm" href="https://www.amazon.com/dp/B08XK14FNK" target="_blank" rel="noopener">Check price on Amazon</a></div></div><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best budget plane</p><a class="sk-top-name" href="#pick-2">Fox Run Cheese Plane</a><p class="sk-top-line">ATK recommended; about $7</p></div><div class="sk-top-buy"><span class="sk-price">About $7</span><a class="button sk-buy-sm" href="https://www.amazon.com/dp/B003C5M4LS" target="_blank" rel="noopener">Check price on Amazon</a></div></div><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best board slicer</p><a class="sk-top-name" href="#pick-3">Westmark Multipurpose Cheese and Food Slicer</a><p class="sk-top-line">Bob Vila and BestReviews&#x27; best overall</p></div><div class="sk-top-buy"><span class="sk-price">Price varies</span><a class="button sk-buy-sm" href="https://www.amazon.com/dp/B004W7GRG8" target="_blank" rel="noopener">Check price on Amazon</a></div></div><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best handheld wire</p><a class="sk-top-name" href="#pick-4">Westmark Heavy Duty Wire Cheese Slicer</a><p class="sk-top-line">Bob Vila&#x27;s best value</p></div><div class="sk-top-buy"><span class="sk-price">Price varies</span><a class="button sk-buy-sm" href="https://www.amazon.com/dp/B000VJ81QK" target="_blank" rel="noopener">Check price on Amazon</a></div></div></div>
+<nav class="sk-jump" aria-label="On this page"><a href="#picks">All 9 picks</a><a href="#how-to-choose">Buying tips</a><a href="#cheese-slicer-questions">FAQ</a></nav>
 :::
 
 A knife can slice cheese, but a plane or wire makes thin, even slices fast and keeps a board looking neat. Planes are for firm cheeses like cheddar, Gouda and Manchego; wires cut through softer, stickier cheeses like Havarti and Muenster without tearing. America's Test Kitchen tested nine planes on cheddar and Manchego, and Bob Vila and BestReviews compared wire and board slicers.
 
 :::html
-<h2 id="picks">All 8 picks</h2>
+<h2 id="picks">All 9 picks</h2>
 <p class="sk-lede">Planes first, then wire and board slicers. Checked December 2, 2026.</p>
 <div class="sk-cards">
 <article class="sk-card" id="pick-1">
@@ -89,6 +89,14 @@ A knife can slice cheese, but a plane or wire makes thin, even slices fast and k
 <p class="sk-mind"><strong>Watch out:</strong> Not for Brie or Camembert.</p>
 <div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B074PY3X5V" target="_blank" rel="noopener">Check price on Amazon</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p><a href="https://www.bobvila.com/articles/best-cheese-slicer/" target="_blank" rel="noopener">Bob Vila: the best cheese slicers</a>.</p></details>
+</article>
+<article class="sk-card" id="pick-9">
+<div class="sk-card-head"><span class="sk-num" aria-hidden="true">9</span><div><p class="sk-pill">Best grip</p><h3>OXO Good Grips Cheese Plane</h3></div></div>
+<dl class="sk-facts"><div><dt>Price</dt><dd>About $15</dd></div><div><dt>What it is</dt><dd>1 cheese plane</dd></div><div><dt>Tested</dt><dd>ATK recommended</dd></div></dl>
+<p class="sk-why"><strong>Why it's here:</strong> Nearly as good as the Wüsthof in America&#x27;s Test Kitchen&#x27;s test for less, with a nonstick head and a soft, grippy handle. It&#x27;s the plane to buy if you just want neat slices for sandwiches and boards.</p>
+<p class="sk-mind"><strong>Watch out:</strong> Cheese edges stuck and broke a little more often than with the Wüsthof.</p>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B079DD92CQ" target="_blank" rel="noopener">Check price on Amazon</a></div>
+<details class="sk-more"><summary>Why we picked it (sources)</summary><p>Recommended in the same America&#x27;s Test Kitchen test, performing nearly as well as the winner (<a href="https://www.americastestkitchen.com/cooksillustrated/articles/525-testing-cheese-planes" target="_blank" rel="noopener">America&#x27;s Test Kitchen</a>).</p></details>
 </article>
 </div>
 :::

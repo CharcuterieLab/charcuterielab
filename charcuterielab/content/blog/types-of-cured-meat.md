@@ -329,6 +329,7 @@ c.classList.add('js');run();})();
 
 - **How much to buy:** about 2 ounces of meat per person with a meal, 3 to 4 ounces when the board is the meal. Here's [how much charcuterie per person](/blog/how-much-charcuterie-per-person/).
 - **Serving:** take whole-muscle meats and salami out of the fridge about 20 minutes early so the fat softens and the flavor opens up. Fold, don't stack, so slices don't stick.
+- **Slicing your own:** a whole salami keeps longer than sliced and usually costs less per pound. Here's [the best meat slicer for home](/blog/best-meat-slicer/) if you do it often.
 - **Shaping:** try a [salami rose](/blog/how-to-make-a-salami-rose/), a [salami river](/blog/salami-river/) or a [prosciutto rose](/blog/prosciutto-rose/).
 - **Why it lasts:** salt, drying and acidity keep bacteria from growing. Here's [why cured meat doesn't spoil](/blog/why-cured-meat-doesnt-spoil/).
 

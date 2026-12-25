@@ -128,6 +128,8 @@ You want at least one of each: neither stands in for the other.
 
 Split the total roughly evenly across your meats. More of any one meat doesn't help; the variety is the point.
 
+Buying whole salami to save money? See [the best meat slicers for home](/blog/best-meat-slicer/).
+
 *More board-building guides: [charcuterielab.com](https://charcuterielab.com)*  
 *Subscribe to the Charcuterie Lab Report: [charcuterie-lab-report.beehiiv.com](https://charcuterie-lab-report.beehiiv.com)*
 

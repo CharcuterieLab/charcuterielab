@@ -73,6 +73,7 @@ Need a different number? The [Party Planner](/party-planner/) works out meat, ch
 <li><strong>Ask for the right thickness.</strong> "Thin" (about the thickness for a sandwich) folds and rolls best. "Shaved" falls apart on a tray. Salami and pepperoni should be thin.</li>
 <li><strong>Ask them to lay paper between the slices.</strong> Most delis will. The slices peel apart without tearing, and you save 10 minutes.</li>
 <li><strong>Buy cheese in blocks, not slices,</strong> if you'll cut cubes or sticks. Blocks are often cheaper per pound, and cubes stay fresher than pre-sliced cheese. Our guide to <a href="/blog/how-to-cut-cheese-charcuterie-board/">cutting cheese for a board</a> shows each shape.</li>
+<li><strong>Make trays often?</strong> Slicing whole ham, turkey and salami yourself usually costs less per pound. See <a href="/blog/best-meat-slicer/">the best meat slicers for home</a>.</li>
 <li><strong>Buy 1 or 2 days ahead,</strong> not a week. Sliced deli meat is best eaten within 3 to 5 days of opening (<a href="https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts" target="_blank" rel="noopener">FoodSafety.gov</a>).</li>
 <li><strong>December or graduation season?</strong> Deli counters get very busy. Call ahead with a big order, or shop on a weekday morning.</li>
 </ul>

@@ -19,7 +19,7 @@ const T = {
   boardLarge: ["Picnic Time Artisan 24-inch Acacia Board", "Room for 12 to 15 guests, and light for its size.", "B06XRDD218", ["/blog/amazon-charcuterie-board-sets-reviewed/", "How it compares"]],
   boardStation: ["Picnic Time Artisan 24-inch Acacia Board", "Get one per station so every board holds the full spread.", "B06XRDD218", ["/blog/amazon-charcuterie-board-sets-reviewed/", "How it compares"]],
   knives: ["Boska Copenhagen Cheese Knife Set", "Three knives that cover soft, semi-hard and hard cheese.", "B07B5Q337D", ["/blog/best-cheese-knife-sets/", "All knife picks"]],
-  plane: ["Wüsthof Gourmet Cheese Plane", "Thin, even slices of Gouda, Jarlsberg and Gruyère.", "B08XK14FNK", ["/blog/best-cheese-knife-sets/", "All knife picks"]],
+  plane: ["Wüsthof Gourmet Cheese Plane", "Thin, even slices of Gouda, Jarlsberg and Gruyère.", "B08XK14FNK", ["/blog/best-cheese-slicers/", "All slicers and planes"]],
   ramekins: ["DOWAN 4 oz Ramekins, set of 6", "Small bowls for honey, jam, mustard and olives.", "B081N5DSF4"],
   markers: ["Juvale Slate Cheese Labels", "Chalk labels so guests know what they're eating.", "B0922F73N1"],
   picks: ["Bamboo Knot Cocktail Picks, 200", "For olives, cubes and skewers; no sticky fingers.", "B08QCDZVCX"],
