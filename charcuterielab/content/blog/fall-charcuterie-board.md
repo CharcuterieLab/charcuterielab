@@ -36,6 +36,8 @@ The fall flavor framework has four pillars: **aged complexity, dried fruit sweet
 
 ## The Core Fall Ingredients
 
+For every month, see the [what's in season chart](/blog/whats-in-season/).
+
 **Cheeses:**
 
 - **Aged Gouda (12–24 months):** the anchor cheese. Its caramel and butterscotch notes come from the same browning that makes apples caramelize, so it tastes like apple butter and hard cider. That one flavor ties the whole board together.

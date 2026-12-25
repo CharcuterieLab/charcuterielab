@@ -98,6 +98,8 @@ Working with even less? The [$15 charcuterie board for four](/boards/15-dollar-c
 
 ## Related Reading
 
+- [Charcuterie Swap Chart: Can't Find It? Use This](/blog/charcuterie-substitutions/)
+- [What's in Season: Fruit, Vegetable and Cheese Chart](/blog/whats-in-season/)
 - [Charcuterie Boards by Price: $15 to $250](/boards/by-price/)
 - [The Best Aldi Charcuterie Board Items, Ranked](/blog/best-aldi-charcuterie-items/)
 - [The Best Walmart Charcuterie Board Items, Ranked](/blog/best-walmart-charcuterie-items/)

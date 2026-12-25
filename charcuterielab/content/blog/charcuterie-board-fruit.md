@@ -74,6 +74,8 @@ Full pairing guides for two of the best board fruits: [what goes with pears](/pa
 
 ## Related Reading
 
+- [Charcuterie Swap Chart: Can't Find It? Use This](/blog/charcuterie-substitutions/)
+- [What's in Season: Fruit, Vegetable and Cheese Chart](/blog/whats-in-season/)
 - [Fig Jam on a Charcuterie Board](https://charcuterielab.com/fig-jam-charcuterie-board/)
 - [How Salt and Sweet Work Together on a Charcuterie Board](https://charcuterielab.com/salt-sweet-principle/)
 - [How to Build a Charcuterie Board: The Sequence That Works](https://charcuterielab.com/blog/build-sequence/)

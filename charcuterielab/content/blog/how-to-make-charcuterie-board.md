@@ -14,6 +14,8 @@ faq: "[{"question": "How do you start building a charcuterie board?", "answer": 
 
 > **Quick Answer:** Plan **2 oz each of meat and cheese per person** and take the cheese out early. Build in order: **cheese spread out, meat folded between, fruit and spreads in the gaps, crackers last**.
 
+New to boards? Follow [Start Here: your first board in 5 lessons](/blog/start-here/).
+
 ## Step 1: Choose Your Board Size and Surface
 
 The physical surface determines how much food you need and how the layout works.

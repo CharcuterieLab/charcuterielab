@@ -334,6 +334,7 @@ c.classList.add('js');run();})();
 
 ## Related Reading
 
+- [Charcuterie Glossary: Cheese and Meat Terms](/blog/charcuterie-glossary/)
 - [The Best Meats for a Charcuterie Board](/blog/best-meats-charcuterie-board/)
 - [Types of Salami](/blog/types-of-salami/)
 - [Types of Cheese: 100 Cheeses Explained](/blog/types-of-cheese/)

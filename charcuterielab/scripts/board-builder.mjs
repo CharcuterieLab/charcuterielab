@@ -209,6 +209,10 @@ function builderFaq(itemCount) {
       "Yes. The finished list has a print button, and it prints clean for the store or saves as a PDF."
     ],
     [
+      "Can I plan a board around food I already have?",
+      "Yes. Tap \"I already have some\" at the top, pick what is in your kitchen, and the builder suggests what goes with it. Your list then splits into what to buy and what you have at home, with the amount you need of each."
+    ],
+    [
       "Can I save a board and come back to it?",
       "Yes. Your board stays in your browser as you build, and every board gets its own link you can bookmark or send to whoever is doing the shopping."
     ],
@@ -274,7 +278,7 @@ ${breadcrumbSchema([["Home", "/"], ["Board Builder", "/board-builder/"]])}`,
     <div class="bb-wrap">
       <h2 id="bb-how-title">How the charcuterie board builder works</h2>
       <ol class="bb-steps">
-        <li><strong>Start with one thing you like.</strong> A cheese, a cured meat, a jam, whatever you already know you want. You do not need a plan before you begin.</li>
+        <li><strong>Start with one thing you like.</strong> A cheese, a cured meat, a jam, whatever you already know you want. Or tap <strong>I already have some</strong> and start with what is in your kitchen.</li>
         <li><strong>Take the suggestions, or ignore them.</strong> Each time you add something, the builder re-ranks all ${itemCount} ingredients against what is already on your board and tells you why each one works.</li>
         <li><strong>Filter for the table you actually have.</strong> Gluten-free, nut-free, dairy-free, vegetarian and vegan filters hide anything that does not fit.</li>
         <li><strong>Set your guest count and get the list.</strong> Amounts for 1 to 200 people, sorted by store aisle, with prep steps and a layout plan for the board.</li>

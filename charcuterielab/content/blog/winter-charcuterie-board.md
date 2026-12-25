@@ -91,6 +91,7 @@ Winter charcuterie is about giving the season's best ingredients room to do what
 
 ## Related Reading
 
+- [What's in Season: Fruit, Vegetable and Cheese Chart](/blog/whats-in-season/)
 - [Fall Charcuterie Board](https://charcuterielab.com/blog/fall-charcuterie-board/)
 - [Christmas Charcuterie Board](https://charcuterielab.com/christmas-charcuterie-board/)
 - [Blue Cheese on a Charcuterie Board](https://charcuterielab.com/blue-cheese-charcuterie-board/)

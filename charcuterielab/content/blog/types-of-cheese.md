@@ -335,6 +335,7 @@ Want a slower climb? Our [12 cheeses from mild to strong](/blog/cheeses-from-mil
 
 ## Related Reading
 
+- [Charcuterie Glossary: Cheese and Meat Terms](/blog/charcuterie-glossary/)
 - [The Best Cheese for a Charcuterie Board](/blog/best-cheese-charcuterie-board/)
 - [12 Cheeses from Mild to Strong](/blog/cheeses-from-mild-to-strong/)
 - [Types of Cured Meat: 100 Kinds Explained](/blog/types-of-cured-meat/)

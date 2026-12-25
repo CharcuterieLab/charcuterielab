@@ -56,6 +56,7 @@ In December 2020, USDA's Food Safety and Inspection Service told the petitioners
 
 ## Related Reading
 
+- [Charcuterie Glossary: Cheese and Meat Terms](/blog/charcuterie-glossary/)
 - [The Best Salami Brands](/blog/best-salami-brands/)
 - [The Best Pepperoni Brands](/blog/best-pepperoni-brands/)
 - [Is Charcuterie Unhealthy?](/blog/charcuterie-unhealthy/)

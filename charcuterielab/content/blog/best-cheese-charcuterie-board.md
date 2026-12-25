@@ -142,6 +142,7 @@ Not sure what goes with the cheese you bought? Look it up in the [Pairing Finder
 
 ## Related Reading
 
+- [Charcuterie Swap Chart: Can't Find It? Use This](/blog/charcuterie-substitutions/)
 - [Types of Cheese: 100 Cheeses Explained, With a Chart](/blog/types-of-cheese/)
 - [Charcuterie Board Ideas: 170+ Boards for Every Occasion](/blog/charcuterie-board-ideas/)
 - [Party Planner: Exact Amounts for 4 to 200 Guests](/party-planner/)

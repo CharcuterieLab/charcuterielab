@@ -107,6 +107,8 @@ Going sweet? See [the dessert board](/blog/dessert-board/). Adding cheese? Here'
 | **Fall** | Apples, pears, grapes, figs, pomegranate, persimmon |
 | **Winter** | Mandarins, blood oranges, grapefruit, kiwi, pomegranate |
 
+Want it month by month? See the full [what's in season chart](/blog/whats-in-season/) for fruit, vegetables and cheese.
+
 ## What to cut ahead
 
 :::html

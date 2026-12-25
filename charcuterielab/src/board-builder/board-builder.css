@@ -1928,3 +1928,122 @@
 .bb-pin-out .bb-fine {
   margin-top: 10px;
 }
+
+/* ---- 24 Dec 2026: "I already have these" ---- */
+
+.bb-have {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 18px;
+  margin: 0;
+  padding: 16px 18px;
+  border: 1px solid var(--bb-line);
+  border-left: 5px solid #5a6b3c;
+  border-radius: 12px;
+  background: var(--bb-card);
+}
+
+.bb-have + .bb-board {
+  margin-top: 0;
+}
+
+.bb-have.is-open {
+  display: block;
+}
+
+.bb-have .bb-have-title {
+  margin: 0 0 4px;
+  color: var(--ink, #17130e);
+  font: 700 20px/1.25 var(--serif, Georgia, serif);
+}
+
+.bb-have p {
+  margin: 0;
+  color: var(--muted, #5e5547);
+  font-size: 15px;
+  line-height: 1.45;
+}
+
+.bb-have > .bb-btn {
+  flex: 0 0 auto;
+}
+
+.bb-have .bb-label {
+  display: block;
+  margin: 10px 0 6px;
+}
+
+.bb-have .bb-input {
+  width: 100%;
+  margin-bottom: 12px;
+}
+
+.bb-have .bb-have-hint {
+  margin: 0 0 8px;
+  font-size: 14px;
+}
+
+.bb-have .bb-chip.is-on {
+  border-color: #5a6b3c;
+  background: #5a6b3c;
+}
+
+.bb-have-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 16px 0 10px;
+  font-weight: 700;
+}
+
+.bb-have-tag {
+  flex: 0 0 auto;
+  min-height: 30px;
+  padding: 0 10px;
+  border: 1px solid rgba(90, 107, 60, 0.45);
+  border-radius: 999px;
+  color: #4b5a31;
+  background: #fff;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.bb-have-tag.is-on {
+  color: #fff;
+  background: #5a6b3c;
+}
+
+.bb-gap {
+  margin-top: 10px;
+}
+
+.bb-gap-cat {
+  display: block;
+  margin-bottom: 5px;
+  color: var(--ink, #2a1d14);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.bb-gap .bb-quick {
+  align-items: center;
+}
+
+.bb-shop-group.is-home h4 {
+  color: #4b5a31;
+}
+
+@media (max-width: 560px) {
+  .bb-have:not(.is-open) {
+    display: block;
+  }
+
+  .bb-have > .bb-btn {
+    width: 100%;
+    margin-top: 12px;
+  }
+}

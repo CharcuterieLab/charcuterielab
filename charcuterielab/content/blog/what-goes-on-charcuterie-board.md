@@ -33,7 +33,7 @@ Cheese is the anchor of a charcuterie board. Most boards include 2–4 varieties
 
 The standard quantity: 2 oz of cheese per person when a meal follows, 3 oz when the board is the party food, 4 oz when it's dinner.
 
-Not sure which cheese is which? [Types of cheese](/blog/types-of-cheese/) explains 100 of them, with a chart.
+Not sure which cheese is which? [Types of cheese](/blog/types-of-cheese/) explains 100 of them, with a chart. Store out of something? Use the [swap chart](/blog/charcuterie-substitutions/).
 
 ---
 

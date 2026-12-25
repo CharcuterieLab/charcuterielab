@@ -1,0 +1,120 @@
+/* Start here, glossary, swap chart and season chart (24 Dec 2026) */
+.gl-link { text-decoration: underline dotted; text-underline-offset: 3px; }
+
+/* Start here */
+.post-body .st-path { display: grid; grid-template-columns: repeat(5, 1fr); gap: 8px; margin: 6px 0 30px; padding: 0; border: 0; background: none; box-shadow: none; list-style: none; counter-reset: st; }
+.post-body .st-path li { margin: 0; padding: 0; counter-increment: st; }
+.post-body .st-path li::before { content: none; }
+.post-body .st-path li::marker { content: ""; }
+.post-body .st-path a { display: block; height: 100%; padding: 12px 10px; border: 1px solid rgba(169, 87, 43, 0.2); border-radius: 12px; background: #fff; color: var(--ink); font: 700 15px/1.25 var(--sans); text-align: center; text-decoration: none; }
+.post-body .st-path a::before { content: counter(st); display: grid; place-items: center; width: 28px; height: 28px; margin: 0 auto 6px; border-radius: 50%; background: var(--green); color: #fff; }
+.post-body .st-lesson { margin: 0 0 34px; padding: 22px 24px; border: 1px solid rgba(169, 87, 43, 0.16); border-radius: 16px; background: #fffdf8; }
+.post-body .st-lesson h2 { margin: 0 0 10px; padding: 0; border: 0; scroll-margin-top: 100px; }
+.post-body .st-n { display: flex; align-items: center; gap: 9px; margin: 0 0 8px; color: var(--green-deep); font: 700 14px/1.2 var(--sans); }
+.post-body .st-n span { display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; background: var(--green); color: #fff; }
+.post-body .st-do { margin: 0 0 14px; padding: 10px 14px; border-radius: 10px; background: #f6ede0; }
+.post-body .st-more { margin: 14px 0 0; font-size: 16px; }
+.post-body .st-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: 0 0 14px; }
+.post-body .st-cards > div { padding: 12px 14px; border: 1px solid rgba(169, 87, 43, 0.16); border-radius: 12px; background: #fff; font: 15px/1.4 var(--sans); }
+.post-body .st-cards b { display: block; margin-bottom: 3px; color: var(--green-deep); font: 700 20px/1.2 var(--serif); }
+.post-body .st-build { margin: 16px 0 0; padding: 16px 18px; border-radius: 12px; background: #eef0e6; }
+.post-body .st-build p { margin: 0 0 10px; }
+.post-body .st-build .button { margin: 0 6px 6px 0; }
+.home-start { margin: 10px 0 0; font: 700 16px/1.4 var(--sans); }
+.home-start a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+
+/* Shared simple tables */
+.post-body .st-table, .post-body .sw-table, .post-body .sz-months { width: 100%; margin: 0; border-collapse: collapse; font: 15px/1.4 var(--sans); }
+.post-body .st-table th, .post-body .sw-table th, .post-body .sz-months th { position: static; padding: 10px 12px; text-align: left; text-transform: none; letter-spacing: 0; vertical-align: top; }
+.post-body .st-table td, .post-body .sw-table td, .post-body .sz-months td { padding: 10px 12px; vertical-align: top; }
+.post-body .st-table tbody th, .post-body .sw-table tbody th, .post-body .sz-months tbody th { background: none; color: var(--ink); font-size: 15px; font-weight: 700; }
+.post-body .st-table tbody tr, .post-body .sw-table tbody tr, .post-body .sz-months tbody tr { border-top: 1px solid rgba(169, 87, 43, 0.12); }
+
+/* Swap chart */
+.post-body .sw-tools label, .post-body .gl-tools label { display: block; margin: 0 0 5px; font: 700 16px/1.3 var(--sans); }
+.post-body .sw-tools input, .post-body .gl-tools input { width: 100%; max-width: 26rem; margin: 0 0 12px; padding: 11px 14px; border: 1px solid rgba(169, 87, 43, 0.4); border-radius: 10px; background: #fff; font: 17px/1.3 var(--sans); }
+.post-body .sw-tools .tc-count { margin: 6px 0 10px; }
+.post-body .sw-table tr[hidden] { display: none; }
+.post-body .sw-table tbody .sw-cat th { padding: 12px; background: #f6ede0; color: var(--green-deep); font: 700 17px/1.2 var(--serif); }
+.post-body .sw-table th[scope="row"] { width: 27%; }
+.post-body .sw-table td:nth-child(2) { width: 36%; }
+.sw-more { white-space: nowrap; }
+
+/* Glossary */
+.post-body .gl-tools { margin: 0 0 20px; padding: 18px; border-radius: 14px; background: #f6ede0; }
+.post-body .gl-tools .tc-count { margin: 0 0 10px; }
+.post-body .gl-az summary { cursor: pointer; font: 700 15px/1.3 var(--sans); }
+.post-body .gl-az div { display: flex; flex-wrap: wrap; gap: 6px 14px; margin-top: 10px; font: 15px/1.5 var(--sans); }
+.post-body .gl-list { margin: 0 0 30px; }
+.post-body .gl-list[hidden], .post-body .gl-item[hidden] { display: none; }
+.post-body .gl-item { display: grid; grid-template-columns: 180px 1fr; gap: 4px 20px; padding: 13px 10px; border-top: 1px solid rgba(169, 87, 43, 0.15); scroll-margin-top: 100px; }
+.post-body .gl-item:target { background: #fbf0d8; }
+.post-body .gl-item dt { margin: 0; color: var(--ink); font: 700 18px/1.3 var(--serif); }
+.post-body .gl-item dd { margin: 0; font-size: 16.5px; line-height: 1.5; }
+.post-body .gl-ex { display: block; margin-top: 4px; color: var(--muted); font: 15px/1.45 var(--sans); }
+.post-body .gl-more { display: inline-block; margin-top: 4px; font: 700 14.5px/1.4 var(--sans); }
+
+/* Season chart */
+.post-body .sz-now { margin: 0 0 22px; padding: 18px 20px; border-radius: 14px; border-left: 5px solid #5a6b3c; background: #eef0e6; }
+.post-body .sz-now[hidden] { display: none; }
+.post-body .sz-now h2 { margin: 0 0 10px; padding: 0; border: 0; font-size: 24px; }
+.post-body .sz-now dl { margin: 0; }
+.post-body .sz-now dl > div { display: flex; gap: 12px; margin: 0 0 5px; font: 16px/1.45 var(--sans); }
+.post-body .sz-now dt { flex: 0 0 90px; font-weight: 700; }
+.post-body .sz-now dd { margin: 0; }
+.post-body .sz-key { display: flex; flex-wrap: wrap; gap: 6px 18px; font: 15px/1.4 var(--sans); }
+.post-body .sz-key span { display: inline-flex; align-items: center; gap: 7px; }
+.post-body .sz-key i { display: inline-block; width: 20px; height: 20px; border-radius: 5px; }
+.post-body .sz-wrap { margin: 0 0 20px; overflow-x: auto; border: 1px solid rgba(169, 87, 43, 0.14); border-radius: 12px; background: #fff; }
+.post-body .sz-table { width: 100%; margin: 0; border-collapse: separate; border-spacing: 0; table-layout: fixed; font: 15px/1.35 var(--sans); }
+.post-body .sz-table thead th { position: static; padding: 9px 0; text-align: center; font-size: 14px; letter-spacing: 0; }
+.post-body .sz-table thead th:first-child { width: 42%; padding-left: 12px; text-align: left; text-transform: none; }
+.post-body .sz-table abbr { text-decoration: none; }
+.post-body .sz-table tbody th { padding: 8px 12px; border-top: 1px solid rgba(169, 87, 43, 0.1); background: #fff; color: var(--ink); font-size: 15px; font-weight: 700; text-align: left; text-transform: none; letter-spacing: 0; }
+.post-body .sz-note { display: block; color: var(--muted); font-size: 13.5px; font-weight: 400; line-height: 1.35; }
+.post-body .sz-table td.sz { position: relative; min-width: 0; width: auto; padding: 0; border-top: 1px solid rgba(169, 87, 43, 0.1); border-left: 2px solid #fff; }
+.post-body .sz-p, .post-body .sz-table td.sz-p { background: #5a6b3c; }
+.post-body .sz-g, .post-body .sz-table td.sz-g { background: #cfd6b8; }
+.post-body .sz-n, .post-body .sz-table td.sz-n { background: #f7f2e7; }
+.post-body .sz-key .sz-n { border: 1px solid rgba(169, 87, 43, 0.25); }
+.post-body .sz-table thead th.is-now { background: var(--green); color: #fff; }
+.post-body .sz-table td.is-now { box-shadow: inset 2px 0 0 var(--green), inset -2px 0 0 var(--green); }
+.post-body .sz-months tr.is-now { background: #eef0e6; }
+
+@media (max-width: 640px) {
+  .post-body .st-path { grid-template-columns: 1fr; gap: 6px; }
+  .post-body .st-path a { display: flex; align-items: center; gap: 10px; padding: 9px 12px; text-align: left; }
+  .post-body .st-path a::before { margin: 0; }
+  .post-body .st-lesson { padding: 18px 16px; }
+  .post-body .st-cards { grid-template-columns: 1fr; }
+  .post-body .st-build .button { display: block; margin: 0 0 8px; text-align: center; }
+  .post-body .st-table th, .post-body .st-table td { padding: 9px 8px; }
+  .post-body .sw-table thead, .post-body .sz-months thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .post-body .sw-table, .post-body .sw-table tbody, .post-body .sz-months, .post-body .sz-months tbody { display: block; }
+  .post-body .sw-table tr:not([hidden]), .post-body .sz-months tr { display: block; padding: 11px 14px; }
+  .post-body .sw-table tr.sw-cat:not([hidden]) { padding: 0; }
+  .post-body .sw-table .sw-cat th { display: block; }
+  .post-body .sw-table th[scope="row"], .post-body .sw-table td, .post-body .sw-table td:nth-child(2), .post-body .sz-months th[scope="row"], .post-body .sz-months td { display: block; width: auto; min-width: 0; padding: 0; background: none; }
+  .post-body .sw-table th[scope="row"] { font-size: 17px; }
+  .post-body .sw-table td[data-l="Use"]::before { content: "Use: "; font-weight: 700; }
+  .post-body .sw-table td[data-l="What changes"] { color: var(--muted); font-size: 14.5px; }
+  .post-body .sz-months td { margin-top: 3px; }
+  .post-body .gl-item { grid-template-columns: 1fr; padding: 12px 4px; }
+  .post-body .sz-table thead th:first-child { width: 40%; }
+  .post-body .sz-table tbody th { padding: 8px 6px 8px 10px; font-size: 14px; hyphens: auto; }
+  .post-body .sz-note { font-size: 12.5px; }
+  .post-body .sz-table td.sz { border-left-width: 1px; }
+  .post-body .sz-table thead th { font-size: 12px; }
+}
+
+/* Site list, heading and table defaults these blocks don't want */
+.post-body .st-lesson h2::before, .post-body .st-lesson h2::after, .post-body .sz-now h2::before, .post-body .sz-now h2::after { content: none; display: none; }
+.post-body ol.st-path, .post-body ol.st-path li { margin-left: 0; padding-left: 0; }
+.post-body ol.st-path li { margin: 0; }
+.post-body .st-table { table-layout: fixed; }
+.post-body .st-table td, .post-body .st-table th { min-width: 0 !important; overflow-wrap: anywhere; }
+@media (max-width: 640px) {
+  .post-body .st-table { font-size: 14px; }
+  .post-body .st-table th, .post-body .st-table td { padding: 9px 6px; font-size: 14px; }
+  .post-body .sw-table td, .post-body .sw-table tbody th[scope="row"], .post-body .sw-table tr:nth-child(even) td, .post-body .sz-months td, .post-body .sz-months tbody th { border: 0 !important; background: none !important; }
+}

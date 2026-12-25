@@ -25,10 +25,10 @@ const RECS_PAGE = 6;
 let B = null;
 let B_data = null;
 let state = fresh();
-const ui = { recsOpen: false, recs: [], recsShown: RECS_PAGE, recsStale: false, pickerCat: null, pickerOrder: [], prep: null, prepLoading: false };
+const ui = { recsOpen: false, recs: [], recsShown: RECS_PAGE, recsStale: false, pickerCat: null, pickerOrder: [], haveOpen: false, haveQ: "", prep: null, prepLoading: false };
 
 function fresh() {
-  return { v: 2, picks: [], diets: [], guests: 8, mode: "app", view: "build" };
+  return { v: 2, picks: [], have: [], diets: [], guests: 8, mode: "app", view: "build" };
 }
 
 function h(value) {
@@ -53,6 +53,11 @@ function load() {
 
 const picks = () => B.get(state.picks);
 const isPicked = (slug) => state.picks.indexOf(slug) !== -1;
+// 24 Dec 2026: "I already have these". state.have is always a subset of
+// state.picks: what's in the kitchen counts as on the board, so every
+// suggestion is ranked against it, and the shopping list leaves it out of "buy".
+const isHave = (slug) => state.have.indexOf(slug) !== -1;
+const tidyHave = () => { state.have = [...new Set(state.have || [])].filter(isPicked); };
 const catOf = (item) => B.catOf(item);
 const art = (item) => B.cats[item.c];
 
@@ -324,10 +329,10 @@ function boardSection() {
   const groups = B.cats.map((cat, idx) => {
     const items = list.filter((p) => p.c === idx);
     if (!items.length) return "";
-    return `<li><span class="bb-group-cat">${h(cat.label)}</span><ul>${items.map((p) => `<li>${glyph(p, "sm")}<a href="/ingredients/${h(p.s)}/" target="_blank" rel="noopener">${h(p.t)}</a><button type="button" class="bb-x" data-remove="${h(p.s)}" aria-label="Remove ${h(p.t)}">×</button></li>`).join("")}</ul></li>`;
+    return `<li><span class="bb-group-cat">${h(cat.label)}</span><ul>${items.map((p) => `<li>${glyph(p, "sm")}<a href="/ingredients/${h(p.s)}/" target="_blank" rel="noopener">${h(p.t)}</a>${state.have.length ? `<button type="button" class="bb-have-tag${isHave(p.s) ? " is-on" : ""}" data-have-mark="${h(p.s)}" aria-pressed="${isHave(p.s)}" aria-label="${h(p.t)}: already have it">${isHave(p.s) ? "Have it ✓" : "Have it?"}</button>` : ""}<button type="button" class="bb-x" data-remove="${h(p.s)}" aria-label="Remove ${h(p.t)}">×</button></li>`).join("")}</ul></li>`;
   }).join("");
   const starters = B.get(B_data.starters).filter((i) => B.allowed(i, state.diets)).slice(0, 6);
-  return `<section class="bb-board" aria-labelledby="bb-board-title">
+  return `${haveSection()}<section class="bb-board" aria-labelledby="bb-board-title">
     <div class="bb-board-head">
       <h2 class="bb-h2" id="bb-board-title">Your board</h2>
       <span class="bb-pill">${list.length} ${list.length === 1 ? "ingredient" : "ingredients"}</span>
@@ -344,6 +349,7 @@ function boardSection() {
 // from each core category still missing, then the top board-wide ideas.
 const NEXT_UNTIL = 4;
 function nextPicks(list) {
+  if (state.have.length) return buyNext(list);
   if (!list.length || list.length >= NEXT_UNTIL) return "";
   const have = new Set(list.map((p) => catOf(p).key));
   const out = [];
@@ -360,6 +366,126 @@ function nextPicks(list) {
     <p><strong>Good next picks for this board.</strong> ${left === 1 ? "One more and you have a full board." : `Add ${left} more for a full board.`}</p>
     <div class="bb-quick">${out.slice(0, 6).map((i) => `<button type="button" class="bb-chip" data-toggle-quick="${h(i.s)}">+ ${h(i.t)}</button>`).join("")}</div>
   </div>`;
+}
+
+// Started from the kitchen: say what is still missing, with the best match for
+// what they have in each missing group.
+const CORE = ["cheese", "meat", "crackers", "fruit", "spreads"];
+function buyNext(list) {
+  const veggie = state.diets.some((d) => d === "vegetarian" || d === "vegan");
+  const gaps = [];
+  CORE.forEach((key) => {
+    if (key === "meat" && veggie) return;
+    const idx = B.cats.findIndex((c) => c.key === key);
+    if (idx === -1 || list.some((p) => p.c === idx)) return;
+    const top = B.rank(list, { category: idx, diets: state.diets }).slice(0, 3);
+    if (top.length) gaps.push({ cat: B.cats[idx], idx, top });
+  });
+  if (!gaps.length) return `<div class="bb-next"><p><strong>That's a full board.</strong> You have all the main groups covered. Open your list to see what to buy.</p></div>`;
+  return `<div class="bb-next">
+    <p><strong>Still missing.</strong> These go best with what you have. One from each row finishes the board.</p>
+    ${gaps.map((g) => `<div class="bb-gap"><span class="bb-gap-cat">${h(g.cat.label)}</span><div class="bb-quick">${g.top.map((i) => `<button type="button" class="bb-chip" data-toggle-quick="${h(i.s)}">+ ${h(i.t)}</button>`).join("")}<button type="button" class="bb-link" data-open="${g.idx}">See all</button></div></div>`).join("")}
+  </div>`;
+}
+
+// ------------------------------------------------------------------ "I already have these"
+
+const STAPLES = ["aged-cheddar", "parmigiano-reggiano", "cream-cheese", "swiss-cheese", "string-cheese", "pepper-jack", "genoa-salami", "pepperoni", "honey-ham", "smoked-turkey", "butter-crackers", "saltines", "baguette", "pretzel-crisps", "apples", "grapes", "strawberries", "baby-carrots", "cucumbers", "honey", "strawberry-jam", "dijon-mustard", "almonds", "walnuts", "dill-pickles", "black-olives", "hummus", "dark-chocolate"];
+const HAVE_MAX = 12;
+
+function haveChip(i) {
+  const on = isHave(i.s);
+  return `<button type="button" class="bb-chip${on ? " is-on" : ""}" data-have="${h(i.s)}" aria-pressed="${on}">${on ? "✓ " : ""}${h(i.t)}</button>`;
+}
+
+const haveKey = (t) => String(t).normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+
+function haveResults() {
+  const q = haveKey(ui.haveQ.trim());
+  if (!q) {
+    const list = B.get(STAPLES).filter((i) => B.allowed(i, state.diets));
+    const extra = B.get(state.have).filter((i) => STAPLES.indexOf(i.s) === -1);
+    return `<p class="bb-have-hint">Common ones to tap:</p><div class="bb-quick">${extra.concat(list).map(haveChip).join("")}</div>`;
+  }
+  const words = q.split(/\s+/).map((w) => (w.length > 3 ? w.replace(/(es|s)$/, "") : w));
+  // whole words first, so "jam" finds fig jam before jamón, and "ham" never muhammara
+  const starts = (text, w) => (" " + text).replace(/[^a-z0-9]+/g, " ").indexOf(" " + w) !== -1;
+  const whole = (text, w) => new RegExp("(^|[^a-z0-9])" + w.replace(/[^a-z0-9]/g, "") + "(es|s)?([^a-z0-9]|$)").test(text);
+  const hits = [...B.bySlug.values()]
+    .filter((i) => B.allowed(i, state.diets))
+    .map((i) => {
+      const t = haveKey(i.t);
+      const all = t + " " + haveKey(i.r || "") + " " + haveKey((i.g || []).join(" "));
+      if (!words.every((w) => starts(all, w))) return null;
+      const inTitle = words.every((w) => starts(t, w));
+      return { i, n: (inTitle ? 0 : 10) + (words.every((w) => whole(t, w)) ? 0 : 5) + (t.indexOf(words[0]) === 0 ? 0 : 2) + t.length / 100 };
+    })
+    .filter(Boolean)
+    .sort((a, b) => a.n - b.n);
+  if (!hits.length) return `<p class="bb-have-hint">No match for "${h(ui.haveQ.trim())}". Try a simpler word, like cheddar, ham or jam, or check your dietary filters.</p>`;
+  return `<p class="bb-have-hint">${hits.length > HAVE_MAX ? `Closest ${HAVE_MAX} of ${hits.length}. Type more to narrow it.` : "Tap what you have:"}</p><div class="bb-quick">${hits.slice(0, HAVE_MAX).map((x) => haveChip(x.i)).join("")}</div>`;
+}
+
+function haveSection() {
+  const n = state.have.length;
+  if (!ui.haveOpen) {
+    return `<section class="bb-have" id="bb-have" aria-labelledby="bb-have-title">
+      <div><h2 class="bb-have-title" id="bb-have-title">${n ? `Planning around ${n} ${n === 1 ? "thing" : "things"} you have` : "Got some of this at home?"}</h2>
+      <p>${n ? `${h(B.get(state.have).map((i) => i.t).join(", "))}.` : "Tell the builder what's in your kitchen, and it plans around that. You only buy what's missing."}</p></div>
+      <button type="button" class="bb-btn${n ? " ghost" : ""}" data-have-open>${n ? "Edit" : "I already have some"}</button>
+    </section>`;
+  }
+  return `<section class="bb-have is-open" id="bb-have" aria-labelledby="bb-have-title">
+    <h2 class="bb-have-title" id="bb-have-title">What do you already have?</h2>
+    <label class="bb-label" for="bb-have-q">Type a food, then tap it</label>
+    <input id="bb-have-q" class="bb-input" type="search" placeholder="Try cheddar, ham, crackers, jam" autocomplete="off" value="${h(ui.haveQ)}">
+    <div id="bb-have-list" aria-live="polite">${haveResults()}</div>
+    <div class="bb-have-foot">
+      <span id="bb-have-count">${haveCount()}</span>
+      <button type="button" class="bb-btn primary" data-have-close>${n ? "Plan around these" : "Close"}</button>
+    </div>
+    <p class="bb-have-hint">Check dates first. Only use meat, cheese and dips that have stayed cold and are inside their use-by date.</p>
+  </section>`;
+}
+
+function haveCount() {
+  const n = state.have.length;
+  return n ? `${n} picked` : "Nothing picked yet";
+}
+
+function refreshHave() {
+  const box = document.getElementById("bb-have-list");
+  if (!box) return;
+  box.innerHTML = haveResults();
+  document.getElementById("bb-have-count").textContent = haveCount();
+  const go = app.querySelector("[data-have-close]");
+  if (go) go.textContent = state.have.length ? "Plan around these" : "Close";
+}
+
+function toggleHave(slug) {
+  if (!B.bySlug.has(slug)) return;
+  const at = state.have.indexOf(slug);
+  if (at === -1) {
+    state.have.push(slug);
+    if (!isPicked(slug)) state.picks.push(slug);
+  } else {
+    state.have.splice(at, 1);
+    state.picks = state.picks.filter((s) => s !== slug);
+  }
+  ui.recsStale = ui.recsOpen;
+  save();
+}
+
+// The shopping list, split into what to buy and what's in the kitchen.
+function splitList() {
+  const all = B.shoppingList(picks(), state.guests, state.mode);
+  if (!state.have.length) return all;
+  const home = [];
+  const buy = all.map((g) => {
+    g.items.forEach((i) => { if (isHave(i.slug)) home.push(i); });
+    return { section: g.section, items: g.items.filter((i) => !isHave(i.slug)) };
+  }).filter((g) => g.items.length);
+  return home.length ? buy.concat([{ section: "Already at home: check you have enough", home: true, items: home }]) : buy;
 }
 
 function addSection() {
@@ -496,13 +622,13 @@ function peekGroups(groups) {
 }
 
 function peekHtml() {
-  const groups = B.shoppingList(picks(), state.guests, state.mode);
+  const groups = splitList();
   const n = peekGroups(groups);
   const shown = groups.slice(0, n);
   const rest = groups.slice(n).reduce((sum, g) => sum + g.items.length, 0);
   return `<section class="bb-peek" aria-labelledby="bb-peek-title">
     <h3 class="bb-sec-title" id="bb-peek-title"><span>1</span>A peek at your list</h3>
-    <div class="bb-shop">${shown.map((g) => `<div class="bb-shop-group">
+    <div class="bb-shop">${shown.map((g) => `<div class="bb-shop-group${g.home ? " is-home" : ""}">
       <h4>${h(g.section)}</h4>
       <ul>${g.items.map((i) => `<li><label><input type="checkbox"><span class="bb-shop-name">${h(i.name)}<small>${h(i.role)}</small></span><span class="bb-shop-amt">${h(i.amount)}${i.note ? `<small>${h(i.note)}</small>` : ""}</span></label></li>`).join("")}</ul>
     </div>`).join("")}</div>
@@ -511,12 +637,12 @@ function peekHtml() {
 }
 
 function lockedPreview() {
-  const all = B.shoppingList(picks(), state.guests, state.mode);
+  const all = splitList();
   const groups = all.slice(peekGroups(all));
   if (!groups.length) return "";
   return `<div class="bb-locked" aria-hidden="true" inert>
     <h3 class="bb-sec-title"><span>1</span>The rest of your list</h3>
-    <div class="bb-shop">${groups.map((g) => `<div class="bb-shop-group">
+    <div class="bb-shop">${groups.map((g) => `<div class="bb-shop-group${g.home ? " is-home" : ""}">
       <h4>${h(g.section)}</h4>
       <ul>${g.items.map((i) => `<li><label><input type="checkbox" disabled><span class="bb-shop-name">${h(i.name)}</span><span class="bb-shop-amt bb-blur">${h(i.amount)}</span></label></li>`).join("")}</ul>
     </div>`).join("")}</div>
@@ -578,7 +704,7 @@ function gearSection(list) {
 
 function shareUrl() {
   const base = location.origin && location.origin !== "null" ? location.origin + location.pathname : "https://charcuterielab.com/board-builder/";
-  return `${base}?b=${encodeURIComponent(state.picks.join(","))}&g=${state.guests}&m=${state.mode}${state.diets.length ? `&d=${state.diets.join(",")}` : ""}`;
+  return `${base}?b=${encodeURIComponent(state.picks.join(","))}&g=${state.guests}&m=${state.mode}${state.diets.length ? `&d=${state.diets.join(",")}` : ""}${state.have.length ? `&h=${encodeURIComponent(state.have.join(","))}` : ""}`;
 }
 
 // The book is the site's first product, so the finished shopping list offers
@@ -633,7 +759,7 @@ function prepStep(step) {
 function resultsHtml() {
   if (!unlocked()) return lockedHtml();
   const list = picks();
-  const groups = B.shoppingList(list, state.guests, state.mode);
+  const groups = splitList();
   const present = B.presentation(list, state.guests);
   const whys = B.whyItWorks(list, 8);
   const prep = ui.prep ? B.prepFor(list, ui.prep) : null;
@@ -654,7 +780,7 @@ function resultsHtml() {
 
     <section class="bb-sec" aria-labelledby="bb-shop-title">
       <h3 class="bb-sec-title" id="bb-shop-title"><span>1</span>Shopping list</h3>
-      <div class="bb-shop">${groups.map((g) => `<div class="bb-shop-group">
+      <div class="bb-shop">${groups.map((g) => `<div class="bb-shop-group${g.home ? " is-home" : ""}">
         <h4>${h(g.section)}</h4>
         <ul>${g.items.map((i) => `<li><label><input type="checkbox"><span class="bb-shop-name">${h(i.name)}<small>${h(i.role)}</small></span><span class="bb-shop-amt">${h(i.amount)}${i.note ? `<small>${h(i.note)}</small>` : ""}</span></label></li>`).join("")}</ul>
       </div>`).join("")}</div>
@@ -937,6 +1063,7 @@ function toggle(slug, where) {
     state.picks.push(slug);
     added = true;
   } else state.picks.splice(at, 1);
+  tidyHave();
   ui.recsStale = ui.recsOpen;
   save();
 
@@ -1216,7 +1343,34 @@ function onClick(e) {
   if (!t) return;
   const d = t.dataset;
   const inPicker = picker.contains(t);
-  if (d.toggle) toggle(d.toggle, inPicker ? "picker" : "page");
+  if (d.have) {
+    toggleHave(d.have);
+    refreshHave();
+    const again = app.querySelector(`[data-have="${d.have}"]`);
+    if (again) again.focus({ preventScroll: true });
+  } else if (d.haveOpen !== undefined) {
+    ui.haveOpen = true;
+    ui.haveQ = "";
+    render();
+    const box = document.getElementById("bb-have");
+    if (box) scrollToApp(box);
+    const q = document.getElementById("bb-have-q");
+    if (q && window.matchMedia("(min-width: 700px)").matches) q.focus({ preventScroll: true });
+  } else if (d.haveClose !== undefined) {
+    ui.haveOpen = false;
+    ui.haveQ = "";
+    render();
+    const box = document.getElementById("bb-have");
+    if (box) scrollToApp(box);
+  } else if (d.haveMark) {
+    const at = state.have.indexOf(d.haveMark);
+    if (at === -1) state.have.push(d.haveMark);
+    else state.have.splice(at, 1);
+    save();
+    const y = window.pageYOffset;
+    render();
+    window.scrollTo(0, y);
+  } else if (d.toggle) toggle(d.toggle, inPicker ? "picker" : "page");
   else if (d.toggleQuick) toggle(d.toggleQuick, "page");
   else if (d.remove) toggle(d.remove, "page");
   else if (d.open !== undefined) openPicker(Number(d.open));
@@ -1264,6 +1418,7 @@ function onClick(e) {
     const keep = { guests: state.guests, mode: state.mode, diets: state.diets };
     state = Object.assign(fresh(), keep);
     ui.recsOpen = false;
+    ui.haveOpen = false;
     setView("build");
   }
 }
@@ -1283,6 +1438,11 @@ picker.addEventListener("input", (e) => {
 });
 
 app.addEventListener("input", (e) => {
+  if (e.target.id === "bb-have-q") {
+    ui.haveQ = e.target.value;
+    refreshHave();
+    return;
+  }
   if (e.target.id === "bb-guests" && e.target.value !== "") setGuests(e.target.value);
   if (e.target.type === "email") {
     e.target.removeAttribute("aria-invalid");
@@ -1333,7 +1493,8 @@ function fromLink() {
   }
   const slugs = params.get("b").split(",").map((s) => s.trim()).filter((s) => B.bySlug.has(s));
   if (!slugs.length) return false;
-  state = Object.assign(fresh(), load() || {}, { picks: [...new Set(slugs)], view: "build" });
+  state = Object.assign(fresh(), load() || {}, { picks: [...new Set(slugs)], have: (params.get("h") || "").split(",").map((s) => s.trim()), view: "build" });
+  tidyHave();
   if (linkDiets.length) state.diets = [...new Set(linkDiets)];
   const g = parseInt(params.get("g"), 10);
   if (g > 0 && g <= 200) state.guests = g;
@@ -1358,8 +1519,15 @@ function boot(data) {
       state.picks = state.picks.filter((s) => B.bySlug.has(s));
     }
   }
+  tidyHave();
+  // /board-builder/?start=have opens straight on "What do you already have?"
+  if (!linked && new URLSearchParams(location.search).get("start") === "have") {
+    ui.haveOpen = true;
+    state.view = "build";
+  }
   try { history.replaceState({ bb: state.view }, "", location.pathname); } catch (e) { /* ignore */ }
   setView(state.view, { fromHistory: true, noScroll: true });
+  if (ui.haveOpen) scrollToApp(document.getElementById("bb-have"));
   if (linked) toast("Here's the shared board", "Add or swap anything, then get your own shopping list.");
 }
 

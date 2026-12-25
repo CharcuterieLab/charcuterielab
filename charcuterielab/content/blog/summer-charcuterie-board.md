@@ -49,6 +49,8 @@ Aged Gruyère: the cave-aged version (Premier Cru) has enough density to hold we
 
 ## Summer Fruit Pairings
 
+Not sure what's ripe? Check the [what's in season chart](/blog/whats-in-season/) by month.
+
 Stone fruits are summer's defining charcuterie contribution and the reason a summer board looks and tastes different from every other season.
 
 **Peaches:** Slice ripe peaches into wedges immediately before serving (they brown quickly). The floral-sweet character works with prosciutto, bresaola, and aged hard cheese. The acidity of a ripe peach cuts cured meat fat as effectively as apple.

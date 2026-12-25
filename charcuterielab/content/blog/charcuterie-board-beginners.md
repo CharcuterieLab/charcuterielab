@@ -17,6 +17,8 @@ faq: "[{"question": "What is the minimum for a charcuterie board?", "answer": "T
 
 > **Quick Answer:** Start with **3 cheeses** (soft, semi-firm, aged), **2 meats** (prosciutto and salami), 2 crackers, a fruit and honey or fig jam. Five good things beat fifteen.
 
+New to boards? Follow [Start Here: your first board in 5 lessons](/blog/start-here/).
+
 The most common beginner mistake is doing too much. Here's a simple board and shopping list that always works.
 
 ---

@@ -14,6 +14,8 @@ faq: "[{"question": "What does charcuterie mean?", "answer": "Charcuterie (prono
 
 > **Quick Answer:** Charcuterie (**shar-KOO-tuh-ree**) is the French craft of curing meat: salami, ham, pâté. Today it usually means **a board of cured meat and cheese** with crackers, fruit and spreads.
 
+New to boards? Follow [Start Here: your first board in 5 lessons](/blog/start-here/).
+
 ---
 
 ## The Historical Definition

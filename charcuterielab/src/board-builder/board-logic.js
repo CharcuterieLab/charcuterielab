@@ -284,6 +284,23 @@ export function createBoard(data) {
   const CRACKERS = { app: 7, main: 11, meal: 13 };
   const buffer = (g) => (g >= 20 ? 1.1 : 1);
 
+  function countUp(v, g, main) {
+    const m = v.replace(/½/g, "1/2").replace(/¼/g, "1/4").match(/^([\d./]+)(?:\s*[–-]\s*([\d./]+))?\s*([a-z][a-z ]*)/);
+    if (!m) return "";
+    const num = (t) => { const f = t.split("/"); return f[1] ? f[0] / f[1] : parseFloat(t); };
+    let n = num(main && m[2] ? m[2] : m[1]) * g;
+    let unit = m[3].trim();
+    if (!(n > 0)) return "";
+    if (unit === "tsp" && n >= 6) { n /= 3; unit = "tbsp"; }
+    if (unit === "tbsp" && n >= 16) { n /= 16; unit = "cup"; }
+    if (unit === "cup") {
+      n = Math.max(0.25, Math.ceil(n * 4) / 4);
+      return "about " + n + (n > 1 ? " cups" : " cup");
+    }
+    n = Math.ceil(n);
+    return "about " + n + " " + (n > 1 && /^(clove|chestnut|yolk)$/.test(unit) ? unit + "s" : unit);
+  }
+
   function amount(item, picks, guests, mode) {
     const g = guests;
     const main = mode === "main" || mode === "meal";
@@ -318,6 +335,10 @@ export function createBoard(data) {
       return { amount: fmtOz(oz), note: key === "spreads" && oz <= 12 ? "one small jar covers it" : "" };
     }
     const v = String(item.v || "").toLowerCase();
+    // 24 Dec 2026: servings counted in spoons, cups or pieces are per guest, so
+    // multiply them up. The list used to show one person's share ("1 tbsp").
+    const many = countUp(v, g, main);
+    if (many) return { amount: many, note: key === "spreads" && /tsp|tbsp/.test(many) ? "one small jar covers it" : "" };
     const hit = GENERIC.find((x) => x[0].test(v));
     return { amount: hit ? hit[1] : item.v || "to taste", note: "" };
   }

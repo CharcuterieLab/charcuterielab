@@ -78,6 +78,7 @@ Trim it if it smells sharply of **ammonia**, has **pulled away** from the paste,
 
 ## Related Reading
 
+- [Charcuterie Glossary: Cheese and Meat Terms](/blog/charcuterie-glossary/)
 - [Can You Eat Brie Rind?](/blog/can-you-eat-brie-rind/)
 - [Types of Cheese](/blog/types-of-cheese/)
 - [Aging Caves: How Cave Environments Shape Cheese Flavor](/blog/aging-caves/)

@@ -39,6 +39,7 @@ import { injectQuickSubscribe } from "./quick-subscribe.mjs";
 import { calmHubs } from "./hub-calm.mjs";
 import { injectBestTables } from "./best-table.mjs";
 import { injectCloseups } from "./vs-closeup.mjs";
+import { injectGlossaryLinks } from "./glossary-links.mjs";
 import { bookLandingPages } from "./bookpages.mjs";
 import { giftPages, giftsInNav, GIFT_ASINS } from "./gifts.mjs";
 import { bhForm } from "./funnel.mjs";
@@ -1832,9 +1833,9 @@ const NAV_GROUPS = [
   { key: "best", label: "Best buys", href: "/blog/best-charcuterie-brands/", match: /^\/blog\/best-/, links: [
     ["/blog/best-charcuterie-brands/", "All buying guides"], ["/blog/best-charcuterie-brands/?c=cheese#finder", "Best cheese"], ["/blog/best-charcuterie-brands/?c=meat#finder", "Best cured meat"], ["/blog/best-charcuterie-brands/?c=crackers#finder", "Best crackers and chips"], ["/blog/best-charcuterie-brands/?c=spreads#finder", "Best spreads and dips"], ["/blog/best-charcuterie-brands/?c=stores#finder", "Store guides: Costco, Aldi, TJ's"] ] },
   { key: "learn", label: "Learn", href: "/ingredients/", match: /^\/(ingredients|pairings|blog)\//, links: [
-    ["/ingredients/", "Ingredient library"], ["/blog/types-of-cheese/", "Types of cheese: the chart"], ["/blog/types-of-cured-meat/", "Types of cured meat: the chart"], ["/pairings/", "Pairings: what goes with what"], ["/blog/", "Blog"], ["/about/", "About the Lab"] ] },
+    ["/blog/start-here/", "Start here: your first board"], ["/ingredients/", "Ingredient library"], ["/blog/charcuterie-substitutions/", "Swap chart: can't find it?"], ["/blog/whats-in-season/", "What's in season"], ["/blog/charcuterie-glossary/", "Glossary"], ["/blog/types-of-cheese/", "Types of cheese: the chart"], ["/blog/types-of-cured-meat/", "Types of cured meat: the chart"], ["/pairings/", "Pairings: what goes with what"], ["/blog/", "Blog"], ["/about/", "About the Lab"] ] },
   { key: "shop", label: "Shop", href: "/shop/", match: /^\/(shop|printables|ebook|books)\//, links: [
-    ["/shop/", "Start here"], ["/shop/#ebooks", "Books: ebooks and paperbacks"], ["/shop/printables/", "All printables"], ["/ebook/", "50 Boards Built by Science"] ] }
+    ["/shop/", "Shop all"], ["/shop/#ebooks", "Books: ebooks and paperbacks"], ["/shop/printables/", "All printables"], ["/ebook/", "50 Boards Built by Science"] ] }
 ];
 
 function siteNav(canonical = "/") {
@@ -1939,7 +1940,7 @@ ${siteNav(canonical)}
       <div class="footer-links footer-cols">
         <div><p class="footer-h">Plan a board</p><a href="/blog/charcuterie-board-ideas/">Charcuterie board ideas</a><a href="/boards/">Board Library</a><a href="/holidays/">Holiday boards</a>${FOOTER_HOLIDAYS.map(([u, t]) => `<a href="${u}">${escapeHtml(t)}</a>`).join("")}<a href="/party-planner/">Party Planner</a><a href="/board-builder/">Board Builder</a><a href="/dietary/">Dietary swaps</a></div>
         <div><p class="footer-h">Best buys</p><a href="/blog/best-charcuterie-brands/">All buying guides</a><a href="/blog/best-costco-charcuterie-items/">Costco picks</a><a href="/blog/best-trader-joes-cheeses/">Trader Joe's picks</a><a href="/blog/best-aldi-charcuterie-items/">Aldi picks</a><a href="/gifts/">Gift Guide</a></div>
-        <div><p class="footer-h">Learn</p><a href="/ingredients/">Ingredients</a><a href="/pairings/">Pairings</a><a href="/blog/charcuterie-recipes/">Charcuterie recipes</a><a href="/blog/">Blog</a><a href="/newsletter/">Free printables</a><a href="/about/">About</a></div>
+        <div><p class="footer-h">Learn</p><a href="/blog/start-here/">Start here</a><a href="/ingredients/">Ingredients</a><a href="/blog/charcuterie-substitutions/">Swap chart</a><a href="/blog/whats-in-season/">What's in season</a><a href="/blog/charcuterie-glossary/">Glossary</a><a href="/pairings/">Pairings</a><a href="/blog/charcuterie-recipes/">Charcuterie recipes</a><a href="/blog/">Blog</a><a href="/newsletter/">Free printables</a><a href="/about/">About</a></div>
         <div><p class="footer-h">Shop</p><a href="/shop/">Shop all</a><a href="/ebook/">The Book</a><a href="/newsletter/">Free printables</a><a href="${paperbackUrl}" target="_blank" rel="noopener">Paperback on Amazon</a><a href="/privacy/">Privacy</a><a href="/advertise/">Advertise with us</a></div>
       </div>
       <p class="footer-disclosure">${DISCLOSURE} Links to Amazon may earn this site a small commission at no extra cost to you. <a href="/privacy/#affiliate-links">How that works</a>.</p>
@@ -2161,6 +2162,7 @@ function homePage(posts, products, { boardStrip = "", worldStrip = "", popular =
         <div class="home-intent-copy">
           <h1>Plan it, shop it, build it: charcuterie boards that work</h1>
           <p class="home-intent-lede">How much to buy, which brands are worth it and what goes with what, worked out with real pairing science. Start with what you need right now.</p>
+          <p class="home-start"><a href="/blog/start-here/">New to boards? Start here: 5 short lessons</a></p>
         </div>
         <figure class="home-hero-photo${hero ? " is-season" : ""}">
           <a href="${heroHref}"><img src="${heroSrc}" alt="${escapeHtml(heroAlt)}"${imageSize(heroSrc) || ' width="900" height="503"'} fetchpriority="high" decoding="async"></a>
@@ -2836,12 +2838,12 @@ ${newsletterPanel("about-email", "about")}
 //   category buttons into the Best Buys finder
 // Every post sits in exactly one topic row; the rules below go in order and
 // the first match wins.
-const BLOG_START = ["how-to-make-charcuterie-board", "how-much-charcuterie-per-person", "charcuterie-board-ideas"];
+const BLOG_START = ["start-here", "how-much-charcuterie-per-person", "charcuterie-board-ideas"];
 const BLOG_PILLARS = [
   ["buying", "Buying guides", "The best brand of everything, ranked, plus what to buy at Costco, Trader Joe's and Aldi.", /^best-|reviewed|holiday-charcuterie-items|costco-holiday|price-index|charcuterie-books|^costco-charcuterie|^trader-joes-charcuterie|gift-basket|supplies|slicer|accessories|knife-set/],
   ["holidays", "Holidays and seasons", "Thanksgiving to New Year's, game day, Valentine's and every season in between.", /thanksgiving|christmas|halloween|jack-o|new-years|easter|valentine|friendsgiving|noche-buena|holiday|^fall-|^winter-|^summer-|hot-cocoa|advent|beaujolais/],
   ["pairing", "Pairing science", "Why some bites work: wine, beer and whiskey, salt and sweet, acid and fat.", /pair|wine|beer|whiskey|acid-rule|salt-sweet|color-and-flavor|contrast|what-to-serve|charcuterie-chart|bubbles-cut-fat|umami-cheese|cheese-rind-types|how-to-taste-cheese/],
-  ["building", "Building a board", "How much to buy, what goes on it, how to cut, arrange, store and carry it.", /^how-|etiquette|mistakes|sizes|presentation|build-sequence|storage|can-you|pregnan|business|captions|pronounce|what-is|leftover|difficult|unhealthy|cost|before-and-after|beginners|night-before|temperature|what-goes-on|what-bread|large-group|which-charcuterie|-vs-cheese-board|grazing-board-vs|smorgasbord-vs|how-many|appetizer|condiments|crackers|dips|-fruit$|-nuts$|-olives$|-chocolate$|safe-during|freeze/],
+  ["building", "Building a board", "How much to buy, what goes on it, how to cut, arrange, store and carry it.", /^how-|^start-here|glossary|substitutions|whats-in-season|etiquette|mistakes|sizes|presentation|build-sequence|storage|can-you|pregnan|business|captions|pronounce|what-is|leftover|difficult|unhealthy|cost|before-and-after|beginners|night-before|temperature|what-goes-on|what-bread|large-group|which-charcuterie|-vs-cheese-board|grazing-board-vs|smorgasbord-vs|how-many|appetizer|condiments|crackers|dips|-fruit$|-nuts$|-olives$|-chocolate$|safe-during|freeze/],
   ["ingredients", "Ingredient deep dives", "One ingredient at a time, plus the head-to-heads: brie vs camembert, salami vs pepperoni.", /-vs-|deep-dive|types-of|tier-list|mild-to-strong|never-tried|unique-charcuterie-ingredients|aging-caves|crystal/],
   ["ideas", "Board ideas and recipes", "Boards, trays, cups, skewers and grazing tables to copy, from $20 to showstopper.", /board|tray|platter|cups|skewers|grazing|jarcuterie|lunchables|fondue-dippers|snackle|salad|river|rose|course|cheese-ball|baked-brie|butter|-recipe$/]
 ];
@@ -3910,7 +3912,7 @@ async function buildSearch() {
 function llmsTxt(pages) {
   const by = (u) => pages.find((p) => p.u === u);
   const line = (u, note = "") => { const p = by(u); return p ? `- [${p.t}](${siteUrl}${u})${note || (p.d ? `: ${p.d}` : "")}` : ""; };
-  const guides = ["/blog/how-much-charcuterie-per-person/", "/blog/how-to-make-charcuterie-board/", "/blog/what-goes-on-charcuterie-board/", "/blog/best-cheese-charcuterie-board/", "/blog/wine-and-charcuterie-board/", "/blog/best-meats-charcuterie-board/", "/blog/what-bread-for-charcuterie-board/", "/blog/build-sequence/", "/blog/temperature-guide/", "/blog/how-long-charcuterie-board-last/", "/blog/make-charcuterie-board-night-before/", "/blog/grazing-table/", "/blog/charcuterie-board-for-large-group/", "/blog/salami-vs-pepperoni/", "/blog/pairing-by-contrast/"];
+  const guides = ["/blog/start-here/", "/blog/charcuterie-glossary/", "/blog/charcuterie-substitutions/", "/blog/whats-in-season/", "/blog/how-much-charcuterie-per-person/", "/blog/how-to-make-charcuterie-board/", "/blog/what-goes-on-charcuterie-board/", "/blog/best-cheese-charcuterie-board/", "/blog/wine-and-charcuterie-board/", "/blog/best-meats-charcuterie-board/", "/blog/what-bread-for-charcuterie-board/", "/blog/build-sequence/", "/blog/temperature-guide/", "/blog/how-long-charcuterie-board-last/", "/blog/make-charcuterie-board-night-before/", "/blog/grazing-table/", "/blog/charcuterie-board-for-large-group/", "/blog/salami-vs-pepperoni/", "/blog/pairing-by-contrast/"];
   return [
     "# Charcuterie Lab",
     "",
@@ -4063,6 +4065,7 @@ function cheatThanksPage() {
 // exist. Not indexed. The search box is pre-filled from the missing URL's words.
 function notFoundPage() {
   const links = [
+    ["/blog/start-here/", "Start here", "New to boards? Five short lessons, from what to buy to your first board."],
     ["/boards/", "Board Library", "Boards for every occasion: what goes on each, why it works, and the full printable plan."],
     ["/board-builder/", "Build a Board", "Pick your cheeses and meats; get a shopping list sized to your guest count."],
     ["/party-planner/", "Party Planner", "How much charcuterie for any number of guests, with a printable list."],
@@ -4197,6 +4200,7 @@ await injectDietaryBooks(dist);
 { const t = await injectTableLinks(dist); console.log(`Table links: ${t.names} product names in comparison tables now link to their pick on ${t.pages} pages; ${t.prices} Check price cells link to the product`); }
 { const t = await injectBestTables(dist, root); console.log(`Best Buys tables: ${t.table} of ${t.pages} guides get a comparison table, ${t.choose} get How to choose, ${t.oz} of ${t.food} food guides show a price per ounce${t.noOz.length ? `; none for: ${t.noOz.join(", ")}` : ""}${t.missed.length ? `; no spot for tips: ${t.missed.join(", ")}` : ""}`); }
 { const x = await injectCloseups(dist, root); console.log(`Comparison close-ups: ${x.done.length} posts${x.missed.length ? `; missed: ${x.missed.join(", ")}` : ""}`); }
+{ const g = await injectGlossaryLinks(dist); console.log(`Glossary links: ${g.links} words on ${g.pages} pages link to their meaning`); }
 { const p = await pushLinks(dist); console.log(`Page-two pushes: ${p.links} body links on ${p.pages} pages (${p.report.filter(([, n]) => n < 3).map(([t, n]) => `${t} ${n}`).join(", ") || "every target 3+"})`); }
 // The board ideas page (23 Nov 2026): fill the finder, stats and holiday
 // mounts last, after every pass that rewrites body text.

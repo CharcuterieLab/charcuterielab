@@ -133,6 +133,7 @@ Split the total roughly evenly across your meats. More of any one meat doesn't h
 
 ## Related Reading
 
+- [Charcuterie Swap Chart: Can't Find It? Use This](/blog/charcuterie-substitutions/)
 - [Types of Cured Meat: 100 Kinds Explained](/blog/types-of-cured-meat/)
 - [The Best Deli Meat Brands for a Charcuterie Board](/blog/best-deli-meat-brands/)
 - [Charcuterie Board Ideas: 170+ Boards for Every Occasion](/blog/charcuterie-board-ideas/)
