@@ -55,7 +55,7 @@ export const OFFER_RULES = [
   [/stilton|cream-crackers|bath-olivers|wensleydale|red-leicester|oatcakes|digestive-biscuits|christmas-cheese|cheese-course/, ["british-christmas-cheese-board", "cheese-board-field-guide"], "Hosting Christmas?"],
   [/blini|gravlax|caviar|salmon-roe|new-years/, ["new-years-eve-blini-bar", "book:board"], "Hosting New Year's Eve?"],
   [/salami-vs-pepperoni|soppressata|saucisson/, ["cured-meat-field-guide", "salami-tasting-party-kit"], "Building around cured meats?"],
-  [/salami-rose/, ["board-styling-playbook", "salami-tasting-party-kit"], "Want it to look styled?"],
+  [/salami-rose|fold-meat/, ["board-styling-playbook", "salami-tasting-party-kit"], "Want it to look styled?"],
   [/types-of-salami|\/pepperoni\/|best-salami|best-pepperoni|genoa-salami|calabrese|finocchiona|salami/, ["salami-tasting-party-kit", "cured-meat-field-guide"], "Love salami?"],
   [/boquerones|sobrasada|tapas|spanish|chorizo|manchego|membrillo|jamon|serrano|iberico|marcona|piquillo|mahon|idiazabal|lomo|fuet|salchichon|quince/, ["spanish-tapas-board-kit", "book:board"], "Going Spanish?"],
   [/labneh|halloumi|mezze|hummus|za-atar|tzatziki|baba-ganoush|muhammara|dukkah|harissa|feta/, ["mezze-board-plan"], "Building a mezze board?"],

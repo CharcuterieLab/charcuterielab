@@ -107,7 +107,7 @@ A raclette grill puts a hot plate on top and little cheese trays underneath, so 
 
 Plan about 7 to 9 ounces of raclette cheese per person for a main course, a little less if there's a full charcuterie board too. Raclette comes in milder Swiss and funkier French styles, as The Kitchn's reviewer points out; buy it sliced about a quarter inch thick so each piece fits a tray.
 
-**What to put out:**
+**What to put out** (the full list is in [what to serve with raclette](/blog/what-to-serve-with-raclette/)):
 
 - **Boiled baby potatoes.** The traditional base. Keep them warm in a covered bowl.
 - **Charcuterie.** Thin prosciutto, bresaola and salami wrap well around potatoes; thicker sausages go on the grill top.

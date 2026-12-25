@@ -118,6 +118,7 @@ A river is a line of folded slices across the board; a rose is slices layered in
 
 ## Related Reading
 
+- [How to Fold Meat for a Charcuterie Board: 9 Folds](/blog/how-to-fold-meat-charcuterie-board/)
 - [How to Make a Prosciutto Rose](/blog/prosciutto-rose/)
 - [Charcuterie Board Presentation](/blog/charcuterie-board-presentation/)
 - [Types of Cured Meat](/blog/types-of-cured-meat/)

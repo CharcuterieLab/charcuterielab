@@ -111,6 +111,7 @@ Salami, coppa and bresaola all work with the same glass method. Salami gives sha
 
 ## Related Reading
 
+- [How to Fold Meat for a Charcuterie Board: 9 Folds](/blog/how-to-fold-meat-charcuterie-board/)
 - [How to Make a Salami Rose](/blog/how-to-make-a-salami-rose/)
 - [How to Make a Salami River](/blog/salami-river/)
 - [Charcuterie Board Presentation](/blog/charcuterie-board-presentation/)

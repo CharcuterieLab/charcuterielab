@@ -192,6 +192,7 @@ Full cost breakdown by guest count: [how much does a charcuterie board cost](/bl
 
 ## Related Reading
 
+- [How to Fold Meat for a Charcuterie Board: 9 Folds](/blog/how-to-fold-meat-charcuterie-board/)
 - [How Much Charcuterie Per Person](/blog/how-much-charcuterie-per-person/)
 - [Charcuterie Board for a Large Group](/blog/charcuterie-board-for-large-group/)
 - [Grazing Table](/blog/grazing-table/)

@@ -144,6 +144,7 @@ Build the roses in their glasses, cover each glass with plastic wrap and **refri
 
 ## Related Reading
 
+- [How to Fold Meat for a Charcuterie Board: 9 Folds](/blog/how-to-fold-meat-charcuterie-board/)
 - [Should You Peel Salami Casing?](/blog/should-you-peel-salami-casing/)
 - [The Best Meat Slicer for Home Charcuterie](/blog/best-meat-slicer/)
 - [How to Make a Prosciutto Rose](/blog/prosciutto-rose/)

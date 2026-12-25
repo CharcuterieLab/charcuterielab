@@ -189,6 +189,7 @@ Plant-based all the way: hummus, a [vegan cheese](/blog/best-vegan-cheese/) cut 
 
 ## Related Reading
 
+- [Adult Lunchables: 15 Grown-Up Snack Boxes](/blog/adult-lunchables/)
 - [Charcuterie Cups](/blog/charcuterie-cups/)
 - [Jarcuterie](/blog/jarcuterie/)
 - [Mini Charcuterie Board](/blog/mini-charcuterie-board/)
