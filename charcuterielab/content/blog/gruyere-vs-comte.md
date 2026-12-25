@@ -2,7 +2,7 @@
 title: "Gruyère vs. Comté: What's the Difference?"
 seo_title: "Comté vs Gruyère: Taste Differences and Which to Buy"
 date: "2026-10-13"
-updated: "2026-11-29"
+updated: "2026-12-24"
 image: "/images/vs/gruyere-vs-comte.jpg"
 excerpt: "Gruyère and Comté are neighboring alpine cheeses made from raw cow's milk in huge wheels. Gruyère is Swiss, saltier and more savory; Comté is French, fruitier and changes with the season. Here's how to choose."
 description: "Comté vs Gruyère: French Comté is fruitier and changes by season; Swiss Gruyère is saltier and more savory. Chart, aging, pairings and which to buy."
@@ -95,6 +95,15 @@ Grate either from cold, but let it come to room temperature before melting to av
 
 Wrap cut wedges in cheese paper or parchment, then loosely in a zip bag, and keep them in the vegetable drawer. They keep for 3 to 4 weeks. If a little surface mold appears on these hard cheeses, cut away about an inch around it and use the rest.
 
+## Can you swap one for the other?
+
+**Yes, one for one.** This is one of the easiest swaps in cheese.
+
+- **Fondue, French onion soup, quiche, croque monsieur:** use either in the same amount.
+- **On a board:** Comté tastes a little sweeter and fruitier, and Gruyère more savory.
+- **Match the age.** A young cheese melts more smoothly, and an older one tastes stronger.
+- **Neither one?** Emmental or Fontina melt well but are milder.
+
 ## Which should you buy?
 
 - **For a cheese lover's board:** Comté aged 18 to 24 months.
@@ -111,3 +120,9 @@ Our ranking of [the best Gruyère brands](/blog/best-gruyere-brands/) covers the
 - [Comté on a Charcuterie Board: Copper Vats, Alpine Milk, and the Most Complex Cheese in France](/blog/comte/)
 - [The Best Gruyère Brands for a Charcuterie Board, Ranked](/blog/best-gruyere-brands/)
 - [Parmesan vs. Parmigiano-Reggiano: What's the Difference?](/blog/parmesan-vs-parmigiano-reggiano/)
+
+## Sources
+
+- [Le Gruyère AOP: specifications](https://gruyere.com/en/specifications/): five-month minimum
+- [INAO: Comté specification (in French)](https://extranet.inao.gouv.fr/fichier/CDCPNOComte241121.pdf): 120-day minimum, raw milk
+- [US cheese standards, 21 CFR Part 133](https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-133): US gruyere: at least 90 days old

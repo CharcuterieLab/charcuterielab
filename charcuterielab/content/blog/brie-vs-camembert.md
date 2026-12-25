@@ -2,7 +2,7 @@
 title: "Brie vs. Camembert: What's the Difference?"
 seo_title: "Brie vs Camembert: Which Is Stronger, Which Bakes Better"
 date: "2026-10-12"
-updated: "2026-11-23"
+updated: "2026-12-24"
 image: "/images/vs/brie-vs-camembert.jpg"
 excerpt: "Brie and Camembert are both soft French cheeses with a white rind, but Camembert is smaller, stronger and earthier. Here's how to tell them apart and which to put on a board."
 description: "Camembert is smaller, earthier and stronger; brie is bigger and milder. A side-by-side chart, which bakes better, and the best of each to buy."
@@ -74,6 +74,15 @@ Both melt beautifully.
 - **Camembert** is the easiest: take off the plastic, put it back in its wooden box, score the top and bake it at 350°F for about 15 to 20 minutes until the center wobbles.
 - **Brie** is better for sweet toppings and puff pastry, because its milder flavor lets the jam or honey lead.
 
+## Can you swap one for the other?
+
+**Yes, almost every time.** They're made the same way and melt the same way.
+
+- **On a board:** straight swap. Expect Camembert to be a little stronger and earthier.
+- **Baked:** use about the same weight. One 8 oz Camembert equals an 8 oz baby Brie. Smaller, thinner wheels bake faster, so check early.
+- **In a sandwich or puff pastry:** either one.
+- **For cautious eaters:** choose Brie, which is usually milder.
+
 ## Which should you buy?
 
 - **For a first board or a big party:** Brie.
@@ -91,3 +100,9 @@ Our ranking of [the best Brie brands at the grocery store](/blog/best-brie-brand
 - [The Best Brie Brands at the Grocery Store, Ranked](/blog/best-brie-brands/)
 - [The Best Camembert for a Charcuterie Board: What to Buy](/blog/best-camembert-brands/)
 - [Can You Eat Brie Rind?](/blog/can-you-eat-brie-rind/)
+
+## Sources
+
+- [INAO: Brie de Meaux (in French)](https://inao.gouv.fr/node/5758/printable/pdf): raw milk, wheel size, four-week minimum
+- [EU single document: Camembert de Normandie](https://www.dfat.gov.au/sites/default/files/42f.docx): raw milk, size and weight
+- [Culture magazine: Brie and Camembert](https://culturecheesemag.com/ask-the-monger/difference-brie-camembert): why the raw-milk versions aren't sold in the US

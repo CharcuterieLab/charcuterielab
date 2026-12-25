@@ -46,6 +46,8 @@ plus texture rather than as a second flavor fighting for attention. That's why
 it's the safe default across a whole board rather than the perfect match for one
 cheese.
 
+Not sure which one to buy? [Fig Jam vs. Quince Paste](/blog/fig-jam-vs-quince-paste/) compares them side by side.
+
 ## What it pairs with — and why
 
 | Pair it with | Why it works |

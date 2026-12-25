@@ -145,3 +145,4 @@ Pasteurized feta is generally considered safe. Check the label, and skip raw-mil
 </details>
 :::
 
+Choosing between two? See [Feta vs. Goat Cheese](/blog/feta-vs-goat-cheese/).

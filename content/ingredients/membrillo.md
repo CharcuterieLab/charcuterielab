@@ -41,6 +41,8 @@ vessel and a utensil, and guests have to assemble the bite themselves. Membrillo
 is pre-portioned — a slice sits on a slice of cheese with no equipment — which is
 why it appears on almost every Spanish cheese plate.
 
+Not sure which one to buy? [Fig Jam vs. Quince Paste](/blog/fig-jam-vs-quince-paste/) compares them side by side.
+
 ## What it pairs with — and why
 
 | Pair it with | Why it works |

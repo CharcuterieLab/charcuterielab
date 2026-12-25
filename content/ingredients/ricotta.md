@@ -41,6 +41,8 @@ Ricotta's curds are fine but distinct, which reads as grainy on the tongue.
 Five minutes in a food processor breaks them down into something silky, and the
 same cheese goes from a baking ingredient to a board centerpiece.
 
+Not sure which one to buy? [Ricotta vs. Mascarpone](/blog/ricotta-vs-mascarpone/) compares them side by side.
+
 ## What it pairs with — and why
 
 | Pair it with | Why it works |

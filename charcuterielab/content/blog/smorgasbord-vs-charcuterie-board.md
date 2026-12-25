@@ -2,7 +2,7 @@
 title: "Smorgasbord vs. Charcuterie Board: What's the Difference?"
 seo_title: "Smorgasbord vs Charcuterie Board: What's the Difference?"
 date: "2026-11-01"
-updated: "2026-11-23"
+updated: "2026-12-24"
 image: "/images/smorgasbord-vs-charcuterie-board.jpg"
 excerpt: "A smorgasbord is a Swedish buffet: a whole table of cold and hot dishes eaten in courses, starting with herring. A charcuterie board is one board of cured meat, cheese and snacks to graze. Here's how they differ, and how to borrow from both."
 description: "Smorgasbord vs charcuterie board: a smorgasbord is a Swedish buffet of cold and hot dishes eaten in courses; a charcuterie board is one board of cured meat and cheese. Chart, history and a Scandinavian-style board."
@@ -76,6 +76,14 @@ Want the Swedish flavors without cooking a buffet? Build a board with a Nordic a
 - **Sweet:** lingonberry jam.
 
 Serve it with cold beer, or aquavit for the traditional pairing. For a complete plan, see our [Scandinavian charcuterie board](/boards/scandinavian-charcuterie-board/).
+
+## Can you swap one for the other?
+
+**For a party, often yes. As a meal, not quite.**
+
+- **Charcuterie board instead of a smorgasbord:** fine for snacks or drinks. To make it a meal, add a hot dish, salads and more bread.
+- **Smorgasbord instead of a charcuterie board:** more food and more work, so save it for a holiday or a big group.
+- **In between:** keep your board, then add smoked salmon, pickled herring, rye crispbread and mustard for the Scandinavian side.
 
 ## Related Reading
 

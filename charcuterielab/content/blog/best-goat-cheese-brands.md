@@ -109,3 +109,5 @@ Fresh goat cheese needs 15 to 20 minutes out of the fridge.
 :::
 
 For the holidays, see [the best cranberry cheese](/blog/best-cranberry-cheese/), including cranberry goat cheese.
+
+Choosing between two? See [Feta vs. Goat Cheese](/blog/feta-vs-goat-cheese/).

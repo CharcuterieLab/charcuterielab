@@ -67,6 +67,7 @@ It's the easiest way to add something creamy and mild to a board full of salty m
 
 ## Related Reading
 
+- [Ricotta vs. Mascarpone: What's the Difference?](/blog/ricotta-vs-mascarpone/)
 - [All Charcuterie Recipes](/blog/charcuterie-recipes/)
 - [Whipped Feta With Honey](/blog/whipped-feta-recipe/)
 - [Crostini Recipe](/blog/crostini-recipe/)

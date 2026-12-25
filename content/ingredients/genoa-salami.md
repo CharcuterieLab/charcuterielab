@@ -44,6 +44,8 @@ during the first days of curing, which both preserves it and produces the sour
 note that separates salami from a simple dried sausage. Genoa is fermented
 gently — that's why it reads as mild rather than sharp.
 
+Not sure which one to buy? [Summer Sausage vs. Salami](/blog/summer-sausage-vs-salami/) compares them side by side.
+
 ## What it pairs with — and why
 
 | Pair it with | Why it works |

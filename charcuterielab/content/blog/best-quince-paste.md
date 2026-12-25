@@ -117,3 +117,4 @@ Near the specialty cheeses or at the cheese counter. Some stores keep it with th
 </details>
 :::
 
+Choosing between two? See [Fig Jam vs. Quince Paste](/blog/fig-jam-vs-quince-paste/).

@@ -2,7 +2,7 @@
 title: "Brie vs. Triple Crème: What's the Difference?"
 seo_title: "Brie vs Triple Crème Cheese: What's the Difference?"
 date: "2026-11-29"
-updated: "2026-11-29"
+updated: "2026-12-24"
 image: "/images/vs/brie-vs-triple-creme.jpg"
 excerpt: "Triple crème isn't a kind of Brie: it's a richer class of soft cheese with extra cream added, at least 75% fat in its dry matter. Here's how it compares to Brie, what it costs and which to put on a board."
 description: "Triple crème has cream added for at least 75% fat in dry matter; Brie has much less. Taste, price per ounce and which soft cheese to buy."
@@ -89,6 +89,15 @@ Soft cheeses go fast because they're easy to spread. As one of three cheeses on 
 
 Triple crème is richer, so guests take smaller pieces; you can buy a little less of it than you would Brie. Buy both no more than 3 to 4 days ahead and keep them in their wrapping until party day.
 
+## Can you swap one for the other?
+
+**Yes on a board, with care in the oven.**
+
+- **On a board:** either one. Serve a bit less triple crème, because it's richer.
+- **Baked:** use Brie. Triple crème has so much fat that it can turn runny and greasy.
+- **On toast or with fruit:** triple crème is the upgrade.
+- **On a budget:** double-cream Brie sits in between.
+
 ## Which should you buy?
 
 - **For a party of 12 or more:** Brie.
@@ -104,3 +113,8 @@ See our [best Brie brands](/blog/best-brie-brands/) and [best triple crème chee
 - [The Best Brie Brands at the Grocery Store](/blog/best-brie-brands/)
 - [The Best Triple Crème Cheese for a Charcuterie Board](/blog/best-triple-creme-cheese/)
 - [Can You Eat Brie Rind?](/blog/can-you-eat-brie-rind/)
+
+## Sources
+
+- [Wikipedia: Triple cream](https://en.wikipedia.org/wiki/Triple_cream): the 75% fat rule
+- [Wikipedia: Brie](https://en.wikipedia.org/wiki/Brie): what counts as Brie, and the two protected types

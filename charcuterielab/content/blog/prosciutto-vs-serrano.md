@@ -2,7 +2,7 @@
 title: "Prosciutto vs. Serrano Ham (and Ibérico): What's the Difference?"
 seo_title: "Prosciutto vs Serrano Ham: Differences & Which to Buy"
 date: "2026-10-12"
-updated: "2026-11-23"
+updated: "2026-12-24"
 image: "/images/vs/prosciutto-vs-serrano.jpg"
 excerpt: "Prosciutto is Italian, serrano is Spanish, and both are dry-cured ham. Prosciutto is softer and sweeter; serrano is firmer, drier and more savory. Here's how they compare with jamón ibérico."
 description: "Prosciutto vs serrano ham: Italian vs Spanish dry-cured ham, compared on taste, texture, aging and price, plus where jamón ibérico fits and which to put on a board."
@@ -65,6 +65,15 @@ Serrano is graded by age: *bodega* (about 9 months), *reserva* (about 12) and *g
 
 Meat in total: 2 oz per guest before a meal, 3 oz when the board is the party food and 4 oz when it's dinner. A cured ham is usually one of two or three meats in that total.
 
+## Can you swap one for the other?
+
+**Yes, almost anywhere.**
+
+- **On a board or in a sandwich:** swap them one for one. Serrano is a bit firmer, drier and stronger.
+- **Wrapped around melon, figs or asparagus:** prosciutto is easier, because it's softer and tears less.
+- **In tapas or with Manchego:** Serrano fits better.
+- **In cooking:** Serrano holds up slightly better to heat. Add either near the end.
+
 ## Which should you buy?
 
 - **For a classic or Italian board:** Prosciutto di Parma or San Daniele.
@@ -79,8 +88,15 @@ For pairings and serving, see the [Prosciutto di Parma](/ingredients/prosciutto-
 
 ## Related Reading
 
+- [Prosciutto vs. Speck: What's the Difference?](/blog/prosciutto-vs-speck/)
 - [Jamón Ibérico vs. Jamón Serrano: What's the Difference?](/blog/jamon-iberico-vs-serrano/)
 - [Bresaola vs. Prosciutto: Beef vs. Pork](/blog/bresaola-vs-prosciutto/)
 - [The Best Prosciutto Brands for a Charcuterie Board, Ranked](/blog/best-prosciutto-brands/)
 - [How to Make a Prosciutto Rose](/blog/prosciutto-rose/)
 - [The Best Manchego Brands for a Charcuterie Board, Ranked](/blog/best-manchego-brands/)
+
+## Sources
+
+- [Prosciutto di Parma Consortium: production rules](https://www.prosciuttodiparma.com/en/news/parma-ham-consortium-announces-new-production-rules/): 14-month minimum
+- [Mapfre: Iberian ham, a time-honoured industry](https://app.mapfre.com/mapfrere/docs/html/revistas/trebol/n70/en/articulo2.html): seven-month minimum for Serrano, white pigs
+- [Spain's ibérico rules, Royal Decree 4/2014 (BOE, in Spanish)](https://boe.es/buscar/act.php?id=BOE-A-2014-318): what can be called ibérico

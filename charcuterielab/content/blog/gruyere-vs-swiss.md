@@ -2,7 +2,7 @@
 title: "Gruyère vs. Swiss Cheese: What's the Difference?"
 seo_title: "Gruyère vs Swiss Cheese: Difference, Taste and Which to Use"
 date: "2026-11-29"
-updated: "2026-11-29"
+updated: "2026-12-24"
 image: "/images/vs/gruyere-vs-swiss.jpg"
 excerpt: "Gruyère is a firm, nutty Alpine cheese with few holes; 'Swiss cheese' in the US is a mild, holey Emmental-style cheese. Here's how they differ in taste, melting and price, and which to buy for a board or a recipe."
 description: "Gruyère is aged, nutty and nearly hole-free; US Swiss is mild, sweet and holey. Taste, melting, price per ounce and which to use for boards and recipes."
@@ -95,6 +95,15 @@ Wrap Gruyère in cheese paper or parchment and keep it in the vegetable drawer f
 
 Gruyère keeps for weeks, so you can buy it a week or more ahead. Buy deli-sliced Swiss within 2 or 3 days of using it.
 
+## Can you swap one for the other?
+
+**Yes, but the flavor drops when you go from Gruyère to Swiss.**
+
+- **Swiss for Gruyère:** fine in sandwiches and casseroles. In fondue or French onion soup, add a little Parmesan for depth.
+- **Gruyère for Swiss:** always works. Use slightly less, because it's stronger and saltier.
+- **On a board:** choose Gruyère. Deli Swiss is too mild to stand alone.
+- **Best stand-in for Gruyère:** Comté.
+
 ## Which should you buy?
 
 - **For a cheese board:** Gruyère.
@@ -110,3 +119,9 @@ Our [best Gruyère brands](/blog/best-gruyere-brands/) and [best Swiss cheese](/
 - [The Best Gruyère Brands](/blog/best-gruyere-brands/)
 - [The Best Swiss Cheese for a Charcuterie Board](/blog/best-swiss-cheese/)
 - [Gruyère, Ham, Cornichon and Dijon Pairing](/blog/gruyere-ham-cornichon-dijon-pairing/)
+
+## Sources
+
+- [Le Gruyère AOP: specifications](https://gruyere.com/en/specifications/): five-month minimum
+- [Gruyère AOP: characteristics](https://gruyere.com/en/le-gruyere-aop/characteristics): raw milk
+- [US cheese standards, 21 CFR Part 133](https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-133): the US standards for Gruyere (133.149) and Swiss (133.195)

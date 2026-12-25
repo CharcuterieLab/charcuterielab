@@ -117,3 +117,4 @@ It was first made in Denmark, but most Havarti sold in the US is made in Wiscons
 </details>
 :::
 
+Choosing between two? See [Havarti vs. Muenster](/blog/havarti-vs-muenster/).

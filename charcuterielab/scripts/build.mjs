@@ -38,6 +38,7 @@ import { boardIdeasHtml, IDEAS_PATH } from "./board-ideas.mjs";
 import { injectQuickSubscribe } from "./quick-subscribe.mjs";
 import { calmHubs } from "./hub-calm.mjs";
 import { injectBestTables } from "./best-table.mjs";
+import { injectCloseups } from "./vs-closeup.mjs";
 import { bookLandingPages } from "./bookpages.mjs";
 import { giftPages, giftsInNav, GIFT_ASINS } from "./gifts.mjs";
 import { bhForm } from "./funnel.mjs";
@@ -4195,6 +4196,7 @@ await injectDietaryBooks(dist);
 { const g = await injectGiftLinks(dist); console.log(`Gift links: ${g.lines} pages point at their matching gift guides, ${g.boxes} gift posts carry a guide box${g.missing.length ? `; missing: ${g.missing.join(", ")}` : ""}`); }
 { const t = await injectTableLinks(dist); console.log(`Table links: ${t.names} product names in comparison tables now link to their pick on ${t.pages} pages; ${t.prices} Check price cells link to the product`); }
 { const t = await injectBestTables(dist, root); console.log(`Best Buys tables: ${t.table} of ${t.pages} guides get a comparison table, ${t.choose} get How to choose, ${t.oz} of ${t.food} food guides show a price per ounce${t.noOz.length ? `; none for: ${t.noOz.join(", ")}` : ""}${t.missed.length ? `; no spot for tips: ${t.missed.join(", ")}` : ""}`); }
+{ const x = await injectCloseups(dist, root); console.log(`Comparison close-ups: ${x.done.length} posts${x.missed.length ? `; missed: ${x.missed.join(", ")}` : ""}`); }
 { const p = await pushLinks(dist); console.log(`Page-two pushes: ${p.links} body links on ${p.pages} pages (${p.report.filter(([, n]) => n < 3).map(([t, n]) => `${t} ${n}`).join(", ") || "every target 3+"})`); }
 // The board ideas page (23 Nov 2026): fill the finder, stats and holiday
 // mounts last, after every pass that rewrites body text.

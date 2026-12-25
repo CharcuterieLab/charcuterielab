@@ -2,7 +2,7 @@
 title: "Salami vs. Chorizo: What's the Difference?"
 seo_title: "Chorizo vs Salami: Spanish vs Mexican Chorizo (Chart)"
 date: "2026-10-13"
-updated: "2026-11-23"
+updated: "2026-12-24"
 image: "/images/vs/salami-vs-chorizo.jpg"
 excerpt: "Salami and Spanish chorizo are both cured sausages you can slice and eat, but chorizo gets its red color and smoky flavor from pimentón. And Mexican chorizo is raw. Here's how to tell them apart."
 description: "Is chorizo a salami? Spanish chorizo is, but Mexican chorizo is raw and must be cooked. A side-by-side chart, which goes on a board, and how much to buy."
@@ -89,6 +89,15 @@ Slice chorizo thin, on a slight diagonal, and peel off the casing first if it's 
 
 Meat in total: 2 oz per guest before a meal, 3 oz when the board is the party food and 4 oz when it's dinner. Chorizo is rich and strongly flavored, so it usually works best as one-third or less of the meat.
 
+## Can you swap one for the other?
+
+**Spanish chorizo, yes. Mexican chorizo, never on a board.**
+
+- **On a board:** Spanish chorizo can replace any spicy salami. It adds smoke and a red color.
+- **For salami roses:** use wide, thin salami. Chorizo slices are often too small.
+- **In paella, beans or stew:** use chorizo. To fake it with salami, add smoked paprika and garlic.
+- **Mexican chorizo is usually raw.** Cook it fully, and don't use it in place of cured chorizo or salami.
+
 ## Which should you buy?
 
 - **For a mixed crowd:** Genoa salami as the base, with a little chorizo dulce.
@@ -100,6 +109,12 @@ Our rankings of [the best Spanish chorizo](/blog/best-spanish-chorizo/) and [the
 
 ## Related Reading
 
+- ['Nduja vs. Sobrasada: What's the Difference?](/blog/nduja-vs-sobrasada/)
 - [Types of Salami: 13 Styles and How to Pick Them for a Board](/blog/types-of-salami/)
 - [Salami vs. Pepperoni: Is Pepperoni Salami?](/blog/salami-vs-pepperoni/)
 - [Soppressata vs. Salami: What's the Difference?](/blog/soppressata-vs-salami/)
+
+## Sources
+
+- [Wikipedia: Chorizo](https://en.wikipedia.org/wiki/Chorizo): Spanish chorizo and Mexican chorizo
+- [USDA FSIS: Sausages and Food Safety](https://www.govinfo.gov/content/pkg/GOVPUB-A110-PURL-gpo62711/pdf/GOVPUB-A110-PURL-gpo62711.pdf): dry, semi-dry and fresh sausages

@@ -117,3 +117,4 @@ Hot capicola is coated in red pepper or paprika. Sweet capicola isn't spicy.
 </details>
 :::
 
+Choosing between two? See [Prosciutto vs. Capicola](/blog/prosciutto-vs-capicola/).

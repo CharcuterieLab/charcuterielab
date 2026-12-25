@@ -2,7 +2,7 @@
 title: "Castelvetrano vs. Kalamata Olives: What's the Difference?"
 seo_title: "Castelvetrano vs Kalamata Olives: Taste, Price & Uses"
 date: "2026-11-29"
-updated: "2026-11-29"
+updated: "2026-12-24"
 image: "/images/vs/castelvetrano-vs-kalamata.jpg"
 excerpt: "Castelvetrano olives are bright green, buttery and mild, from Sicily; Kalamata olives are dark purple, briny and fruity, from Greece. Here's how they compare in taste, price and use, and which to put on a board."
 description: "Castelvetrano olives are green, buttery and mild; Kalamata are purple, briny and fruity. Taste, price per ounce, and which olive to use on a board."
@@ -93,6 +93,16 @@ A mix of three colors, one green, one purple and one black, makes the olive bowl
 
 Pitted olives weigh a little less per olive, so weigh by the jar's drained weight ("Dr. Wt." on the label), not the total. Drain them well and pat dry before they go on the board so the brine doesn't soak into crackers and cheese.
 
+## Can you swap one for the other?
+
+**On a board, yes. In a recipe, it changes the dish.**
+
+- **Greek salad or pasta puttanesca:** keep the Kalamata. Castelvetrano are too mild and buttery.
+- **Martinis and snacking:** Castelvetrano.
+- **Castelvetrano in place of Kalamata:** add a few capers or a splash of red wine vinegar for bite.
+- **Kalamata in place of Castelvetrano:** use fewer, and rinse them first to lower the salt.
+- **Closest swaps:** Cerignola for Castelvetrano, and Gaeta for Kalamata.
+
 ## Which should you buy?
 
 - **For a board for olive skeptics or kids:** Castelvetrano.
@@ -108,3 +118,8 @@ See our [best olives for charcuterie](/blog/best-olives-for-charcuterie/) guide 
 - [Marinated Olives Recipe](/blog/marinated-olives-recipe/)
 - [Castelvetrano olives ingredient guide](/ingredients/castelvetrano-olives/)
 - [Kalamata olives ingredient guide](/ingredients/kalamata-olives/)
+
+## Sources
+
+- [Wikipedia: Nocellara del Belice](https://en.wikipedia.org/wiki/Nocellara_del_Belice): the olive sold as Castelvetrano
+- [Wikipedia: Kalamata olive](https://en.wikipedia.org/wiki/Kalamata_olive): shape, color and the protected name

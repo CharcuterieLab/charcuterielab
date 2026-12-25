@@ -41,6 +41,8 @@ cheeses do opposite jobs on a board. American Muenster is the item nobody
 objects to. French Munster is the item people will remember, for better or
 worse. Neither is a substitute for the other.
 
+Not sure which one to buy? [Havarti vs. Muenster](/blog/havarti-vs-muenster/) compares them side by side.
+
 ## What it pairs with — and why
 
 | Pair it with | Why it works |

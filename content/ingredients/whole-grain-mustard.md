@@ -40,6 +40,8 @@ and starch, and the palate saturates. Mustard's vinegar cuts through it directly
 and the seed texture interrupts the softness of everything else — the same reason
 cornichons sit next to pâté.
 
+Not sure which one to buy? [Dijon vs. Whole Grain Mustard](/blog/dijon-vs-whole-grain-mustard/) compares them side by side.
+
 ## What it pairs with — and why
 
 | Pair it with | Why it works |

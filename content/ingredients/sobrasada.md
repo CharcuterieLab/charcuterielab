@@ -1,6 +1,6 @@
 ---
 title: "Sobrasada"
-seo_title: "Sobrasada vs 'Nduja: What It Is & How to Serve It"
+seo_title: "Sobrasada: What It Is, Taste & How to Serve It"
 slug: "sobrasada"
 section: "ingredients"
 category: "Cured Meat & Seafood"
@@ -41,6 +41,8 @@ Paprika volume is the mechanism. Sobrasada carries so much pimentón that the
 spice functions as both preservative and bulk — it's what colors the fat,
 carries the smoke, and keeps the paste stable. Where 'nduja gets its heat from
 Calabrian chili, sobrasada gets sweetness and smoke from Spanish paprika.
+
+Not sure which one to buy? ['Nduja vs. Sobrasada](/blog/nduja-vs-sobrasada/) compares them side by side.
 
 ## What it pairs with — and why
 

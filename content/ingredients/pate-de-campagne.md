@@ -43,6 +43,8 @@ is why it reads as savory and rustic rather than rich and livery.
 
 For a sliceable German take on a liver spread, try [liverwurst](/ingredients/liverwurst/).
 
+Not sure which one to buy? [Pâté vs. Rillettes](/blog/pate-vs-rillettes/) compares them side by side.
+
 ## What it pairs with — and why
 
 | Pair it with | Why it works |

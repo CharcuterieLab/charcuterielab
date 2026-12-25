@@ -1,0 +1,956 @@
+{
+ "foods": {
+  "prosciutto-di-parma": {
+   "name": "Prosciutto",
+   "pins": [
+    [
+     27.6,
+     46.0,
+     "Rosy pink, almost all lean"
+    ],
+    [
+     50.0,
+     69.9,
+     "One clean white strip of fat along the edge"
+    ]
+   ]
+  },
+  "speck": {
+   "name": "Speck",
+   "pins": [
+    [
+     83.8,
+     19.8,
+     "Dark crust of spice and smoke"
+    ],
+    [
+     46.8,
+     69.5,
+     "Same white fat edge, but with a dark rim"
+    ],
+    [
+     17.8,
+     55.9,
+     "Deeper red than prosciutto"
+    ]
+   ]
+  },
+  "coppa": {
+   "name": "Capicola (coppa)",
+   "pins": [
+    [
+     30.5,
+     71.0,
+     "Small round slices, marbled all the way through"
+    ],
+    [
+     88.8,
+     17.7,
+     "Cased and tied like a sausage"
+    ]
+   ]
+  },
+  "pancetta": {
+   "name": "Pancetta",
+   "pins": [
+    [
+     50.8,
+     36.9,
+     "Spiral of pink meat and white fat"
+    ],
+    [
+     24.6,
+     57.4,
+     "Black pepper on the edge"
+    ]
+   ]
+  },
+  "guanciale": {
+   "name": "Guanciale",
+   "pins": [
+    [
+     20.3,
+     44.4,
+     "Mostly solid white fat"
+    ],
+    [
+     42.0,
+     40.6,
+     "Only a thin streak or two of meat"
+    ],
+    [
+     71.0,
+     21.3,
+     "Rough, peppery outside"
+    ]
+   ]
+  },
+  "asiago": {
+   "name": "Asiago (aged)",
+   "pins": [
+    [
+     50.0,
+     36.6,
+     "Smooth cut face with tiny holes"
+    ],
+    [
+     8.7,
+     45.2,
+     "Thin tan rind"
+    ],
+    [
+     59.7,
+     81.7,
+     "Slices without shattering"
+    ]
+   ]
+  },
+  "parmigiano-reggiano": {
+   "name": "Parmesan",
+   "pins": [
+    [
+     51.5,
+     37.3,
+     "Rough, grainy break"
+    ],
+    [
+     8.8,
+     43.1,
+     "Hard golden rind"
+    ],
+    [
+     76.5,
+     72.5,
+     "Falls into chunks"
+    ]
+   ]
+  },
+  "feta": {
+   "name": "Feta",
+   "pins": [
+    [
+     72.2,
+     34.6,
+     "Firm, square block"
+    ],
+    [
+     13.0,
+     66.7,
+     "Breaks into dry crumbs"
+    ]
+   ]
+  },
+  "fresh-chevre": {
+   "name": "Goat cheese (chèvre)",
+   "pins": [
+    [
+     32.4,
+     21.6,
+     "Soft log, no rind"
+    ],
+    [
+     57.4,
+     58.8,
+     "Dense and creamy, not crumbly-dry"
+    ]
+   ]
+  },
+  "havarti": {
+   "name": "Havarti",
+   "pins": [
+    [
+     56.5,
+     30.9,
+     "Many small, uneven holes"
+    ],
+    [
+     82.6,
+     36.7,
+     "Pale all over, no colored edge"
+    ]
+   ]
+  },
+  "muenster": {
+   "name": "Muenster",
+   "pins": [
+    [
+     11.0,
+     31.1,
+     "Bright orange outside"
+    ],
+    [
+     41.1,
+     32.9,
+     "Smooth, pale, hardly any holes"
+    ],
+    [
+     63.0,
+     67.6,
+     "Orange line around every slice"
+    ]
+   ]
+  },
+  "ricotta": {
+   "name": "Ricotta",
+   "pins": [
+    [
+     49.1,
+     32.7,
+     "Loose, soft curds you can see"
+    ],
+    [
+     28.3,
+     52.8,
+     "Bright white"
+    ]
+   ]
+  },
+  "mascarpone": {
+   "name": "Mascarpone",
+   "pins": [
+    [
+     42.1,
+     35.1,
+     "Smooth and glossy, no curds"
+    ],
+    [
+     19.3,
+     53.8,
+     "Ivory, like thick whipped cream"
+    ]
+   ]
+  },
+  "pate-de-campagne": {
+   "name": "Pâté (country style)",
+   "pins": [
+    [
+     47.0,
+     52.5,
+     "Tight, ground mix you can slice"
+    ],
+    [
+     69.7,
+     76.8,
+     "Holds its shape on the plate"
+    ]
+   ]
+  },
+  "rillettes": {
+   "name": "Rillettes",
+   "pins": [
+    [
+     27.5,
+     39.3,
+     "Shreds of meat, like pulled pork"
+    ],
+    [
+     37.7,
+     21.9,
+     "White layer of fat on top"
+    ],
+    [
+     75.4,
+     58.6,
+     "Spread, never sliced"
+    ]
+   ]
+  },
+  "nduja": {
+   "name": "'Nduja",
+   "pins": [
+    [
+     29.3,
+     40.6,
+     "Deep red, coarse and oily"
+    ],
+    [
+     80.0,
+     47.7,
+     "Flecks of chili"
+    ]
+   ]
+  },
+  "sobrasada": {
+   "name": "Sobrasada",
+   "pins": [
+    [
+     39.8,
+     49.5,
+     "Bright orange from paprika"
+    ],
+    [
+     75.9,
+     44.7,
+     "Smoother, finer paste"
+    ]
+   ]
+  },
+  "fig-jam": {
+   "name": "Fig jam",
+   "pins": [
+    [
+     50.0,
+     45.3,
+     "Soft, dark and glossy, with tiny seeds"
+    ],
+    [
+     30.0,
+     42.7,
+     "Needs a bowl and a spoon"
+    ]
+   ]
+  },
+  "membrillo": {
+   "name": "Quince paste (membrillo)",
+   "pins": [
+    [
+     67.8,
+     29.4,
+     "Firm block that cuts clean"
+    ],
+    [
+     28.8,
+     54.2,
+     "Amber-red and see-through at the edges"
+    ]
+   ]
+  },
+  "dijon-mustard": {
+   "name": "Dijon mustard",
+   "pins": [
+    [
+     41.5,
+     45.3,
+     "Smooth and pale yellow, no seeds"
+    ]
+   ]
+  },
+  "whole-grain-mustard": {
+   "name": "Whole grain mustard",
+   "pins": [
+    [
+     39.6,
+     42.8,
+     "Whole seeds all through"
+    ]
+   ]
+  },
+  "summer-sausage": {
+   "name": "Summer sausage",
+   "pins": [
+    [
+     31.9,
+     61.1,
+     "Even, fine grind with little visible fat"
+    ],
+    [
+     72.2,
+     22.2,
+     "Smooth, smoked casing"
+    ],
+    [
+     52.8,
+     68.5,
+     "Mustard seeds or pepper inside"
+    ]
+   ]
+  },
+  "genoa-salami": {
+   "name": "Genoa salami",
+   "pins": [
+    [
+     31.2,
+     65.0,
+     "Pale pink with plenty of white fat flecks"
+    ],
+    [
+     92.5,
+     18.3,
+     "Light, dusty casing"
+    ]
+   ]
+  },
+  "hard-salami": {
+   "name": "Hard salami",
+   "pins": [
+    [
+     65.3,
+     59.3,
+     "Darker red, very fine flecks of fat"
+    ],
+    [
+     66.7,
+     18.5,
+     "Dark smoked casing"
+    ]
+   ]
+  },
+  "brie": {
+   "name": "Brie",
+   "pins": [
+    [
+     50.8,
+     27.1,
+     "Flat wedge cut from a wide wheel"
+    ],
+    [
+     37.3,
+     58.8,
+     "White rind, pale and soft inside"
+    ]
+   ]
+  },
+  "camembert": {
+   "name": "Camembert",
+   "pins": [
+    [
+     31.0,
+     41.4,
+     "Small whole round, often in a wooden box"
+    ],
+    [
+     15.5,
+     25.3,
+     "Rind with more tan spots"
+    ]
+   ]
+  },
+  "triple-creme": {
+   "name": "Triple crème",
+   "pins": [
+    [
+     70.2,
+     51.5,
+     "Thick, pale, dense like cold butter"
+    ],
+    [
+     24.6,
+     37.4,
+     "Taller, with a thin white rind"
+    ]
+   ]
+  },
+  "castelvetrano-olives": {
+   "name": "Castelvetrano",
+   "pins": [
+    [
+     49.1,
+     45.3,
+     "Bright green"
+    ],
+    [
+     35.8,
+     60.4,
+     "Round and plump"
+    ]
+   ]
+  },
+  "kalamata-olives": {
+   "name": "Kalamata",
+   "pins": [
+    [
+     69.2,
+     66.7,
+     "Purple-black"
+    ],
+    [
+     42.3,
+     66.7,
+     "Long, with a pointed tip"
+    ]
+   ]
+  },
+  "gorgonzola": {
+   "name": "Gorgonzola (dolce)",
+   "pins": [
+    [
+     24.1,
+     66.7,
+     "Soft enough to sag"
+    ],
+    [
+     48.3,
+     32.2,
+     "Blue-green patches in cream-colored cheese"
+    ]
+   ]
+  },
+  "roquefort": {
+   "name": "Roquefort",
+   "pins": [
+    [
+     51.7,
+     39.1,
+     "Large blue-green pockets"
+    ],
+    [
+     74.1,
+     43.7,
+     "Very white, moist cheese, no crust"
+    ]
+   ]
+  },
+  "stilton": {
+   "name": "Stilton",
+   "pins": [
+    [
+     13.3,
+     53.3,
+     "Rough brown crust"
+    ],
+    [
+     50.0,
+     46.7,
+     "Thin veins spreading from the middle"
+    ]
+   ]
+  },
+  "gouda": {
+   "name": "Gouda",
+   "pins": [
+    [
+     89.0,
+     32.9,
+     "Yellow wax or coating"
+    ],
+    [
+     53.4,
+     38.4,
+     "A few small round holes"
+    ]
+   ]
+  },
+  "edam": {
+   "name": "Edam",
+   "pins": [
+    [
+     9.7,
+     28.0,
+     "Red wax, ball shape"
+    ],
+    [
+     38.7,
+     51.6,
+     "Paler and firmer"
+    ]
+   ]
+  },
+  "gruyere": {
+   "name": "Gruyère",
+   "pins": [
+    [
+     9.7,
+     40.9,
+     "Rough brown rind"
+    ],
+    [
+     48.4,
+     40.9,
+     "Dense, with few or no holes, sometimes a fine crack"
+    ]
+   ]
+  },
+  "comte": {
+   "name": "Comté",
+   "pins": [
+    [
+     12.1,
+     40.4,
+     "Brown rind, a little sandy"
+    ],
+    [
+     56.1,
+     40.4,
+     "Golden yellow, often deeper than Gruyère"
+    ]
+   ]
+  },
+  "emmental": {
+   "name": "Swiss (Emmental)",
+   "pins": [
+    [
+     38.5,
+     34.3,
+     "Big round holes"
+    ],
+    [
+     76.9,
+     63.4,
+     "Smooth and pale yellow"
+    ]
+   ]
+  },
+  "jamon-iberico": {
+   "name": "Jamón Ibérico",
+   "pins": [
+    [
+     35.3,
+     51.0,
+     "Fat streaked through the meat"
+    ],
+    [
+     58.8,
+     43.1,
+     "Dark red with a glossy, oily shine"
+    ]
+   ]
+  },
+  "jamon-serrano": {
+   "name": "Jamón Serrano",
+   "pins": [
+    [
+     29.0,
+     49.5,
+     "Leaner and more even"
+    ],
+    [
+     33.9,
+     71.0,
+     "Fat mostly at the edge"
+    ]
+   ]
+  },
+  "manchego": {
+   "name": "Manchego",
+   "pins": [
+    [
+     12.9,
+     41.9,
+     "Zigzag pattern on the rind"
+    ],
+    [
+     40.0,
+     38.1,
+     "Ivory, with tiny holes"
+    ]
+   ]
+  },
+  "pecorino-romano": {
+   "name": "Pecorino Romano",
+   "pins": [
+    [
+     51.7,
+     48.9,
+     "Very pale, dry and crumbly"
+    ],
+    [
+     91.7,
+     44.4,
+     "Thin, plain rind"
+    ]
+   ]
+  },
+  "mortadella": {
+   "name": "Mortadella",
+   "pins": [
+    [
+     28.7,
+     68.3,
+     "White cubes of fat"
+    ],
+    [
+     12.5,
+     50.0,
+     "Often pistachios"
+    ]
+   ]
+  },
+  "bresaola": {
+   "name": "Bresaola",
+   "pins": [
+    [
+     31.4,
+     53.3,
+     "Dark red-purple beef"
+    ],
+    [
+     67.1,
+     47.6,
+     "Almost no fat to see"
+    ]
+   ]
+  },
+  "burrata": {
+   "name": "Burrata",
+   "pins": [
+    [
+     48.3,
+     64.4,
+     "Creamy, stringy middle that spills out"
+    ],
+    [
+     67.2,
+     18.4,
+     "Tied knot on top"
+    ]
+   ]
+  },
+  "fresh-mozzarella": {
+   "name": "Fresh mozzarella",
+   "pins": [
+    [
+     51.7,
+     43.7,
+     "Solid and stringy all the way through"
+    ],
+    [
+     82.8,
+     41.4,
+     "Smooth ball, no knot"
+    ]
+   ]
+  },
+  "soppressata": {
+   "name": "Soppressata",
+   "pins": [
+    [
+     65.6,
+     56.8,
+     "Big, uneven chunks of white fat"
+    ],
+    [
+     32.8,
+     52.5,
+     "Coarse grind"
+    ]
+   ]
+  },
+  "pepperoni": {
+   "name": "Pepperoni",
+   "pins": [
+    [
+     40.9,
+     62.6,
+     "Orange-red from paprika"
+    ],
+    [
+     33.3,
+     80.8,
+     "Small slices, fine even grind"
+    ]
+   ]
+  },
+  "chorizo": {
+   "name": "Spanish chorizo",
+   "pins": [
+    [
+     18.3,
+     60.1,
+     "Orange-red, with fat stained by paprika"
+    ],
+    [
+     50.7,
+     37.6,
+     "Dark, wrinkled casing"
+    ]
+   ]
+  },
+  "grana-padano": {
+   "name": "Grana Padano",
+   "pins": [
+    [
+     9.1,
+     43.8,
+     "On a real wheel, look here for diamond marks"
+    ],
+    [
+     35.1,
+     61.0,
+     "Same rough break, usually paler and finer"
+    ]
+   ]
+  },
+  "bologna": {
+   "name": "Bologna",
+   "pins": [
+    [
+     48.5,
+     46.0,
+     "Smooth and even, no cubes of fat"
+    ],
+    [
+     46.0,
+     79.3,
+     "Plain pink, perfectly round slices"
+    ]
+   ]
+  },
+  "white-cheddar": {
+   "name": "White cheddar",
+   "pins": [
+    [
+     52.4,
+     42.9,
+     "Natural cream color"
+    ],
+    [
+     42.9,
+     65.1,
+     "Same crumble"
+    ]
+   ]
+  },
+  "orange-cheddar": {
+   "name": "Orange cheddar",
+   "pins": [
+    [
+     72.6,
+     42.9,
+     "Colored with annatto"
+    ],
+    [
+     34.5,
+     49.2,
+     "Same crumble"
+    ]
+   ]
+  },
+  "parmigiano-stamp": {
+   "name": "Parmigiano-Reggiano",
+   "img": "parmigiano-reggiano",
+   "pins": [
+    [
+     8.8,
+     43.1,
+     "On a real wheel, look here for the name in dotted letters"
+    ],
+    [
+     51.5,
+     37.3,
+     "Rough, grainy break, often with white crystals"
+    ]
+   ]
+  }
+ },
+ "posts": {
+  "prosciutto-vs-speck": [
+   "prosciutto-di-parma",
+   "speck"
+  ],
+  "prosciutto-vs-capicola": [
+   "prosciutto-di-parma",
+   "coppa"
+  ],
+  "pancetta-vs-guanciale": [
+   "pancetta",
+   "guanciale"
+  ],
+  "asiago-vs-parmesan": [
+   "asiago",
+   "parmigiano-reggiano"
+  ],
+  "feta-vs-goat-cheese": [
+   "feta",
+   "fresh-chevre"
+  ],
+  "havarti-vs-muenster": [
+   "havarti",
+   "muenster"
+  ],
+  "ricotta-vs-mascarpone": [
+   "ricotta",
+   "mascarpone"
+  ],
+  "pate-vs-rillettes": [
+   "pate-de-campagne",
+   "rillettes"
+  ],
+  "nduja-vs-sobrasada": [
+   "nduja",
+   "sobrasada"
+  ],
+  "fig-jam-vs-quince-paste": [
+   "fig-jam",
+   "membrillo"
+  ],
+  "dijon-vs-whole-grain-mustard": [
+   "dijon-mustard",
+   "whole-grain-mustard"
+  ],
+  "summer-sausage-vs-salami": [
+   "summer-sausage",
+   "genoa-salami"
+  ],
+  "bresaola-vs-prosciutto": [
+   "bresaola",
+   "prosciutto-di-parma"
+  ],
+  "brie-vs-camembert": [
+   "brie",
+   "camembert"
+  ],
+  "brie-vs-triple-creme": [
+   "brie",
+   "triple-creme"
+  ],
+  "burrata-vs-mozzarella": [
+   "burrata",
+   "fresh-mozzarella"
+  ],
+  "castelvetrano-vs-kalamata": [
+   "castelvetrano-olives",
+   "kalamata-olives"
+  ],
+  "genoa-salami-vs-hard-salami": [
+   "genoa-salami",
+   "hard-salami"
+  ],
+  "gorgonzola-vs-roquefort-vs-stilton": [
+   "gorgonzola",
+   "roquefort",
+   "stilton"
+  ],
+  "gouda-vs-edam": [
+   "gouda",
+   "edam"
+  ],
+  "gruyere-vs-comte": [
+   "gruyere",
+   "comte"
+  ],
+  "gruyere-vs-swiss": [
+   "gruyere",
+   "emmental"
+  ],
+  "jamon-iberico-vs-serrano": [
+   "jamon-iberico",
+   "jamon-serrano"
+  ],
+  "manchego-vs-pecorino": [
+   "manchego",
+   "pecorino-romano"
+  ],
+  "mortadella-vs-bologna": [
+   "mortadella",
+   "bologna"
+  ],
+  "parmesan-vs-parmigiano-reggiano": [
+   "parmigiano-stamp",
+   "grana-padano"
+  ],
+  "prosciutto-vs-pancetta": [
+   "prosciutto-di-parma",
+   "pancetta"
+  ],
+  "prosciutto-vs-serrano": [
+   "prosciutto-di-parma",
+   "jamon-serrano"
+  ],
+  "salami-vs-chorizo": [
+   "genoa-salami",
+   "chorizo"
+  ],
+  "salami-vs-pepperoni": [
+   "genoa-salami",
+   "pepperoni"
+  ],
+  "soppressata-vs-pepperoni": [
+   "soppressata",
+   "pepperoni"
+  ],
+  "white-vs-orange-cheddar": [
+   "white-cheddar",
+   "orange-cheddar"
+  ]
+ }
+}

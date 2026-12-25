@@ -2,7 +2,7 @@
 title: "Gorgonzola vs. Roquefort vs. Stilton: What's the Difference?"
 seo_title: "Gorgonzola vs Roquefort vs Stilton: Which Blue to Buy"
 date: "2026-11-29"
-updated: "2026-11-29"
+updated: "2026-12-24"
 image: "/images/vs/gorgonzola-vs-roquefort-vs-stilton.jpg"
 excerpt: "Gorgonzola is Italian and creamy, Roquefort is French, made from sheep's milk and the saltiest, and Stilton is English, firm and mellow. Here's how the three great blue cheeses compare, what they cost and which to put on a board."
 description: "Gorgonzola is creamy cow's milk, Roquefort is salty sheep's milk, Stilton is firm and mellow. A side-by-side chart, prices per ounce and which blue to pick."
@@ -107,3 +107,9 @@ Our [best blue cheese brands](/blog/best-blue-cheese-brands/), [best Gorgonzola]
 - [Blue Cheese Charcuterie Board](/blog/blue-cheese-charcuterie-board/)
 - [Gorgonzola and Fig Jam Pairing](/blog/gorgonzola-fig-jam-pairing/)
 - [Brie vs. Camembert](/blog/brie-vs-camembert/)
+
+## Sources
+
+- [EU single document: Gorgonzola](https://www.gob.mx/cms/uploads/attachment/file/245701/IT_Gorgonzola.pdf): 50-day and 80-day minimums
+- [INAO: Roquefort single document (in French)](https://extranet.inao.gouv.fr/fichier/DUEPNORoquefort-251119.pdf): aging in the Combalou caves
+- [Wikipedia: Stilton](https://en.wikipedia.org/wiki/Stilton): the three counties and the PDO

@@ -40,6 +40,8 @@ breaks down connective tissue without ever browning or drying the meat, so it
 shreds while staying moist. The fat then does double duty as preservative and
 texture — which is why rillettes are so rich and why they last so long.
 
+Not sure which one to buy? [Pâté vs. Rillettes](/blog/pate-vs-rillettes/) compares them side by side.
+
 ## What it pairs with — and why
 
 | Pair it with | Why it works |

@@ -40,6 +40,8 @@ out lactic acid removes the sharp edge a cheese would otherwise develop, so
 Havarti stays mild and buttery no matter how long you leave it. That's a
 deliberate design choice — this cheese was built not to challenge anyone.
 
+Not sure which one to buy? [Havarti vs. Muenster](/blog/havarti-vs-muenster/) compares them side by side.
+
 ## What it pairs with — and why
 
 | Pair it with | Why it works |

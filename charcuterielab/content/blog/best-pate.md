@@ -128,3 +128,4 @@ Mousse is smooth and spreadable, usually made with liver. Pâté de campagne is 
 </details>
 :::
 
+Choosing between two? See [Pâté vs. Rillettes](/blog/pate-vs-rillettes/).

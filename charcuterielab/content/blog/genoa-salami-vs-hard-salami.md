@@ -7,7 +7,7 @@ description: "Hard salami is the firm, smoky American deli salami; Genoa is soft
 faq: "[{"question":"What is the difference between Genoa salami and hard salami?","answer":"Genoa is softer and moister, usually all pork, seasoned with garlic, pepper and often wine, with a light tang. Hard salami is drier and firmer, often pork and beef, often smoked, and milder."},{"question":"What is hard salami?","answer":"Hard salami is an American deli-style salami. It's dried until firm, often made with pork and beef, often smoked, and mildly seasoned. The word hard describes its texture."},{"question":"Which is better for a charcuterie board, Genoa or hard salami?","answer":"Genoa. It's softer, so it folds into half moons and rivers, and its garlic and wine flavor pairs with more cheeses. Hard salami is better for cracker stacks and kids' boards."},{"question":"Which is better for sandwiches?","answer":"Both work. Genoa is the classic in an Italian sub. Hard salami stays firmer, has a milder flavor, and holds up better in a packed lunch."},{"question":"Can I substitute hard salami for Genoa?","answer":"Yes. They're interchangeable in most recipes and on boards. Expect a firmer bite, a smokier and milder flavor, and less of Genoa's garlic and tang."}]"
 seo_title: "What Is Hard Salami? vs Genoa: Taste, Texture, Which to Buy"
 slug: "genoa-salami-vs-hard-salami"
-updated: "2026-11-23"
+updated: "2026-12-24"
 tags: "["genoa salami vs hard salami", "what is hard salami", "hard salami vs genoa", "genoa salami", "hard salami", "salami for sandwiches"]"
 ---
 
@@ -151,3 +151,10 @@ Both work. Genoa is the classic in an Italian sub. Hard salami stays firmer, has
 Yes. They're interchangeable in most recipes and on boards. Expect a firmer bite, a smokier and milder flavor, and less of Genoa's garlic and tang.
 
 > Get weekly charcuterie science (ingredient deep dives, pairing principles and board-building technique) in the [Charcuterie Lab Report newsletter](https://charcuterie-lab-report.beehiiv.com).
+
+Choosing between two? See [Summer Sausage vs. Salami](/blog/summer-sausage-vs-salami/).
+
+## Sources
+
+- [USDA FSIS: Sausages and Food Safety](https://www.govinfo.gov/content/pkg/GOVPUB-A110-PURL-gpo62711/pdf/GOVPUB-A110-PURL-gpo62711.pdf): what Genoa salami is made of
+- [University of Minnesota Extension: storage times](https://extension.umn.edu/preserving-and-preparing/storage-times-food-refrigerator-and-freezer): how long dry sausage keeps

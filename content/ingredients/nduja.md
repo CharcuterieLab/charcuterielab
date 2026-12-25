@@ -41,6 +41,8 @@ Capsaicin dissolves in fat rather than water, so a fat-rich paste carries heat
 across the whole mouth and holds it there. That's a slower, broader burn than a
 dry chili flake, and it's why dairy — also fat — is the thing that stops it.
 
+Not sure which one to buy? ['Nduja vs. Sobrasada](/blog/nduja-vs-sobrasada/) compares them side by side.
+
 ## What it pairs with — and why
 
 | Pair it with | Why it works |

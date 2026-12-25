@@ -42,6 +42,8 @@ fat, so it renders into liquid faster in a pan and melts on the tongue faster
 on a board. That's an advantage in cooking and a limit on a board — a large
 piece is overwhelming in a way pancetta isn't.
 
+Not sure which one to buy? [Pancetta vs. Guanciale](/blog/pancetta-vs-guanciale/) compares them side by side.
+
 ## What it pairs with — and why
 
 | Pair it with | Why it works |

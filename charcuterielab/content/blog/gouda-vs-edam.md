@@ -2,7 +2,7 @@
 title: "Gouda vs. Edam: What's the Difference?"
 seo_title: "Gouda vs Edam: Taste, Fat and Which to Buy (Chart)"
 date: "2026-10-13"
-updated: "2026-11-23"
+updated: "2026-12-24"
 image: "/images/vs/gouda-vs-edam.jpg"
 excerpt: "Gouda and Edam are both Dutch cow's-milk cheeses, but Gouda is made with whole milk and Edam with partly skimmed milk. Here's how that changes taste, texture and which one belongs on your board."
 description: "Both are Dutch, but Edam is made with part-skim milk, so it's milder, firmer and lower in fat. A side-by-side chart, how to read the labels, and which to buy."
@@ -77,6 +77,14 @@ Picked Gouda? See [what goes with Gouda](/pairings/food/gouda/) for the fruit, m
 
 Plan on 2 oz of cheese per guest before a meal, 3 oz when the board is the party food and 4 oz when it's dinner. Gouda or Edam is usually one of three cheeses in that total.
 
+## Can you swap one for the other?
+
+**Young for young, yes.**
+
+- **Sandwiches, melting and kids' boards:** swap young Gouda and Edam one for one. Edam is a little firmer and less rich.
+- **Aged Gouda:** Edam can't replace it. Try aged cheddar, Mimolette or a nutty Alpine cheese.
+- **Smoked Gouda:** any smoked cheese is closer than plain Edam.
+
 ## Which should you buy?
 
 - **For a cheese lover's board:** aged Gouda, 18 months or older.
@@ -88,6 +96,13 @@ Our ranking of [the best Gouda brands](/blog/best-gouda-brands/) names the ones 
 
 ## Related Reading
 
+- [Havarti vs. Muenster: What's the Difference?](/blog/havarti-vs-muenster/)
 - [Aged Gouda: The Caramel Cheese That Changes How Your Board Tastes](/blog/aged-gouda/)
 - [The Best Gouda Brands for a Charcuterie Board, Ranked](/blog/best-gouda-brands/)
 - [Brie vs. Camembert: What's the Difference?](/blog/brie-vs-camembert/)
+
+## Sources
+
+- [EU regulation 1122/2010: Gouda Holland](https://eur-lex.europa.eu/eli/reg/2010/1122/oj/eng): at least 48% fat in dry matter, Dutch milk
+- [EU single document: Edam Holland](https://www.dfat.gov.au/sites/default/files/140f.docx): 40% to 44% fat in dry matter, ball shape
+- [US cheese standards, 21 CFR Part 133](https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-133): US minimums: Gouda 46%, Edam 40%

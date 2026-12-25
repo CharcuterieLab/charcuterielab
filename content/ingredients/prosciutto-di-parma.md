@@ -43,6 +43,8 @@ saltier.
 
 Not the same as pancetta, which is usually cooked: see [prosciutto vs pancetta](/blog/prosciutto-vs-pancetta/).
 
+Not sure which one to buy? [Prosciutto vs. Speck](/blog/prosciutto-vs-speck/) and [Prosciutto vs. Capicola](/blog/prosciutto-vs-capicola/) compare them side by side.
+
 ## What it pairs with — and why
 
 | Pair it with | Why it works |

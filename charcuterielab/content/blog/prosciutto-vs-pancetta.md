@@ -2,7 +2,7 @@
 title: "Prosciutto vs. Pancetta: What's the Difference?"
 seo_title: "Pancetta vs Prosciutto: Same Thing? The Real Differences"
 date: "2026-10-12"
-updated: "2026-11-29"
+updated: "2026-12-24"
 image: "/images/vs/prosciutto-vs-pancetta.jpg"
 excerpt: "Prosciutto is the cured leg, aged for over a year and eaten as is. Pancetta is cured pork belly, usually cooked. Here's how they differ and which belongs on a board."
 description: "Prosciutto vs pancetta: different cuts, different cures and different jobs. A chart of the differences, which one you can eat uncooked, and which to buy."
@@ -108,7 +108,15 @@ For pairings and serving, see the [Prosciutto di Parma](/ingredients/prosciutto-
 
 ## Related Reading
 
+- [Pancetta vs. Guanciale: What's the Difference?](/blog/pancetta-vs-guanciale/)
+- [Prosciutto vs. Speck: What's the Difference?](/blog/prosciutto-vs-speck/)
 - [Bresaola vs. Prosciutto: Beef vs. Pork](/blog/bresaola-vs-prosciutto/)
 - [Prosciutto vs. Serrano Ham (and Ibérico)](/blog/prosciutto-vs-serrano/)
 - [The Best Prosciutto Brands for a Charcuterie Board, Ranked](/blog/best-prosciutto-brands/)
 - [How to Make a Prosciutto Rose](/blog/prosciutto-rose/)
+
+## Sources
+
+- [Prosciutto di Parma Consortium: production rules](https://www.prosciuttodiparma.com/en/news/parma-ham-consortium-announces-new-production-rules/): 14-month minimum
+- [America's Test Kitchen: pancetta and guanciale](https://www.americastestkitchen.com/articles/6616-whats-the-difference-between-pancetta-and-guanciale): pancetta is pork belly
+- [USDA FSIS: ready-to-eat shelf-stable training](https://www.fsis.usda.gov/sites/default/files/media_file/2021-11/RTESS_Process-Familiarization-Student-Handout-11092021.pdf): prosciutto and pancetta as dried hams and dried bellies

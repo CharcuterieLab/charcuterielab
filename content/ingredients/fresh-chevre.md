@@ -41,6 +41,8 @@ almost anything else on a board, and acid does two jobs at once — it cuts fat
 and it makes sweetness read as brighter. That's why honey on chèvre tastes more
 like honey than honey on anything else.
 
+Not sure which one to buy? [Feta vs. Goat Cheese](/blog/feta-vs-goat-cheese/) compares them side by side.
+
 ## What it pairs with — and why
 
 | Pair it with | Why it works |

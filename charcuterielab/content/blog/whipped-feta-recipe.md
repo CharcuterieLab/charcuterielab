@@ -67,6 +67,7 @@ Whipped feta is salty, tangy and creamy all at once, and with a honey drizzle it
 
 ## Related Reading
 
+- [Feta vs. Goat Cheese: What's the Difference?](/blog/feta-vs-goat-cheese/)
 - [All Charcuterie Recipes](/blog/charcuterie-recipes/)
 - [The Best Whipped Feta](/blog/best-whipped-feta/)
 - [The Best Feta Brands](/blog/best-feta-brands/)

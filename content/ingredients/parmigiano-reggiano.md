@@ -41,6 +41,8 @@ glutamate above all — which is the compound the tongue reads as savory depth.
 Parmigiano is one of the most glutamate-dense foods in any cuisine, which is
 why a small shard registers as a big flavor.
 
+Not sure which one to buy? [Asiago vs. Parmesan](/blog/asiago-vs-parmesan/) compares them side by side.
+
 ## What it pairs with — and why
 
 | Pair it with | Why it works |

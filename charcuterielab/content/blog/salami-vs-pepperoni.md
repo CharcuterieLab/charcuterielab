@@ -2,7 +2,7 @@
 title: "Salami vs. Pepperoni: Is Pepperoni Salami?"
 seo_title: "Is Pepperoni Salami? Pepperoni vs Salami, Side by Side"
 date: "2026-05-05"
-updated: "2026-11-23"
+updated: "2026-12-24"
 image: "/images/salami-vs-pepperoni.webp"
 excerpt: "Yes, pepperoni is a type of salami: an American one. Here's what makes it different from Italian salami, which is spicier, and which to use on a pizza or a board."
 description: "Pepperoni is a salami, but not the kind on most boards. A side-by-side chart of taste, heat and texture, plus which to buy for pizza and which for a board."
@@ -107,6 +107,15 @@ Want the full list? See [the best meats for a charcuterie board](/blog/best-meat
 
 Weighing salami against Spanish chorizo instead? See [salami vs chorizo](/blog/salami-vs-chorizo/).
 
+## Can you swap one for the other?
+
+**Yes.** Pepperoni is a kind of salami, so most swaps work.
+
+- **On pizza:** salami works, but it lies flatter and gives a milder taste. Add red pepper flakes for heat.
+- **On a board:** pepperoni can fill a gap, but Genoa or soppressata looks and tastes better.
+- **In a sandwich:** either one.
+- **Pepperoni for salami in a recipe:** use a little less, since it's spicier and gives off orange oil when hot.
+
 ## Why is it called pepperoni?
 
 The name comes from *peperoni*, the Italian word for bell peppers. Ask for a pepperoni pizza in Italy and you'll likely get peppers. The closest Italian equivalent is *salame piccante*, spicy salami.
@@ -114,3 +123,10 @@ The name comes from *peperoni*, the Italian word for bell peppers. Ask for a pep
 Ranking the brands? See [the best salami brands](/blog/best-salami-brands/) and [the best pepperoni brands](/blog/best-pepperoni-brands/).
 
 > Get weekly charcuterie science (ingredient deep dives, pairing principles and board-building technique) in the [Charcuterie Lab Report newsletter](https://charcuterie-lab-report.beehiiv.com).
+
+Choosing between two? See [Summer Sausage vs. Salami](/blog/summer-sausage-vs-salami/).
+
+## Sources
+
+- [Wikipedia: Pepperoni](https://en.wikipedia.org/wiki/Pepperoni): an American kind of salami, and where the name comes from
+- [USDA FSIS: Sausages and Food Safety](https://www.govinfo.gov/content/pkg/GOVPUB-A110-PURL-gpo62711/pdf/GOVPUB-A110-PURL-gpo62711.pdf): pepperoni and Genoa salami as dry sausages

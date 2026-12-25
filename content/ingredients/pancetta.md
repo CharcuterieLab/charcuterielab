@@ -44,6 +44,8 @@ beside it isn't optional.
 
 It's cured but usually meant to be cooked, unlike prosciutto. [Prosciutto vs pancetta](/blog/prosciutto-vs-pancetta/) explains which to put on a board.
 
+Not sure which one to buy? [Pancetta vs. Guanciale](/blog/pancetta-vs-guanciale/) compares them side by side.
+
 ## What it pairs with — and why
 
 | Pair it with | Why it works |

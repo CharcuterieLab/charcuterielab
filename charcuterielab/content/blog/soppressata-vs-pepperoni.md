@@ -2,7 +2,7 @@
 title: "Soppressata vs. Pepperoni vs. Salami: What's the Difference?"
 seo_title: "Soppressata vs Pepperoni vs Salami: Heat, Taste, Picks"
 date: "2026-10-18"
-updated: "2026-11-23"
+updated: "2026-12-24"
 image: "/images/vs/soppressata-vs-pepperoni.jpg"
 excerpt: "Soppressata is a coarse, pressed Italian salami, often hot. Pepperoni is a fine, smoked American one. A side-by-side chart, which is spicier, and which to use on a pizza or a board."
 description: "Soppressata vs pepperoni vs Genoa salami: coarse and pressed, fine and smoked, or soft and garlicky. Which is spicier, which suits pizza, and which to buy for a board."
@@ -96,6 +96,11 @@ For brand picks, see our rankings of the [best soppressata](/blog/best-soppressa
 - [The Best Soppressata Brands](/blog/best-soppressata-brands/)
 - [The Best Pepperoni Brands](/blog/best-pepperoni-brands/)
 - [Soppressata: How to Serve & Pair It](/ingredients/soppressata/)
+
+## Sources
+
+- [Wikipedia: Pepperoni](https://en.wikipedia.org/wiki/Pepperoni): grain, heat and casing compared with southern Italian salami
+- [USDA FSIS: Sausages and Food Safety (2012 archive)](https://webarchive.library.unt.edu/web/20120925092735/http:/www.fsis.usda.gov/Fact_Sheets/Sausage_and_Food_Safety/index.asp): sopressata and pepperoni listed as dry sausages
 
 ## FAQ
 

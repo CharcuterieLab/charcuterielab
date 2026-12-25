@@ -41,6 +41,8 @@ that means it functions less like a cheese to be tasted alone and more like a
 seasoning with body, which is why almost every good feta pairing involves
 something bland and wet.
 
+Not sure which one to buy? [Feta vs. Goat Cheese](/blog/feta-vs-goat-cheese/) compares them side by side.
+
 ## What it pairs with — and why
 
 | Pair it with | Why it works |

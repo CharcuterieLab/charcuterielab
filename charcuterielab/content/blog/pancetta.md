@@ -153,3 +153,5 @@ For cooking, yes, but it will taste smoky. On a board, no: bacon has to be cooke
 Wrap sliced pancetta tightly and use it within about 5 days. Thin slices dry out and lose their flavor fast.
 
 *Subscribe to [The Charcuterie Lab Report](https://charcuterie-lab-report.beehiiv.com) for weekly ingredient guides.*
+
+Choosing between two? See [Pancetta vs. Guanciale](/blog/pancetta-vs-guanciale/).

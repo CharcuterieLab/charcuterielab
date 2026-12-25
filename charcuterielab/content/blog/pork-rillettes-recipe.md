@@ -67,6 +67,7 @@ Traditional recipes keep rillettes for weeks under a fat seal, but we follow cur
 
 ## Related Reading
 
+- [Pâté vs. Rillettes: What's the Difference?](/blog/pate-vs-rillettes/)
 - [All Charcuterie Recipes](/blog/charcuterie-recipes/)
 - [The Best Pâté](/blog/best-pate/)
 - [Beer Mustard Recipe](/blog/beer-mustard-recipe/)

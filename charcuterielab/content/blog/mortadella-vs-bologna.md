@@ -2,7 +2,7 @@
 title: "Mortadella vs. Bologna: What's the Difference?"
 seo_title: "Mortadella vs Bologna: Is Bologna the Same Thing?"
 date: "2026-10-12"
-updated: "2026-11-29"
+updated: "2026-12-24"
 image: "/images/vs/mortadella-vs-bologna.jpg"
 excerpt: "American bologna is descended from mortadella, but they aren't the same. Mortadella is pork with visible cubes of fat and often pistachios; bologna is finely blended with no fat pieces."
 description: "Mortadella vs bologna: same family, different sausage. What each is made from, how they taste, the rules behind them, and which one belongs on a charcuterie board."
@@ -94,6 +94,15 @@ Thin slices tear, so fold them loosely into ribbons or roses rather than laying 
 
 Both are cooked, so they keep better than raw cured meats, but sliced deli meat still goes off quickly. Eat deli-sliced mortadella or bologna within 3 to 5 days, and an opened pre-packed pack within the time on the label. Freeze extra in flat, well-wrapped stacks for up to 2 months; it's best used in cooking after thawing.
 
+## Can you swap one for the other?
+
+**In a sandwich, yes. On a board, no.**
+
+- **Bologna for mortadella:** fine fried or in a kids' sandwich. It won't have the fat cubes, pistachios or silky feel.
+- **Mortadella for bologna:** always works, and it's an upgrade. Ask for it sliced very thin.
+- **On pizza or focaccia:** mortadella, added after baking.
+- **Avoiding pork?** Mortadella Bologna is all pork. All-beef or turkey bologna is the better choice. Avoiding nuts? Check mortadella for pistachios.
+
 ## Which should you buy?
 
 - **For a board:** mortadella with pistachios, sliced to order at the deli. Our ranking of [the best mortadella brands](/blog/best-mortadella-brands/) names the ones to look for.
@@ -108,3 +117,9 @@ For pairings and serving, see the [mortadella guide](/ingredients/mortadella/).
 - [The Best Mortadella Brands for a Charcuterie Board, Ranked](/blog/best-mortadella-brands/)
 - [Salami vs. Pepperoni: Is Pepperoni Salami?](/blog/salami-vs-pepperoni/)
 - [What Goes with Mortadella](/pairings/food/mortadella/)
+
+## Sources
+
+- [EU summary: Mortadella Bologna PGI](https://www.gob.mx/cms/uploads/attachment/file/245698/IT_Mortadella_Bologna.pdf): pork only, production area
+- [Wikipedia: Mortadella](https://en.wikipedia.org/wiki/Mortadella): at least 15% fat cubes
+- [US bologna standard, 9 CFR 319.180](https://www.law.cornell.edu/cfr/text/9/319.180): finely chopped, up to 30% fat

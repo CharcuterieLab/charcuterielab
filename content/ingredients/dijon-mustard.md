@@ -42,6 +42,8 @@ the same compound as horseradish and wasabi — it hits the nose rather than the
 tongue and clears immediately. That short, sharp burst is what makes it work as an
 undercoat: it cuts fat and then gets out of the way.
 
+Not sure which one to buy? [Dijon vs. Whole Grain Mustard](/blog/dijon-vs-whole-grain-mustard/) compares them side by side.
+
 ## What it pairs with — and why
 
 | Pair it with | Why it works |

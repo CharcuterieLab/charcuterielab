@@ -85,6 +85,8 @@ The CDC lists mozzarella made with pasteurized milk among the safer cheese choic
 
 ## Related Reading
 
+- [Ricotta vs. Mascarpone: What's the Difference?](/blog/ricotta-vs-mascarpone/)
+- [Feta vs. Goat Cheese: What's the Difference?](/blog/feta-vs-goat-cheese/)
 - [Burrata: How to Serve It on a Board](/blog/burrata/)
 - [Burrata and Prosciutto Pairing](/blog/burrata-prosciutto-pairing/)
 - [What Goes With Burrata?](/ingredients/burrata/)

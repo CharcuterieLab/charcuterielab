@@ -42,6 +42,8 @@ want a hard cheese to break into shards on a board, buy *d'Allevo* or a wheel
 labeled *vecchio* or *stravecchio*. The word "Asiago" alone tells you almost
 nothing.
 
+Not sure which one to buy? [Asiago vs. Parmesan](/blog/asiago-vs-parmesan/) compares them side by side.
+
 ## What it pairs with — and why
 
 | Pair it with | Why it works |

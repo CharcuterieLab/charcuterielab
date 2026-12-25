@@ -2,7 +2,7 @@
 title: "Jamón Ibérico vs. Jamón Serrano: What's the Difference?"
 seo_title: "Jamón Ibérico vs Serrano: Difference, Price & Which to Buy"
 date: "2026-11-29"
-updated: "2026-11-29"
+updated: "2026-12-24"
 image: "/images/vs/jamon-iberico-vs-serrano.jpg"
 excerpt: "Jamón Ibérico comes from black Iberian pigs and is cured for years; Serrano comes from white pigs and is cured for months. Here's how they differ, how to read the Ibérico label colors, what they cost and which to buy."
 description: "Ibérico is from black Iberian pigs, cured up to 4 years; Serrano is from white pigs. Label colors, price per ounce and which ham to buy for a board."
@@ -95,6 +95,15 @@ Thin-sliced Spanish ham goes further than you'd think, because each slice is nea
 
 Open each pack only when you're ready to plate it so the slices don't dry out.
 
+## Can you swap one for the other?
+
+**Serrano can stand in for Ibérico, but not the other way around in cooking.**
+
+- **On a board:** Serrano is a good, cheaper choice. It's leaner and less nutty.
+- **In croquetas, soups or eggs:** use Serrano. Heat wastes the fat and flavor you pay for in Ibérico.
+- **Instead of either:** prosciutto. It's softer and sweeter.
+- **For a special night:** buy 2 oz of Ibérico and fill the board with Serrano.
+
 ## Which should you buy?
 
 - **For a Spanish-themed board for 10 or more:** Serrano, 1.5 to 2 oz per person.
@@ -109,3 +118,9 @@ Our [best Jamón Ibérico](/blog/best-jamon-iberico/) guide names the brands wor
 - [The Best Jamón Ibérico to Buy in the US](/blog/best-jamon-iberico/)
 - [Jamón Ibérico: Labels and Pairings](/blog/jamon-iberico/)
 - [What Goes with Jamón Serrano](/pairings/food/jamon-serrano/)
+
+## Sources
+
+- [Spain's ibérico rules, Royal Decree 4/2014 (BOE, in Spanish)](https://boe.es/buscar/act.php?id=BOE-A-2014-318): the breed, feed and label rules
+- [3tres3: Spain's quality standard for Iberian ham](https://www.3tres3.com/en/print/8083): the four label colors, in English
+- [Mapfre: Iberian ham, a time-honoured industry](https://app.mapfre.com/mapfrere/docs/html/revistas/trebol/n70/en/articulo2.html): seven-month minimum for Serrano

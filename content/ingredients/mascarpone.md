@@ -40,6 +40,8 @@ makes it tangy; mascarpone is set with acid and then stopped, so it stays
 sweet. That single difference is why one belongs with smoked salmon and the
 other belongs with berries.
 
+Not sure which one to buy? [Ricotta vs. Mascarpone](/blog/ricotta-vs-mascarpone/) compares them side by side.
+
 ## What it pairs with — and why
 
 | Pair it with | Why it works |

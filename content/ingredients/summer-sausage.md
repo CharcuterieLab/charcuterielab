@@ -40,6 +40,8 @@ sourdough sour and yogurt tangy. Cultures acidify the meat during the first
 days of curing, which both preserves it and produces the distinctive sour note.
 Cheap versions add vinegar to fake it — real ones taste rounder.
 
+Not sure which one to buy? [Summer Sausage vs. Salami](/blog/summer-sausage-vs-salami/) compares them side by side.
+
 ## What it pairs with — and why
 
 | Pair it with | Why it works |

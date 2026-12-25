@@ -74,6 +74,7 @@ This is a refrigerator jam, not a canned one: it isn't shelf-stable.
 
 ## Related Reading
 
+- [Fig Jam vs. Quince Paste: What's the Difference?](/blog/fig-jam-vs-quince-paste/)
 - [All Charcuterie Recipes](/blog/charcuterie-recipes/)
 - [Homemade Food Gifts, and Which Need a Fridge](/blog/homemade-food-gifts/)
 - [The Best Fig Jam Brands](/blog/best-fig-jam/)

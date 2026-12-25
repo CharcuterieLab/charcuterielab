@@ -1,7 +1,7 @@
 ---
 title: "Charcuterie vs. Cheese Board: What's the Actual Difference?"
 date: "2026-05-11"
-updated: "2026-11-23"
+updated: "2026-12-24"
 image: "/images/vs/charcuterie-vs-cheese-board.jpg"
 excerpt: "Charcuterie vs. Cheese Board: What's the Actual Difference?"
 description: "Charcuterie and cheese boards aren't the same — but the line is blurrier than most think. Here's the clear, science-backed distinction between the two."
@@ -58,6 +58,12 @@ At Charcuterie Lab, we take the wide view. A well-built board uses science — t
 
 ---
 
+## Can you swap one for the other?
+
+**Yes, with small changes.** To turn a charcuterie board into a cheese board, drop the meat, add one or two cheeses and more nuts, and plan on about 4 oz of cheese a person when it's the main food. To go the other way, swap one cheese for two meats, and add pickles and mustard.
+
+For mixed guests, make a cheese board and put the meat on its own plate. Vegetarians can then eat from the whole board.
+
 ## Quick Reference: What Goes on Each
 
 **Classic Charcuterie Board — Meat-Forward**
@@ -86,6 +92,10 @@ At Charcuterie Lab, we take the wide view. A well-built board uses science — t
 - [What Is Charcuterie? The Complete, Science-Backed Answer](https://charcuterielab.com/blog/what-is-charcuterie/)
 - [What Goes on a Charcuterie Board?](https://charcuterielab.com/blog/what-goes-on-charcuterie-board/)
 - [How to Serve a Cheese Course: The European Tradition, Sequence, and Science](https://charcuterielab.com/cheese-course/)
+
+## Sources
+
+- [Merriam-Webster: charcuterie](https://www.merriam-webster.com/dictionary/charcuterie): the word covers the meats and the whole board
 
 ## FAQ
 

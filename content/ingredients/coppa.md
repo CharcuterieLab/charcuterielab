@@ -43,6 +43,8 @@ cap on the outside, coppa's fat runs through the meat in ribbons. That fat
 melts at body temperature and carries flavor across the whole bite, which is
 why coppa reads as richer and rounder than a leaner ham at the same salt level.
 
+Not sure which one to buy? [Prosciutto vs. Capicola](/blog/prosciutto-vs-capicola/) compares them side by side.
+
 ## What it pairs with — and why
 
 | Pair it with | Why it works |

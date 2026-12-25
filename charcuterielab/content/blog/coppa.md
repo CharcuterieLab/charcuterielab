@@ -119,6 +119,7 @@ Guests seeing coppa for the first time often ask what it is, so have the answer 
 
 ## Related Reading
 
+- [Prosciutto vs. Capicola: What's the Difference?](/blog/prosciutto-vs-capicola/)
 - [Fermentation Science in Salami: Why the pH Drop Is the Safety Mechanism](https://charcuterielab.com/fermentation-salami/)
 - [Nitrates and Nitrites in Cured Meat: What They Actually Do (And What \"Uncured\" Really Means)](https://charcuterielab.com/nitrates-nitrites/)
 - [Why Aged Cheese + Cured Meat Tastes More Savory Together: The Umami Synergy Science](https://charcuterielab.com/umami-synergy/)

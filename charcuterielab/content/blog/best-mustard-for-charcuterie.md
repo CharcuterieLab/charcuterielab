@@ -111,3 +111,5 @@ Salami, summer sausage, pâté, aged cheddar and pretzels.
 :::
 
 Mustard's best friend on a game-day board: [the best kielbasa](/blog/best-kielbasa/).
+
+Choosing between two? See [Dijon vs. Whole Grain Mustard](/blog/dijon-vs-whole-grain-mustard/).

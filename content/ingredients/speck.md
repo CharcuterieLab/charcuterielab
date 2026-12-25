@@ -43,6 +43,8 @@ juniper, salt and pork rather than as a coating.
 
 A close cousin from southern Germany is [Black Forest ham](/ingredients/black-forest-ham/), another smoked, cured ham.
 
+Not sure which one to buy? [Prosciutto vs. Speck](/blog/prosciutto-vs-speck/) compares them side by side.
+
 ## What it pairs with — and why
 
 | Pair it with | Why it works |

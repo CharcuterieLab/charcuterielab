@@ -2,7 +2,7 @@
 title: "Manchego vs. Pecorino: What's the Difference?"
 seo_title: "Manchego vs Pecorino: Differences, Taste & Uses"
 date: "2026-10-13"
-updated: "2026-11-29"
+updated: "2026-12-24"
 image: "/images/vs/manchego-vs-pecorino.jpg"
 excerpt: "Manchego and pecorino are both sheep's-milk cheeses, but Manchego is Spanish, nutty and mellow, and Pecorino Romano is Italian and very salty. Here's how they compare and which goes on a board."
 description: "Manchego vs pecorino: both sheep's milk, but Manchego is Spanish, nutty and mild while Pecorino Romano is Italian and much saltier. Chart, Pecorino Toscano, pairings and swaps."
@@ -117,7 +117,13 @@ Look for **Queso Manchego DOP** on the label. Our ranking of [the best Manchego 
 
 ## Related Reading
 
+- [Fig Jam vs. Quince Paste: What's the Difference?](/blog/fig-jam-vs-quince-paste/)
 - [The Best Pecorino Romano Brands](/blog/best-pecorino-romano/)
 - [Manchego: Spain's Most Board-Ready Cheese (And Why It Works So Well)](/blog/manchego/)
 - [The Best Manchego Brands for a Charcuterie Board, Ranked](/blog/best-manchego-brands/)
 - [Chorizo and Manchego: Why This Pairing Works](/blog/chorizo-manchego-pairing/)
+
+## Sources
+
+- [Queso Manchego PDO specification](https://assets.publishing.service.gov.uk/media/6682d6645b0d63b556a4b56f/Queso_Manchego_DOP_20.pdf): Manchega sheep's milk, 30 and 60-day minimums
+- [Pecorino Romano Consortium on Google Arts & Culture](https://artsandculture.google.com/exhibit/pecorino-romano-ministero-delle-politiche-agricole-alimentari-e-forestali/gQe-L-BB?hl=en): five months for the table, eight for grating
