@@ -6,7 +6,7 @@ image: "/images/ingredients/raclette.jpg"
 excerpt: "The best raclette grills for a cheese night at home: Swissmar Classic and Stelvio, Artestia's three-top grill, Milliard for value, and Boska's candle-powered Partyclette, plus what cheese and sides to buy."
 description: "The best raclette grills for a cheese night at home: Swissmar Classic and Stelvio, Artestia's three-top grill, Milliard for value, and Boska's candle-powered Partyclette, plus what cheese and sides to buy."
 meta_description: "Best raclette grills: Swissmar Classic and Stelvio, Artestia, Milliard for value, and Boska Partyclette tealight sets, plus the cheese and sides to serve."
-faq: "[{"question": "What is the best raclette grill?", "answer": "The Swissmar Classic 8-Person is the reliable all-rounder; BestReviews' top pick is the Artestia for its three cooking surfaces."}, {"question": "How many people does a raclette grill serve?", "answer": "Most are sold for 8, but BestReviews found some stone-top models work best for about 4."}, {"question": "What cheese do you use for raclette?", "answer": "Raclette cheese, Swiss or French. Gruyère, fontina, Gouda and Taleggio also melt well."}, {"question": "How much raclette cheese per person?", "answer": "About 7 to 9 ounces each for a meal, less if there's a full board."}, {"question": "Can you use a raclette grill without electricity?", "answer": "Yes. Boska Partyclette sets melt cheese over tealights."}, {"question": "Raclette or fondue?", "answer": "Fondue is one shared pot; raclette lets everyone melt and grill their own, so it's easier to mix diets and add meat."}]"
+faq: "[{"question": "What is the best raclette grill?", "answer": "The Swissmar Classic 8-Person is the reliable all-rounder; BestReviews' top pick is the Artestia for its three cooking surfaces."}, {"question": "How many people does a raclette grill serve?", "answer": "Most are sold for 8, but BestReviews found some stone-top models work best for about 4."}, {"question": "What cheese do you use for raclette?", "answer": "Raclette cheese, Swiss or French. Gruyère, fontina, Gouda and Taleggio also melt well."}, {"question": "How much raclette cheese per person?", "answer": "About 7 ounces each for a meal, or about 5 if there's a full board too."}, {"question": "Can you use a raclette grill without electricity?", "answer": "Yes. Boska Partyclette sets melt cheese over tealights."}, {"question": "Raclette or fondue?", "answer": "Fondue is one shared pot; raclette lets everyone melt and grill their own, so it's easier to mix diets and add meat."}]"
 slug: "best-raclette-grills"
 tags: "["best raclette grill", "raclette machine", "raclette party", "swissmar raclette", "cheese night", "winter dinner party"]"
 ---
@@ -105,7 +105,7 @@ A raclette grill puts a hot plate on top and little cheese trays underneath, so 
 
 ## How to host a raclette night
 
-Plan about 7 to 9 ounces of raclette cheese per person for a main course, a little less if there's a full charcuterie board too. Raclette comes in milder Swiss and funkier French styles, as The Kitchn's reviewer points out; buy it sliced about a quarter inch thick so each piece fits a tray.
+Plan about 7 ounces of raclette cheese per person for a main course, or about 5 ounces if there's a full charcuterie board too. Raclette comes in milder Swiss and funkier French styles, as The Kitchn's reviewer points out; buy it sliced about a quarter inch thick so each piece fits a tray.
 
 **What to put out** (the full list is in [what to serve with raclette](/blog/what-to-serve-with-raclette/)):
 
@@ -133,7 +133,7 @@ Raclette cheese, Swiss or French. Gruyère, fontina, Gouda and Taleggio also mel
 
 **How much raclette cheese per person?**
 
-About 7 to 9 ounces each for a meal, less if there's a full board.
+About 7 ounces each for a meal, or about 5 if there's a full board too.
 
 **Can you use a raclette grill without electricity?**
 

@@ -9,13 +9,13 @@ excerpt: "The alpine cheese named after the act of scraping it. Good cold, trans
 date: 2026-09-07
 updated: 2026-09-07
 price_tier: "$$"
-serving_per_person: "1–2 oz cold, 4–6 oz melted"
+serving_per_person: "1–2 oz cold, about 7 oz melted"
 prep_time: "10 minutes"
 allergens: ["dairy"]
 tags: ["cheese", "swiss", "melting", "warm"]
 pairs_with: ["gruyere", "fontina", "tomme-de-savoie", "cocktail-rye", "cornichons", "cracked-black-pepper"]
 avoid_with: ["delicate-fresh-cheese"]
-faq: "[{"question": "What does raclette mean?", "answer": "It's from racler, to scrape — the traditional service, where the melted face of a half-wheel is scraped onto plates."}, {"question": "Do I need a raclette grill?", "answer": "No. A cast-iron pan under the broiler works, or slices melted on a sheet and scraped off."}, {"question": "How much per person?", "answer": "1–2 oz on a board. 4–6 oz if you're melting it as a meal."}, {"question": "Why are pickles always served with it?", "answer": "Acid cuts a large quantity of melted fat. Without them the dish is heavy."}, {"question": "Can you eat the rind?", "answer": "Trim it for cold service. For melting, leave it on — it holds the slice together."}]"
+faq: "[{"question": "What does raclette mean?", "answer": "It's from racler, to scrape — the traditional service, where the melted face of a half-wheel is scraped onto plates."}, {"question": "Do I need a raclette grill?", "answer": "No. A cast-iron pan under the broiler works, or slices melted on a sheet and scraped off."}, {"question": "How much per person?", "answer": "1–2 oz on a board. About 7 oz if you're melting it as a meal."}, {"question": "Why are pickles always served with it?", "answer": "Acid cuts a large quantity of melted fat. Without them the dish is heavy."}, {"question": "Can you eat the rind?", "answer": "Trim it for cold service. For melting, leave it on — it holds the slice together."}]"
 ---
 
 ## The short version
@@ -59,7 +59,7 @@ tannin and molten cheese is an unpleasant combination.
 ## How to prep it for the board
 
 1. **Decide cold or hot.** Cold, it's a savory semi-firm cheese and you serve
-   1–2 oz per person. Hot, it's the main event and you need 4–6 oz per person.
+   1–2 oz per person. Hot, it's the main event and you need about 7 oz per person.
 2. **For a board, slice it thin.** It's supple and slices cleanly.
 3. **For melting without a raclette grill:** lay slices in a small cast-iron
    pan or on a sheet, broil 2–3 minutes until bubbling, and scrape it over
@@ -99,7 +99,7 @@ No. A cast-iron pan under the broiler works, or slices melted on a sheet and
 scraped off.
 
 **How much per person?**
-1–2 oz on a board. 4–6 oz if you're melting it as a meal.
+1–2 oz on a board. About 7 oz if you're melting it as a meal.
 
 **Why are pickles always served with it?**
 Acid cuts a large quantity of melted fat. Without them the dish is heavy.
