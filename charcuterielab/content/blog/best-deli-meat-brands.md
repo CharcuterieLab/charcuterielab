@@ -16,6 +16,8 @@ tags: "["best deli meat brands", "best lunch meat brand", "boar's head deli meat
 
 > **Quick Answer:** Best overall: **Boar's Head** (Tasting Table's #1 of 12 brands). Best cured meats: **Creminelli**. Best salami: **Gusto**. Budget board: **Primo Taglio** at Safeway and Albertsons stores.
 
+**Pregnant?** See [can you eat deli ham while pregnant](/blog/can-you-eat-deli-ham-while-pregnant/) for what's safe and what to skip.
+
 :::html
 <div class="sk-top"><p class="sk-top-label">Our top picks</p><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best overall</p><a class="sk-top-name" href="#pick-1">Boar&#x27;s Head</a><p class="sk-top-line">#1 of 12 at Tasting Table</p></div><div class="sk-top-buy"><span class="sk-price">Price varies</span></div></div><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best cured meats</p><a class="sk-top-name" href="#pick-2">Creminelli</a><p class="sk-top-line">#2 at Tasting Table</p></div><div class="sk-top-buy"><span class="sk-price">Price varies</span></div></div><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best budget board</p><a class="sk-top-name" href="#pick-4">Primo Taglio</a><p class="sk-top-line">Safeway and Albertsons store brand</p></div><div class="sk-top-buy"><span class="sk-price">Store-brand prices</span><a class="button sk-buy-sm" href="https://www.safeway.com/lp/primo-taglio.html" target="_blank" rel="noopener">See it at Safeway</a></div></div></div>
 <nav class="sk-jump" aria-label="On this page"><a href="#picks">All 6 picks</a><a href="#how-to-choose">How to use deli meat</a><a href="#deli-meat-questions">FAQ</a></nav>

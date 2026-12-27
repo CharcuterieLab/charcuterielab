@@ -25,6 +25,8 @@ Firm sheep's-milk cheese from La Mancha, aged three months to two years, with a
 distinctive zigzag rind. Nutty, buttery, mildly tangy. It's the most reliably
 liked cheese in this whole category and the one nobody sends back.
 
+**Pregnant?** See [can you eat Manchego while pregnant](/blog/can-you-eat-manchego-while-pregnant/) for what's safe and what to skip.
+
 ## What it is
 
 Manchego is DOP-protected and made only from Manchega sheep's milk in La

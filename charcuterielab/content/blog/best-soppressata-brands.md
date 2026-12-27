@@ -14,6 +14,8 @@ slug: "best-soppressata-brands"
 
 > **Quick Answer:** Our top pick for soppressata on a charcuterie board is Brooklyn Cured Sweet Soppressata (4.2 out of 5). Best value: Volpi Soppressata. Splurge: Fra' Mani Soppressata.
 
+**Pregnant?** See [can you eat soppressata while pregnant](/blog/can-you-eat-soppressata-while-pregnant/) for what's safe and what to skip.
+
 Soppressata is one of many salami styles. Our [types of salami guide](/blog/types-of-salami/) compares 13 styles side by side, from mild Genoa to spicy Calabrese.
 
 :::html

@@ -26,6 +26,8 @@ Roquefort, Danish Blue, Cambozola and American blues like Rogue River and
 Maytag all belong here. They range from soft and sweet to crumbly and fierce,
 but every one is salty and sharp, and every one wants something sweet beside it.
 
+**Pregnant?** See [can you eat blue cheese while pregnant](/blog/can-you-eat-blue-cheese-while-pregnant/) for what's safe and what to skip.
+
 ## What it is
 
 Cheesemakers add the mold to the milk, then pierce the young wheels with steel

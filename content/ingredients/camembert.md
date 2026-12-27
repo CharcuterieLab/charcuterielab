@@ -26,6 +26,8 @@ Normandy's bloomy-rind cheese: same white mold as brie, smaller wheel, much
 more flavor. Earthy, mushroomy, sometimes faintly barnyardy. If brie has ever
 struck you as bland, this is the cheese you actually wanted.
 
+**Pregnant?** See [can you eat Camembert while pregnant](/blog/can-you-eat-camembert-while-pregnant/) for what's safe and what to skip.
+
 ## What it is
 
 Camembert de Normandie has been made since the late 1700s and comes in a small

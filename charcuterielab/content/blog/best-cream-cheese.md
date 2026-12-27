@@ -15,6 +15,8 @@ tags: "["best cream cheese", "best cream cheese brand", "cream cheese brands", "
 
 > **Quick Answer:** Our top pick for cream cheese on a charcuterie board is Philadelphia Original Cream Cheese (4.7 out of 5). Value: Great Value Cream Cheese.
 
+**Pregnant?** See [can you eat cream cheese while pregnant](/blog/can-you-eat-cream-cheese-while-pregnant/) for what's safe and what to skip.
+
 **Hosting Hanukkah?** A good cream cheese anchors a dairy Hanukkah board, next to [smoked salmon](/blog/best-smoked-salmon/). Board ideas and timing are on the [Hanukkah page](/holidays/hanukkah/).
 
 :::html

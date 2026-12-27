@@ -25,6 +25,8 @@ smoky, it costs far less than prosciutto and it's the meat to add when some
 guests don't eat pork. Rolled up next to cranberry sauce and Swiss, it turns
 any board into a Thanksgiving sandwich.
 
+**Pregnant?** See [can you eat deli turkey while pregnant](/blog/can-you-eat-deli-turkey-while-pregnant/) for what's safe and what to skip.
+
 ## What it is
 
 Deli smoked turkey is whole or formed turkey breast that's brined, smoked

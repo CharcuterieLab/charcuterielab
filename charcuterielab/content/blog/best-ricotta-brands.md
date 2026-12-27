@@ -16,6 +16,8 @@ tags: "["best ricotta cheese", "best ricotta brand", "belgioioso ricotta", "whip
 
 > **Quick Answer:** **BelGioioso Ricotta con Latte** won America's Test Kitchen's tasting; **Organic Valley** won Sporked's (10/10). For whipped ricotta with honey: **Galbani**, dense and lightly sweet. Budget: **Great Value**.
 
+**Pregnant?** See [can you eat ricotta while pregnant](/blog/can-you-eat-ricotta-while-pregnant/) for what's safe and what to skip.
+
 :::html
 <div class="sk-top"><p class="sk-top-label">Our top picks</p><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best overall</p><a class="sk-top-name" href="#pick-1">BelGioioso Ricotta con Latte Whole Milk</a><p class="sk-top-line">ATK&#x27;s clear favorite</p></div><div class="sk-top-buy"><span class="sk-price">About $4 for 16 oz</span></div></div><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best for whipped ricotta</p><a class="sk-top-name" href="#pick-4">Galbani Whole Milk Ricotta</a><p class="sk-top-line">Dense and lightly sweet</p></div><div class="sk-top-buy"><span class="sk-price">Price varies</span></div></div><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best budget</p><a class="sk-top-name" href="#pick-5">Great Value Part-Skim Ricotta</a><p class="sk-top-line">8.5/10 at Sporked</p></div><div class="sk-top-buy"><span class="sk-price">Walmart store brand</span><a class="button sk-buy-sm" href="https://www.walmart.com/search?q=great+value+part+skim+ricotta" target="_blank" rel="noopener">See it at Walmart</a></div></div></div>
 <nav class="sk-jump" aria-label="On this page"><a href="#picks">All 6 picks</a><a href="#how-to-choose">How to pick and serve it</a><a href="#ricotta-questions">FAQ</a></nav>

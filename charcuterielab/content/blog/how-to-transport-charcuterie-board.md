@@ -15,6 +15,8 @@ tags: "["how to transport a charcuterie board", "bring charcuterie board to part
 
 > **Quick Answer:** Best way: **don't**. Pack each part separately in a cooler and **build it when you arrive** (15 minutes). If it must travel built, use a lidded tray, **press plastic wrap onto the food**, and keep it flat and cold.
 
+**Taking a board to a New Year's Eve party?** Pack it the same way, then see the [New Year's Eve page](/holidays/new-years-eve/) for what to build and our [New Year's Eve appetizers](/blog/new-years-eve-appetizers/).
+
 **Bringing a board to a Christmas party?** Pack it the same way, then build one of our [Christmas board ideas](/holidays/christmas/) when you arrive. The [wreath board](/blog/christmas-wreath-charcuterie-board/) builds fast on a round tray.
 
 :::html

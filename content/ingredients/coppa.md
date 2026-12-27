@@ -26,6 +26,8 @@ rounds shot through with ribbons of fat. It's the most beautiful slice on most
 boards. **Capicola, capocollo and gabagool are the same thing** — the names
 differ, the meat doesn't.
 
+**Pregnant?** See [can you eat coppa while pregnant](/blog/can-you-eat-coppa-while-pregnant/) for what's safe and what to skip.
+
 ## What it is
 
 Coppa is made from the *capocollo* — the muscle running from the neck into the

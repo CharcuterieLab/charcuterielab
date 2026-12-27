@@ -24,6 +24,8 @@ The tangy, smoky, semi-dry sausage that arrives in every holiday gift basket
 next to a block of cheddar. It's genuinely good, it's cheap, and the sourness
 that defines it comes from real fermentation rather than added vinegar.
 
+**Pregnant?** See [can you eat summer sausage while pregnant](/blog/can-you-eat-summer-sausage-while-pregnant/) for what's safe and what to skip.
+
 ## What it is
 
 Summer sausage is beef, or beef and pork, ground with salt, mustard seed,

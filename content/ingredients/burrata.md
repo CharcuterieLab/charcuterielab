@@ -25,6 +25,8 @@ A skin of fresh mozzarella wrapped around a filling of cream and torn curd.
 Cut it and the middle runs out. It's the best centerpiece on a summer board and
 the shortest-lived thing you'll buy — days, not weeks.
 
+**Pregnant?** See [can you eat burrata while pregnant](/blog/can-you-eat-burrata-while-pregnant/) for what's safe and what to skip.
+
 **What goes with burrata?** Burrata goes best with prosciutto, basil, good olive oil, ripe tomatoes, peaches and flaky salt. Its cool, milky center needs salt, acid and a little crunch.
 
 ## What it is

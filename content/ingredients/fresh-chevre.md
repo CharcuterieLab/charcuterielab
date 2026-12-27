@@ -24,6 +24,8 @@ Young, unaged goat's milk cheese, usually sold as a log. Bright white, tangy,
 slightly chalky. It's the cheapest way to put real acidity on a board — and
 acidity is the thing most boards are short of.
 
+**Pregnant?** See [can you eat goat cheese while pregnant](/blog/can-you-eat-goat-cheese-while-pregnant/) for what's safe and what to skip.
+
 ## What it is
 
 *Chèvre* just means goat in French, but in a US cheese case it means the fresh,

@@ -27,6 +27,8 @@ easiest cheese for a kids' board or a snack board. Cut each stick into thirds,
 peel a few into curly "nests", and wrap some in pepperoni. Plan **1 stick per
 person**.
 
+**Pregnant?** See [can you eat string cheese while pregnant](/blog/can-you-eat-string-cheese-while-pregnant/) for what's safe and what to skip.
+
 ## What it is
 
 Low-moisture, part-skim **mozzarella** that is heated and stretched like taffy,

@@ -24,6 +24,8 @@ A coarse country terrine of pork, pork liver and fat, baked in a loaf and
 served in slices. Rustic, peppery and deeply savory. With a baguette, butter
 and cornichons it's an entire French charcuterie plate for very little money.
 
+**Pregnant?** See [can you eat pâté while pregnant](/blog/can-you-eat-pate-while-pregnant/) for what's safe and what to skip.
+
 ## What it is
 
 *Pâté de campagne* means country pâté. Coarsely chopped pork shoulder, belly

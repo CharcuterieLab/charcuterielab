@@ -24,6 +24,8 @@ The red-waxed Dutch cheese in every grocery store. Young Gouda is soft,
 buttery and mildly sweet, nothing like the hard, crunchy aged kind. It's the
 cheese you put out when you don't know the crowd, and it's always eaten.
 
+**Pregnant?** See [can you eat Gouda while pregnant](/blog/can-you-eat-gouda-while-pregnant/) for what's safe and what to skip.
+
 ## What it is
 
 Gouda is a Dutch washed-curd cheese named for the town of Gouda in South

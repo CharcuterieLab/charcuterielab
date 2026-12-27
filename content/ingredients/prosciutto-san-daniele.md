@@ -25,6 +25,8 @@ border. Sweeter and softer than Parma, pressed into a distinctive flat shape,
 and always sold with the trotter still attached. If you've only had Parma, this
 is worth the comparison.
 
+**Pregnant?** See [can you eat prosciutto while pregnant](/blog/can-you-eat-prosciutto-while-pregnant/) for what's safe and what to skip.
+
 ## What it is
 
 Prosciutto di San Daniele DOP is made in one town, from Italian-born pigs, with

@@ -26,6 +26,8 @@ Almost no fat, deep burgundy, and startlingly light for a cured meat. It's the
 one charcuterie item that doesn't feel heavy — and it needs lemon and oil to
 come alive.
 
+**Pregnant?** See [can you eat bresaola while pregnant](/blog/can-you-eat-bresaola-while-pregnant/) for what's safe and what to skip.
+
 ## What it is
 
 Bresaola della Valtellina IGP is made in a Lombard alpine valley from beef

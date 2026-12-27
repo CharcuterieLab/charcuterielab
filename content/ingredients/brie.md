@@ -27,6 +27,8 @@ the safest cheese on any board — which is exactly why it's usually served
 wrong. Cold brie is chalky and tastes of almost nothing. Give it an hour on the
 counter and it becomes a different cheese.
 
+**Pregnant?** See [can you eat Brie while pregnant](/blog/can-you-eat-brie-while-pregnant/) for what's safe and what to skip.
+
 ## What it is
 
 Brie comes from the Île-de-France region east of Paris. The white rind is

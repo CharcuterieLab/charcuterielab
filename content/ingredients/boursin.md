@@ -25,6 +25,8 @@ A soft, crumbly French cheese blended with garlic and herbs, sold in a foil
 puck. It's the one soft cheese that needs nothing done to it — and the reason
 it works on a board is the same reason it can't go next to anything subtle.
 
+**Pregnant?** See [can you eat Boursin while pregnant](/blog/can-you-eat-boursin-while-pregnant/) for what's safe and what to skip.
+
 ## What it is
 
 Boursin was created in Normandy in 1963, inspired by a regional tradition of

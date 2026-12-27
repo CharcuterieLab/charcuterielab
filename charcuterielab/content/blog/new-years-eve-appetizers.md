@@ -491,7 +491,7 @@ Shopping for bottles? See [the best Champagne under $30](/blog/best-champagne-un
 <h2 id="shortcuts">Short on time? Store-bought shortcuts</h2>
 <p>If it's Dec 31 and you haven't cooked, buy the hard parts and make the rest. Mix store-bought with two or three homemade bites from the list above and nobody will know which is which. Each shortcut below links to our ranked picks.</p>
 <div class="tc-tablewrap"><table class="tc-table"><thead><tr><th>Buy this</th><th>Instead of making</th><th>Our ranked picks</th></tr></thead><tbody>
-<tr><td>Frozen appetizers: mini quiches, spanakopita, pigs in a blanket</td><td><a href="#ny-18 and #ny-19">Everything Pigs in a Blanket and Mini Quiches</a></td><td><a href="/blog/best-frozen-appetizers/">The best frozen appetizers</a></td></tr>
+<tr><td>Frozen appetizers: mini quiches, spanakopita, pigs in a blanket</td><td><a href="#ny-18">Everything Pigs in a Blanket</a> and <a href="#ny-19">Mini Quiches</a></td><td><a href="/blog/best-frozen-appetizers/">The best frozen appetizers</a></td></tr>
 <tr><td>Frozen meatballs warmed in a jar of sauce</td><td><a href="#ny-17">Cocktail Meatballs</a></td><td><a href="/blog/best-frozen-meatballs/">The best frozen meatballs</a></td></tr>
 <tr><td>A ready shrimp ring with a jar of cocktail sauce</td><td><a href="#ny-6">Shrimp Cocktail Cups</a></td><td><a href="/blog/best-shrimp-cocktail/">The best shrimp cocktail</a>, <a href="/blog/best-cocktail-sauce/">the best cocktail sauce</a></td></tr>
 <tr><td>Store-bought blini topped with smoked salmon or roe</td><td><a href="#ny-9">Smoked Salmon Blini</a></td><td><a href="/blog/best-blini/">The best blini</a>, <a href="/blog/best-smoked-salmon/">the best smoked salmon</a>, <a href="/blog/best-caviar/">the best caviar</a></td></tr>

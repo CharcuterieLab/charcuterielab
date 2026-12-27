@@ -15,6 +15,8 @@ tags: "["christmas cookie charcuterie board", "cookie board", "christmas dessert
 
 > **Quick Answer:** Use **5 or 6 kinds of cookies**, then fill with chocolate, candy, fruit, nuts and one dip. Plan **3 to 4 cookies per guest** (3 to 4 dozen for 12). Biggest cookies first, then fill every gap.
 
+**New Year's Eve next?** Pair a dessert board with a savory one for the countdown: boards and timing are on the [New Year's Eve page](/holidays/new-years-eve/), and our [New Year's Eve appetizers](/blog/new-years-eve-appetizers/) fill out the table.
+
 ## Why a cookie board works
 
 A plate of cookies disappears into the background. The same cookies laid out like a charcuterie board become the centerpiece of the dessert table, and guests can try a little of everything. It's also the best way to show off a cookie exchange haul or to stretch two batches of homemade cookies with some good store-bought ones.

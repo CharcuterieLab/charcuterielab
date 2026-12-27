@@ -15,6 +15,8 @@ updated: "2026-10-20"
 
 > **Quick Answer:** **Yes, most of it.** Tonight: cut hard cheese, fold meat, fill bowls, then cover and chill. Tomorrow: take cheese out 30–60 minutes early. **Crackers and cut fruit go on last.**
 
+**Hosting New Year's Eve?** The same night-before timeline works. A board has to last until midnight, so see the [New Year's Eve page](/holidays/new-years-eve/) for how much to buy, plus our [New Year's Eve appetizers](/blog/new-years-eve-appetizers/).
+
 **Prepping for Christmas Eve or a holiday party?** The same timeline works for the [Christmas charcuterie board](/blog/christmas-charcuterie-board/) and the [Christmas wreath board](/blog/christmas-wreath-charcuterie-board/). More ideas on the [Christmas hub](/holidays/christmas/).
 
 :::html

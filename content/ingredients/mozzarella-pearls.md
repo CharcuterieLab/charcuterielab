@@ -27,6 +27,8 @@ Mozzarella pearls are fresh mozzarella in bite-size balls, the cheese for
 Drain them, toss them in olive oil, basil and chili flakes, and serve them in a
 small bowl or on picks with tomatoes. Plan **1.5 oz per person**.
 
+**Pregnant?** See [can you eat mozzarella while pregnant](/blog/can-you-eat-mozzarella-while-pregnant/) for what's safe and what to skip.
+
 ## What it is
 
 Fresh, high-moisture cow's-milk mozzarella shaped into small balls and packed in

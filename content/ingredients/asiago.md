@@ -24,6 +24,8 @@ Two entirely different cheeses under one DOP. *Asiago Pressato* is young, soft
 and mild. *Asiago d'Allevo* is aged, hard and sharp. Buying the wrong one is
 the most common mistake with this cheese, and the label rarely helps.
 
+**Pregnant?** See [can you eat Asiago while pregnant](/blog/can-you-eat-asiago-while-pregnant/) for what's safe and what to skip.
+
 ## What it is
 
 Asiago comes from the Veneto, and the DOP covers both styles. Pressato is made

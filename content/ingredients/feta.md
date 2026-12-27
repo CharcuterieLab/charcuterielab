@@ -24,6 +24,8 @@ Sheep's milk cheese aged in brine — salty, tangy, crumbly and much sharper tha
 the crumbled tubs suggest. Buy it as a block in its own brine, not pre-crumbled
 and dry, and it becomes one of the best-value cheeses on any board.
 
+**Pregnant?** See [can you eat feta while pregnant](/blog/can-you-eat-feta-while-pregnant/) for what's safe and what to skip.
+
 ## What it is
 
 Real feta is a protected designation: made in Greece, from sheep's milk or a

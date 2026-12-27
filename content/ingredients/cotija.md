@@ -24,6 +24,8 @@ A hard, dry, very salty Mexican cheese that crumbles into shards. It's what
 goes on elote and esquites, and on a board it does the job pecorino does —
 seasoning whatever it touches rather than being eaten alone.
 
+**Pregnant?** See [can you eat cotija while pregnant](/blog/can-you-eat-cotija-while-pregnant/) for what's safe and what to skip.
+
 ## What it is
 
 Cotija is named for a town in Michoacán. Made from cow's milk, pressed, dry-salted

@@ -24,6 +24,8 @@ Soft, white, barely salted cow's or buffalo milk cheese, sold swimming in
 liquid. On its own it tastes of almost nothing, which is the point and the
 problem — put it on a board unseasoned and it's the item nobody touches.
 
+**Pregnant?** See [can you eat mozzarella while pregnant](/blog/can-you-eat-mozzarella-while-pregnant/) for what's safe and what to skip.
+
 ## What it is
 
 Mozzarella is a *pasta filata* — stretched-curd — cheese. Curd is heated in hot

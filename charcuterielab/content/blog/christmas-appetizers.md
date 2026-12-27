@@ -15,6 +15,8 @@ tags: "["christmas appetizers", "easy christmas appetizers", "make ahead christm
 
 > **Quick Answer:** Mix four kinds: **no-cook bites** (caprese wreath, stuffed dates), **warm bites** (cranberry brie bites, meatballs), **a dip** and **one showstopper board**. Plan **4–6 pieces per guest before dinner**, **12–15 if appetizers are the meal**. Almost everything here can be prepped a day ahead.
 
+**New Year's Eve next?** Most of these work for a countdown party too. See our [New Year's Eve appetizers](/blog/new-years-eve-appetizers/) and the [New Year's Eve page](/holidays/new-years-eve/).
+
 :::html
 <div class="sk-top"><p class="sk-top-label">If you only make four</p>
 <div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">No-cook</p><span class="sk-top-name">Caprese wreath</span><p class="sk-top-line">Mozzarella, tomatoes and basil in a ring. Red, white and green in 15 minutes.</p></div><div class="sk-top-buy"><span class="sk-price">#1 below</span></div></div>

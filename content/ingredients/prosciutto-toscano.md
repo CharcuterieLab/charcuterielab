@@ -27,6 +27,8 @@ Prosciutto Toscano is **Tuscany's cured ham**. Unlike Parma, it's rubbed with
 and aromatic. Slice it thin and serve it with **melon, figs and Pecorino**. Plan
 **1 oz per person**.
 
+**Pregnant?** See [can you eat prosciutto while pregnant](/blog/can-you-eat-prosciutto-while-pregnant/) for what's safe and what to skip.
+
 ## What it is
 
 A dry-cured ham with EU **DOP** (Protected Designation of Origin) status, made

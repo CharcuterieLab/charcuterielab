@@ -15,6 +15,8 @@ tags: "["christmas morning charcuterie board", "christmas breakfast board", "bre
 
 > **Quick Answer:** Breakfast everyone picks at during presents: **something warm** (mini pancakes, cinnamon rolls, bacon), **red and green fruit**, something creamy, and toppings. Prep on Christmas Eve; build it in **20 minutes**.
 
+**New Year's Day brunch next?** The same build works. For the night before, see the [New Year's Eve page](/holidays/new-years-eve/) and our [New Year's Eve appetizers](/blog/new-years-eve-appetizers/).
+
 :::html
 <div class="sk-top"><p class="sk-top-label">The four parts</p>
 <div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Warm</p><span class="sk-top-name">Pancakes, rolls, bacon</span><p class="sk-top-line">Made on Christmas Eve, reheated in the morning.</p></div><div class="sk-top-buy"><span class="sk-price">Goes on last</span></div></div>

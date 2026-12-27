@@ -25,6 +25,8 @@ thin line of vegetable ash running through the center. Tangy, creamy, and the
 single most recognizable American artisan cheese. It looks like a layer of fog
 in a cross-section, which is where the name comes from.
 
+**Pregnant?** See [can you eat goat cheese while pregnant](/blog/can-you-eat-goat-cheese-while-pregnant/) for what's safe and what to skip.
+
 ## What it is
 
 Humboldt Fog was created by Mary Keehn at Cypress Grove in Arcata, California,

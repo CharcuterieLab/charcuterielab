@@ -16,6 +16,8 @@ tags: "["best smoked salmon", "smoked salmon brands", "best store bought smoked 
 
 > **Quick Answer:** Our top pick for smoked salmon on a charcuterie board is Kirkland Signature Smoked Salmon (4.7 out of 5). Value: Latitude 45 Atlantic Salmon. Splurge: Santa Barbara Smokehouse Smoked Atlantic Salmon.
 
+**Pregnant?** See [can you eat smoked salmon while pregnant](/blog/can-you-eat-smoked-salmon-while-pregnant/) for what's safe and what to skip.
+
 **Want to cure your own?** Try our [gravlax](/blog/gravlax-recipe/), home-cured salmon in 3 days.
 
 **Hosting Hanukkah?** Smoked salmon and cream cheese anchor a dairy Hanukkah board. Board ideas and timing are on the [Hanukkah page](/holidays/hanukkah/).

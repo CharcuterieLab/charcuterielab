@@ -24,6 +24,8 @@ A fresh, unaged Mexican cheese that crumbles rather than melts. Mild, milky,
 lightly salted — closer to a gentle feta than to anything European. It's cheap,
 it's in every supermarket, and almost nobody puts it on a charcuterie board.
 
+**Pregnant?** See [can you eat queso fresco while pregnant](/blog/can-you-eat-queso-fresco-while-pregnant/) for what's safe and what to skip.
+
 ## What it is
 
 Queso fresco is made by curdling milk with an acid or rennet, draining, lightly

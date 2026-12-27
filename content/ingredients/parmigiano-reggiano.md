@@ -24,6 +24,8 @@ The hard, crystalline, intensely savory cheese from Emilia-Romagna. Twelve
 months minimum, usually twenty-four or more. Break it into rough shards with a
 short blade — slicing it is both difficult and wrong.
 
+**Pregnant?** See [can you eat Parmesan while pregnant](/blog/can-you-eat-parmesan-while-pregnant/) for what's safe and what to skip.
+
 ## What it is
 
 Parmigiano-Reggiano is a protected designation with rules that would exhaust

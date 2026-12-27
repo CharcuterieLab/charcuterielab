@@ -14,6 +14,8 @@ slug: "best-parmesan-brands"
 
 > **Quick Answer:** Our top pick for Parmesan on a charcuterie board is Boar's Head Parmigiano-Reggiano (4.5 out of 5). Best value: Kirkland Signature Parmigiano-Reggiano.
 
+**Pregnant?** See [can you eat Parmesan while pregnant](/blog/can-you-eat-parmesan-while-pregnant/) for what's safe and what to skip.
+
 **Want something sweeter and cheaper for a board?** Try [Piave](/ingredients/piave/), an Italian cheese from the Dolomites that tastes like a younger, fruitier Parmesan and breaks into chunks just as well.
 
 :::html

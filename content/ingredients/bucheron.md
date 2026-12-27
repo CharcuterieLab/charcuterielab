@@ -24,6 +24,8 @@ A French goat's-milk log aged five to ten weeks, with a bloomy white rind. Cut
 a slice and you get a soft, almost liquid ring just under the rind and a firm,
 chalky core in the middle. Two textures, one cheese, and it's excellent value.
 
+**Pregnant?** See [can you eat goat cheese while pregnant](/blog/can-you-eat-goat-cheese-while-pregnant/) for what's safe and what to skip.
+
 ## What it is
 
 Bucheron — *bûcheron* means woodcutter — is a *bûche*, or log, of pasteurized

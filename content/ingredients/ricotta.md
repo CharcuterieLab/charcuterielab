@@ -25,6 +25,8 @@ cheese — *ricotta* means "recooked." Mild, faintly sweet, and transformed by
 five minutes with a whisk. Whipped ricotta on crostini with honey is the
 cheapest impressive thing on any board.
 
+**Pregnant?** See [can you eat ricotta while pregnant](/blog/can-you-eat-ricotta-while-pregnant/) for what's safe and what to skip.
+
 ## What it is
 
 When curd is separated for mozzarella or provolone, protein stays behind in the

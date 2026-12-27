@@ -15,6 +15,8 @@ tags: "["christmas tree charcuterie board", "christmas tree veggie tray", "chris
 
 > **Quick Answer:** Build a **triangle in rows**: a cheese star on top, then wider rows of cheese, salami, grapes and olives. Rosemary is the garland, tomatoes are ornaments, pretzel rods the trunk. Plan **2 oz each of meat and cheese per guest**.
 
+**New Year's Eve next?** The same ingredients make a midnight board: plans and timing are on the [New Year's Eve page](/holidays/new-years-eve/), with [New Year's Eve appetizers](/blog/new-years-eve-appetizers/) to go alongside.
+
 Every row is a straight line, so it's the easiest Christmas shape. Round table? Try the [wreath board](/blog/christmas-wreath-charcuterie-board/).
 
 ## Board size and how many it serves

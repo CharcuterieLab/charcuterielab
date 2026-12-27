@@ -25,6 +25,8 @@ it straight in a hot pan and it browns instead of running. Two minutes a side
 and you have a hot, squeaky, golden-crusted thing that nothing else on a board
 resembles.
 
+**Pregnant?** See [can you eat halloumi while pregnant](/blog/can-you-eat-halloumi-while-pregnant/) for what's safe and what to skip.
+
 ## What it is
 
 Halloumi is made from sheep's and goat's milk, sometimes with cow's milk added.

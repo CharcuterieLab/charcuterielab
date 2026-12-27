@@ -14,6 +14,8 @@ slug: "best-spanish-chorizo"
 
 > **Quick Answer:** Our top pick for Spanish chorizo on a charcuterie board is Palacios Chorizo (mild or hot) (4.3 out of 5). Best value: Columbus Spanish Style Chorizo Salame. Splurge: Fermín Chorizo Ibérico.
 
+**Pregnant?** See [can you eat chorizo while pregnant](/blog/can-you-eat-chorizo-while-pregnant/) for what's safe and what to skip.
+
 :::html
 <div class="sk-top"><p class="sk-top-label">Our top picks</p><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best overall</p><a class="sk-top-name" href="#pick-1">Palacios Chorizo (mild or hot)</a><p class="sk-top-line">Everywhere. Mild and hot versions.</p></div><div class="sk-top-buy"><span class="sk-price">Our score 4.3/5 · $$</span><a class="button sk-buy-sm" href="https://www.amazon.com/dp/B00CVBOTG2" target="_blank" rel="noopener">Check price on Amazon</a></div></div><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best value</p><a class="sk-top-name" href="#pick-3">Columbus Spanish Style Chorizo Salame</a><p class="sk-top-line">Available. Consistent.</p></div><div class="sk-top-buy"><span class="sk-price">Our score 3.5/5 · $$</span></div></div><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best splurge</p><a class="sk-top-name" href="#pick-2">Fermín Chorizo Ibérico</a><p class="sk-top-line">Ibérico pork. Rich flavor.</p></div><div class="sk-top-buy"><span class="sk-price">Our score 3.8/5 · $$$</span></div></div></div>
 <nav class="sk-jump" aria-label="On this page"><a href="#picks">All 4, ranked</a><a href="#what-to-look-for">What to look for</a><a href="#faq">FAQ</a></nav>

@@ -25,6 +25,8 @@ half the savory spreads people put on boards, and it's the one item that
 absolutely should not go out unseasoned — a plain block on a board reads as
 laziness, and a seasoned one reads as a dish.
 
+**Pregnant?** See [can you eat cream cheese while pregnant](/blog/can-you-eat-cream-cheese-while-pregnant/) for what's safe and what to skip.
+
 ## What it is
 
 Cream cheese is milk and cream cultured with lactic acid bacteria, then

@@ -25,6 +25,8 @@ usually pistachios. Silky, delicately spiced and faintly sweet. American bologna
 descends from it and bears almost no resemblance — this is a genuinely fine
 product.
 
+**Pregnant?** See [can you eat mortadella while pregnant](/blog/can-you-eat-mortadella-while-pregnant/) for what's safe and what to skip.
+
 ## What it is
 
 Mortadella Bologna IGP is finely ground pork emulsified into a smooth paste,

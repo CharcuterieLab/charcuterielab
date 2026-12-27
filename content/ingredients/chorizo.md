@@ -26,6 +26,8 @@ paprika. Firm, brick-red and sliceable. **Mexican chorizo is a different
 product** — raw, loose and made to be cooked — and buying it by mistake is the
 single most common error in this category.
 
+**Pregnant?** See [can you eat chorizo while pregnant](/blog/can-you-eat-chorizo-while-pregnant/) for what's safe and what to skip.
+
 **What goes with chorizo?** Spanish chorizo goes best with Manchego, membrillo, Marcona almonds, olives and roasted peppers. Smoky paprika pork belongs with Spanish cheese and salty snacks.
 
 ## What it is

@@ -24,6 +24,8 @@ Salmon cured in salt then smoked. **Cold-smoked** stays silky and translucent
 and slices into sheets; **hot-smoked** is cooked through and flakes. They aren't
 interchangeable, and most board recipes mean the cold-smoked kind.
 
+**Pregnant?** See [can you eat smoked salmon while pregnant](/blog/can-you-eat-smoked-salmon-while-pregnant/) for what's safe and what to skip.
+
 ## What it is
 
 Cold-smoked salmon is salt-cured for hours to days, then smoked below about

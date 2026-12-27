@@ -16,6 +16,8 @@ tags: "["best asiago cheese", "best asiago brand", "sartori asiago", "belgioioso
 
 > **Quick Answer:** Best overall: **Sartori Classic Asiago** (gold medal, 2022 World Championship Cheese Contest). Easiest board win: **Sartori Rosemary & Olive Oil Asiago**. Budget: **BelGioioso Asiago** (about $5.40 for 8 oz). The Italian original: **Asiago d'Allevo DOP**.
 
+**Pregnant?** See [can you eat Asiago while pregnant](/blog/can-you-eat-asiago-while-pregnant/) for what's safe and what to skip.
+
 :::html
 <div class="sk-top"><p class="sk-top-label">Our top picks</p><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best overall</p><a class="sk-top-name" href="#pick-1">Sartori Classic Asiago</a><p class="sk-top-line">Gold medal for aged Asiago</p></div><div class="sk-top-buy"><span class="sk-price">Price varies</span></div></div><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best for a board</p><a class="sk-top-name" href="#pick-2">Sartori Rosemary &amp; Olive Oil Asiago</a><p class="sk-top-line">Herb-rubbed rind, no prep</p></div><div class="sk-top-buy"><span class="sk-price">Price varies</span></div></div><div class="sk-top-row"><div class="sk-top-text"><p class="sk-pill">Best budget</p><a class="sk-top-name" href="#pick-3">BelGioioso Asiago</a><p class="sk-top-line">Cheap, dependable, everywhere</p></div><div class="sk-top-buy"><span class="sk-price">About $5.40 for 8 oz</span></div></div></div>
 <nav class="sk-jump" aria-label="On this page"><a href="#picks">All 6 picks</a><a href="#how-to-choose">Fresh vs aged</a><a href="#asiago-questions">FAQ</a></nav>

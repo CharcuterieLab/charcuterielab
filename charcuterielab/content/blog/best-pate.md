@@ -16,6 +16,8 @@ tags: "["best pate", "store bought pate", "pate brands", "best pâté", "pate fo
 
 > **Quick Answer:** Buy **Les Trois Petits Cochons** (its truffle mousse won a sofi award) or **Alexian Pâté de Campagne**, sold at many cheese counters. Want it spreadable? Buy mousse. Sliceable? Buy country pâté.
 
+**Pregnant?** See [can you eat pâté while pregnant](/blog/can-you-eat-pate-while-pregnant/) for what's safe and what to skip.
+
 **Want to make your own?** Try our [pork rillettes](/blog/pork-rillettes-recipe/), French charcuterie with no curing gear.
 
 :::html

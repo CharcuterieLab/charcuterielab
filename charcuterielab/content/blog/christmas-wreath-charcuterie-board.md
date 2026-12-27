@@ -15,6 +15,8 @@ tags: "["christmas wreath charcuterie board", "charcuterie wreath", "christmas c
 
 > **Quick Answer:** On a round board, set a bowl in the center and ring it with **rosemary**. Build the ring with cheese, folded salami, green grapes and olives, plus **red berries or tomatoes**. Plan **2 oz each of meat and cheese per guest**.
 
+**New Year's Eve next?** Reuse the round board for a midnight board: plans and timing are on the [New Year's Eve page](/holidays/new-years-eve/), with [New Year's Eve appetizers](/blog/new-years-eve-appetizers/) to go alongside.
+
 The ring tells you where everything goes, and guests can reach it from any side.
 
 ## Board size and how many it serves

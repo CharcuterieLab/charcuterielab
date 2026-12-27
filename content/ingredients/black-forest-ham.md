@@ -26,6 +26,8 @@ from fir and pine smoke. Firmer and smokier than prosciutto. Be aware that most
 American "Black Forest ham" is a wet-cured, cooked deli ham with nothing in
 common with it.
 
+**Pregnant?** See [can you eat deli ham while pregnant](/blog/can-you-eat-deli-ham-while-pregnant/) for what's safe and what to skip.
+
 ## What it is
 
 Schwarzwälder Schinken PGI is boned pork leg, dry-salted with garlic,

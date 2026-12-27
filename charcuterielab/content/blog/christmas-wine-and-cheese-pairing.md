@@ -15,6 +15,8 @@ tags: "["christmas wine and cheese pairing", "christmas wine pairing", "christma
 
 > **Quick Answer:** If you buy one bottle, make it **dry sparkling wine** (Champagne, Cava or Crémant). Then add **port for Stilton** and a fruity, soft red like **Zinfandel or Pinot Noir** for ham and aged cheddar. Pour **Moscato** with the dessert board.
 
+**New Year's Eve next?** Bubbles take over: see the [New Year's Eve page](/holidays/new-years-eve/) and our [New Year's Eve appetizers](/blog/new-years-eve-appetizers/).
+
 Christmas boards are richer than the rest of the year: blue cheese, baked brie, glazed ham, chocolate, cranberries. The wines that work are the ones with bubbles, sweetness or ripe fruit. Big, tannic reds are the ones that go wrong.
 
 ## The Christmas pairing chart
