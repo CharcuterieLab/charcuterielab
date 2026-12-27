@@ -84,6 +84,8 @@ cheese. Anything led by dairy blends will be gluey.
 
 **Ranked picks:** our top-rated store-bought pimento cheese is **MyThreeSons Emmy's Original** (4.4 out of 5), and the best value is **Price's**. See [the full ranking of the best pimento cheese](/blog/best-pimento-cheese/).
 
+**Make your own:** our [pimento cheese recipe](/blog/pimento-cheese-recipe/) has the steps, versions and how long it keeps.
+
 ## Quick FAQ
 
 **What is pimento cheese?**

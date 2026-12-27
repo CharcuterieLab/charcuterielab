@@ -97,7 +97,7 @@ const ALSO = {
 // little holiday label). Keys are content/holidays slugs.
 const HOLIDAY_OF = {
   "holiday-entertaining-board": "christmas", "santas-sleigh-charcuterie-board": "christmas", "keto-christmas-charcuterie-board": "christmas", "plant-based-holiday-board": "christmas",
-  "christmas-cookie-charcuterie-board": "christmas", "christmas-morning-charcuterie-board": "christmas", "christmas-tree-charcuterie-board": "christmas", "christmas-wreath-charcuterie-board": "christmas", "hot-cocoa-board": "christmas", "feast-of-the-seven-fishes-board": "christmas", "noche-buena-charcuterie-board": "christmas", "winter-charcuterie-board": "christmas",
+  "christmas-cookie-charcuterie-board": "christmas", "christmas-morning-charcuterie-board": "christmas", "christmas-tree-charcuterie-board": "christmas", "christmas-wreath-charcuterie-board": "christmas", "hot-cocoa-board": "christmas", "feast-of-the-seven-fishes-board": "christmas", "noche-buena-charcuterie-board": "christmas", "winter-charcuterie-board": "christmas", "spring-charcuterie-board": "easter",
   "new-years-eve-charcuterie-board": "new-years-eve", "new-years-eve-board-for-two": "new-years-eve", "champagne-bottle-charcuterie-board": "new-years-eve",
   "game-day-charcuterie-board": "super-bowl", "football-field-charcuterie-board": "super-bowl",
   "valentines-day-charcuterie-board": "valentines-day", "valentines-day-board-for-two": "valentines-day", "heart-shaped-charcuterie-board": "valentines-day",
@@ -108,7 +108,7 @@ const HOLIDAY_OF = {
   "thanksgiving-charcuterie-board": "thanksgiving", "thanksgiving-turkey-board": "thanksgiving", "keto-thanksgiving-charcuterie-board": "thanksgiving", "fall-harvest-charcuterie-board": "thanksgiving", "plant-based-fall-harvest-board": "thanksgiving",
   "thanksgiving-pie-board": "thanksgiving", "turkey-charcuterie-board": "thanksgiving", "friendsgiving-charcuterie-board": "thanksgiving"
 };
-const HOLIDAY_LABEL = { christmas: "Christmas", "new-years-eve": "New Year's Eve", "super-bowl": "Super Bowl", "valentines-day": "Valentine's Day", "st-patricks-day": "St. Patrick's Day", easter: "Easter", "fourth-of-july": "Summer", halloween: "Halloween", thanksgiving: "Thanksgiving and fall", hanukkah: "Hanukkah", "mothers-day": "Mother's Day", "memorial-day": "Memorial Day" };
+const HOLIDAY_LABEL = { christmas: "Christmas", "new-years-eve": "New Year's Eve", "super-bowl": "Super Bowl", "valentines-day": "Valentine's Day", "st-patricks-day": "St. Patrick's Day", easter: "Easter", "fourth-of-july": "Summer", halloween: "Halloween", thanksgiving: "Thanksgiving and fall", hanukkah: "Hanukkah", "lunar-new-year": "Lunar New Year", "mardi-gras": "Mardi Gras", eid: "Eid", passover: "Passover", "cinco-de-mayo": "Cinco de Mayo", "mothers-day": "Mother's Day", "memorial-day": "Memorial Day" };
 
 // Board ideas that are blog posts with no board page. Numbers come from each
 // post's own quick answer; cost is left out where the post doesn't give one.
@@ -121,6 +121,7 @@ const EXTRAS = [
   { slug: "feast-of-the-seven-fishes-board", section: "holiday", also: ["fancy"], name: "Feast of the Seven Fishes Board", g: [4, 12], m: 30, hook: "Christmas Eve's seven fishes on one no-cook board, all bought ready to eat. Plan 3 to 4 oz of seafood a person.", on: ["Smoked salmon", "White anchovies", "Shrimp", "Marinated octopus"] },
   { slug: "noche-buena-charcuterie-board", section: "holiday", also: ["world"], name: "Noche Buena Board", g: [10, 10], m: 40, hook: "The Filipino Christmas Eve feast on a board: queso de bola, sweet glazed ham and warm pan de sal in the middle.", on: ["Queso de bola", "Glazed ham", "Pan de sal", "Dried mango"] },
   { slug: "winter-charcuterie-board", section: "holiday", name: "Winter Charcuterie Board", g: [8, 12], hook: "Bold aged cheeses and rich cured meats with dark honey, dried cranberries and spiced walnuts.", on: ["Stilton", "Aged Gouda", "Coppa", "Spiced walnuts"] },
+  { slug: "spring-charcuterie-board", section: "holiday", name: "Spring Charcuterie Board", g: [8, 8], hook: "Fresh goat cheese, prosciutto and ham with asparagus, radishes, snap peas and strawberries.", on: ["Fresh goat cheese", "Asparagus", "Radishes", "Strawberries"] },
   { slug: "turkey-charcuterie-board", section: "holiday", also: ["shape"], name: "Turkey Charcuterie Board", g: [8, 20], m: 30, hook: "The easy Thanksgiving turkey: a pear or mini brie for the body, with food fanned behind it in arcs for the tail feathers.", on: ["Mini brie", "Salami", "Cheddar beak", "Grapes"] },
   { slug: "friendsgiving-charcuterie-board", section: "holiday", also: ["party"], name: "Friendsgiving Charcuterie Board", g: [8, 20], m: 30, hook: "A board that comes before the big meal: fall cheeses, salami, apples, pecans and fig jam, about 1 lb each of meat and cheese for 8.", on: ["Fall cheeses", "Salami", "Apples", "Fig jam"] },
   { slug: "thanksgiving-pie-board", section: "holiday", also: ["beyond"], name: "Thanksgiving Pie Board", g: [8, 30], m: 20, hook: "Three or four pies cut into slim wedges so everyone tries two or three. Plan 3 pies for 12.", on: ["3–4 pies", "Whipped cream", "Caramel", "Toasted pecans"] },

@@ -75,6 +75,8 @@ Almonds fill the small spaces on a board, and a smoked or flavored almond adds f
 <p class="sk-note">More nuts: <a href="/blog/best-marcona-almonds/">Marcona almonds</a>, <a href="/blog/best-mixed-nuts/">mixed nuts</a> and <a href="/blog/charcuterie-board-nuts/">which nuts go on a board</a>.</p>
 :::
 
+**Rather make it?** Our [spiced almonds recipe](/blog/spiced-almonds-recipe/) has the steps and how long it keeps.
+
 ## Smoked almond questions
 
 **What are the best smoked almonds?**

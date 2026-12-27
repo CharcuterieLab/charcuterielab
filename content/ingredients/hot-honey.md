@@ -96,6 +96,8 @@ sickly.
 
 **Ranked picks:** our top-rated hot honey is **Mike's Hot Honey** (4.5 out of 5), and the best value is **Nature Nate's Hot Honey**. See [the full ranking of the best hot honey](/blog/best-hot-honey/).
 
+**Make your own:** our [hot honey recipe](/blog/infused-honey-recipe/) has the steps, versions and how long it keeps.
+
 ## Quick FAQ
 
 **What is hot honey?**

@@ -85,6 +85,8 @@ These amounts treat beer cheese as one of several items on the board. Double the
 See our ranking of the [best beer cheese](/blog/best-beer-cheese/) and the
 [best pretzels for charcuterie](/blog/best-pretzels-for-charcuterie/).
 
+**Make your own:** our [beer cheese recipe](/blog/beer-cheese-recipe/) has the steps, versions and how long it keeps.
+
 ## Quick FAQ
 
 **What is beer cheese?**

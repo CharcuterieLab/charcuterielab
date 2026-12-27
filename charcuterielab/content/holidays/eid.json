@@ -1,0 +1,270 @@
+{
+ "status": "published",
+ "date": "2026-12-26",
+ "updated": "2026-12-26",
+ "book": "main",
+ "blog": [],
+ "idea_grid": true,
+ "slug": "eid",
+ "name": "Eid al-Fitr",
+ "order": 8.5,
+ "dates": [
+  "2027-03-10",
+  "2028-02-27"
+ ],
+ "date_note": "Expected March 9 or 10, 2027, by moon sighting",
+ "season": "Spring",
+ "h1": "Eid Charcuterie Board Ideas (Halal)",
+ "seo_title": "Eid Charcuterie Board Ideas: Halal Meat, Dates and Sweets",
+ "description": "Halal Eid board ideas: a date and sweets board, a mezze board, halal meat and cheese, an Eid morning board and one for kids. With what to check and buy.",
+ "image": "/images/50-boards-40-middle-eastern-mezze.webp",
+ "hero_next": "/images/holidays/eid.jpg",
+ "hero_alt": "Mezze board with hummus, halloumi, olives, dates and pomegranate",
+ "answer": "Start with dates, nuts and sweets, then add mezze or halal-certified meat and cheese. Skip pork, alcohol and gelatin that isn't halal. Eid al-Fitr 2027 is expected March 9 or 10, depending on the moon.",
+ "tradition": {
+  "paras": [
+   "Eid al-Fitr marks the end of Ramadan, the month of fasting. It begins when the new crescent moon is sighted, so the date can differ by a day between communities. After morning prayers, families visit, share food and give gifts and charity. The greeting is *Eid Mubarak*, \"blessed festival.\"",
+   "Food varies a great deal from Morocco to Pakistan to Indonesia, but dates and sweets appear almost everywhere. That makes a sweets board a natural fit.",
+   "These boards are pork-free and alcohol-free. That isn't the same as halal: the meat needs to come from a halal-certified producer. If you're hosting Muslim friends, ask which certification they look for."
+  ],
+  "sources": [
+   [
+    "Muslim Aid: Eid al-Fitr 2027",
+    "https://www.muslimaid.org/what-we-do/religious-dues/ramadan/eid-ul-fitr/"
+   ],
+   [
+    "Awareness Days: Eid al-Fitr dates and greeting",
+    "https://www.awarenessdays.com/awareness-days-calendar/eid-al-fitr/"
+   ]
+  ]
+ },
+ "ideas": [
+  {
+   "title": "The Dates and Sweets Board",
+   "for": "Classic · for visitors · 10–12 guests",
+   "text": "Medjool dates, some stuffed with nuts, with halva, dried figs and apricots, pistachios, almonds and squares of dark chocolate. Serve with tea or Arabic coffee. Check candy and Turkish delight for gelatin.",
+   "items": [
+    "medjool-dates",
+    "halva",
+    "dried-figs",
+    "dried-apricots",
+    "pistachios",
+    "almonds",
+    "dark-chocolate",
+    "honey"
+   ],
+   "guests": 12,
+   "image": "/images/holidays/eid-dates-and-sweets.jpg"
+  },
+  {
+   "title": "The Eid Morning Board",
+   "for": "Breakfast · 8 guests",
+   "text": "Labneh with olive oil, feta, olives, cucumbers, tomatoes, warm pita, honey and dates. Add boiled eggs or a pan of eggs on the side.",
+   "items": [
+    "labneh",
+    "feta",
+    "kalamata-olives",
+    "cucumbers",
+    "cherry-tomatoes",
+    "pita-bread",
+    "honey",
+    "medjool-dates",
+    "za-atar"
+   ],
+   "guests": 8,
+   "image": "/images/holidays/eid-morning.jpg"
+  },
+  {
+   "title": "The Halal Meat and Cheese Board",
+   "for": "Dinner party · 8 guests",
+   "text": "Halal-certified beef salami, bresaola and pastırma with aged cheddar and halloumi, plus pickles, mustard and fig jam. Look for cheese made with microbial or halal-certified rennet.",
+   "post": "halal-charcuterie-board",
+   "link_text": "Halal board: what to buy and check",
+   "image": "/images/halal-charcuterie-board.jpg"
+  },
+  {
+   "title": "The Mezze Board",
+   "for": "Dinner · 8–14 guests",
+   "text": "Hummus, baba ganoush, muhammara, halloumi and lamb meatballs. Choose halal-certified lamb and merguez.",
+   "board": "middle-eastern-mezze-board"
+  },
+  {
+   "title": "The Moroccan Board",
+   "for": "Dinner · 8–10 guests",
+   "text": "Kefta, spiced lamb, olives, preserved lemon and dates. Buy halal-certified meat.",
+   "board": "moroccan-charcuterie-board"
+  },
+  {
+   "title": "The Turkish Board",
+   "for": "Ramazan Bayramı · 8–10 guests",
+   "text": "Sucuk, pastırma, white cheese, stuffed grape leaves and simit. Both meats are traditionally beef. Check for a halal mark.",
+   "board": "turkish-meze-board"
+  },
+  {
+   "title": "The Budget Eid Board",
+   "for": "Budget · 10 guests",
+   "text": "A tub of hummus, warm pita, cucumbers, olives, feta and a box of dates. It's mostly pantry food, and it's vegetarian if the feta is.",
+   "items": [
+    "hummus",
+    "pita-bread",
+    "cucumbers",
+    "black-olives",
+    "feta",
+    "medjool-dates"
+   ],
+   "guests": 10
+  },
+  {
+   "title": "The Kids' Eid Board",
+   "for": "Kids · 10 kids",
+   "text": "Mild cheese and cucumber cut into stars and moons, strawberries, grapes cut in quarters, pretzels and halal candy.",
+   "items": [
+    "monterey-jack",
+    "cucumbers",
+    "strawberries",
+    "grapes",
+    "mini-pretzels",
+    "graham-crackers"
+   ],
+   "guests": 10
+  }
+ ],
+ "boards": [
+  "middle-eastern-mezze-board",
+  "turkish-meze-board",
+  "plant-based-mezze-board"
+ ],
+ "shapes": [
+  {
+   "name": "Crescent Moon Board",
+   "shape": "crescent",
+   "steps": [
+    "On a round board, set a dinner plate slightly off center and lay food around it in a crescent.",
+    "Put pistachios and dates along the outer curve, then dried fruit and cheese inside.",
+    "Lift the plate away and add one star cut from cheese or melon in the open space."
+   ]
+  },
+  {
+   "name": "Eight-Pointed Star Board",
+   "shape": "star8",
+   "steps": [
+    "Set a bowl of labneh, honey or hummus in the center.",
+    "Run eight lines of food out from it, wide at the bowl and narrow at the tip.",
+    "Alternate dates, pistachios, apricots and cheese, then fill between them with mint."
+   ]
+  }
+ ],
+ "plan": [
+  {
+   "when": "2 weeks before",
+   "what": "Ask guests about halal certification, allergies and what they'd like to bring."
+  },
+  {
+   "when": "1 week before",
+   "what": "Buy dates, nuts, dried fruit, halva and sweets. Order halal meat if your store doesn't carry it."
+  },
+  {
+   "when": "2 days before",
+   "what": "Buy cheese, labneh, vegetables and herbs. Watch the news for the moon sighting."
+  },
+  {
+   "when": "The night before",
+   "what": "Stuff the dates, wash the vegetables and set out the tray."
+  },
+  {
+   "when": "1 hour before",
+   "what": "Take firm cheese out of the fridge, warm the bread and build the board."
+  }
+ ],
+ "builder": {
+  "items": [
+   "labneh",
+   "feta",
+   "halloumi",
+   "bresaola",
+   "hummus",
+   "medjool-dates",
+   "dried-apricots",
+   "pistachios",
+   "cucumbers",
+   "pita-bread"
+  ],
+  "guests": 10
+ },
+ "amounts_note": "Serving only dates and sweets? Plan 3 to 4 dates and about 2 oz of nuts and sweets per guest. For a mezze board with no meat, use the cheese column and add about 1/4 cup of dip per guest.",
+ "last_buy": [
+  "<strong>2 cheeses:</strong> feta and halloumi or an aged cheddar, with rennet your guests accept",
+  "<strong>1 halal-certified meat,</strong> such as beef salami or bresaola, or a second dip instead",
+  "Hummus, olives, cucumbers and warm pita",
+  "Dates, pistachios, dried apricots and something sweet"
+ ],
+ "faq": [
+  {
+   "q": "When is Eid al-Fitr in 2027?",
+   "a": "It's expected on Tuesday, March 9 or Wednesday, March 10, 2027. The exact day depends on when the new crescent moon is sighted, so check with your local mosque."
+  },
+  {
+   "q": "What makes a charcuterie board halal?",
+   "a": "Meat from a halal-certified producer, no pork, no alcohol as an ingredient, and gelatin and rennet from accepted sources. Pork-free on its own isn't enough."
+  },
+  {
+   "q": "What meat can go on an Eid board?",
+   "a": "Halal-certified beef salami, bresaola, pastırma, sucuk, beef or turkey pepperoni, chicken and lamb. Look for a mark from a group your guests trust."
+  },
+  {
+   "q": "Is cheese halal?",
+   "a": "It depends on the rennet and on whom you ask. Cheese made with microbial or vegetable rennet is the simple choice. Some brands carry a halal mark."
+  },
+  {
+   "q": "What sweets go on an Eid board?",
+   "a": "Dates, halva, baklava, ma'amoul cookies, dried fruit, nuts and chocolate. Check marshmallows, gummies and Turkish delight for gelatin."
+  },
+  {
+   "q": "What should I drink with it?",
+   "a": "Mint tea, Arabic coffee, hibiscus tea or sparkling water with pomegranate. Leave alcohol off the table."
+  },
+  {
+   "q": "How much should I buy for an Eid gathering?",
+   "a": "As an appetizer before a meal, plan about 2 oz of cheese and 2 oz of meat per guest, plus 6 to 8 crackers. If the board is the party food, plan 3 oz of each and 10 to 12 crackers; if it's dinner, 4 oz of each. From 20 guests, add 10%."
+  },
+  {
+   "q": "Do these ideas work for iftar during Ramadan?",
+   "a": "Yes. Many people break the fast with dates and water first, so put those out, then bring the rest."
+  }
+ ],
+ "mistakes": [
+  {
+   "lead": "Thinking pork-free means halal.",
+   "text": "Beef and chicken need halal certification too."
+  },
+  {
+   "lead": "Missing hidden alcohol.",
+   "text": "Wine-washed cheese, wine mustard and liqueur jams are easy to overlook."
+  },
+  {
+   "lead": "Buying gummies and marshmallows without checking.",
+   "text": "Most use gelatin. Halal versions are sold."
+  },
+  {
+   "lead": "Fixing the date too early.",
+   "text": "Eid can move by a day. Plan a menu that holds."
+  }
+ ],
+ "make_ahead": {
+  "ahead": [
+   "1 week: dates, nuts, dried fruit, halva and sweets",
+   "The night before: stuff the dates, wash vegetables, set out trays"
+  ],
+  "last": [
+   "Fry halloumi just before serving",
+   "Warm the bread",
+   "Dress the labneh with olive oil"
+  ]
+ },
+ "read": [
+  "halal-charcuterie-board",
+  "best-medjool-dates",
+  "best-halal-salami",
+  "best-hummus"
+ ]
+}

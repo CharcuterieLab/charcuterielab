@@ -99,6 +99,8 @@ No taste test exists, so we picked on price per ounce, pitted options, freshness
 <ul class="sk-checks"><li><strong>Look for "Medjool" on the pack.</strong> A plain "pitted dates" bag is usually the smaller, drier Deglet Noor.</li><li><strong>Stuffing them?</strong> Buy pitted, then still check each one: even pit-free packs can hide a fragment.</li><li><strong>Shop the produce fridge.</strong> Medjools are fresh fruit. Plump, glossy and slightly wrinkled is right; dry, hard or spotted is not.</li><li><strong>How many?</strong> 1 to 2 per guest on a board, or 2 to 3 if they're stuffed and served as a bite.</li></ul><p class="sk-note">On the board: halve them and lay them cut side up near blue cheese, Manchego or aged Gouda, or stuff them with goat cheese and a Marcona almond. <a href="/ingredients/medjool-dates/">More on Medjool dates</a></p>
 :::
 
+**Rather make it?** Our [goat cheese stuffed dates recipe](/blog/stuffed-dates-recipe/) has the steps and how long it keeps.
+
 ## Medjool date questions
 
 **Medjool vs Deglet Noor: which is better for a charcuterie board?**

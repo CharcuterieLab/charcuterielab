@@ -21,7 +21,8 @@ REPO = os.path.dirname(SITE)
 SRC = [os.path.join(REPO, "content", "ingredients"), os.path.join(SITE, "content", "ingredients")]
 OUT = os.path.join(SITE, "content", "dietary", "ingredient-diets.json")
 
-DIETS = ["gluten-free", "nut-free", "vegetarian", "vegan", "dairy-free"]
+DIETS = ["gluten-free", "nut-free", "vegetarian", "vegan", "dairy-free",
+         "low-lactose", "egg-free", "soy-free", "sesame-free", "fish-free", "shellfish-free", "kosher"]
 
 def front(path):
     t = open(path, encoding="utf8").read()
@@ -141,7 +142,119 @@ def verdicts(slug, f):
         v["vegan"] = ("check", v["dairy-free"][1])
     else:
         v["vegan"] = ("safe", "Plant-based in the usual recipe.")
+    v.update(more_verdicts(slug, f, v, plant_cheese, meat))
     return v
+
+# 26 Dec 2026: lactose, five more allergens and kosher.
+# Lactose: ripened cheese loses most of its lactose; fresh cheese keeps it (NIDDK).
+LOW_LACTOSE = {"gouda", "edam", "baby-swiss", "swiss-cheese", "jarlsberg", "raclette", "provolone", "monterey-jack",
+               "colby-jack", "muenster", "garrotxa", "midnight-moon", "ossau-iraty", "pecorino-toscano", "roncal",
+               "drunken-goat", "tomme-de-savoie", "fontina", "cheddar-crisps", "parmesan-crisps", "cheese-straws"}
+FRESH_CHEESE = {"cream-cheese", "ricotta", "mascarpone", "burrata", "stracciatella", "queso-fresco", "fresh-chevre",
+                "boursin", "cranberry-goat-cheese", "brunost", "fresh-mozzarella", "mozzarella-pearls"}
+# Kosher: pork is out, and so are shellfish and fish without fins and scales.
+NOT_PORK = {"beef-jerky", "biltong", "bresaola", "bundnerfleisch", "cecina", "pastirma", "pastrami", "lebanon-bologna",
+            "smoked-turkey", "duck-prosciutto", "smoked-duck-breast", "chicken-liver-pate", "meat-sticks"}
+BUGS = {"raspberries", "blackberries", "berries", "strawberries", "blueberries", "asparagus", "broccoli-florets",
+        "cauliflower", "belgian-endive", "fresh-basil", "fresh-mint", "fresh-thyme", "rosemary-sprigs", "edible-flowers"}
+NO_EGG = {"candied-ginger", "cocoa-nibs", "halva", "marrons-glaces", "labneh", "tzatziki", "pesto", "socca", "crostini",
+          "friselle", "lavash", "pita-bread", "turkish-delight"}
+GRAPE = {"balsamic-glaze", "saba", "champagne-grapes-wine", "brandied-cherries"}
+
+def more_verdicts(slug, f, v, plant_cheese, meat):
+    al, cat, role = f["al"], f["cat"], f["role"]
+    has = lambda *xs: any(x in al for x in xs)
+    bread = cat == "Crackers & Breads"
+    dip = role == "Dips & spreads"
+    choc = role in ("Chocolate & sweets", "Dessert base")
+    out = {}
+    # low-lactose
+    if slug in LOW_LACTOSE:
+        out["low-lactose"] = ("safe", "Ripened, so most of the lactose is gone. Look for 0 g sugar on the label.")
+    elif slug in FRESH_CHEESE:
+        out["low-lactose"] = ("skip", "Fresh or whey-based, so it keeps more lactose. Look for a lactose-free version.")
+    elif cat == "Cheese" and plant_cheese:
+        out["low-lactose"] = ("safe", "Made without milk.")
+    elif cat == "Cheese" and role == "Aged & hard":
+        out["low-lactose"] = ("safe", "Hard and aged, so it's low in lactose.")
+    elif cat == "Cheese":
+        out["low-lactose"] = ("check", "Ripened, so usually lower than fresh cheese. It varies: check the sugar line and start small.")
+    elif v["dairy-free"][0] == "check":
+        out["low-lactose"] = ("check", v["dairy-free"][1])
+    elif has("dairy") and bread:
+        out["low-lactose"] = ("check", "Contains a little butter, milk or whey.")
+    elif has("dairy"):
+        out["low-lactose"] = ("skip", "Made with milk, cream or soft cheese.")
+    else:
+        out["low-lactose"] = ("safe", "No milk in the usual recipe.")
+    # egg
+    if has("egg", "eggs"):
+        out["egg-free"] = ("skip", "Contains egg.")
+    elif slug in NO_EGG:
+        out["egg-free"] = ("safe", "No egg in the usual recipe.")
+    elif role == "Bread" or choc or slug in ("cheese-straws", "nut-brittle", "candied-pecans", "spiced-nut-mix"):
+        out["egg-free"] = ("check", "Some recipes add egg, or brush it on for shine.")
+    elif dip and has("dairy"):
+        out["egg-free"] = ("check", "Some versions are made with mayonnaise, which contains egg.")
+    else:
+        out["egg-free"] = ("safe", "No egg in the usual recipe.")
+    # soy
+    if has("soy"):
+        out["soy-free"] = ("skip", "Usually contains soy or soy lecithin. Some brands don't, so read the label.")
+    elif bread or choc:
+        out["soy-free"] = ("check", "Many brands use soy flour, soybean oil or soy lecithin.")
+    elif dip or (cat == "Cheese" and plant_cheese):
+        out["soy-free"] = ("check", "Store-bought versions can contain soybean oil or soy protein.")
+    elif meat and role in ("Cooked sausage & deli", "Air-dried whole muscle", "Spreadable"):
+        out["soy-free"] = ("check", "Some brands add soy protein or a soy sauce marinade.")
+    else:
+        out["soy-free"] = ("safe", "No soy in the usual recipe.")
+    # sesame
+    if has("sesame"):
+        out["sesame-free"] = ("skip", "Contains sesame.")
+    elif bread:
+        out["sesame-free"] = ("check", "Some brands add sesame seeds or flour, or share a line with sesame.")
+    elif dip or role in ("Salt & spice", "Seeds & blends", "Candied & spiced nuts"):
+        out["sesame-free"] = ("check", "Some versions use tahini, sesame oil or seeds.")
+    else:
+        out["sesame-free"] = ("safe", "No sesame in the usual recipe.")
+    # fish and shellfish
+    if has("fish") or (meat and role == "Smoked & tinned fish" and not has("shellfish")):
+        out["fish-free"] = ("skip", "Fish, or made with fish.")
+    elif meat and role == "Smoked & tinned fish":
+        out["fish-free"] = ("check", "Shellfish, not finned fish, but often packed on the same lines.")
+    else:
+        out["fish-free"] = ("safe", "No fish in the usual recipe.")
+    if has("shellfish"):
+        out["shellfish-free"] = ("skip", "Shellfish, or made with shellfish.")
+    elif meat and role == "Smoked & tinned fish":
+        out["shellfish-free"] = ("check", "Fish, not shellfish, but often sold or packed next to it.")
+    else:
+        out["shellfish-free"] = ("safe", "No shellfish in the usual recipe.")
+    # kosher
+    if meat and role == "Smoked & tinned fish" and has("shellfish"):
+        out["kosher"] = ("skip", "Shellfish and octopus aren't kosher.")
+    elif meat and role == "Smoked & tinned fish":
+        out["kosher"] = ("check", "Fish: needs a kosher symbol. Fine on a dairy board, not with meat.")
+    elif meat and slug in NOT_PORK:
+        out["kosher"] = ("check", "Meat: buy only with a kosher symbol, and keep it off a dairy board.")
+    elif meat:
+        out["kosher"] = ("skip", "Usually pork. Look for a kosher beef or turkey version.")
+    elif cat == "Cheese" and not plant_cheese:
+        out["kosher"] = ("check", "Dairy: needs a kosher symbol, and stays off a meat board.")
+    elif has("shellfish"):
+        out["kosher"] = ("skip", "Made with shellfish.")
+    elif slug in BUGS:
+        out["kosher"] = ("check", "Pareve when fresh. Wash well and check for insects.")
+    elif cat in ("Vegetables",) or role in ("Fresh fruit", "Citrus", "Tropical fruit"):
+        out["kosher"] = ("safe", "Fresh and whole, so pareve. Good on either board.")
+    elif has("dairy"):
+        out["kosher"] = ("check", "Contains dairy: needs a kosher symbol, and stays off a meat board.")
+    elif slug in GRAPE:
+        out["kosher"] = ("check", "Made from grapes or wine, so it needs kosher certification.")
+    else:
+        out["kosher"] = ("check", "Usually pareve. Look for a kosher symbol with no D or meat mark.")
+    return out
 
 # Hand-checked exceptions: {slug: {diet: (verdict, reason)}}
 OVERRIDES = {
@@ -249,6 +362,48 @@ OVERRIDES = {
     "chocolate-covered-strawberries": {"dairy-free": ("check", "Milk and white chocolate contain milk; some dark chocolate doesn't. Check the chocolate."),
                                        "vegan": ("check", "Vegan only if dipped in dairy-free dark chocolate.")},
 }
+# 26 Dec 2026: exceptions for the new columns, merged into OVERRIDES.
+MORE = {
+    "cotija": {"low-lactose": ("check", "Aged cotija is low; younger, softer cotija has more.")},
+    "whipped-feta": {"low-lactose": ("check", "Feta is lower than fresh cheese, but many recipes add cream cheese or yogurt.")},
+    "dark-chocolate": {"low-lactose": ("check", "Many dark chocolates contain a little milk. Look for one with no milk listed.")},
+    "chocolate-covered-strawberries": {"low-lactose": ("check", "Milk and white chocolate contain milk; some dark chocolate doesn't.")},
+    "pesto": {"low-lactose": ("safe", "The cheese in pesto is hard and aged.")},
+    "truffle-honey": {"low-lactose": ("safe", "No milk in the usual recipe.")},
+    "grana-padano": {"egg-free": ("check", "Often made with lysozyme, a protein from egg white. It's named on the label.")},
+    "provolone": {"egg-free": ("check", "Some brands use lysozyme, a protein from egg white. It's named on the label.")},
+    "aged-provolone": {"egg-free": ("check", "Some brands use lysozyme, a protein from egg white. It's named on the label.")},
+    "asiago": {"egg-free": ("check", "Some makers use lysozyme, a protein from egg white. It's named on the label.")},
+    "parmesan-crisps": {"egg-free": ("check", "Some are made with Grana Padano or similar cheese, which can contain egg lysozyme.")},
+    "rice-crackers": {"soy-free": ("skip", "Many are glazed with soy sauce. Plain rice crackers exist.")},
+    "baguette": {"egg-free": ("safe", "Flour, water, yeast and salt.")},
+    "ciabatta": {"egg-free": ("safe", "Flour, water, yeast, salt and olive oil.")},
+    "sourdough": {"egg-free": ("safe", "Flour, water and salt.")},
+    "tapenade": {"fish-free": ("check", "Many recipes add anchovies; others are just olives and capers. Check the label."),
+                 "kosher": ("check", "Pareve, but often made with anchovies, so keep it off a meat board unless it's fish-free.")},
+    "kimchi": {"fish-free": ("skip", "Usually made with fish sauce. Vegan kimchi isn't."),
+               "shellfish-free": ("check", "Often made with salted shrimp. Vegan kimchi isn't."),
+               "kosher": ("check", "Often made with fish sauce and shrimp. Only buy it with a kosher symbol.")},
+    "beer-cheese": {"fish-free": ("check", "Many recipes use Worcestershire sauce, which contains anchovies.")},
+    "pimento-cheese": {"fish-free": ("check", "Some recipes use Worcestershire sauce, which contains anchovies.")},
+    "cheese-ball": {"fish-free": ("check", "Many recipes use Worcestershire sauce, which contains anchovies.")},
+    "meat-sticks": {"fish-free": ("check", "Some brands use Worcestershire sauce, which contains anchovies.")},
+    "beef-jerky": {"fish-free": ("check", "Many marinades use Worcestershire sauce, which contains anchovies.")},
+    "biltong": {"fish-free": ("check", "Some cures use Worcestershire sauce, which contains anchovies.")},
+    "bacon-jam": {"fish-free": ("check", "Some recipes use Worcestershire sauce, which contains anchovies."),
+                  "kosher": ("skip", "Made with pork bacon.")},
+    "buffalo-chicken-dip": {"fish-free": ("check", "Some recipes use Worcestershire sauce, which contains anchovies."),
+                            "kosher": ("skip", "Mixes chicken and cheese, which kosher rules keep apart.")},
+    "crab-dip": {"fish-free": ("check", "Imitation crab is made from fish.")},
+    "chili-oil": {"shellfish-free": ("check", "Some chili crisps contain dried shrimp.")},
+    "caviar": {"kosher": ("skip", "Sturgeon isn't accepted as a kosher fish. Certified salmon roe is the swap.")},
+    "stuffed-cherry-peppers": {"kosher": ("skip", "Usually stuffed with prosciutto and cheese.")},
+    "morcilla": {"kosher": ("skip", "Pork and blood, neither of them kosher.")},
+    "gougeres": {"low-lactose": ("check", "The cheese is low in lactose, but the dough can contain milk.")},
+    "dolmas": {"kosher": ("check", "Rice-filled dolmas are usually pareve. Look for a kosher symbol.")},
+}
+for _slug, _v in MORE.items():
+    OVERRIDES.setdefault(_slug, {}).update(_v)
 
 def main():
     files = {}

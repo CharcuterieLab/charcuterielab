@@ -153,7 +153,7 @@ export function boardBuilderData(ingredients, { categoryArt }) {
     w: item.pairsWith.filter((s) => bySlug.has(s)),
     x: item.avoidWith || [],
     i: item.image || "",
-    // diet verdicts [gluten-free, nut-free, vegetarian, vegan, dairy-free]: 0 safe, 1 check, 2 skip
+    // diet verdicts in DIET_ORDER (dietary.mjs): 0 safe, 1 check, 2 skip
     ...(item.diets ? { d: item.diets } : {})
   }));
 
@@ -261,7 +261,7 @@ ${breadcrumbSchema([["Home", "/"], ["Board Builder", "/board-builder/"]])}`,
       <ul class="bb-perks">
         <li><strong>${itemCount} ingredients</strong> with pairing notes from our ingredient guides</li>
         <li><strong>Ideas that fit your board</strong>, ranked by what you've already picked</li>
-        <li><strong>Diet filters:</strong> gluten-free, nut-free, dairy-free, vegetarian, vegan</li>
+        <li><strong>Diet filters:</strong> gluten-free, nut-free, dairy-free, vegetarian, vegan, plus egg, soy, sesame, fish, shellfish and more</li>
         <li><strong>Amounts for 1 to 200 guests</strong>, sorted by store aisle, with prep and layout</li>
       </ul>
     </div>

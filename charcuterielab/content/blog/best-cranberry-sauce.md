@@ -101,6 +101,7 @@ Spoon it over baked brie, set it by sharp cheddar, or cut it into shapes. Rankin
 **More:** [Cranberry sauce: pairings and serving tips](/ingredients/cranberry-sauce/) · [All buying guides](/blog/best-charcuterie-brands/)
 
 :::html
+<p><strong>Rather make it?</strong> Our <a href="/blog/cranberry-sauce-recipe/">cranberry sauce recipe</a> has the steps and how long it keeps.</p>
 <h2 id="faq">Cranberry sauce questions</h2>
 :::
 

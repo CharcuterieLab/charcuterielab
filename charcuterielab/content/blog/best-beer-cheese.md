@@ -76,6 +76,8 @@ Beer cheese is Kentucky's party spread: sharp cheddar blended with beer, garlic 
 <p class="sk-note">More for the board: <a href="/blog/best-kielbasa/">the best kielbasa</a>, <a href="/blog/best-pretzels-for-charcuterie/">the best pretzels</a>, <a href="/blog/best-cheese-curds/">the best cheese curds</a> and <a href="/blog/beer-pairing/">how to pair beer with charcuterie</a>.</p>
 :::
 
+**Rather make it?** Our [cold Kentucky beer cheese recipe](/blog/beer-cheese-recipe/) has the steps and how long it keeps.
+
 ## Beer cheese questions
 
 **What is the best store-bought beer cheese?**

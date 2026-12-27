@@ -19,6 +19,13 @@ function ideaImg(i, ib) {
   return existsSync(join(fileURLToPath(new URL("../public/", import.meta.url)), img.replace(/^\//, ""))) ? img : "";
 }
 
+// No board photo yet: show four of the idea's ingredient photos until one is added (26 Dec 2026).
+function ideaMosaic(i, h, size) {
+  const pics = (i.items || []).map((s) => ideaImg({ image: `/images/ingredients/${s}.jpg` })).filter(Boolean).slice(0, 4);
+  if (!pics.length) return "";
+  const use = pics.length === 4 ? pics : pics.length >= 2 ? pics.slice(0, 2) : pics;
+  return `<span class="hol-mosaic hol-mosaic-${use.length}" aria-hidden="true">${use.map((p) => `<img src="${h.escapeHtml((h.thumb || ((x) => x))(p))}" alt="" width="${size}" height="${size}" loading="lazy" decoding="async">`).join("")}</span>`;
+}
 
 // The full calendar. Pages that exist link; the rest show as "coming".
 export const HOLIDAY_CALENDAR = [
@@ -27,10 +34,15 @@ export const HOLIDAY_CALENDAR = [
   { slug: "hanukkah", name: "Hanukkah", dates: ["2026-12-04", "2027-12-24"], season: "Winter" },
   { slug: "christmas", name: "Christmas & Holiday Parties", dates: ["2026-12-25", "2027-12-25"], season: "Winter" },
   { slug: "new-years-eve", name: "New Year's Eve", dates: ["2026-12-31", "2027-12-31"], season: "Winter" },
+  { slug: "lunar-new-year", name: "Lunar New Year", dates: ["2027-02-06", "2028-01-26", "2029-02-13"], season: "Winter" },
+  { slug: "mardi-gras", name: "Mardi Gras", dates: ["2027-02-09", "2028-02-29", "2029-02-13"], season: "Winter" },
   { slug: "super-bowl", name: "Super Bowl", dates: ["2027-02-14"], season: "Winter" },
   { slug: "valentines-day", name: "Valentine's Day", dates: ["2027-02-14"], season: "Winter" },
+  { slug: "eid", name: "Eid al-Fitr", dates: ["2027-03-10", "2028-02-27"], season: "Spring" },
   { slug: "st-patricks-day", name: "St. Patrick's Day", dates: ["2027-03-17"], season: "Spring" },
   { slug: "easter", name: "Easter", dates: ["2027-03-28"], season: "Spring" },
+  { slug: "passover", name: "Passover", dates: ["2027-04-21", "2028-04-10", "2029-03-30"], season: "Spring" },
+  { slug: "cinco-de-mayo", name: "Cinco de Mayo", dates: ["2027-05-05", "2028-05-05"], season: "Spring" },
   { slug: "mothers-day", name: "Mother's Day", dates: ["2027-05-09"], season: "Spring" },
   { slug: "memorial-day", name: "Memorial Day & Graduation", dates: ["2027-05-31"], season: "Summer" },
   { slug: "fourth-of-july", name: "Fourth of July", dates: ["2027-07-04"], season: "Summer" }
@@ -48,6 +60,10 @@ export async function loadHolidays(root) {
   return all.filter((x) => x.status === "published").sort((a, b) => a.order - b.order);
 }
 
+// Text with **bold**, *italic* and [site links](/x/) (26 Dec 2026)
+const rich = (h, s = "") => h.escapeHtml(s)
+  .replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>").replace(/\*(.+?)\*/g, "<em>$1</em>")
+  .replace(/\[([^\]]+)\]\((\/[^)\s]*)\)/g, '<a href="$2">$1</a>');
 const nextDate = (dates, today = new Date().toISOString().slice(0, 10)) => dates.find((d) => d >= today) || dates[dates.length - 1];
 const pretty = (iso) => new Intl.DateTimeFormat("en-US", { month: "long", day: "numeric", year: "numeric", timeZone: "UTC" }).format(new Date(`${iso}T00:00:00Z`));
 
@@ -95,6 +111,16 @@ function shapeSvg(shape) {
   else if (shape === "rainbow") body = [C.meat, C.orange, C.cheese, C.green, "#3b6fb6", C.fruit].map((c, i) => `<path d="M${40 + i * 16} 190 a${110 - i * 16} ${110 - i * 16} 0 0 1 ${220 - i * 32} 0" fill="none" stroke="${c}" stroke-width="15"/>`).join("") + `${dot(36, 196, 18, C.white)}${dot(264, 196, 18, C.cheese)}`;
   else if (shape === "egg") body = `<defs><clipPath id="egg-clip"><ellipse cx="150" cy="112" rx="78" ry="98"/></clipPath></defs><ellipse cx="150" cy="112" rx="78" ry="98" fill="${C.white}"/><g clip-path="url(#egg-clip)">${[0, 1, 2, 3, 4].map((i) => `<rect x="72" y="${42 + i * 30}" width="156" height="14" fill="${[C.fruit, C.cheese, C.green, C.orange, C.meat][i]}" opacity=".85"/>`).join("")}</g><ellipse cx="150" cy="112" rx="78" ry="98" fill="none" stroke="${C.board}" stroke-width="6"/>`;
   else if (shape === "nest") body = `${ring(150, 112, 78, 30, 12, [C.cracker, C.board, C.cracker])}${ring(150, 112, 56, 20, 9, [C.cracker, C.cheese])}${dot(130, 104, 18, C.white)}${dot(168, 100, 18, "#cfe3f2")}${dot(150, 132, 18, C.cheese)}`;
+  // Lunar New Year, Mardi Gras, Eid, Passover, Cinco de Mayo (26 Dec 2026)
+  else if (shape === "tray8") body = `<circle cx="150" cy="110" r="102" fill="${C.meat}"/>${Array.from({ length: 8 }, (_, i) => { const a = (i / 8) * Math.PI * 2 - Math.PI / 2, x = (150 + 70 * Math.cos(a)).toFixed(1), y = (110 + 70 * Math.sin(a)).toFixed(1); return `<circle cx="${x}" cy="${y}" r="23" fill="${C.white}"/><circle cx="${x}" cy="${y}" r="16" fill="${[C.orange, C.green, C.cheese, C.board, C.fruit, C.cracker, C.meat, C.cheese][i]}"/>`; }).join("")}${dot(150, 110, 30, C.white)}${ring(150, 110, 13, 5, 9, [C.orange])}`;
+  else if (shape === "lantern") body = `<rect x="122" y="18" width="56" height="14" rx="4" fill="${C.cracker}"/><ellipse cx="150" cy="100" rx="92" ry="68" fill="${C.meat}"/>${[-60, -30, 0, 30, 60].map((d) => `<path d="M150 32 Q${150 + d * 1.9} 100 150 168" fill="none" stroke="${C.cheese}" stroke-width="6"/>`).join("")}<rect x="122" y="164" width="56" height="14" rx="4" fill="${C.cracker}"/>${[138, 150, 162].map((x) => `<rect x="${x - 3}" y="180" width="6" height="30" rx="3" fill="${C.cheese}"/>`).join("")}`;
+  else if (shape === "kingcake") body = `<circle cx="150" cy="110" r="102" fill="${C.board}" opacity=".25"/>${ring(150, 110, 72, 24, 15, [C.fruit, C.fruit, C.fruit, C.fruit, C.green, C.green, C.green, C.green, C.cheese, C.cheese, C.cheese, C.cheese])}${dot(150, 110, 34, C.white)}${dot(150, 110, 24, C.green)}`;
+  else if (shape === "mask") body = `<path d="M30 92 Q90 40 150 76 Q210 40 270 92 Q262 158 200 158 Q168 156 150 130 Q132 156 100 158 Q38 158 30 92Z" fill="${C.fruit}"/><path d="M150 76 Q210 40 270 92 Q262 158 200 158 Q168 156 150 130Z" fill="${C.green}"/><path d="M34 86 Q92 38 150 74 Q208 38 266 86" fill="none" stroke="${C.cheese}" stroke-width="13" stroke-linecap="round"/>${dot(98, 112, 25, C.white)}${dot(202, 112, 25, C.white)}${dot(98, 112, 17, C.board)}${dot(202, 112, 17, C.cheese)}<path d="M252 74 q34 -26 26 -62 q-32 12 -34 56z" fill="${C.green}"/>`;
+  else if (shape === "crescent") body = `<circle cx="150" cy="110" r="100" fill="${C.board}" opacity=".25"/><path d="M178 24 A90 90 0 1 0 178 196 A70 70 0 1 1 178 24Z" fill="${C.cracker}"/>${Array.from({ length: 11 }, (_, i) => { const a = (0.62 + i * 0.0765) * Math.PI; return dot((150 + 82 * Math.cos(a * 1.0)).toFixed(1), (110 + 82 * Math.sin(a)).toFixed(1), 8, i % 2 ? C.green : C.board); }).join("")}<path d="M214 86 l7 17 18 1 -14 12 5 18 -16 -10 -16 10 5 -18 -14 -12 18 -1z" fill="${C.cheese}"/>`;
+  else if (shape === "star8") body = `<g transform="translate(150 110)"><rect x="-68" y="-68" width="136" height="136" fill="${C.cheese}"/><rect x="-68" y="-68" width="136" height="136" fill="${C.green}" transform="rotate(45)" opacity=".85"/></g>${ring(150, 110, 56, 8, 10, [C.board, C.orange])}${dot(150, 110, 30, C.white)}`;
+  else if (shape === "mosaic") body = Array.from({ length: 15 }, (_, i) => { const x = 40 + (i % 5) * 45, y = 38 + Math.floor(i / 5) * 48; return `<rect x="${x}" y="${y}" width="40" height="42" rx="3" fill="${C.cracker}"/>${i % 2 ? "" : dot(x + 20, y + 21, 13, [C.meat, C.green, C.orange][Math.floor(i / 5)])}`; }).join("");
+  else if (shape === "tricolor") body = `<rect x="26" y="34" width="248" height="152" rx="12" fill="${C.board}" opacity=".25"/><rect x="34" y="42" width="77" height="136" fill="${C.green}"/><rect x="111" y="42" width="78" height="136" fill="${C.white}"/><rect x="189" y="42" width="77" height="136" fill="${C.meat}"/>${ring(72, 110, 24, 6, 9, ["#7da35a", C.cheese])}${ring(150, 110, 24, 6, 9, [C.cheese, "#fff"])}${ring(228, 110, 24, 6, 9, [C.orange, "#d9685f"])}`;
+  else if (shape === "sun") body = `${Array.from({ length: 14 }, (_, i) => `<path d="M150 14 l13 38 h-26z" fill="${i % 2 ? C.orange : C.cheese}" transform="rotate(${((i * 360) / 14).toFixed(1)} 150 110)"/>`).join("")}${dot(150, 110, 48, C.white)}${dot(150, 110, 38, C.green)}`;
   return `<svg viewBox="0 0 300 220" role="img" aria-label="Layout diagram" xmlns="http://www.w3.org/2000/svg"><rect width="300" height="220" rx="14" fill="#f3ead8"/>${body}</svg>`;
 }
 
@@ -178,14 +204,14 @@ export function holidayPage(h, hol, { boardsBySlug, known, blogTitles, holidays 
     ${timely.after}
     <header class="hol-hero">
       <div>
-        <p class="section-kicker">${h.escapeHtml(pretty(next))}</p>
+        <p class="section-kicker">${h.escapeHtml(hol.date_note || pretty(next))}</p>
         <h1>${h.escapeHtml(hol.h1)}</h1>
         <p class="hol-count" data-countdown='${JSON.stringify(hol.dates)}' data-plan="hol-plan"></p>
         <p class="hol-answer">${h.escapeHtml(hol.answer)}</p>
         ${h.byline ? `<p class="bl-byline">${h.byline(h.longDate ? ` · Updated ${h.longDate(updated)}` : "")}</p>` : ""}
         <p class="bl-cta-row"><a class="button primary" href="${builderPreset(hol.builder.items, hol.builder.guests, `holiday_${hol.slug}`)}">Plan ${/^[aeiou]/i.test(hol.name) ? "an" : "a"} ${h.escapeHtml(hol.name)} board for your guest count</a></p>
       </div>
-      <img class="hol-photo" src="${h.escapeHtml(heroOf(hol))}" alt="${h.escapeHtml(hol.name)} charcuterie board" width="1200" height="800" fetchpriority="high">
+      <img class="hol-photo" src="${h.escapeHtml(heroOf(hol))}" alt="${h.escapeHtml(hol.hero_alt && heroOf(hol) === hol.image ? hol.hero_alt : `${hol.name} charcuterie board`)}" width="1200" height="800" fetchpriority="high">
     </header>
     ${timely.last}
     ${timely.js}
@@ -193,10 +219,10 @@ export function holidayPage(h, hol, { boardsBySlug, known, blogTitles, holidays 
     ${hol.idea_grid ? `<section class="hol-grid-wrap" aria-labelledby="hol-grid-h">
       <h2 id="hol-grid-h" class="hol-grid-h">All ${hol.ideas.length} ${h.escapeHtml(hol.name)} board ideas at a glance</h2>
       <ol class="hol-grid">
-        ${hol.ideas.map((i) => { const ib = i.board ? boardsBySlug.get(i.board) : null; const img = ideaImg(i, ib); return `<li><a href="#${ideaId(i)}">${img ? `<img src="${h.escapeHtml((h.thumb || ((x) => x))(img))}" alt="" width="240" height="160" loading="lazy" decoding="async">` : `<span class="hol-grid-ph" aria-hidden="true"></span>`}<span>${h.escapeHtml(i.title.replace(/^The /, ""))}</span></a></li>`; }).join("\n        ")}
+        ${hol.ideas.map((i) => { const ib = i.board ? boardsBySlug.get(i.board) : null; const img = ideaImg(i, ib); return `<li><a href="#${ideaId(i)}">${img ? `<img src="${h.escapeHtml((h.thumb || ((x) => x))(img))}" alt="" width="240" height="160" loading="lazy" decoding="async">` : (ideaMosaic(i, h, 120) || `<span class="hol-grid-ph" aria-hidden="true"></span>`)}<span>${h.escapeHtml(i.title.replace(/^The /, ""))}</span></a></li>`; }).join("\n        ")}
       </ol>
     </section>` : ""}
-    <nav class="hol-jump" aria-label="On this page"><a href="#ideas">Board ideas</a><a href="#shapes">Shapes</a><a href="#plan">Countdown and make-ahead</a><a href="#amounts">How much to buy</a>${hol.mistakes ? `<a href="#mistakes">Mistakes</a>` : ""}<a href="#faq">Questions</a></nav>
+    <nav class="hol-jump" aria-label="On this page"><a href="#ideas">Board ideas</a><a href="#shapes">Shapes</a>${hol.tradition ? `<a href="#tradition">The tradition</a>` : ""}<a href="#plan">Countdown and make-ahead</a><a href="#amounts">How much to buy</a>${hol.mistakes ? `<a href="#mistakes">Mistakes</a>` : ""}<a href="#faq">Questions</a></nav>
 
     <section class="bl-section" id="ideas" aria-labelledby="ideas-h">
       <h2 id="ideas-h">${h.escapeHtml(hol.name)} board ideas</h2>
@@ -209,7 +235,7 @@ export function holidayPage(h, hol, { boardsBySlug, known, blogTitles, holidays 
           const img = ideaImg(i, ib);
           const onIt = i.items && i.items.length ? i.items.map(item).join(" · ") : ib ? h.escapeHtml(ib.groups.flatMap((g) => g.items.map((x) => x.name)).slice(0, 10).join(" · ")) : i.on_it ? h.escapeHtml(i.on_it) : "";
           return `<article class="hol-idea" id="${ideaId(i)}">
-          ${img ? `<a class="hol-idea-img" href="${href || "#ideas"}"><img src="${h.escapeHtml((h.thumb || ((x) => x))(img))}" alt="${h.escapeHtml(i.title)}" width="600" height="400" loading="lazy" decoding="async"></a>` : ""}
+          ${img ? `<a class="hol-idea-img" href="${href || "#ideas"}"><img src="${h.escapeHtml((h.thumb || ((x) => x))(img))}" alt="${h.escapeHtml(i.title)}" width="600" height="400" loading="lazy" decoding="async"></a>` : ideaMosaic(i, h, 300)}
           <p class="hol-for">${h.escapeHtml(i.for)}</p>
           <h3>${href ? `<a href="${href}">${h.escapeHtml(i.title)}</a>` : h.escapeHtml(i.title)}</h3>
           <p>${h.escapeHtml(i.text)}</p>
@@ -220,6 +246,12 @@ export function holidayPage(h, hol, { boardsBySlug, known, blogTitles, holidays 
         }).join("\n        ")}
       </div>
     </section>
+
+    ${hol.tradition ? `<section class="bl-section hol-tradition" id="tradition" aria-labelledby="tradition-h">
+      <h2 id="tradition-h">${h.escapeHtml(hol.name)}: the tradition in brief</h2>
+      ${hol.tradition.paras.map((p) => `<p>${rich(h, p)}</p>`).join("\n      ")}
+      <p class="bl-note"><strong>Sources:</strong> ${hol.tradition.sources.map(([n, u]) => `<a href="${h.escapeHtml(u)}" target="_blank" rel="noopener">${h.escapeHtml(n)}</a>`).join(" · ")}</p>
+    </section>` : ""}
 
     ${boards.length ? `<section class="bl-section" aria-labelledby="plans-h">
       <h2 id="plans-h">Full board plans for ${h.escapeHtml(hol.name)}</h2>
@@ -255,6 +287,7 @@ ${boards.map((b) => card(b, h)).join("\n")}
     <section class="bl-section" id="amounts" aria-labelledby="amounts-h">
       <h2 id="amounts-h">How much to buy</h2>
       <p>Served as an appetizer before a meal, plan about <strong>2 oz of cheese, 2 oz of meat and 6–8 crackers per guest</strong>. If the board is the party food, plan 3 oz of each; if it's dinner, 4 oz. From 20 guests, add 10% (included below).</p>
+      ${hol.amounts_note ? `<p class="hol-amounts-note">${rich(h, hol.amounts_note)}</p>` : ""}
       <table class="hol-amounts">
         <thead><tr><th>Guests</th><th>Cheese</th><th>Meat</th><th>Crackers</th><th></th></tr></thead>
         <tbody>
@@ -265,7 +298,7 @@ ${boards.map((b) => card(b, h)).join("\n")}
 
     ${hol.mistakes ? `<section class="bl-section" id="mistakes" aria-labelledby="mistakes-h">
       <h2 id="mistakes-h">${h.escapeHtml(hol.name)} board mistakes to avoid</h2>
-      <ul class="bi-list">${hol.mistakes.map((m) => `<li><strong>${h.escapeHtml(m.lead)}</strong> ${h.escapeHtml(m.text)}</li>`).join("")}</ul>
+      <ul class="bi-list">${hol.mistakes.map((m) => `<li><strong>${h.escapeHtml(m.lead)}</strong> ${rich(h, m.text)}</li>`).join("")}</ul>
     </section>` : ""}
 
     ${bookBox(h, hol)}
@@ -302,6 +335,12 @@ const HOLIDAY_NEXT = {
   "new-years-eve": { guides: [["best-prosecco", "Best prosecco"], ["best-frozen-appetizers", "Best frozen appetizers"], ["best-blini", "Best store-bought blini"], ["best-shrimp-cocktail", "Best shrimp cocktail"], ["best-non-alcoholic-wine", "Best non-alcoholic wine"]], print: ["new-years-eve-blini-bar", "New Year's Eve Blini Bar"] },
   "super-bowl": { guides: [["best-frozen-chicken-wings", "Best frozen wings"], ["best-frozen-meatballs", "Best frozen meatballs"], ["best-store-bought-dips", "Best store-bought dips"], ["best-queso", "Best queso"]], print: ["salami-tasting-party-kit", "Salami Tasting Party Kit"] },
   "valentines-day": { guides: [["best-chocolate-truffles", "Best chocolate truffles"], ["best-chocolate-covered-strawberries", "Best chocolate-covered strawberries"], ["best-dark-chocolate", "Best dark chocolate"], ["best-prosecco", "Best prosecco"]] },
+  "lunar-new-year": { guides: [["best-chili-crisp", "Best chili crisp"], ["best-medjool-dates", "Best Medjool dates"], ["best-mixed-nuts", "Best mixed nuts"], ["best-dark-chocolate", "Best dark chocolate"]] },
+  "mardi-gras": { guides: [["best-olives-for-charcuterie", "Best olives"], ["best-giardiniera", "Best giardiniera"], ["best-salami-brands", "Best salami"], ["best-mortadella-brands", "Best mortadella"]] },
+  eid: { guides: [["best-medjool-dates", "Best Medjool dates"], ["best-halal-salami", "Best halal salami"], ["best-hummus", "Best hummus"], ["best-halloumi", "Best halloumi"]] },
+  passover: { guides: [["best-smoked-salmon", "Best smoked salmon"], ["best-cream-cheese", "Best cream cheese"], ["best-dark-chocolate", "Best dark chocolate"]] },
+  "cinco-de-mayo": { guides: [["best-salsa", "Best salsa"], ["best-guacamole", "Best guacamole"], ["best-tortilla-chips", "Best tortilla chips"], ["best-queso", "Best queso"]] },
+  "mothers-day": { guides: [["best-goat-cheese-brands", "Best goat cheese"], ["best-smoked-salmon", "Best smoked salmon"], ["best-strawberry-jam", "Best strawberry jam"], ["best-prosecco", "Best prosecco"]] },
   halloween: { guides: [["best-pretzels-for-charcuterie", "Best pretzels"], ["best-cheddar-brands", "Best cheddar"], ["best-meat-sticks", "Best meat sticks"]] },
   easter: { guides: [["best-goat-cheese-brands", "Best goat cheese"], ["best-strawberry-jam", "Best strawberry jam"], ["best-prosciutto-brands", "Best prosciutto"]] },
   "st-patricks-day": { guides: [["best-cheddar-brands", "Best cheddar"], ["best-butter-for-butter-board", "Best butter"], ["best-mustard-for-charcuterie", "Best mustard"]] }
@@ -335,7 +374,7 @@ const HUB_SHAPES = [
   ["board", "easter-egg-charcuterie-board", "Giant egg", "Easter"],
   ["board", "giant-jack-o-lantern-board", "Jack-o'-lantern", "Halloween"]
 ];
-const HUB_IDEAS = ["friendsgiving-charcuterie-board", "thanksgiving-pie-board", "feast-of-the-seven-fishes-board", "christmas-cookie-charcuterie-board", "hot-cocoa-board", "christmas-morning-charcuterie-board", "noche-buena-charcuterie-board", "charcuterie-board-new-years-eve", "winter-charcuterie-board", "cheese-advent-calendars-2026", "halloween-to-new-years-charcuterie-boards", "christmas-appetizers", "holiday-board"];
+const HUB_IDEAS = ["spring-charcuterie-board", "friendsgiving-charcuterie-board", "thanksgiving-pie-board", "feast-of-the-seven-fishes-board", "christmas-cookie-charcuterie-board", "hot-cocoa-board", "christmas-morning-charcuterie-board", "noche-buena-charcuterie-board", "charcuterie-board-new-years-eve", "winter-charcuterie-board", "cheese-advent-calendars-2026", "halloween-to-new-years-charcuterie-boards", "christmas-appetizers", "holiday-board"];
 // 23 Nov 2026: winter picks (cranberry sauce and hot cocoa make way for mulled wine and
 // frozen appetizers), and the three store guides say which store they are.
 // The holidays hub shopping row. Until 14 Dec 2026 this was a fixed winter
@@ -350,8 +389,6 @@ const HUB_SHOP_BY_MONTH = [
 ];
 const HUB_SHOP = (HUB_SHOP_BY_MONTH.find((x) => x.m.includes(new Date().getMonth() + 1)) || { s: [] }).s;
 const SHOP_STORE = { "costco-holiday-charcuterie": "At Costco", "trader-joes-holiday-charcuterie-items": "At Trader Joe's", "aldi-holiday-charcuterie-items": "At Aldi" };
-// Lunar New Year: the date moves every year.
-const LUNAR_NEW_YEAR = ["2027-02-06", "2028-01-26", "2029-02-13"];
 const HUB_FAQ = [
   { q: "How far ahead can I make a holiday charcuterie board?", a: "Do the shopping and the dry prep ahead: crackers, nuts and jams up to a week, a cheese ball up to 3 days. Cut cheese and fold meat the morning of, then build the board within an hour of serving, or up to 4 hours ahead if it's covered and chilled." },
   { q: "How much charcuterie do I need per guest for a holiday party?", a: "About 2 oz each of cheese and meat per guest when the board comes before a meal, and about 3 oz each when it is the main food at a party. The Party Planner works out exact amounts for any guest count." },
@@ -381,9 +418,16 @@ function seasonCalendar(built, postSet) {
     postSet.has("feast-of-the-seven-fishes-board") && { d: yy("12-24"), name: "Feast of the Seven Fishes", href: "/blog/feast-of-the-seven-fishes-board/", todo: "A no-cook Christmas Eve spread: seven seafoods on one board, with nothing to fry." },
     nd("christmas") && { d: nd("christmas"), name: "Christmas", href: "/holidays/christmas/", todo: "A wreath or tree board for the party, and a Christmas morning board you prep on Christmas Eve and build in 20 minutes." },
     nd("new-years-eve") && { d: nd("new-years-eve"), name: "New Year's Eve", href: "/holidays/new-years-eve/", todo: "It has to last until midnight: about 3 oz each of cheese and meat per guest, and half held back for 10 pm." },
-    { d: LUNAR_NEW_YEAR.find((x) => x >= today) || "", name: "Lunar New Year", href: "/boards/vietnamese-charcuterie-board/", todo: "Mandarin oranges for luck, dumplings and something sweet; our Vietnamese board is a good start for Tết." },
+    nd("lunar-new-year") && { d: nd("lunar-new-year"), name: "Lunar New Year", href: "/holidays/lunar-new-year/", todo: "Fill a tray of togetherness with mandarins, nuts, seeds and sweets. Shop the Asian grocery two weeks ahead." },
+    nd("mardi-gras") && { d: nd("mardi-gras"), name: "Mardi Gras", href: "/holidays/mardi-gras/", todo: "Turn a muffuletta into a board, and make the olive salad the day before." },
     nd("super-bowl") && { d: nd("super-bowl"), name: "Super Bowl", href: "/holidays/super-bowl/", todo: "Build it in quarters and refill at halftime." },
-    nd("valentines-day") && { d: nd("valentines-day"), name: "Valentine's Day", href: "/holidays/valentines-day/", todo: "A small board for two, or a red and pink one for Galentine's." }
+    nd("valentines-day") && { d: nd("valentines-day"), name: "Valentine's Day", href: "/holidays/valentines-day/", todo: "A small board for two, or a red and pink one for Galentine's." },
+    nd("eid") && { d: nd("eid"), name: "Eid al-Fitr (expected)", href: "/holidays/eid/", todo: "Dates and sweets first, then halal meat or mezze. The day depends on the moon." },
+    nd("st-patricks-day") && { d: nd("st-patricks-day"), name: "St. Patrick's Day", href: "/holidays/st-patricks-day/", todo: "Irish cheddar, corned beef, soda bread and plenty of green." },
+    nd("easter") && { d: nd("easter"), name: "Easter", href: "/holidays/easter/", todo: "A brunch board with ham, deviled eggs, strawberries and spring vegetables." },
+    nd("passover") && { d: nd("passover"), name: "Passover begins", href: "/holidays/passover/", todo: "Matzo in place of crackers, and a dairy board or a meat board. Order Passover foods early." },
+    nd("cinco-de-mayo") && { d: nd("cinco-de-mayo"), name: "Cinco de Mayo", href: "/holidays/cinco-de-mayo/", todo: "Mexican cheeses, cured chorizo, mango, guacamole and chips." },
+    nd("mothers-day") && { d: nd("mothers-day"), name: "Mother's Day", href: "/holidays/mothers-day/", todo: "A brunch board you can prep the night before." }
   ].filter((r) => r && r.d).sort((a, b) => a.d.localeCompare(b.d));
   return rows;
 }
@@ -540,21 +584,25 @@ export function holidayTimely(h, hol, holidays) {
       <div class="hol-last-grid">
         <div>
           <h3>Buy today</h3>
-          <ul>
+          <ul>${hol.last_buy ? hol.last_buy.map((t) => `
+            <li>${t}</li>`).join("") : `
             <li><strong>3 cheeses:</strong> one soft (brie), one firm (aged cheddar or Manchego), one crowd-pleaser</li>
             <li><strong>2 meats:</strong> a salami and prosciutto</li>
             <li><strong>About ${oz} oz each</strong> of cheese and meat per guest${party ? ", since the board is the party food" : " before a meal"}</li>
-            <li>Crackers, one jam or honey, olives or pickles, grapes or apples, a handful of nuts</li>
+            <li>Crackers, one jam or honey, olives or pickles, grapes or apples, a handful of nuts</li>`}
           </ul>
           <a class="text-link" href="/party-planner/">Exact amounts for your guest count &rarr;</a>
         </div>
         <div>
           <h3>The 45-minute build</h3>
           <ol>
-            <li>Take firm cheese out 45 to 60 minutes ahead, brie 30.</li>
+            ${hol.last_buy ? `<li>Take cheese out of the fridge first, if you're serving it.</li>
+            <li>Put the bowls down, spread apart.</li>
+            <li>Add the main foods in loose groups around them.</li>
+            <li>Add olives, pickles or something sweet.</li>` : `<li>Take firm cheese out 45 to 60 minutes ahead, brie 30.</li>
             <li>Put the cheeses down first, spread apart.</li>
             <li>Fold the meats into loose rows between them.</li>
-            <li>Add small bowls for jam and olives.</li>
+            <li>Add small bowls for jam and olives.</li>`}
             <li>Fill the gaps with fruit and nuts; crackers go on last.</li>
           </ol>
           ${quick ? `<a class="text-link" href="#ideas">Easiest idea on this page: ${esc(quick.title.replace(/^The /, ""))} &rarr;</a>` : ""}

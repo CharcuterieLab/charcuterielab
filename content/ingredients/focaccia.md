@@ -88,6 +88,8 @@ with vegetable oil is a soft flatbread with a fancy name.
 **Skip:** heavily topped focaccia — the ones covered in vegetables, cheese or
 sauce. Those are a meal, and they crowd everything else on a board.
 
+**Make your own:** our [no-knead focaccia recipe](/blog/focaccia-recipe/) has the steps, versions and how long it keeps.
+
 ## Quick FAQ
 
 **Focaccia or ciabatta for a charcuterie board?**

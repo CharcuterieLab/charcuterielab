@@ -123,7 +123,7 @@ For fresh mozzarella, burrata and feta, "best" means best with summer produce. Y
 | **Fall** | [Aged cheddar](/ingredients/aged-cheddar/), [Brie](/ingredients/brie/) | [Genoa salami](/ingredients/genoa-salami/) | Apples, pears, grapes, walnuts |
 | **Winter** | [Stilton](/ingredients/stilton/), [Comté](/ingredients/comte/) | [Speck](/ingredients/speck/) | Mandarins, pomegranate, pecans |
 
-Full plans: [summer](/blog/summer-charcuterie-board/), [fall](/blog/fall-charcuterie-board/) and [winter](/blog/winter-charcuterie-board/) charcuterie boards.
+Full plans: [spring](/blog/spring-charcuterie-board/), [summer](/blog/summer-charcuterie-board/), [fall](/blog/fall-charcuterie-board/) and [winter](/blog/winter-charcuterie-board/) charcuterie boards.
 
 ## How to spend less with the seasons
 

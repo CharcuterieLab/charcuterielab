@@ -84,6 +84,8 @@ These amounts treat cheese straws as one of several items on the board. Double t
 See our ranking of the [best cheese straws](/blog/best-cheese-straws/) and
 [pimento cheese](/ingredients/pimento-cheese/).
 
+**Make your own:** our [cheese straws recipe](/blog/cheese-straws-recipe/) has the steps, versions and how long it keeps.
+
 ## Quick FAQ
 
 **What are cheese straws?**

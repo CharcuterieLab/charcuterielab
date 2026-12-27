@@ -183,7 +183,7 @@ export async function calmHubs(dist) {
         let k = 0;
         html = html.replace(/<article class="hol-idea"/g, (m) => (++k > 3 ? '<article class="hol-idea" data-more hidden' : m));
         if (k > 3) html = html.replace(/(<section class="bl-section" id="ideas"[\s\S]*?<\/div>)(\s*<\/section>)/, (all, a, b) => `${a}\n      <p class="pg-more"><button type="button" class="button" data-show-more>Show all ${k} ideas</button></p>${b}`);
-        html = foldSection(html, "shapes", "Turkey, wreath, tree and other shapes, with how to build each.");
+        html = foldSection(html, "shapes", "Simple outlines for this holiday, with how to build each.");
         html = foldSection(html, "mistakes", "");
         html = dropClosingPanel(html);
         if (k > 3) html = html.replace(/<\/main>/, `<script>(function(){var b=document.querySelector("[data-show-more]");if(!b)return;function all(){document.querySelectorAll(".hol-idea[data-more]").forEach(function(a){a.hidden=false});b.parentNode.hidden=true}b.addEventListener("click",all);var h=location.hash.slice(1),e=h&&document.getElementById(h);if(e&&e.closest&&e.closest(".hol-idea[data-more]"))all()})();</script>\n</main>`);

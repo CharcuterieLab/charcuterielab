@@ -81,6 +81,8 @@ with no nuts is a roasted pepper sauce.
 
 **Skip:** anything smooth and glossy — romesco should be coarse.
 
+**Make your own:** our [romesco recipe](/blog/romesco-recipe/) has the steps, versions and how long it keeps.
+
 ## Quick FAQ
 
 **What is romesco?**

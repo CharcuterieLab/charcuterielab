@@ -8,7 +8,7 @@
   "season": "Spring",
   "status": "published",
   "date": "2026-10-05",
-  "updated": "2026-10-25",
+  "updated": "2026-12-26",
   "h1": "St. Patrick's Day Charcuterie Board Ideas",
   "seo_title": "St. Patrick's Day Charcuterie Board Ideas (Irish + Green)",
   "description": "St. Patrick's Day charcuterie board ideas: an Irish pub board with cheddar and stout, a shamrock board, an all-green board, plus how much to buy.",
@@ -60,9 +60,62 @@
         "butter-crackers"
       ],
       "guests": 10
+    },
+    {
+      "title": "The Classic St. Patrick's Day Board",
+      "for": "Full plan · 8–12 guests",
+      "text": "Irish cheddar, corned beef, banger slices, green grapes, kiwi, whiskey jam and soda bread, with a full timeline.",
+      "board": "st-patricks-day-charcuterie-board"
+    },
+    {
+      "title": "The Reuben Board",
+      "for": "Dinner board · 8 guests",
+      "text": "Corned beef or pastrami, Swiss, sauerkraut, pickles, grainy mustard and rye. All the parts of the sandwich, ready to stack.",
+      "items": [
+        "pastrami",
+        "swiss-cheese",
+        "whole-grain-mustard",
+        "dill-pickles",
+        "cocktail-rye",
+        "pickled-red-onions"
+      ],
+      "guests": 8
+    },
+    {
+      "title": "The Irish Cheese Board",
+      "for": "Cheese night · 6 guests",
+      "text": "Dubliner, an aged Irish cheddar and a blue, with apples, walnuts, honey and oatcakes. Good with whiskey or stout.",
+      "items": [
+        "dubliner",
+        "aged-cheddar",
+        "blue-cheese",
+        "apples",
+        "walnuts",
+        "honey",
+        "oatcakes"
+      ],
+      "guests": 6
+    },
+    {
+      "title": "The Budget Pub Board",
+      "for": "Budget · 8 guests",
+      "text": "A block of sharp cheddar, sliced ham, soda bread, butter, pickles and green apples.",
+      "items": [
+        "aged-cheddar",
+        "honey-ham",
+        "dill-pickles",
+        "apples",
+        "saltines",
+        "spicy-brown-mustard"
+      ],
+      "guests": 8
     }
   ],
-  "boards": [],
+  "boards": [
+    "st-patricks-day-charcuterie-board",
+    "british-ploughmans-board",
+    "beer-and-charcuterie-board"
+  ],
   "shapes": [
     {
       "name": "Shamrock Board",
@@ -163,5 +216,24 @@
       "Build the board in the last hour",
       "Soda bread and crackers go on last"
     ]
-  }
+  },
+  "idea_grid": true,
+  "mistakes": [
+    {
+      "lead": "Dyeing everything green.",
+      "text": "Grapes, kiwi, olives, pistachios and herbs are already green, and they taste better."
+    },
+    {
+      "lead": "Serving corned beef cold and thick.",
+      "text": "Slice it thin across the grain. Warm it first if it's fatty."
+    },
+    {
+      "lead": "Forgetting soda bread goes stale fast.",
+      "text": "Buy or bake it the same day, and toast leftovers."
+    },
+    {
+      "lead": "Only mild cheese.",
+      "text": "A sharp cheddar stands up to stout and mustard."
+    }
+  ]
 }

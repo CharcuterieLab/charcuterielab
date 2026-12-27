@@ -81,6 +81,8 @@ sweet jelly with onions in it.
 
 **Skip:** French onion dip. Completely different product.
 
+**Make your own:** our [onion jam recipe](/blog/onion-jam-recipe/) has the steps, versions and how long it keeps.
+
 ## Quick FAQ
 
 **What is onion jam?**

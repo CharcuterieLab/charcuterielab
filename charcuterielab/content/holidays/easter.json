@@ -8,9 +8,9 @@
   "season": "Spring",
   "status": "published",
   "date": "2026-10-05",
-  "updated": "2026-10-25",
+  "updated": "2026-12-26",
   "h1": "Easter Charcuterie Board Ideas",
-  "seo_title": "Easter Charcuterie Board Ideas (Nest, Egg + Brunch)",
+  "seo_title": "Easter Charcuterie Board Ideas: 8 Boards, Brunch to Candy",
   "description": "Easter charcuterie board ideas: an Easter brunch board with ham, a bird's-nest board, an egg-shaped board, a pastel board for kids, and how much to buy.",
   "image": "/images/50-boards-24-easter-spring.webp",
   "answer": "Treat it as brunch: about 2 oz each of cheese and meat per guest. Add spring colors (strawberries, snap peas, radishes) and Easter foods like deviled eggs, ham and hot cross buns.",
@@ -59,10 +59,60 @@
         "butter-crackers"
       ],
       "guests": 12
+    },
+    {
+      "title": "The Classic Easter Board",
+      "for": "Full plan · 10–16 guests",
+      "text": "Brie, herbed goat cheese and Havarti with prosciutto and honey ham, berries, radishes, snap peas and lemon curd. Our complete spring board, with a timeline.",
+      "board": "easter-charcuterie-board"
+    },
+    {
+      "title": "The Giant Easter Egg Board",
+      "for": "Showstopper · 12–15 guests",
+      "text": "A whole board shaped and striped like a decorated egg, with ham, cheddar, melon and berries as the stripes.",
+      "board": "easter-egg-charcuterie-board"
+    },
+    {
+      "title": "The Budget Easter Board",
+      "for": "Budget · 8 guests",
+      "text": "Leftover or deli ham, a block of cheddar, hard-boiled eggs, carrots, grapes and butter crackers. Most of it is already in the house that weekend.",
+      "items": [
+        "honey-ham",
+        "aged-cheddar",
+        "baby-carrots",
+        "grapes",
+        "butter-crackers",
+        "honey-mustard"
+      ],
+      "guests": 8
+    },
+    {
+      "title": "The Spring Garden Board",
+      "for": "Vegetarian · 8 guests",
+      "text": "Asparagus, radishes, snap peas and baby carrots around whipped feta, with fresh goat cheese and crostini.",
+      "items": [
+        "asparagus",
+        "radishes",
+        "snap-peas",
+        "baby-carrots",
+        "whipped-feta",
+        "fresh-chevre",
+        "crostini"
+      ],
+      "guests": 8
+    },
+    {
+      "title": "The Easter Candy Board",
+      "for": "Dessert · 12 guests",
+      "text": "Chocolate eggs, pastel candy, shortbread, strawberries and caramel dip.",
+      "post": "candy-charcuterie-board",
+      "link_text": "How to build a candy board"
     }
   ],
   "boards": [
-    "classic-american-starter-board"
+    "easter-charcuterie-board",
+    "easter-egg-charcuterie-board",
+    "brunch-charcuterie-board"
   ],
   "shapes": [
     {
@@ -156,6 +206,7 @@
     }
   ],
   "read": [
+    "spring-charcuterie-board",
     "charcuterie-board-for-kids",
     "charcuterie-board-fruit",
     "easy-charcuterie-board"
@@ -171,5 +222,24 @@
       "Take hard cheese out an hour before; soft cheese 20 to 30 minutes",
       "Crackers on just before serving"
     ]
-  }
+  },
+  "idea_grid": true,
+  "mistakes": [
+    {
+      "lead": "Leaving deviled eggs out.",
+      "text": "Put out a few at a time, on ice, and keep the rest cold. Two hours is the limit."
+    },
+    {
+      "lead": "Using dyed eggs that sat outside.",
+      "text": "Eggs that were hidden in the yard or left out more than 2 hours shouldn't be eaten. Use a separate batch for the board."
+    },
+    {
+      "lead": "Whole grapes and small round candy for toddlers.",
+      "text": "Cut grapes in quarters, and keep hard candy on the grown-ups' side."
+    },
+    {
+      "lead": "Strong cheese at brunch.",
+      "text": "Save the blue for dinner. Mild, creamy cheeses suit ham and fruit."
+    }
+  ]
 }

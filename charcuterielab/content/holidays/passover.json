@@ -1,0 +1,288 @@
+{
+ "status": "published",
+ "date": "2026-12-26",
+ "updated": "2026-12-26",
+ "book": "main",
+ "blog": [],
+ "idea_grid": true,
+ "slug": "passover",
+ "name": "Passover",
+ "order": 9.5,
+ "dates": [
+  "2027-04-21",
+  "2028-04-10",
+  "2029-03-30"
+ ],
+ "date_note": "Begins at sundown, April 21, 2027",
+ "season": "Spring",
+ "h1": "Passover Charcuterie Board Ideas",
+ "seo_title": "Passover Charcuterie Board Ideas: Matzo, No Bread",
+ "description": "Passover board ideas with matzo in place of crackers: a dairy brunch board, a meat board, a pareve board and dessert, plus what to leave off and why.",
+ "image": "/images/ingredients/matzo.jpg",
+ "hero_next": "/images/holidays/passover.jpg",
+ "hero_alt": "Matzo, the unleavened bread eaten at Passover",
+ "answer": "Use matzo instead of crackers, and build a dairy board or a meat board, never both. Buy products marked kosher for Passover, usually with a P beside the symbol. Leave off bread, crackers, pretzels and beer.",
+ "tradition": {
+  "paras": [
+   "Passover remembers the Israelites' escape from slavery in Egypt. In 2027 it begins at sundown on Wednesday, April 21 and ends on the evening of Thursday, April 29. The first Seder is on April 21.",
+   "For the holiday, many Jews don't eat **chametz**: food made from wheat, barley, rye, oats or spelt that has fermented or risen. That means no bread, crackers, cookies, pretzels, pasta or beer. Matzo is the exception, because it's baked before the dough can rise.",
+   "Many Ashkenazi Jews also avoid **kitniyot**, which includes corn, rice, beans and lentils. Sephardi families often eat them, and the Conservative movement now allows them. That's why hummus is fine in one home and not in another. **Ask your host or guest before you buy.** The Seder has its own foods and order, so save these boards for brunch, snacks and the days in between."
+  ],
+  "sources": [
+   [
+    "Farmers' Almanac: Passover 2027 dates",
+    "https://www.farmersalmanac.com/when-is-passover"
+   ],
+   [
+    "My Jewish Learning: what it means to keep kosher for Passover",
+    "https://myjewishlearning.com/article/passover-foods"
+   ],
+   [
+    "OU Kosher: Pesach primer",
+    "https://oukosher.org/passover/articles/ou-koshers-pesach-primer/"
+   ]
+  ]
+ },
+ "ideas": [
+  {
+   "title": "The Matzo and Lox Board",
+   "for": "Dairy board · brunch · 8 guests",
+   "text": "Matzo broken into big pieces, whipped cream cheese, smoked salmon, cucumber, radishes, hard-boiled eggs and fresh dill. This is the easiest swap for a bagel board.",
+   "items": [
+    "matzo",
+    "cream-cheese",
+    "smoked-salmon",
+    "cucumbers",
+    "radishes",
+    "mandarins",
+    "strawberries"
+   ],
+   "guests": 8,
+   "image": "/images/holidays/passover-matzo-and-lox.jpg"
+  },
+  {
+   "title": "The Dairy Cheese Board",
+   "for": "Dairy board · 8 guests",
+   "text": "Two or three cheeses certified for Passover, such as cheddar, mozzarella and a goat cheese, with grapes, pears, walnuts and honey on matzo.",
+   "items": [
+    "aged-cheddar",
+    "fresh-mozzarella",
+    "fresh-chevre",
+    "grapes",
+    "pears",
+    "walnuts",
+    "honey",
+    "matzo"
+   ],
+   "guests": 8
+  },
+  {
+   "title": "The Meat Board",
+   "for": "Meat board · 8 guests",
+   "text": "Beef salami, pastrami and smoked turkey, all marked kosher for Passover, with pickles, olives, roasted peppers and matzo. No cheese or butter. Skip regular mustard if your guests avoid kitniyot.",
+   "items": [
+    "pastrami",
+    "smoked-turkey",
+    "dill-pickles",
+    "castelvetrano-olives",
+    "roasted-red-peppers",
+    "cucumbers",
+    "matzo"
+   ],
+   "guests": 8,
+   "image": "/images/holidays/passover-meat.jpg"
+  },
+  {
+   "title": "The Pareve Garden Board",
+   "for": "No meat, no dairy · 10 guests",
+   "text": "Asparagus, radishes, cucumbers, baby carrots, olives, guacamole and a bowl of charoset (chopped apples, walnuts, cinnamon and grape juice). It can sit next to a dairy meal or a meat meal.",
+   "items": [
+    "asparagus",
+    "radishes",
+    "cucumbers",
+    "baby-carrots",
+    "castelvetrano-olives",
+    "guacamole",
+    "apples",
+    "walnuts",
+    "matzo"
+   ],
+   "guests": 10
+  },
+  {
+   "title": "The Passover Dessert Board",
+   "for": "After dinner · 12 guests",
+   "text": "Macaroons, dark chocolate, chocolate-dipped matzo, strawberries, dried apricots, dates and almonds. Pick pareve chocolate if it follows a meat meal.",
+   "items": [
+    "dark-chocolate",
+    "strawberries",
+    "dried-apricots",
+    "medjool-dates",
+    "almonds",
+    "matzo"
+   ],
+   "guests": 12,
+   "image": "/images/holidays/passover-dessert.jpg"
+  },
+  {
+   "title": "The Budget Matzo Snack Board",
+   "for": "Budget · 8 guests",
+   "text": "Matzo, hard-boiled eggs, cucumbers, apples, a block of certified cheddar and jam.",
+   "items": [
+    "matzo",
+    "aged-cheddar",
+    "cucumbers",
+    "apples",
+    "strawberry-jam"
+   ],
+   "guests": 8
+  },
+  {
+   "title": "The Kids' Matzo Pizza Board",
+   "for": "Dairy board · 8 kids",
+   "text": "Small matzo squares with bowls of tomato sauce, shredded mozzarella and sliced peppers. Kids build their own, and an adult broils them for 2 to 3 minutes.",
+   "items": [
+    "matzo",
+    "fresh-mozzarella",
+    "mini-sweet-peppers",
+    "cherry-tomatoes",
+    "strawberries"
+   ],
+   "guests": 8
+  }
+ ],
+ "boards": [],
+ "shapes": [
+  {
+   "name": "Spring Flower Board",
+   "shape": "flower",
+   "steps": [
+    "Pick dairy or meat first. Set a bowl in the center of a round board: cream cheese for dairy, guacamole for meat.",
+    "Lay petals around it: cucumber, radishes and strawberries, plus smoked salmon on the dairy board or beef salami on the meat board.",
+    "Make the stem from asparagus or celery, and use matzo triangles as leaves."
+   ]
+  },
+  {
+   "name": "Matzo Mosaic",
+   "shape": "mosaic",
+   "steps": [
+    "Break matzo into even squares and lay them on a long board in a checkerboard.",
+    "Top every other square: one topping per row, so guests see their choices.",
+    "Add toppings within 15 minutes of serving so the matzo stays crisp."
+   ]
+  }
+ ],
+ "plan": [
+  {
+   "when": "3 weeks before",
+   "what": "Ask what your guests eat: which symbols, and whether they eat kitniyot. Passover products sell out, so order early."
+  },
+  {
+   "when": "1 week before",
+   "what": "Buy matzo, chocolate, nuts, jam and jarred items marked for Passover."
+  },
+  {
+   "when": "2 days before",
+   "what": "Buy cheese or meat, smoked fish, fruit and vegetables."
+  },
+  {
+   "when": "The morning of",
+   "what": "Boil eggs, wash vegetables and fill bowls. Cover and chill."
+  },
+  {
+   "when": "30 minutes before",
+   "what": "Take the cheese out and build the board. Break the matzo last."
+  }
+ ],
+ "builder": {
+  "items": [
+   "matzo",
+   "cream-cheese",
+   "smoked-salmon",
+   "aged-cheddar",
+   "cucumbers",
+   "radishes",
+   "grapes",
+   "strawberries",
+   "walnuts",
+   "honey"
+  ],
+  "guests": 8
+ },
+ "amounts_note": "These boards are dairy or meat, not both. For a dairy board, use the cheese column and add 1 to 2 oz of smoked salmon per guest. For a meat board, use the meat column. Swap the crackers for about 1 sheet of matzo per guest.",
+ "last_buy": [
+  "<strong>A dairy board:</strong> 2 certified cheeses and smoked salmon",
+  "<strong>Or a meat board:</strong> beef salami and smoked turkey, with no cheese",
+  "Matzo, one sheet per guest, and a P on every package",
+  "Eggs, cucumbers, radishes, fruit and jam"
+ ],
+ "faq": [
+  {
+   "q": "What can you use instead of crackers at Passover?",
+   "a": "Matzo, matzo crackers marked kosher for Passover, cucumber slices, endive leaves, apple slices or roasted potato rounds."
+  },
+  {
+   "q": "Can you have cheese at Passover?",
+   "a": "Yes, if it's certified kosher for Passover and it isn't served with meat. Look for a P or the words \"Kosher for Passover\" on the package."
+  },
+  {
+   "q": "Is hummus allowed at Passover?",
+   "a": "It depends on the family. Chickpeas are kitniyot, which many Ashkenazi Jews avoid and many Sephardi Jews eat. Ask first, or use guacamole or baba ganoush made without tahini."
+  },
+  {
+   "q": "Is regular matzo fine?",
+   "a": "Not always. Some boxes say \"not for Passover use.\" Buy one marked kosher for Passover."
+  },
+  {
+   "q": "Can I bring a board to a Seder?",
+   "a": "Ask your host first. The Seder has its own foods and order, and a host who keeps kosher may not be able to use food from your kitchen. A sealed box of Passover chocolate or a fruit basket is a safe gift."
+  },
+  {
+   "q": "When is Passover 2027?",
+   "a": "It begins at sundown on Wednesday, April 21 and ends on the evening of Thursday, April 29, 2027."
+  },
+  {
+   "q": "Are nuts and dried fruit fine?",
+   "a": "Usually, with a Passover symbol. Plain fresh fruit doesn't need one. Peanuts are often treated as kitniyot."
+  },
+  {
+   "q": "How much should I buy?",
+   "a": "For a dairy board before a meal, plan about 2 oz of cheese per guest and 1 to 2 oz of smoked fish. For a meat board, about 2 oz of meat per guest. If the board is the meal, plan 4 oz."
+  }
+ ],
+ "mistakes": [
+  {
+   "lead": "Putting out crackers next to the matzo.",
+   "text": "Chametz shouldn't be on the table at all during Passover."
+  },
+  {
+   "lead": "Assuming \"kosher\" means \"kosher for Passover.\"",
+   "text": "It's a stricter standard. Look for the P."
+  },
+  {
+   "lead": "Mixing meat and cheese.",
+   "text": "The usual kosher rule still applies. See our [kosher board guide](/dietary/kosher/)."
+  },
+  {
+   "lead": "Guessing about kitniyot.",
+   "text": "Families differ on corn, rice, beans and sesame. One question settles it."
+  }
+ ],
+ "make_ahead": {
+  "ahead": [
+   "3 weeks: matzo and Passover-certified products",
+   "1 week: chocolate, nuts, jam and jars",
+   "The morning of: eggs, vegetables and dips"
+  ],
+  "last": [
+   "Break the matzo just before serving",
+   "Smoked salmon stays cold until the board goes out",
+   "Broil matzo pizzas to order"
+  ]
+ },
+ "read": [
+  "best-smoked-salmon",
+  "best-cream-cheese",
+  "whats-in-season"
+ ]
+}

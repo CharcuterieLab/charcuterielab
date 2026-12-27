@@ -105,6 +105,7 @@ Hummus turns a board into a mezze spread. Tests disagree a lot, so we combined t
 **More:** [Hummus: pairings and serving tips](/ingredients/hummus/) · [All buying guides](/blog/best-charcuterie-brands/)
 
 :::html
+<p><strong>Rather make it?</strong> Our <a href="/blog/hummus-recipe/">hummus recipe</a> has the steps and how long it keeps.</p>
 <h2 id="faq">Hummus questions</h2>
 :::
 

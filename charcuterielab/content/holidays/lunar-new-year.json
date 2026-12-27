@@ -1,0 +1,281 @@
+{
+ "status": "published",
+ "date": "2026-12-26",
+ "updated": "2026-12-26",
+ "book": "main",
+ "blog": [],
+ "idea_grid": true,
+ "slug": "lunar-new-year",
+ "name": "Lunar New Year",
+ "order": 6.1,
+ "dates": [
+  "2027-02-06",
+  "2028-01-26",
+  "2029-02-13"
+ ],
+ "season": "Winter",
+ "h1": "Lunar New Year Charcuterie Board Ideas",
+ "seo_title": "Lunar New Year Charcuterie Board: 9 Ideas for 2027",
+ "description": "9 Lunar New Year board ideas: a tray of togetherness, dim sum, Tết and Korean boards, plus a goat cheese board for the Year of the Goat. With amounts.",
+ "image": "/images/boards/world-11.webp",
+ "hero_next": "/images/holidays/lunar-new-year.jpg",
+ "hero_alt": "Dim sum board with dumplings, char siu, sauces and sesame balls",
+ "answer": "Build around lucky foods: mandarins, dumplings, nuts, seeds and something sweet, in red and gold. Fill eight small dishes for a tray of togetherness. In 2027 the holiday starts Saturday, February 6, the Year of the Goat.",
+ "tradition": {
+  "paras": [
+   "Lunar New Year is celebrated by Chinese, Vietnamese, Korean and other Asian communities around the world. In Vietnam it's Tết. In Korea it's Seollal. The food differs from home to home, but much of it carries a wish for the year ahead.",
+   "A cheese and meat board isn't part of the tradition. The closest thing is the Chinese **tray of togetherness**: a round or eight-sided box, usually with six or eight sections, filled with sweets, nuts and seeds for visitors. That's the best model for a holiday board, so it comes first here.",
+   "A few meanings worth knowing: mandarins and tangerines stand for good luck, dumplings look like old silver ingots and stand for wealth, and a whole fish stands for plenty. If you're a guest at someone's table, ask what their family does. It's a good conversation."
+  ],
+  "sources": [
+   [
+    "Lunar New Year 2027 dates and lucky foods (In Your Pocket)",
+    "https://www.inyourpocket.com/united-states/articles/lunar-new-year-in-the-usa-where-to-celebrate"
+   ],
+   [
+    "CBC Life: how we assemble our tray of togetherness",
+    "https://www.cbc.ca/life/food/chinese-new-year-candy-box-how-we-assemble-our-tray-of-togetherness-1.4533634"
+   ],
+   [
+    "Cathay Pacific: what each food in the chuen hup means",
+    "https://discovery.cathaypacific.com/decoding-meaning-chuen-hup-chinese-new-years-box-treats/"
+   ]
+  ]
+ },
+ "ideas": [
+  {
+   "title": "The Tray of Togetherness Board",
+   "for": "Classic · for visitors · 8–12 guests",
+   "text": "Eight small dishes in a ring on a round board: candied citrus, candied ginger, pistachios, roasted sunflower seeds, dates, dried mango, wrapped candy and chocolate coins. Pile mandarins in the middle. Nothing needs a fridge, so it can stay out all day.",
+   "items": [
+    "mandarins",
+    "candied-citrus",
+    "candied-ginger",
+    "pistachios",
+    "sunflower-seeds",
+    "medjool-dates",
+    "dried-mango",
+    "dark-chocolate"
+   ],
+   "guests": 10,
+   "image": "/images/holidays/lunar-new-year-tray-of-togetherness.jpg"
+  },
+  {
+   "title": "The Dim Sum Board",
+   "for": "Party food · 8–10 guests",
+   "text": "Steamed dumplings, char siu, sesame balls and three dipping sauces. Steam the dumplings last and bring them out in the basket.",
+   "board": "dim-sum-charcuterie-board"
+  },
+  {
+   "title": "The Year of the Goat Board",
+   "for": "Cheese night · 8 guests",
+   "text": "A nod to the 2027 zodiac animal: four goat cheeses from soft to firm, with mandarins, honey, walnuts and dried cherries. Add bresaola or prosciutto if you want meat.",
+   "items": [
+    "fresh-chevre",
+    "humboldt-fog",
+    "garrotxa",
+    "midnight-moon",
+    "mandarins",
+    "honeycomb",
+    "walnuts",
+    "dried-cherries",
+    "water-crackers"
+   ],
+   "guests": 8,
+   "image": "/images/holidays/lunar-new-year-goat-cheese.jpg"
+  },
+  {
+   "title": "The Tết Board",
+   "for": "Vietnamese New Year · 8–10 guests",
+   "text": "Bánh mì in pieces: chả lụa, pâté, pickled daikon and carrot, cucumber, herbs and crusty bread. Add mandarins and candied fruit on the side for the holiday.",
+   "board": "vietnamese-charcuterie-board"
+  },
+  {
+   "title": "The Korean Board for Seollal",
+   "for": "Dinner board · 8–10 guests",
+   "text": "Bulgogi, kimchi, pickled radish, lettuce and sauces for wrapping. It's a grill-night board, good for the family gathering after the holiday's morning meal.",
+   "board": "korean-bbq-charcuterie-board"
+  },
+  {
+   "title": "The Red and Gold Board",
+   "for": "Easy · 10 guests",
+   "text": "A regular meat and cheese board in the holiday's colors: salami and pepperoni for red, aged Gouda and Mimolette for gold, with mandarins, pomegranate and cherry tomatoes.",
+   "items": [
+    "genoa-salami",
+    "pepperoni",
+    "aged-gouda",
+    "mimolette",
+    "mandarins",
+    "pomegranate",
+    "cherry-tomatoes",
+    "cashews",
+    "sesame-crackers"
+   ],
+   "guests": 10,
+   "image": "/images/holidays/lunar-new-year-red-and-gold.jpg"
+  },
+  {
+   "title": "The Lap Cheong Snack Board",
+   "for": "Drinks and snacks · 6 guests",
+   "text": "Sweet Chinese sausage, cooked and sliced on an angle, with cucumber, pickled vegetables, wasabi peas and rice crackers. Lap cheong is sold raw or partly dried, so steam it first until it's hot all the way through.",
+   "items": [
+    "lap-cheong",
+    "cucumbers",
+    "pickled-jalapenos",
+    "wasabi-peas",
+    "rice-crackers",
+    "honey-roasted-peanuts"
+   ],
+   "guests": 6
+  },
+  {
+   "title": "The Budget Lucky Snack Board",
+   "for": "Budget · 8 guests",
+   "text": "Mandarins, peanuts in the shell, sesame crackers, dried mango and a bag of frozen dumplings. One warm thing makes it feel like a party.",
+   "items": [
+    "mandarins",
+    "honey-roasted-peanuts",
+    "sesame-crackers",
+    "dried-mango",
+    "string-cheese"
+   ],
+   "guests": 8
+  },
+  {
+   "title": "The Koi Pond Showpiece",
+   "for": "Showstopper · 12–15 guests",
+   "text": "Fish stand for plenty, and this board has smoked salmon koi swimming in a pond of cucumber and peas.",
+   "board": "koi-pond-charcuterie-board"
+  }
+ ],
+ "boards": [
+  "dim-sum-charcuterie-board",
+  "vietnamese-charcuterie-board",
+  "plant-based-asian-board"
+ ],
+ "shapes": [
+  {
+   "name": "Tray of Togetherness",
+   "shape": "tray8",
+   "steps": [
+    "Set one round bowl in the center of a round board and fill it with mandarins or wrapped candy.",
+    "Place eight small dishes around it, evenly spaced.",
+    "Fill each with one food, and put bright colors next to pale ones: red candy, white seeds, orange mango, green pistachios."
+   ]
+  },
+  {
+   "name": "Red Lantern Board",
+   "shape": "lantern",
+   "steps": [
+    "On an oval board, lay folded salami in curved rows to make the body of the lantern.",
+    "Run thin strips of golden cheese down it as the ribs.",
+    "Add a cracker cap at the top and bottom, and a tassel of cheese sticks or carrot below."
+   ]
+  }
+ ],
+ "plan": [
+  {
+   "when": "2 weeks before",
+   "what": "Shop an Asian grocery for candied fruit, seeds, dipping sauces and wrapped sweets. Shelves empty as the holiday gets close."
+  },
+  {
+   "when": "1 week before",
+   "what": "Buy nuts, crackers and frozen dumplings."
+  },
+  {
+   "when": "2 days before",
+   "what": "Buy cheese, meat and mandarins with their leaves on, if you can find them."
+  },
+  {
+   "when": "The morning of",
+   "what": "Mix the sauces, slice the cheese and fold the meats. Cover and chill."
+  },
+  {
+   "when": "1 hour before",
+   "what": "Take firm cheese out of the fridge and fill the dishes. Steam dumplings and lap cheong last."
+  }
+ ],
+ "builder": {
+  "items": [
+   "aged-gouda",
+   "fresh-chevre",
+   "genoa-salami",
+   "prosciutto-di-parma",
+   "mandarins",
+   "pomegranate",
+   "medjool-dates",
+   "cashews",
+   "sesame-crackers",
+   "candied-ginger"
+  ],
+  "guests": 10
+ },
+ "faq": [
+  {
+   "q": "When is Lunar New Year 2027?",
+   "a": "Saturday, February 6, 2027. It begins the Year of the Goat, also called the Year of the Sheep or Ram. Celebrations run for about two weeks and end with the Lantern Festival on February 20."
+  },
+  {
+   "q": "What food goes on a Lunar New Year board?",
+   "a": "Mandarins, dumplings, nuts, seeds, candied fruit and something sweet are the holiday foods. Around them you can add cheese, salami, sesame crackers and dipping sauces."
+  },
+  {
+   "q": "What is a tray of togetherness?",
+   "a": "A round or eight-sided box of sweets, nuts and seeds that Chinese families offer to visitors at New Year. It usually has six or eight sections, and each food carries a wish, such as nuts for a long life."
+  },
+  {
+   "q": "Is a charcuterie board traditional for Lunar New Year?",
+   "a": "No. It's a modern party idea. Keep the holiday foods at the center, name the dishes by their real names, and let the cheese and salami be the extras."
+  },
+  {
+   "q": "Can I put lap cheong on a board without cooking it?",
+   "a": "No. Chinese sausage is meant to be cooked. Steam or pan-fry it until it's hot all the way through, then slice it."
+  },
+  {
+   "q": "How do I keep dumplings warm on a board?",
+   "a": "Serve them in the steamer basket and bring out a second batch later. Don't leave them out for more than 2 hours."
+  },
+  {
+   "q": "How much should I buy for a Lunar New Year party?",
+   "a": "As an appetizer before a meal, plan about 2 oz of cheese and 2 oz of meat per guest, plus 6 to 8 crackers. If the board is the party food, plan 3 oz of each and 10 to 12 crackers; if it's dinner, 4 oz of each. From 20 guests, add 10%. For dumplings, plan 3 to 4 per guest as a snack."
+  },
+  {
+   "q": "What drinks go with it?",
+   "a": "Jasmine or oolong tea works with everything here. For wine, try an off-dry Riesling or a sparkling wine."
+  }
+ ],
+ "mistakes": [
+  {
+   "lead": "Mixing every culture into one \"Asian board.\"",
+   "text": "Pick one tradition and use its real dish names. A Tết board and a Korean board are different meals."
+  },
+  {
+   "lead": "Serving lap cheong straight from the pack.",
+   "text": "It needs cooking first."
+  },
+  {
+   "lead": "Forgetting allergies.",
+   "text": "Sesame, soy, peanuts, shellfish and fish sauce are all common here. Label each dish and see our [allergy guide](/dietary/allergies/)."
+  },
+  {
+   "lead": "Making it all sweet.",
+   "text": "Balance the candy with nuts, seeds and something warm and savory."
+  }
+ ],
+ "make_ahead": {
+  "ahead": [
+   "2 weeks: candied fruit, seeds, sauces and wrapped sweets",
+   "The morning of: mix the sauces, slice cheese, fold meats, cover and chill"
+  ],
+  "last": [
+   "Steam dumplings and lap cheong just before serving",
+   "Peel a few mandarins, leave the rest whole",
+   "Crackers on last"
+  ]
+ },
+ "read": [
+  "whats-in-season",
+  "best-chili-crisp",
+  "best-medjool-dates"
+ ]
+}

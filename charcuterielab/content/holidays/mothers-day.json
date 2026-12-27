@@ -9,7 +9,7 @@
  "season": "Spring",
  "status": "published",
  "date": "2026-11-03",
- "updated": "2026-11-03",
+ "updated": "2026-12-26",
  "h1": "Mother's Day Charcuterie Board Ideas",
  "seo_title": "Mother's Day Charcuterie Board Ideas (Brunch + Garden Party)",
  "description": "Mother's Day charcuterie board ideas: a brunch board, a garden party board with burrata and flowers, breakfast in bed for two, and how much to buy.",
@@ -64,6 +64,62 @@
     "dark-chocolate"
    ],
    "guests": 2
+  },
+  {
+   "title": "The Tea Party Board",
+   "for": "Afternoon tea · 8 guests",
+   "text": "Cucumber and cream cheese on small toasts, shortbread, lemon curd, strawberries and a mild cheddar. Serve with a pot of tea.",
+   "items": [
+    "cream-cheese",
+    "cucumbers",
+    "brioche-toast-points",
+    "shortbread",
+    "lemon-curd",
+    "strawberries",
+    "sharp-white-cheddar"
+   ],
+   "guests": 8
+  },
+  {
+   "title": "The Kids-Can-Make-It Board",
+   "for": "Made by kids · 4 guests",
+   "text": "Nothing needs a sharp knife: string cheese, berries, crackers, chocolate and a jar of jam. An adult can slice one good cheese.",
+   "items": [
+    "string-cheese",
+    "berries",
+    "butter-crackers",
+    "strawberry-jam",
+    "dark-chocolate"
+   ],
+   "guests": 4
+  },
+  {
+   "title": "The Budget Brunch Board",
+   "for": "Budget · 6 guests",
+   "text": "A wheel of brie, sliced ham, grapes, toast and jam, with grocery-store flowers in a glass beside it.",
+   "items": [
+    "brie",
+    "honey-ham",
+    "grapes",
+    "baguette",
+    "strawberry-jam"
+   ],
+   "guests": 6
+  },
+  {
+   "title": "The Spring Garden Board",
+   "for": "Vegetarian · 8 guests",
+   "text": "Asparagus, radishes and snap peas around whipped feta, with goat cheese and honey.",
+   "items": [
+    "asparagus",
+    "radishes",
+    "snap-peas",
+    "whipped-feta",
+    "fresh-chevre",
+    "honey",
+    "crostini"
+   ],
+   "guests": 8
   }
  ],
  "boards": [
@@ -174,6 +230,7 @@
   }
  ],
  "read": [
+  "spring-charcuterie-board",
   "bagel-board",
   "smoked-salmon-cream-cheese-pairing",
   "charcuterie-board-for-one"
@@ -188,5 +245,6 @@
    "Fold the prosciutto and add the smoked salmon last",
    "Crackers and pastries go on just before serving"
   ]
- }
+ },
+ "idea_grid": true
 }

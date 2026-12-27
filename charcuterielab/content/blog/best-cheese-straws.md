@@ -68,6 +68,8 @@ Cheese straws are the South's party cracker: crisp, buttery sticks of sharp ched
 <p class="sk-note">More Southern board staples: <a href="/blog/best-pimento-cheese/">the best pimento cheese</a>, <a href="/blog/best-pepper-jelly/">the best pepper jelly</a> and <a href="/blog/best-puff-pastry/">the best puff pastry</a> for homemade straws.</p>
 :::
 
+**Rather make it?** Our [cheese straws recipe](/blog/cheese-straws-recipe/) has the steps and how long it keeps.
+
 ## Cheese straw questions
 
 **What are the best store-bought cheese straws?**

@@ -93,6 +93,7 @@ Something sour cuts rich salami and cheese. Small pickles work best: baby dills,
 **More:** [Cornichons](/ingredients/cornichons/) and [dill pickles](/ingredients/dill-pickles/): pairings and serving tips · [Best cornichons](/blog/best-cornichons/) · [Best jarred peppers](/blog/best-jarred-peppers/) · [All buying guides](/blog/best-charcuterie-brands/)
 
 :::html
+<p><strong>Rather make it?</strong> Our <a href="/blog/quick-pickles-recipe/">quick dill pickles recipe</a> has the steps and how long it keeps.</p>
 <h2 id="faq">Pickle questions</h2>
 :::
 

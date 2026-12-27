@@ -18,9 +18,16 @@ import { bhForm } from "./funnel.mjs";
 import { card as boardCard } from "./boards.mjs";
 import { join } from "node:path";
 
-export const DIET_ORDER = ["gluten-free", "nut-free", "vegetarian", "vegan", "dairy-free"];
-const LABEL = { "gluten-free": "Gluten-free", "nut-free": "Nut-free", vegetarian: "Vegetarian", vegan: "Vegan", "dairy-free": "Dairy-free" };
-const PAGE = { "gluten-free": "/dietary/gluten-free/", "nut-free": "/dietary/nut-free/", vegetarian: "/dietary/vegetarian/", vegan: "/dietary/vegan/", "dairy-free": "/dietary/vegan/#list" };
+// 26 Dec 2026: lactose, five more allergens and kosher. DIET_ORDER is what the
+// Diet Checker and Board Builder can combine. Kosher is a page of its own: a
+// kosher board is dairy or meat, never both, so it can't be one more filter.
+const MAIN = ["gluten-free", "nut-free", "vegetarian", "vegan", "dairy-free"];
+const ALLERGENS = ["egg-free", "soy-free", "sesame-free", "fish-free", "shellfish-free"];
+export const DIET_ORDER = [...MAIN, "low-lactose", ...ALLERGENS];
+const ALL = [...DIET_ORDER, "kosher"];
+const LABEL = { "gluten-free": "Gluten-free", "nut-free": "Nut-free", vegetarian: "Vegetarian", vegan: "Vegan", "dairy-free": "Dairy-free", "low-lactose": "Low-lactose", "egg-free": "Egg-free", "soy-free": "Soy-free", "sesame-free": "Sesame-free", "fish-free": "Fish-free", "shellfish-free": "Shellfish-free", kosher: "Kosher" };
+const PAGE = { "gluten-free": "/dietary/gluten-free/", "nut-free": "/dietary/nut-free/", vegetarian: "/dietary/vegetarian/", vegan: "/dietary/vegan/", "dairy-free": "/dietary/vegan/#list", "low-lactose": "/dietary/lactose-intolerance/", kosher: "/dietary/kosher/", ...Object.fromEntries(ALLERGENS.map((k) => [k, `/dietary/allergies/#${k}`])) };
+const codeOf = (idx, slug, k) => VERDICT[idx.verdicts[slug][k].v].code;
 const VERDICT = {
   safe: { code: 0, label: "Safe", cls: "dt-safe" },
   check: { code: 1, label: "Check the label", cls: "dt-check" },
@@ -54,7 +61,7 @@ export function dietaryIndex(data, ingredients, boards = []) {
   for (const i of ingredients) {
     const v = verdicts[i.slug];
     if (!v) { errors.push(`no diet verdicts for ingredient "${i.slug}" (re-run scripts/make_ingredient_diets.py)`); continue; }
-    for (const d of DIET_ORDER) {
+    for (const d of ALL) {
       if (!v[d] || !VERDICT[v[d].v] || !v[d].why) errors.push(`${i.slug}: missing or bad "${d}" verdict`);
     }
   }
@@ -64,8 +71,9 @@ export function dietaryIndex(data, ingredients, boards = []) {
 
   const diets = pages.diets;
   const dietBySlug = new Map(diets.map((d) => [d.slug, d]));
+  dietBySlug.set("allergies", { slug: "allergies", key: "egg-free", name: "Food allergies", color: "#8a3b2f" });
   for (const d of diets) {
-    if (!DIET_ORDER.includes(d.key)) errors.push(`diet ${d.slug}: unknown key "${d.key}"`);
+    if (!ALL.includes(d.key)) errors.push(`diet ${d.slug}: unknown key "${d.key}"`);
     if (words(d.answer) > MAX_ANSWER) errors.push(`diet ${d.slug}: quick answer is ${words(d.answer)} words (max ${MAX_ANSWER})`);
     d.swaps.forEach((s) => { need(s.from, `diet ${d.slug} swap`); s.to.forEach((t) => need(t, `diet ${d.slug} swap`)); });
     d.sources.forEach((id) => src(id, `diet ${d.slug}`));
@@ -98,8 +106,8 @@ export function dietaryIndex(data, ingredients, boards = []) {
   }
   for (const list of fits.values()) list.sort((a, b) => a.checks - b.checks || a.b.slug.localeCompare(b.b.slug));
 
-  const counts = Object.fromEntries(DIET_ORDER.map((d) => [d, [0, 0, 0]]));
-  for (const i of ingredients) DIET_ORDER.forEach((d, n) => counts[d][i.diets[n]]++);
+  const counts = Object.fromEntries(ALL.map((d) => [d, [0, 0, 0]]));
+  for (const i of ingredients) ALL.forEach((d) => counts[d][VERDICT[verdicts[i.slug][d].v].code]++);
 
   return { pages, verdicts, bySlug, diets, dietBySlug, questions: pages.questions, fits, counts, total: ingredients.length };
 }
@@ -109,6 +117,7 @@ export function dietaryUrls(idx) {
   return [
     { loc: "/dietary/", priority: "0.9" },
     ...idx.diets.map((d) => ({ loc: `/dietary/${d.slug}/`, priority: "0.8" })),
+    { loc: "/dietary/allergies/", priority: "0.8" },
     { loc: "/dietary/questions/", priority: "0.6" },
     ...idx.questions.map((q) => ({ loc: `/dietary/questions/${q.slug}/`, priority: "0.7" })),
     { loc: "/dietary/mixed-diets/", priority: "0.7" },
@@ -146,7 +155,7 @@ function crumbHtml(h, crumbs) {
 }
 
 function subnav(idx, current) {
-  const links = [["/dietary/", "Diet Checker"], ...idx.diets.map((d) => [`/dietary/${d.slug}/`, d.name]), ["/dietary/mixed-diets/", "Mixed diets"], ["/dietary/questions/", "Questions"], ["/dietary/how-we-classify/", "How we classify"]];
+  const links = [["/dietary/", "Diet Checker"], ...idx.diets.map((d) => [`/dietary/${d.slug}/`, d.name]), ["/dietary/allergies/", "Allergies"], ["/dietary/mixed-diets/", "Mixed diets"], ["/dietary/questions/", "Questions"], ["/dietary/how-we-classify/", "How we classify"]];
   return `<nav class="pr-subnav" aria-label="Dietary Hub sections">${links.map(([u, l]) => `<a href="${u}"${u === current ? ' aria-current="page"' : ""}>${l}</a>`).join("")}</nav>`;
 }
 
@@ -208,6 +217,16 @@ function longDate(iso) {
   return `${["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"][m - 1]} ${d}, ${y}`;
 }
 
+// Cross-contact setup drawing on /dietary/allergies/ (26 Dec 2026)
+const SAFE_PLATE_SVG = `<figure class="dt-plate"><svg viewBox="0 0 640 270" role="img" aria-labelledby="dt-plate-t" xmlns="http://www.w3.org/2000/svg"><title id="dt-plate-t">The allergy-safe plate sits at one end of the table with its own knife and label. The main board sits at the other end.</title>
+<rect x="8" y="8" width="624" height="254" rx="16" fill="#f3ead8"/>
+<circle cx="140" cy="128" r="74" fill="#fff" stroke="#5a6b3c" stroke-width="6"/><circle cx="118" cy="108" r="20" fill="#e9b949"/><circle cx="162" cy="112" r="16" fill="#7b3f8c"/><circle cx="122" cy="154" r="17" fill="#b33a3a"/><circle cx="164" cy="152" r="18" fill="#9bb06b"/>
+<rect x="228" y="86" width="9" height="86" rx="4" fill="#5a6b3c"/><rect x="226" y="64" width="13" height="30" rx="5" fill="#9aa3a8"/>
+<line x1="318" y1="36" x2="318" y2="204" stroke="#a9572b" stroke-width="3" stroke-dasharray="7 7"/>
+<rect x="376" y="58" width="226" height="140" rx="14" fill="#8a5a3b"/><circle cx="420" cy="100" r="22" fill="#f4efe4"/><circle cx="478" cy="98" r="18" fill="#b33a3a"/><circle cx="536" cy="102" r="21" fill="#e9b949"/><circle cx="436" cy="156" r="19" fill="#d9b88a"/><circle cx="496" cy="154" r="17" fill="#a9572b"/><circle cx="554" cy="156" r="19" fill="#7b3f8c"/>
+<rect x="352" y="86" width="9" height="86" rx="4" fill="#a9572b"/><rect x="350" y="64" width="13" height="30" rx="5" fill="#9aa3a8"/>
+<g font-family="Source Sans 3, Arial, sans-serif" font-weight="700" fill="#17130e" text-anchor="middle"><text x="152" y="232" font-size="19">Safe plate: build it first</text><text x="488" y="232" font-size="19">Main board</text><text x="318" y="250" font-size="15" fill="#8f4422">Keep them apart</text></g></svg><figcaption>Own plate, own knife, own end of the table.</figcaption></figure>`;
+
 const LABELS_PDF = "/downloads/dietary/diet-label-cards.pdf";
 
 function labelsLead(h, id, campaign) {
@@ -237,8 +256,8 @@ function verdictTables(h, idx, categories, keys, { open = ["Cheese", "Cured Meat
     .map((cat) => {
       const rows = items
         .filter((i) => i.category === cat)
-        .sort((a, b) => a.diets[DIET_ORDER.indexOf(keys[0])] - b.diets[DIET_ORDER.indexOf(keys[0])] || a.title.localeCompare(b.title));
-      const n = (code) => rows.filter((i) => i.diets[DIET_ORDER.indexOf(keys[0])] === code).length;
+        .sort((a, b) => codeOf(idx, a.slug, keys[0]) - codeOf(idx, b.slug, keys[0]) || a.title.localeCompare(b.title));
+      const n = (code) => rows.filter((i) => codeOf(idx, i.slug, keys[0]) === code).length;
       return `<details class="dt-cat"${open.includes(cat) ? " open" : ""}>
         <summary><strong>${h.escapeHtml(cat)}</strong> <span class="dt-cat-count">${n(0)} safe · ${n(1)} check · ${n(2)} skip</span></summary>
         <div class="dt-table-wrap"><table class="dt-table">
@@ -251,14 +270,14 @@ function verdictTables(h, idx, categories, keys, { open = ["Cheese", "Cured Meat
 }
 
 function boardCards(h, idx, key, n = 3) {
-  const fits = idx.fits.get(key).slice(0, n);
+  const fits = (idx.fits.get(key) || []).slice(0, n);
   if (!fits.length) return "";
   const B = (s) => h.escapeHtml(s);
   return `<ul class="pr-boards dt-boards">${fits.map(({ b, checks }) => `<li><a href="/boards/${b.slug}/"><img src="${B((h.thumb || ((x) => x))(b.image))}" alt="" width="600" height="400" loading="lazy" decoding="async"><span>${B(b.h1 || b.title)}</span><small>${checks ? `${checks} item${checks > 1 ? "s" : ""} to check on the label` : "Every item fits as listed"}</small></a></li>`).join("")}</ul>`;
 }
 
 function kitCard(h, slug, campaign) {
-  return h.printCard ? h.printCard(slug, campaign) : "";
+  return h.printCard && slug ? h.printCard(slug, campaign) : "";
 }
 
 // ------------------------------------------------------------------ pages ---
@@ -291,6 +310,8 @@ export function dietaryPages(h, idx, { categories, scriptSrc, dataSrc }) {
       { name: "Keto and low-carb", href: "/boards/keto-low-carb/", color: "#7a5a1e", text: `No crackers, more cheese and meat: ${keto.length} keto boards with net carbs per serving, from a 15-minute weeknight board to Thanksgiving.`, k: `${keto.length} board plans`, ok: keto.length > 0 },
       { name: "Pregnancy-safe", href: "/blog/pregnancy-safe-charcuterie-board/", color: "#8f4a6b", text: "Skip cold cured meat, raw-milk cheese, refrigerated pâté and smoked salmon. Swap in prosciutto crisps, baked brie and pasteurized cheese.", k: "What to skip and what to swap", ok: postOk("pregnancy-safe-charcuterie-board") },
       { name: "Kid-friendly", href: bBy.has("kid-friendly-charcuterie-board") ? "/boards/kid-friendly-charcuterie-board/" : "/blog/charcuterie-board-for-kids/", color: "#2f6f8f", text: "Mild cheeses, easy finger food and fun shapes, sized for a kids' party.", k: "Board plan and ideas", ok: bBy.has("kid-friendly-charcuterie-board") || postOk("charcuterie-board-for-kids") },
+      { name: "Food allergies", href: "/dietary/allergies/", color: "#8a3b2f", text: "All nine major allergens on one page: where milk, egg, wheat, nuts, soy, sesame, fish and shellfish hide on a board.", k: "What to skip and what to check", ok: true },
+      { name: "Halal", href: "/blog/halal-charcuterie-board/", color: "#2f5d50", text: "Halal-certified beef, turkey and chicken, cheese with the right rennet, and the jams and candy that hide wine or gelatin.", k: "What to buy and what to check", ok: postOk("halal-charcuterie-board") },
       { name: "Dairy-free", href: "/blog/dairy-free-charcuterie-board/", color: "#4e6b3a", text: "Dairy-free without going vegan: cured meats, plant cheeses, and the crackers and spreads that hide butter.", k: "Swaps and a full board", ok: postOk("dairy-free-charcuterie-board") }
     ].filter((x) => x.ok);
     const moreDiets = more.length ? `<section class="bl-section" aria-labelledby="more-diets-h">
@@ -324,7 +345,11 @@ export function dietaryPages(h, idx, { categories, scriptSrc, dataSrc }) {
       <h2 id="checker-h">Diet Checker</h2>
       <div class="dt-controls">
         <div class="dt-diets" role="group" aria-label="Diets at your party">
-          ${DIET_ORDER.map((d) => `<button type="button" class="pr-chip" data-diet="${d}" aria-pressed="false">${LABEL[d]}</button>`).join("\n          ")}
+          ${[...MAIN, "low-lactose"].map((d) => `<button type="button" class="pr-chip" data-diet="${d}" aria-pressed="false">${LABEL[d]}</button>`).join("\n          ")}
+        </div>
+        <p class="dt-more-h" id="dt-more-h">Other allergies</p>
+        <div class="dt-diets" role="group" aria-labelledby="dt-more-h">
+          ${ALLERGENS.map((d) => `<button type="button" class="pr-chip" data-diet="${d}" aria-pressed="false">${LABEL[d]}</button>`).join("\n          ")}
         </div>
         <div class="dt-row">
           <label class="dt-field">Guests <input id="dt-guests" type="number" min="2" max="200" value="12" inputmode="numeric"></label>
@@ -370,7 +395,7 @@ export function dietaryPages(h, idx, { categories, scriptSrc, dataSrc }) {
     add(url, page(h, idx, {
       url,
       title: "Charcuterie for Every Diet: Diet Checker & Swaps",
-      description: `Check ${idx.total} charcuterie ingredients against gluten-free, nut-free, vegetarian, vegan and dairy-free diets, with the reason for each verdict and swaps that work.`,
+      description: `Check ${idx.total} charcuterie ingredients for gluten, nuts, dairy, lactose, egg, soy, sesame, fish and shellfish, plus vegetarian and vegan.`,
       name: "Charcuterie Boards for Every Diet",
       crumbs,
       faq,
@@ -385,6 +410,7 @@ export function dietaryPages(h, idx, { categories, scriptSrc, dataSrc }) {
     const url = `/dietary/${d.slug}/`;
     const crumbs = [["Home", "/"], ["Dietary Hub", "/dietary/"], [d.name, url]];
     const keys = d.key === "vegan" ? ["vegan", "dairy-free"] : [d.key];
+    const canCheck = DIET_ORDER.includes(keys[0]);
     const c = idx.counts[d.key];
     const qs = idx.questions.filter((q) => q.diet === d.slug);
     const boards = boardCards(h, idx, d.key);
@@ -404,7 +430,7 @@ export function dietaryPages(h, idx, { categories, scriptSrc, dataSrc }) {
 
     <section class="bl-section" id="list" aria-labelledby="list-h">
       <h2 id="list-h">What's ${dietName(d)}, what to check, what to skip</h2>
-      <p class="bl-note"><strong>Safe</strong>: nothing in the usual recipe breaks the diet. <strong>Check the label</strong>: some brands or recipes do. <strong>Skip</strong>: the usual recipe does. Tap a category to open it, or use the <a href="/dietary/?d=${keys[0]}#checker">Diet Checker</a> to combine diets.</p>
+      <p class="bl-note"><strong>Safe</strong>: nothing in the usual recipe breaks the diet. <strong>Check the label</strong>: some brands or recipes do. <strong>Skip</strong>: the usual recipe does. Tap a category to open it${canCheck ? `, or use the <a href="/dietary/?d=${keys[0]}#checker">Diet Checker</a> to combine diets` : ""}.</p>
       ${verdictTables(h, idx, categories, keys)}
     </section>
 
@@ -423,6 +449,9 @@ export function dietaryPages(h, idx, { categories, scriptSrc, dataSrc }) {
       <p class="bl-note">Checked item by item against the list above.</p>
       ${boards}
       <p><a class="pr-more" href="${builder}">Or build your own ${dietName(d)} board for your guest count &rarr;</a></p>
+    </section>` : d.boards_note ? `<section class="bl-section" id="boards" aria-labelledby="boards-h">
+      <h2 id="boards-h">Boards to build</h2>
+      ${d.boards_note.map((p) => `<p>${inline(h, p)}</p>`).join("\n      ")}
     </section>` : `<section class="bl-section" id="boards"><p><a class="pr-more" href="${builder}">Build a ${dietName(d)} board for your guest count in the Board Builder &rarr;</a></p></section>`}
 
     <section class="bl-section" id="setup" aria-labelledby="setup-h">
@@ -461,13 +490,70 @@ export function dietaryPages(h, idx, { categories, scriptSrc, dataSrc }) {
     }));
   }
 
+  // ----------------------------------------------------------- allergies
+  {
+    const url = "/dietary/allergies/";
+    const a = idx.pages.allergies;
+    const crumbs = [["Home", "/"], ["Dietary Hub", "/dietary/"], ["Food allergies", url]];
+    const qs = idx.questions.filter((q) => q.diet === "allergies");
+    const listOf = (key, v) => [...idx.bySlug.values()].filter((i) => idx.verdicts[i.slug][key].v === v).sort((x, y) => x.title.localeCompare(y.title));
+    const links = (items) => items.map((i) => `<a href="/ingredients/${i.slug}/">${B(i.title)}</a>`).join(", ");
+    const body = `
+    <header class="pr-hero dt-hero" style="--t:#8a3b2f">
+      <p class="eyebrow">Dietary Hub · Food allergies</p>
+      <h1>${B(a.h1)}</h1>
+      <p class="pr-answer">${inline(h, a.answer)}</p>
+      <nav class="dt-jump" aria-label="On this page"><a href="#nine">The nine</a>${ALLERGENS.map((k) => `<a href="#${k}">${LABEL[k]}</a>`).join("")}<a href="#setup">Safe setup</a><a href="#faq">Questions</a></nav>
+    </header>
+
+    <section class="bl-section dt-intro">
+      ${a.intro.map((p) => `<p>${inline(h, p)}</p>`).join("\n      ")}
+    </section>
+
+    <section class="bl-section" id="nine" aria-labelledby="nine-h">
+      <h2 id="nine-h">The nine major allergens on a board</h2>
+      <div class="dt-table-wrap"><table class="dt-table">
+        <thead><tr><th scope="col">Allergen</th><th scope="col">Where you expect it</th><th scope="col">Where it hides</th></tr></thead>
+        <tbody>${a.nine.map((n) => `<tr><th scope="row"><a href="${n.href}">${B(n.name)}</a></th><td data-label="Expect it">${inline(h, n.plain)}</td><td data-label="Hides in">${inline(h, n.hides)}</td></tr>`).join("")}</tbody>
+      </table></div>
+    </section>
+
+    ${ALLERGENS.map((k) => { const x = a.allergens[k]; const skip = listOf(k, "skip"), check = listOf(k, "check"); return `<section class="bl-section dt-allergen" id="${k}" aria-labelledby="${k}-h">
+      <h2 id="${k}-h">${B(x.title)}</h2>
+      <p>${inline(h, x.text)}</p>
+      <p>${badge("skip")} ${links(skip)}</p>
+      <details class="dt-cat"><summary><strong>Check the label</strong> <span class="dt-cat-count">${check.length} ingredients</span></summary><p class="dt-allergen-list">${links(check)}</p></details>
+      <p><strong>Use instead:</strong> ${x.swap.map((s) => ingLink(h, idx, s)).join(", ")}. <a href="/dietary/?d=${k}#checker">See all ${idx.counts[k][0]} ${LABEL[k].toLowerCase()} ingredients &rarr;</a></p>
+    </section>`; }).join("\n\n    ")}
+
+    <section class="bl-section" id="setup" aria-labelledby="setup-h">
+      <h2 id="setup-h">How to set up a safe plate</h2>
+      ${SAFE_PLATE_SVG}
+      <ol class="dt-steps">${a.setup.map((s) => `<li><strong>${B(s.lead)}</strong> ${inline(h, s.text)}</li>`).join("")}</ol>
+    </section>
+
+    ${labelsLead(h, "dt-labels-allergies", "diet_labels_allergies")}
+
+    ${qs.length ? `<section class="bl-section" aria-labelledby="qs-h">
+      <h2 id="qs-h">Quick answers</h2>
+      <ul class="dt-qlist">${qs.map((q) => `<li><a href="/dietary/questions/${q.slug}/">${B(q.q)}</a> <span class="dt-verdict-sm">${B(q.verdict)}</span></li>`).join("")}</ul>
+    </section>` : ""}
+
+    <section class="bl-section" id="faq" aria-labelledby="faq-h">
+      <h2 id="faq-h">Questions</h2>
+      ${faqHtml(h, a.faq)}
+    </section>
+    ${sourcesHtml(h, idx, a.sources)}`;
+    add(url, page(h, idx, { url, title: a.title, description: a.description, name: a.h1, crumbs, faq: a.faq, howto: { name: "How to set up an allergy-safe plate", steps: a.setup }, body }));
+  }
+
   // -------------------------------------------------------- answer pages
   for (const q of idx.questions) {
     const d = idx.dietBySlug.get(q.diet);
     const url = `/dietary/questions/${q.slug}/`;
     const crumbs = [["Home", "/"], ["Dietary Hub", "/dietary/"], ["Questions", "/dietary/questions/"], [q.q, url]];
-    const keys = d.key === "vegan" ? ["vegan", "dairy-free"] : [d.key];
-    const slugs = q.ingredientsFromCategory ? [...idx.bySlug.values()].filter((i) => i.category === q.ingredientsFromCategory).sort((a, b) => a.diets[DIET_ORDER.indexOf(keys[0])] - b.diets[DIET_ORDER.indexOf(keys[0])] || a.title.localeCompare(b.title)).map((i) => i.slug) : q.ingredients;
+    const keys = q.keys || (d.key === "vegan" ? ["vegan", "dairy-free"] : [d.key]);
+    const slugs = q.ingredientsFromCategory ? [...idx.bySlug.values()].filter((i) => i.category === q.ingredientsFromCategory).sort((a, b) => codeOf(idx, a.slug, keys[0]) - codeOf(idx, b.slug, keys[0]) || a.title.localeCompare(b.title)).map((i) => i.slug) : q.ingredients;
     const body = `
     <header class="pr-hero dt-hero dt-q-hero" style="--t:${d.color}">
       <p class="eyebrow">Quick answer · <a href="/dietary/${d.slug}/">${B(d.name)}</a></p>
@@ -498,7 +584,7 @@ export function dietaryPages(h, idx, { categories, scriptSrc, dataSrc }) {
       <p>${inline(h, q.swap.text)}</p>
       <p class="pr-chips">${q.swap.slugs.map((s) => `<a class="pr-chip" href="/ingredients/${s}/">${B(idx.bySlug.get(s).title)}</a>`).join("")}</p>
       ${q.guide ? `<p>Picking a brand? Our <a href="${q.guide[1]}">${B(q.guide[0])}</a> guide ranks the ones worth buying. Check each label against the list above before you serve it.</p>` : ""}
-      <p><a class="pr-more" href="/dietary/${d.slug}/">The full ${dietName(d)} guide: every ingredient, swaps and setup &rarr;</a></p>
+      <p><a class="pr-more" href="/dietary/${d.slug}/">${d.slug === "allergies" ? "The full allergy guide: all nine allergens" : `The full ${dietName(d)} guide: every ingredient, swaps and setup`} &rarr;</a></p>
     </section>
 
     ${kitCard(h, d.kit, `diet_q_${q.slug}`)}
@@ -523,9 +609,9 @@ export function dietaryPages(h, idx, { categories, scriptSrc, dataSrc }) {
     <header class="pr-hero dt-hero">
       <p class="eyebrow">Dietary Hub</p>
       <h1>Charcuterie Diet Questions, Answered</h1>
-      <p class="pr-answer">Short, sourced answers to the questions hosts ask most about gluten, nuts, rennet and honey on a charcuterie board.</p>
+      <p class="pr-answer">Short, sourced answers to the questions hosts ask most about gluten, nuts, lactose, allergens, rennet and kosher rules on a charcuterie board.</p>
     </header>
-    ${idx.diets.map((d) => { const qs = idx.questions.filter((q) => q.diet === d.slug); return qs.length ? `<section class="bl-section">
+    ${[...idx.diets, idx.dietBySlug.get("allergies")].map((d) => { const qs = idx.questions.filter((q) => q.diet === d.slug); return qs.length ? `<section class="bl-section">
       <h2><a href="/dietary/${d.slug}/">${B(d.name)}</a></h2>
       <ul class="dt-qlist">${qs.map((q) => `<li><a href="/dietary/questions/${q.slug}/">${B(q.q)}</a> <span class="dt-verdict-sm">${B(q.verdict)}</span><br><span class="dt-why">${B(q.answer)}</span></li>`).join("")}</ul>
     </section>` : ""; }).join("\n    ")}`;
@@ -542,7 +628,7 @@ export function dietaryPages(h, idx, { categories, scriptSrc, dataSrc }) {
       ["Gluten-free", "Nut-free", "Nut-Thins and almond-flour crackers are gluten-free but full of nuts.", "Use rice or cassava crackers labeled gluten-free.", "/dietary/?d=gluten-free,nut-free#checker"],
       ["Vegetarian", "Gluten-free", "Few conflicts, but vegetarian guests eat more crackers when there's no meat.", "Buy extra gluten-free crackers and an extra cheese.", "/dietary/?d=vegetarian,gluten-free#checker"],
       ["Vegan", "Gluten-free", "Crackers have to pass two checks: no wheat, no butter or honey.", "Rice, cassava and chickpea crackers usually pass both. Read the label.", "/dietary/?d=vegan,gluten-free#checker"],
-      ["Nut-free", "Sesame allergy", "Hummus, tahini, za'atar and sesame crackers all contain sesame.", "Ask about every allergy, not just the one you were told.", "/dietary/?d=nut-free#checker"]
+      ["Nut-free", "Sesame allergy", "Hummus, tahini, za'atar and sesame crackers all contain sesame.", "Ask about every allergy, not just the one you were told.", "/dietary/?d=nut-free,sesame-free#checker"]
     ];
     const faq = [
       { q: "Should I make separate boards for different diets?", a: "For allergies and celiac disease, give the guest their own plate, built first. For vegetarian and vegan guests, one labeled board usually works." },
@@ -623,7 +709,7 @@ export function dietaryPages(h, idx, { categories, scriptSrc, dataSrc }) {
       <h2 id="n-h">The numbers</h2>
       <div class="dt-table-wrap"><table class="dt-table">
         <thead><tr><th scope="col">Diet</th><th scope="col">Safe</th><th scope="col">Check the label</th><th scope="col">Skip</th></tr></thead>
-        <tbody>${DIET_ORDER.map((d) => `<tr><th scope="row"><a href="${PAGE[d]}">${LABEL[d]}</a></th><td>${idx.counts[d][0]}</td><td>${idx.counts[d][1]}</td><td>${idx.counts[d][2]}</td></tr>`).join("")}</tbody>
+        <tbody>${ALL.map((d) => `<tr><th scope="row"><a href="${PAGE[d]}">${LABEL[d]}</a></th><td>${idx.counts[d][0]}</td><td>${idx.counts[d][1]}</td><td>${idx.counts[d][2]}</td></tr>`).join("")}</tbody>
       </table></div>
     </section>
 
@@ -645,7 +731,7 @@ export function ingredientDietBlock(h, idx, item) {
   const v = idx.verdicts[item.slug];
   return `<section class="ing-related dt-ing" aria-labelledby="dt-ing-h">
       <h2 id="dt-ing-h">Diet notes</h2>
-      <ul class="dt-inglist">${DIET_ORDER.map((d) => `<li><a href="${PAGE[d]}">${LABEL[d]}</a> ${badge(v[d].v)} <span class="dt-why">${h.escapeHtml(v[d].why)}</span></li>`).join("")}</ul>
+      <ul class="dt-inglist">${[...MAIN, ...(v["dairy-free"].v === "safe" ? [] : ["low-lactose"]), ...ALLERGENS.filter((k) => v[k].v !== "safe"), "kosher"].map((d) => `<li><a href="${PAGE[d]}">${LABEL[d]}</a> ${badge(v[d].v)} <span class="dt-why">${h.escapeHtml(v[d].why)}</span></li>`).join("")}</ul>
       <p><a class="pr-more" href="/dietary/#checker">Check a whole board against several diets &rarr;</a></p>
     </section>`;
 }

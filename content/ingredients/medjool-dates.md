@@ -86,6 +86,8 @@ anything sold as "date pieces" coated in oat flour.
 
 **Our buyer's guide:** Costco's 2 lb pack is the best value, Natural Delights the easiest to find, Joolies Pit-Free the pick for stuffing. See [the best Medjool dates](/blog/best-medjool-dates/).
 
+**Make your own:** our [goat cheese stuffed dates recipe](/blog/stuffed-dates-recipe/) has the steps, versions and how long it keeps.
+
 ## Quick FAQ
 
 **Which dates are best for a charcuterie board?**

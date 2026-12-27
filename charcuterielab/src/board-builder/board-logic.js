@@ -8,11 +8,18 @@ export const DIETS = [
   { key: "vegan", label: "Vegan" },
   { key: "dairy-free", label: "Dairy-free" },
   { key: "gluten-free", label: "Gluten-free" },
-  { key: "nut-free", label: "Nut-free" }
+  { key: "nut-free", label: "Nut-free" },
+  // 26 Dec 2026: shown under "More" in the builder
+  { key: "low-lactose", label: "Low-lactose", more: true },
+  { key: "egg-free", label: "Egg-free", more: true },
+  { key: "soy-free", label: "Soy-free", more: true },
+  { key: "sesame-free", label: "Sesame-free", more: true },
+  { key: "fish-free", label: "Fish-free", more: true },
+  { key: "shellfish-free", label: "Shellfish-free", more: true }
 ];
 // Order of the verdict codes in item.d (built from content/dietary/ingredient-diets.json):
 // 0 = safe, 1 = check the label, 2 = skip. See /dietary/how-we-classify/.
-export const DIET_ORDER = ["gluten-free", "nut-free", "vegetarian", "vegan", "dairy-free"];
+export const DIET_ORDER = ["gluten-free", "nut-free", "vegetarian", "vegan", "dairy-free", "low-lactose", "egg-free", "soy-free", "sesame-free", "fish-free", "shellfish-free"];
 
 // avoid_with values on the ingredient pages are either an ingredient slug or
 // one of these broader groups.

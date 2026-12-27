@@ -37,11 +37,13 @@ function stations(n) {
 function advice() {
   const d = state.diets;
   const n = state.guests;
-  const strict = d.filter((k) => k === "gluten-free" || k === "nut-free");
+  const strict = d.filter((k) => ["gluten-free", "nut-free", "egg-free", "soy-free", "sesame-free", "fish-free", "shellfish-free"].includes(k));
   const tips = [];
   if (strict.length) tips.push(`<strong>${list(strict.map((k) => D.diets.find((x) => x.key === k).label))}:</strong> build that part first with clean hands and knives, and give it its own plate.`);
   if (d.includes("vegan") && d.includes("nut-free")) tips.push("<strong>Vegan + nut-free:</strong> most plant cheeses are nut-based, so center the vegan side on hummus, baba ganoush and marinated vegetables.");
   if (d.includes("gluten-free") && d.includes("nut-free")) tips.push("<strong>Gluten-free + nut-free:</strong> skip Nut-Thins and almond-flour crackers; use rice or cassava crackers labeled gluten-free.");
+  if (d.includes("low-lactose")) tips.push("<strong>Low-lactose:</strong> lead with hard, aged cheese. This is not safe for a milk allergy; choose dairy-free for that.");
+  if (d.includes("shellfish-free")) tips.push("<strong>Shellfish-free:</strong> US labels must name shrimp and crab, but not mussels, oysters or octopus. Read the whole ingredient list.");
   if (d.includes("vegetarian") || d.includes("vegan")) tips.push("<strong>Labels:</strong> put a card on every cheese and spread so guests don't have to ask.");
   const s = stations(n);
   tips.push(`<strong>${n} guests:</strong> ${s === 1 ? "one board" : `${s} stations`}${strict.length ? (s === 1 ? " plus a small safe plate" : ", one of them the allergy-safe station") : ""}. <a href="/party-planner/">Amounts in the Party Planner</a>.`);

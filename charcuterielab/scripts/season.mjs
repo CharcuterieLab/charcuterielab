@@ -15,7 +15,8 @@ const SHORT = {
   "super-bowl": "the Super Bowl",
   "valentines-day": "Valentine's Day",
   "st-patricks-day": "St. Patrick's Day",
-  easter: "Easter"
+  easter: "Easter",
+  eid: "Eid"
 };
 
 // Boards that belong to a holiday but live in another category (showpiece,
@@ -27,6 +28,9 @@ const EXTRA = {
   christmas: ["holiday-entertaining-board", "santas-sleigh-charcuterie-board", "keto-christmas-charcuterie-board", "plant-based-holiday-board"],
   "new-years-eve": ["new-years-eve-charcuterie-board", "new-years-eve-board-for-two"],
   "super-bowl": ["game-day-charcuterie-board", "football-field-charcuterie-board", "keto-game-day-board"],
+  "lunar-new-year": ["dim-sum-charcuterie-board", "vietnamese-charcuterie-board", "koi-pond-charcuterie-board"],
+  "mardi-gras": ["southern-bbq-charcuterie-board", "seafood-charcuterie-board"],
+  eid: ["middle-eastern-mezze-board", "turkish-meze-board", "moroccan-charcuterie-board"],
   "valentines-day": ["valentines-day-charcuterie-board", "valentines-day-board-for-two"],
   easter: ["easter-charcuterie-board", "easter-egg-charcuterie-board"],
   halloween: []

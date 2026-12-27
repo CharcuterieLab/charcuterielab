@@ -89,6 +89,8 @@ if you want acid.
 
 **Pickle dip:** see [the best store-bought dill pickle dip](/blog/best-pickle-dip/).
 
+**Make your own:** our [quick dill pickles recipe](/blog/quick-pickles-recipe/) has the steps, versions and how long it keeps.
+
 ## Quick FAQ
 
 **What pickles go on a charcuterie board?**

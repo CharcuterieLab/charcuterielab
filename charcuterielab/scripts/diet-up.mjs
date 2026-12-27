@@ -14,6 +14,10 @@ const PICK = {
   "/dietary/nut-free/": { img: "/images/50-boards-07-summer-backyard.webp", line: "What to remove, what to check, and the seeds that replace nuts." },
   "/dietary/vegetarian/": { img: "/images/vegetarian-charcuterie-board.webp", line: "Meat swaps that still look full, and the rennet check for cheese." },
   "/dietary/vegan/": { img: "/images/50-boards-16-vegan-plant-based.webp", line: "Plant cheeses, meat swaps, and the butter or honey hiding in crackers." },
+  "/dietary/lactose-intolerance/": { img: "/images/50-boards-01-classic-american-starter.webp", line: "Why aged cheese usually works, and which soft ones to skip." },
+  "/dietary/kosher/": { img: "/images/hanukkah-charcuterie-board.jpg", line: "A dairy board or a meat board, never both, and the symbols to look for." },
+  "/dietary/allergies/": { img: "/images/nut-free.webp", line: "Where all nine major allergens hide, and how to set up a safe plate." },
+  "/blog/halal-charcuterie-board/": { img: "/images/halal-charcuterie-board.jpg", line: "Certified meat, the right rennet, and hidden wine and gelatin." },
   "/boards/keto-low-carb/": { img: "/images/50-boards-46-low-carb-keto.webp", line: "No crackers, more cheese and meat, net carbs per serving." },
   "/blog/pregnancy-safe-charcuterie-board/": { img: "/images/pregnancy-safe-charcuterie-board.jpg", line: "What to skip, and the safe swaps that taste just as good." },
   "/boards/kid-friendly-charcuterie-board/": { img: "/images/50-boards-15-kid-friendly.webp", line: "Mild cheeses and easy finger food, sized for a kids' party." },
@@ -47,13 +51,25 @@ const BOARDS = {
     ["marinated-mushrooms", "1 cup"], ["piquillo-peppers", "1 jar"],
     ["water-crackers", "2 boxes, no butter or honey"], ["grapes", "2 cups"], ["apples", "2, sliced"],
     ["medjool-dates", "8"], ["fig-jam", "½ cup"], ["castelvetrano-olives", "1 cup"], ["pickled-red-onions", "½ cup"]],
-    tip: "Plant cheeses are usually cashew-based: label them 'Contains nuts'." }
+    tip: "Plant cheeses are usually cashew-based: label them 'Contains nuts'." },
+  "lactose-intolerance": { key: 5, title: "A low-lactose board for 8", items: [
+    ["aged-cheddar", "6 oz"], ["aged-gouda", "5 oz"], ["parmigiano-reggiano", "5 oz, in chunks"],
+    ["prosciutto-di-parma", "8 oz"], ["coppa", "8 oz"], ["hummus", "1 cup"],
+    ["water-crackers", "2 boxes"], ["grapes", "2 cups"], ["apples", "2, sliced"], ["marcona-almonds", "1 cup"],
+    ["fig-jam", "½ cup"], ["castelvetrano-olives", "1 cup"], ["cornichons", "½ cup"]],
+    tip: "Write each cheese's name and age on a card. This board isn't safe for a milk allergy." },
+  kosher: { key: -1, title: "A kosher dairy board for 8", items: [
+    ["aged-cheddar", "6 oz"], ["fresh-mozzarella", "5 oz"], ["fresh-chevre", "5 oz"],
+    ["smoked-salmon", "8 oz"], ["water-crackers", "2 boxes"], ["cucumbers", "1, sliced"],
+    ["grapes", "2 cups"], ["pears", "2, sliced"], ["walnuts", "1 cup"], ["honey", "¼ cup"], ["castelvetrano-olives", "1 cup"]],
+    tip: "Every packaged item needs a kosher symbol. For a meat board, trade the cheese and salmon for 1 lb of certified beef salami, pastrami and smoked turkey." }
 };
 const TOP = {
   "/dietary/gluten-free/": "/images/50-boards-17-gluten-free.webp",
   "/dietary/nut-free/": "/images/50-boards-07-summer-backyard.webp",
   "/dietary/vegetarian/": "/images/vegetarian-charcuterie-board.webp",
-  "/dietary/vegan/": "/images/50-boards-16-vegan-plant-based.webp"
+  "/dietary/vegan/": "/images/50-boards-16-vegan-plant-based.webp",
+  "/dietary/kosher/": "/images/hanukkah-charcuterie-board.jpg"
 };
 
 let DATA = null, PAGES = null;
@@ -145,6 +161,6 @@ export function upDiet(html, path, dist) {
   if (!path.startsWith("/dietary/")) return { html, n: 0 };
   load(dist);
   if (path === "/dietary/") return hub(html);
-  if (/^\/dietary\/(gluten-free|nut-free|vegetarian|vegan)\/$/.test(path)) return dietPage(html, path);
+  if (/^\/dietary\/(gluten-free|nut-free|vegetarian|vegan|lactose-intolerance|kosher)\/$/.test(path)) return dietPage(html, path);
   return { html, n: 0 };
 }

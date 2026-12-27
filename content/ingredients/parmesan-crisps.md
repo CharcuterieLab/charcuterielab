@@ -94,6 +94,8 @@ crisps are a snack food and read as one next to real cheese.
 
 **Our buyer's guide:** Whisps Parmesan won Sporked's keto test. See [the best cheese crisps](/blog/best-cheese-crisps/).
 
+**Make your own:** our [Parmesan crisps recipe](/blog/parmesan-crisps-recipe/) has the steps, versions and how long it keeps.
+
 ## Quick FAQ
 
 **Are parmesan crisps gluten-free?**

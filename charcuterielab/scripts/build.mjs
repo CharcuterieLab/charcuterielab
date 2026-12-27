@@ -2841,7 +2841,7 @@ ${newsletterPanel("about-email", "about")}
 const BLOG_START = ["start-here", "how-much-charcuterie-per-person", "charcuterie-board-ideas"];
 const BLOG_PILLARS = [
   ["buying", "Buying guides", "The best brand of everything, ranked, plus what to buy at Costco, Trader Joe's and Aldi.", /^best-|reviewed|holiday-charcuterie-items|costco-holiday|price-index|charcuterie-books|^costco-charcuterie|^trader-joes-charcuterie|gift-basket|supplies|slicer|accessories|knife-set/],
-  ["holidays", "Holidays and seasons", "Thanksgiving to New Year's, game day, Valentine's and every season in between.", /thanksgiving|christmas|halloween|jack-o|new-years|easter|valentine|friendsgiving|noche-buena|holiday|^fall-|^winter-|^summer-|hot-cocoa|advent|beaujolais/],
+  ["holidays", "Holidays and seasons", "Thanksgiving to New Year's, game day, Valentine's and every season in between.", /thanksgiving|christmas|halloween|jack-o|new-years|easter|valentine|friendsgiving|noche-buena|holiday|^fall-|^winter-|^summer-|^spring-|hot-cocoa|advent|beaujolais/],
   ["pairing", "Pairing science", "Why some bites work: wine, beer and whiskey, salt and sweet, acid and fat.", /pair|wine|beer|whiskey|acid-rule|salt-sweet|color-and-flavor|contrast|what-to-serve|charcuterie-chart|bubbles-cut-fat|umami-cheese|cheese-rind-types|how-to-taste-cheese/],
   ["building", "Building a board", "How much to buy, what goes on it, how to cut, arrange, store and carry it.", /^how-|^start-here|glossary|substitutions|whats-in-season|etiquette|mistakes|sizes|presentation|build-sequence|storage|can-you|pregnan|business|captions|pronounce|what-is|leftover|difficult|unhealthy|cost|before-and-after|beginners|night-before|temperature|what-goes-on|what-bread|large-group|which-charcuterie|-vs-cheese-board|grazing-board-vs|smorgasbord-vs|how-many|appetizer|condiments|crackers|dips|-fruit$|-nuts$|-olives$|-chocolate$|safe-during|freeze/],
   ["ingredients", "Ingredient deep dives", "One ingredient at a time, plus the head-to-heads: brie vs camembert, salami vs pepperoni.", /-vs-|deep-dive|types-of|tier-list|mild-to-strong|never-tried|unique-charcuterie-ingredients|aging-caves|crystal/],
@@ -4114,7 +4114,7 @@ function searchPage(count) {
   const seasonal = m === 9 ? [["/holidays/halloween/", "Halloween boards"], ["/holidays/thanksgiving/", "Thanksgiving boards"]]
     : m === 10 ? [["/holidays/thanksgiving/", "Thanksgiving boards"], ["/gifts/", "Gift Guide"]]
     : m === 11 ? [["/holidays/christmas/", "Christmas boards"], ["/holidays/new-years-eve/", "New Year's Eve"]]
-    : m === 0 ? [["/holidays/super-bowl/", "Super Bowl boards"], ["/holidays/valentines-day/", "Valentine's Day"]]
+    : m === 0 ? [["/holidays/lunar-new-year/", "Lunar New Year boards"], ["/holidays/super-bowl/", "Super Bowl boards"], ["/holidays/valentines-day/", "Valentine's Day"]]
     : m === 1 ? [["/holidays/valentines-day/", "Valentine's Day"], ["/holidays/super-bowl/", "Super Bowl boards"]]
     : m <= 3 ? [["/holidays/easter/", "Easter boards"], ["/boards/", "Board Library"]]
     : [["/blog/charcuterie-board-ideas/", "Charcuterie board ideas"], ["/boards/", "Board Library"]];

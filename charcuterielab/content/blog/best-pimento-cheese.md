@@ -92,6 +92,7 @@ The spread that makes a board Southern. Three taste tests agree on the winner.
 **More:** [Pimento cheese: pairings and serving tips](/ingredients/pimento-cheese/) · [The best beer cheese](/blog/best-beer-cheese/) · [The best cheese straws](/blog/best-cheese-straws/) · [All buying guides](/blog/best-charcuterie-brands/)
 
 :::html
+<p><strong>Rather make it?</strong> Our <a href="/blog/pimento-cheese-recipe/">pimento cheese recipe</a> has the steps and how long it keeps.</p>
 <h2 id="faq">Pimento cheese questions</h2>
 :::
 

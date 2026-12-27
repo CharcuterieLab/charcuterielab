@@ -1,0 +1,290 @@
+{
+ "status": "published",
+ "date": "2026-12-26",
+ "updated": "2026-12-26",
+ "book": "main",
+ "blog": [],
+ "idea_grid": true,
+ "slug": "mardi-gras",
+ "name": "Mardi Gras",
+ "order": 6.2,
+ "dates": [
+  "2027-02-09",
+  "2028-02-29",
+  "2029-02-13"
+ ],
+ "season": "Winter",
+ "h1": "Mardi Gras Charcuterie Board Ideas",
+ "seo_title": "Mardi Gras Charcuterie Board: Muffuletta, King Cake + More",
+ "description": "Mardi Gras charcuterie board ideas: a muffuletta board, a king cake dessert board, purple, green and gold boards, plus how much to buy for a party.",
+ "image": "/images/50-boards-02-italian-antipasto.webp",
+ "hero_next": "/images/holidays/mardi-gras.jpg",
+ "hero_alt": "Italian meats, cheese and olives like those in a muffuletta",
+ "answer": "Turn a muffuletta into a board: Genoa salami, ham, mortadella, provolone, Swiss, olive salad and sesame bread. Add purple grapes, green olives and gold cheese for the colors. Fat Tuesday is February 9, 2027.",
+ "tradition": {
+  "paras": [
+   "Mardi Gras is French for Fat Tuesday, the last day before Lent begins on Ash Wednesday. In New Orleans the season runs from January 6 to Fat Tuesday, with king cake from the first day.",
+   "The colors come from the Krewe of Rex in 1872: **purple for justice, green for faith and gold for power**.",
+   "The city also gave charcuterie lovers a sandwich. The **muffuletta** came from Sicilian immigrants in New Orleans, and Central Grocery, opened in 1906, is usually credited with it. It's a cured-meat board between two halves of a round loaf."
+  ],
+  "sources": [
+   [
+    "New Orleans & Company: Mardi Gras 2027 guide",
+    "https://www.neworleans.com/events/holidays-seasonal/mardi-gras/the-ultimate-mardi-gras-survival-guide/"
+   ],
+   [
+    "The Old Farmer's Almanac: Mardi Gras colors and customs",
+    "https://www.almanac.com/content/when-mardi-gras-2016"
+   ],
+   [
+    "New Orleans Historical: the muffaletta sandwich",
+    "https://neworleanshistorical.org/items/show/505"
+   ],
+   [
+    "64 Parishes: muffuletta sandwich",
+    "https://64parishes.org/?p=37186"
+   ]
+  ]
+ },
+ "ideas": [
+  {
+   "title": "The Muffuletta Board",
+   "for": "Classic · 10 guests",
+   "text": "The New Orleans sandwich, taken apart. Genoa salami, ham and mortadella, provolone and Swiss, a big bowl of olive salad (chop mixed olives with giardiniera and olive oil) and sesame bread or focaccia cut in wedges.",
+   "items": [
+    "genoa-salami",
+    "prosciutto-cotto",
+    "mortadella",
+    "provolone",
+    "swiss-cheese",
+    "giardiniera",
+    "mixed-marinated-olives",
+    "roasted-red-peppers",
+    "focaccia"
+   ],
+   "guests": 10,
+   "image": "/images/holidays/mardi-gras-muffuletta.jpg"
+  },
+  {
+   "title": "The Purple, Green and Gold Board",
+   "for": "Party colors · 12 guests",
+   "text": "Three bands of color. Purple: grapes, blackberries and salami. Green: Castelvetrano olives, pistachios, cucumbers and green grapes. Gold: aged Gouda, sharp cheddar, pineapple and honey.",
+   "items": [
+    "grapes",
+    "blackberries",
+    "castelvetrano-olives",
+    "pistachios",
+    "cucumbers",
+    "aged-gouda",
+    "sharp-white-cheddar",
+    "pineapple",
+    "honey",
+    "butter-crackers"
+   ],
+   "guests": 12,
+   "image": "/images/holidays/mardi-gras-purple-green-gold.jpg"
+  },
+  {
+   "title": "The King Cake Dessert Board",
+   "for": "Dessert · 12 guests",
+   "text": "Slices of king cake around a bowl of cream cheese dip, with candied pecans, shortbread, strawberries and purple, green and gold candy. Buying a cake with a plastic baby inside? Tell guests, or leave it out for small children.",
+   "items": [
+    "cream-cheese",
+    "candied-pecans",
+    "shortbread",
+    "strawberries",
+    "blackberries",
+    "dark-chocolate",
+    "caramel-dip"
+   ],
+   "guests": 12,
+   "image": "/images/holidays/mardi-gras-king-cake-dessert.jpg"
+  },
+  {
+   "title": "The Andouille and Shrimp Board",
+   "for": "Party food · 10 guests",
+   "text": "Hot sliced andouille, chilled cooked shrimp on ice, sharp cheddar, pickled okra, grainy mustard and saltines, with lemon and hot sauce. Keep the shrimp on ice the whole time.",
+   "items": [
+    "andouille",
+    "cocktail-shrimp",
+    "aged-cheddar",
+    "pickled-okra",
+    "whole-grain-mustard",
+    "saltines",
+    "celery"
+   ],
+   "guests": 10
+  },
+  {
+   "title": "The Southern Board",
+   "for": "Dinner board · 8–14 guests",
+   "text": "Pimento cheese, smoked sausage, country ham, pickles and candied pecans. It isn't Cajun, but it's the same mood and very filling.",
+   "board": "southern-bbq-charcuterie-board"
+  },
+  {
+   "title": "Parade-Day Cups",
+   "for": "Eat standing up · 24+ cups",
+   "text": "One cup a person, so nobody shares a board at a crowded parade: a salami pick, a cheese cube, olives, grapes and a breadstick.",
+   "post": "charcuterie-cups",
+   "link_text": "How to make charcuterie cups",
+   "image": "/images/charcuterie-cups.jpg"
+  },
+  {
+   "title": "The Budget Fat Tuesday Board",
+   "for": "Budget · 8 guests",
+   "text": "Salami, sliced provolone, a jar of green olives, purple grapes and a loaf of French bread. Three colors, five things to buy.",
+   "items": [
+    "genoa-salami",
+    "provolone",
+    "manzanilla-olives",
+    "grapes",
+    "baguette"
+   ],
+   "guests": 8
+  },
+  {
+   "title": "The Kids' Mardi Gras Board",
+   "for": "Kids · 10 kids",
+   "text": "String cheese, ham roll-ups, purple grapes cut in quarters, green apple, pineapple and butter crackers. Skip the bead necklaces on the board, since small beads are a choking risk.",
+   "items": [
+    "string-cheese",
+    "honey-ham",
+    "grapes",
+    "apples",
+    "pineapple",
+    "butter-crackers"
+   ],
+   "guests": 10
+  }
+ ],
+ "boards": [
+  "southern-bbq-charcuterie-board",
+  "italian-antipasto-board",
+  "seafood-charcuterie-board"
+ ],
+ "shapes": [
+  {
+   "name": "King Cake Ring",
+   "shape": "kingcake",
+   "steps": [
+    "On a round board, leave a space in the middle for a bowl of dip or olive salad.",
+    "Lay a thick ring of food around it in six blocks: purple, green, gold, then again.",
+    "Use grapes and salami, then olives and pistachios, then cheddar and pineapple."
+   ]
+  },
+  {
+   "name": "Mardi Gras Mask Board",
+   "shape": "mask",
+   "steps": [
+    "On a wide oval board, set two small bowls where the eyes go: one of olives, one of honey or mustard.",
+    "Outline the mask with overlapping crackers.",
+    "Fill one half with purple and one with green, and run a line of gold cheese across the top. Add rosemary at one corner as the feather."
+   ]
+  }
+ ],
+ "plan": [
+  {
+   "when": "2 weeks before",
+   "what": "Order a king cake if you're having one shipped. New Orleans bakeries sell a lot of them in the last week."
+  },
+  {
+   "when": "1 week before",
+   "what": "Buy olives, giardiniera, mustard, nuts and crackers."
+  },
+  {
+   "when": "1 day before",
+   "what": "Make the olive salad so the flavors mix. Keep it in the fridge and use it within 4 days."
+  },
+  {
+   "when": "The morning of",
+   "what": "Buy the bread. Slice the cheese, fold the meats, cover and chill."
+  },
+  {
+   "when": "1 hour before",
+   "what": "Take the cheese out and build the board. Heat the andouille last."
+  }
+ ],
+ "builder": {
+  "items": [
+   "genoa-salami",
+   "mortadella",
+   "prosciutto-cotto",
+   "provolone",
+   "swiss-cheese",
+   "mixed-marinated-olives",
+   "giardiniera",
+   "grapes",
+   "pistachios",
+   "focaccia"
+  ],
+  "guests": 12
+ },
+ "faq": [
+  {
+   "q": "When is Mardi Gras 2027?",
+   "a": "Tuesday, February 9, 2027. Ash Wednesday is the next day. The date moves each year because it's set by Easter."
+  },
+  {
+   "q": "What do the Mardi Gras colors mean?",
+   "a": "Purple stands for justice, green for faith and gold for power. The Krewe of Rex chose them in 1872."
+  },
+  {
+   "q": "What meats go on a Mardi Gras board?",
+   "a": "Genoa salami, ham and mortadella, the three meats in a muffuletta. For a Louisiana touch, add hot sliced andouille."
+  },
+  {
+   "q": "What is olive salad?",
+   "a": "A chopped mix of olives and pickled vegetables such as carrot, celery, cauliflower and peppers, dressed with olive oil. It's the key part of a muffuletta. Chopping olives with a jar of giardiniera gets you close."
+  },
+  {
+   "q": "What can I serve during Lent instead?",
+   "a": "Many Catholics skip meat on Ash Wednesday and on Fridays in Lent. A cheese and smoked fish board works then."
+  },
+  {
+   "q": "How much should I buy for a Mardi Gras party?",
+   "a": "As an appetizer before a meal, plan about 2 oz of cheese and 2 oz of meat per guest, plus 6 to 8 crackers. If the board is the party food, plan 3 oz of each and 10 to 12 crackers; if it's dinner, 4 oz of each. From 20 guests, add 10%."
+  },
+  {
+   "q": "Can I make a Mardi Gras board ahead?",
+   "a": "Make the olive salad the day before. Slice the cheese and fold the meats in the morning. Build it in the last hour, with bread on last."
+  },
+  {
+   "q": "What drinks go with a muffuletta board?",
+   "a": "Cold lager, a dry rosé or a light red such as Beaujolais. For no alcohol, try iced tea with lemon."
+  }
+ ],
+ "mistakes": [
+  {
+   "lead": "Dyeing the food.",
+   "text": "Grapes, olives and cheddar are already purple, green and gold."
+  },
+  {
+   "lead": "Letting olive salad soak the bread.",
+   "text": "Serve it in a bowl, and let guests spoon it on."
+  },
+  {
+   "lead": "Leaving shrimp out.",
+   "text": "Set the shrimp dish over ice, and put it away after 2 hours."
+  },
+  {
+   "lead": "Using raw andouille.",
+   "text": "Some andouille is smoked but not fully cooked. Read the label and heat it through."
+  }
+ ],
+ "make_ahead": {
+  "ahead": [
+   "1 week: olives, giardiniera, mustard, nuts and crackers",
+   "1 day: olive salad, kept in the fridge",
+   "The morning of: slice cheese and fold meats"
+  ],
+  "last": [
+   "Hot andouille and iced shrimp go out last",
+   "Bread and crackers just before serving"
+  ]
+ },
+ "read": [
+  "best-olives-for-charcuterie",
+  "best-giardiniera",
+  "mortadella-vs-bologna"
+ ]
+}

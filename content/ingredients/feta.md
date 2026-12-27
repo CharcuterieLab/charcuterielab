@@ -93,6 +93,8 @@ it's the single biggest reason people think they don't like feta.
 
 **Ranked picks:** our top-rated feta is **Mt Vikos Traditional Feta** (4.5 out of 5), and the best value is **Athenos Feta Chunk**. See [the full ranking of the best feta](/blog/best-feta-brands/).
 
+**Make your own:** our [marinated feta recipe](/blog/marinated-cheese-recipe/) has the steps, versions and how long it keeps.
+
 ## Quick FAQ
 
 **Is all feta made from sheep's milk?**

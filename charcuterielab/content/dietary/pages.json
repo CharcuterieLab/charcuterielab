@@ -1,5 +1,5 @@
 {
-  "updated": "2026-10-18",
+  "updated": "2026-12-26",
   "sources": {
     "fda-gf": {
       "name": "FDA: Questions and Answers on the Gluten-Free Food Labeling Final Rule",
@@ -48,6 +48,54 @@
     "gfd-blue": {
       "name": "Gluten Free Dietitian (Tricia Thompson, RD): Blue cheese",
       "url": "https://www.glutenfreedietitian.com/blue-cheese/"
+    },
+    "niddk-lactose": {
+      "name": "NIDDK (National Institutes of Health): Eating, diet and nutrition for lactose intolerance",
+      "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/lactose-intolerance/eating-diet-nutrition"
+    },
+    "goodrx-cheese": {
+      "name": "GoodRx Health: Cheeses that are low in lactose",
+      "url": "https://www.goodrx.com/well-being/diet-nutrition/cheeses-that-are-low-in-lactose"
+    },
+    "cabot-lactose": {
+      "name": "Cabot Creamery: Lactose intolerance and low-lactose cheese",
+      "url": "https://cabotcreamery.com/blogs/health-education/lactose-problem"
+    },
+    "ou-primer": {
+      "name": "OU Kosher: The kosher primer",
+      "url": "https://oukosher.org/the-kosher-primer/"
+    },
+    "ou-cheese": {
+      "name": "OU Kosher: Kosher cheese",
+      "url": "https://oukosher.org/product/kosher-cheese/"
+    },
+    "ou-salmon": {
+      "name": "OU Torah: Can one purchase salmon without skin? (smoked salmon)",
+      "url": "https://outorah.org/p/45771"
+    },
+    "chabad-caviar": {
+      "name": "Chabad.org: Is caviar kosher?",
+      "url": "https://www.chabad.org/library/article_cdo/aid/7206807/jewish/Is-Caviar-Kosher.htm"
+    },
+    "fare-labels": {
+      "name": "FARE: How to read food labels",
+      "url": "https://www.foodallergy.org/life-with-food-allergies/living-well-everyday/how-to-read-food-labels"
+    },
+    "vt-allergens": {
+      "name": "Virginia Cooperative Extension: Food allergens and labeling (PDF)",
+      "url": "https://ext.vt.edu/content/dam/pubs_ext_vt_edu/AREC/AREC-55/FST-330.pdf"
+    },
+    "lysozyme": {
+      "name": "PubMed: Grana Padano with and without egg lysozyme in egg-allergic children",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22692502/"
+    },
+    "ncdhhs-shellfish": {
+      "name": "North Carolina DHHS: Shellfish allergies",
+      "url": "https://ncdhhs.gov/shellfish-allergies/open"
+    },
+    "fsis-2hr": {
+      "name": "USDA: The 2-hour rule",
+      "url": "https://ask.fsis.usda.gov/article/What-is-the-2-Hour-Rule-with-leaving-food-out"
     }
   },
   "diets": [
@@ -517,6 +565,254 @@
         "tapenade"
       ],
       "kit": "vegetarian-vegan-board-kit"
+    },
+    {
+      "slug": "lactose-intolerance",
+      "key": "low-lactose",
+      "name": "Low-lactose",
+      "color": "#4a6d8c",
+      "keyword": "lactose intolerant charcuterie board",
+      "h1": "Lactose-Intolerant Charcuterie Board: Cheeses That Usually Work",
+      "title": "Charcuterie Board for Lactose Intolerance: What Works",
+      "description": "Which cheeses are low in lactose, which to skip, and how to build a charcuterie board for a lactose-intolerant guest, with 450 ingredients checked.",
+      "answer": "Choose hard, aged cheese: cheddar, Parmesan, aged Gouda and Swiss are low in lactose. Skip ricotta, cream cheese and burrata. Most cured meat, fruit and olives have none.",
+      "intro": [
+        "Lactose is the sugar in milk. As cheese ages, most of it drains away or gets used up, so an old, hard cheese has far less than a soft, fresh one. The National Institutes of Health lists cheddar and Swiss among the lower-lactose foods.",
+        "**This isn't a milk allergy plan.** A milk allergy is a reaction to milk protein, and every dairy cheese has that. For a milk allergy, use the [dairy-free list](/dietary/vegan/#list) and read every label.",
+        "People differ. NIH says many people with lactose intolerance can have about 12 grams, the amount in a cup of milk, with few or no symptoms. Ask your guest what works for them."
+      ],
+      "swaps": [
+        {
+          "from": "cream-cheese",
+          "to": [
+            "hummus",
+            "vegan-cream-cheese"
+          ],
+          "note": "Same job on a cracker, no lactose."
+        },
+        {
+          "from": "burrata",
+          "to": [
+            "aged-provolone",
+            "parmigiano-reggiano"
+          ],
+          "note": "Loses the cream, keeps the Italian flavor."
+        },
+        {
+          "from": "fresh-chevre",
+          "to": [
+            "midnight-moon",
+            "garrotxa"
+          ],
+          "note": "Aged goat cheese instead of fresh."
+        },
+        {
+          "from": "ricotta",
+          "to": [
+            "almond-ricotta"
+          ],
+          "note": "Dairy-free, but it contains tree nuts."
+        },
+        {
+          "from": "brie",
+          "to": [
+            "aged-gouda",
+            "comte"
+          ],
+          "note": "Firm and rich. Some guests are fine with a little brie too."
+        },
+        {
+          "from": "french-onion-dip",
+          "to": [
+            "baba-ganoush",
+            "guacamole"
+          ],
+          "note": "Creamy without sour cream."
+        }
+      ],
+      "labels": [
+        "Look at the sugar line on plain cheese. Lactose is the only sugar in it, so 0 g means very little is left.",
+        "Watch for these words in dips, sausage and crackers: milk, lactose, whey, curds, dry milk solids, nonfat dry milk powder.",
+        "\"Lactose-free\" and \"dairy-free\" aren't the same. Lactose-free cheese is still made from milk.",
+        "Some salami and cooked sausage add lactose or milk powder. Whole cuts like prosciutto usually don't."
+      ],
+      "setup": [
+        {
+          "lead": "Lead with two aged cheeses.",
+          "text": "Aged cheddar and Parmigiano-Reggiano, aged Gouda or Manchego give you sharp and nutty."
+        },
+        {
+          "lead": "Keep one soft cheese for everyone else.",
+          "text": "Put it on its own side with a label, so nobody has to guess."
+        },
+        {
+          "lead": "Make a creamy dip without dairy.",
+          "text": "Hummus, baba ganoush or guacamole fills the gap."
+        },
+        {
+          "lead": "Label the cheeses.",
+          "text": "Write the name and age, such as \"cheddar, aged 12 months\". Your guest will know what suits them."
+        },
+        {
+          "lead": "Serve food with it.",
+          "text": "NIH notes that having small amounts with a meal may help."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Can you eat cheese if you're lactose intolerant?",
+          "a": "Many people can. Hard, aged cheeses such as cheddar, Swiss and Parmesan have little lactose. Start small, and ask your doctor if you aren't sure."
+        },
+        {
+          "q": "Which cheese has the least lactose?",
+          "a": "Long-aged hard cheese. Parmigiano-Reggiano, Pecorino Romano, aged cheddar and aged Gouda usually have only traces."
+        },
+        {
+          "q": "Which cheeses should a lactose-intolerant guest avoid?",
+          "a": "Fresh ones: ricotta, cream cheese, mascarpone, burrata and queso fresco. They keep more of the milk's sugar."
+        },
+        {
+          "q": "Is goat cheese lactose-free?",
+          "a": "No. Goat's milk has lactose too. Aged goat cheese is lower than fresh goat cheese."
+        },
+        {
+          "q": "Is lactose-free cheese safe for a milk allergy?",
+          "a": "No. It still contains milk protein. Someone with a milk allergy needs food with no milk at all."
+        }
+      ],
+      "sources": [
+        "niddk-lactose",
+        "goodrx-cheese",
+        "cabot-lactose",
+        "fda-label"
+      ],
+      "kit": ""
+    },
+    {
+      "slug": "kosher",
+      "key": "kosher",
+      "name": "Kosher",
+      "color": "#2f4f7a",
+      "keyword": "kosher charcuterie board",
+      "h1": "Kosher Charcuterie Board: A Dairy Board or a Meat Board, Never Both",
+      "title": "Kosher Charcuterie Board: What to Buy and How to Set It Up",
+      "description": "How to build a kosher charcuterie board: dairy or meat, what pareve means, which cheeses and salamis work, the symbols to look for and how to serve it.",
+      "answer": "Build a dairy board or a meat board, never one with both. Buy products with a kosher symbol, skip pork and shellfish, and fill in with pareve food like fruit and olives.",
+      "intro": [
+        "Kosher rules keep meat and dairy apart, so the classic salami-and-cheddar board doesn't work. Two smaller boards at different meals do.",
+        "**Dairy** means anything with milk. **Meat** means beef, lamb, chicken, turkey, duck. **Pareve** (say \"PAR-iv\") means neither: fruit, vegetables, olives, eggs, fish and most crackers. Pareve food goes on either board, though fish and meat aren't eaten together.",
+        "Families follow the rules in different ways. The best first step is to ask your guest which kosher symbols they trust and whether they'd like food served on new or disposable plates."
+      ],
+      "swaps": [
+        {
+          "from": "prosciutto-di-parma",
+          "to": [
+            "bresaola",
+            "duck-prosciutto"
+          ],
+          "note": "Certified beef or duck, for a meat board."
+        },
+        {
+          "from": "genoa-salami",
+          "to": [
+            "lebanon-bologna",
+            "beef-jerky"
+          ],
+          "note": "Or a kosher beef salami. Most brands sell one."
+        },
+        {
+          "from": "caviar",
+          "to": [
+            "salmon-roe"
+          ],
+          "note": "Sturgeon isn't kosher. Certified salmon roe is."
+        },
+        {
+          "from": "cocktail-shrimp",
+          "to": [
+            "smoked-salmon"
+          ],
+          "note": "Certified, for a dairy board."
+        },
+        {
+          "from": "cream-cheese",
+          "to": [
+            "hummus",
+            "baba-ganoush"
+          ],
+          "note": "Pareve and creamy, so it works beside meat."
+        },
+        {
+          "from": "whipped-feta",
+          "to": [
+            "guacamole",
+            "tapenade"
+          ],
+          "note": "Dairy-free dips for a meat board."
+        }
+      ],
+      "labels": [
+        "Look for a kosher symbol on every package. The OU is the most common in the US. Others include OK, Star-K, Kof-K and cRc.",
+        "Letters after the symbol matter. **D** means dairy. **Meat** means meat. No letter usually means pareve, but read the ingredients too.",
+        "Cheese always needs its own certification, even plain cheddar. The OU says it must be made under on-site supervision.",
+        "Wine, grape juice, balsamic vinegar and anything made with them need certification too.",
+        "A \"P\" beside the symbol means kosher for Passover. That's a separate, stricter standard. See our [Passover boards](/holidays/passover/)."
+      ],
+      "setup": [
+        {
+          "lead": "Choose dairy or meat.",
+          "text": "Match it to the meal. A dairy board suits brunch or a wine night. A meat board suits dinner."
+        },
+        {
+          "lead": "Dairy board:",
+          "text": "two or three certified cheeses, certified smoked salmon, fruit, nuts, honey and crackers with no meat ingredients."
+        },
+        {
+          "lead": "Meat board:",
+          "text": "certified beef salami, pastrami and smoked turkey, mustard, pickles, olives, hummus and pareve bread. No cheese, butter or creamy dips."
+        },
+        {
+          "lead": "Use the right surface.",
+          "text": "Serve on a new or disposable board with new knives. A wooden board that has held other food may not be acceptable."
+        },
+        {
+          "lead": "Leave food in its packaging until your guest arrives.",
+          "text": "Then they can check each symbol, or let you know it's fine."
+        }
+      ],
+      "boards_note": [
+        "Two holiday pages have kosher-style boards ready to copy: [Hanukkah](/holidays/hanukkah/), with a latke and lox board and a deli meat board, and [Passover](/holidays/passover/), with no bread or crackers.",
+        "\"Kosher-style\" means the right foods in the right pairings. It becomes kosher only when every product is certified and the plates and knives are kosher too."
+      ],
+      "faq": [
+        {
+          "q": "Can a charcuterie board be kosher?",
+          "a": "Yes, as a dairy board or a meat board. It can't have both, and it can't have pork or shellfish. Every packaged item needs a kosher symbol."
+        },
+        {
+          "q": "Is there kosher salami?",
+          "a": "Yes. Kosher salami is made from beef or turkey and is sold in most large grocery stores. Look for the symbol on the package."
+        },
+        {
+          "q": "Is Parmesan kosher?",
+          "a": "Only if it's certified. Traditional Parmigiano-Reggiano uses calf rennet and is made without rabbinic supervision, but certified versions exist."
+        },
+        {
+          "q": "Can you serve smoked salmon with cheese on a kosher board?",
+          "a": "Yes. Fish is pareve, so certified smoked salmon works on a dairy board. Keep it off a meat board, because fish and meat aren't eaten together."
+        },
+        {
+          "q": "Is fruit always kosher?",
+          "a": "Fresh, whole fruit is fine. Berries and leafy herbs need to be washed and checked for insects."
+        }
+      ],
+      "sources": [
+        "ou-primer",
+        "ou-cheese",
+        "ou-salmon",
+        "chabad-caviar"
+      ],
+      "kit": ""
     }
   ],
   "questions": [
@@ -984,16 +1280,671 @@
         "best Gorgonzola",
         "/blog/best-gorgonzola/"
       ]
+    },
+    {
+      "slug": "is-cheddar-lactose-free",
+      "diet": "lactose-intolerance",
+      "q": "Is cheddar cheese lactose-free?",
+      "title": "Is Cheddar Lactose-Free? What the Label Tells You",
+      "description": "Cheddar isn't fully lactose-free, but aged cheddar has very little. How to read the label, which cheddars are lowest and what to buy instead.",
+      "verdict": "Very low, not zero",
+      "answer": "Not completely, but it's close. Aged cheddar usually has less than 0.1 gram of lactose an ounce. A cup of milk has about 12 grams.",
+      "body": [
+        "Cheesemakers drain off whey, which carries most of the lactose. Bacteria use up much of the rest while the cheese ages. That's why a sharp or extra-sharp cheddar has less than a mild one.",
+        "Cabot, a large US maker, says its cheddars have less than 0.1 gram a serving. Brands differ, so use the sugar line on the label as a guide."
+      ],
+      "check": [
+        "0 g sugar on the nutrition label",
+        "\"sharp\", \"extra sharp\" or an age in months",
+        "shredded or spreadable cheddar: extra ingredients can add lactose"
+      ],
+      "swap": {
+        "text": "Other low-lactose choices are just as easy to find.",
+        "slugs": [
+          "aged-gouda",
+          "parmigiano-reggiano",
+          "swiss-cheese"
+        ]
+      },
+      "ingredients": [
+        "aged-cheddar",
+        "sharp-white-cheddar",
+        "smoked-cheddar",
+        "dubliner",
+        "colby-jack"
+      ],
+      "sources": [
+        "cabot-lactose",
+        "niddk-lactose"
+      ],
+      "guide": [
+        "best cheddar brands",
+        "/blog/best-cheddar-brands/"
+      ]
+    },
+    {
+      "slug": "is-brie-low-in-lactose",
+      "diet": "lactose-intolerance",
+      "q": "Is brie low in lactose?",
+      "title": "Is Brie Low in Lactose? And What to Serve Instead",
+      "description": "Brie has less lactose than fresh cheese but more doubt than aged cheddar. What we know, how to test it and which soft cheeses to skip.",
+      "verdict": "Lower than fresh cheese, but varies",
+      "answer": "Lower than cream cheese or ricotta, because it's ripened. Sources disagree on how low, so check the sugar line, serve a small piece and offer an aged cheese too.",
+      "body": [
+        "Brie ripens for several weeks, which gives its cultures time to use up lactose. Some guides call it almost lactose-free. Others put soft cheeses like brie on the \"higher\" list.",
+        "With that much disagreement, the label and your guest's own experience are better guides than any chart."
+      ],
+      "check": [
+        "0 g sugar per serving on the label",
+        "a wheel that's soft in the center, which means it has ripened longer",
+        "\"double cream\" or \"triple cream\" doesn't mean more lactose; it means more fat"
+      ],
+      "swap": {
+        "text": "For a safer pick, choose a cheese that's hard and aged.",
+        "slugs": [
+          "comte",
+          "aged-gouda",
+          "manchego"
+        ]
+      },
+      "ingredients": [
+        "brie",
+        "camembert",
+        "triple-creme",
+        "cream-cheese",
+        "ricotta"
+      ],
+      "sources": [
+        "goodrx-cheese",
+        "niddk-lactose"
+      ]
+    },
+    {
+      "slug": "does-salami-have-dairy",
+      "diet": "lactose-intolerance",
+      "q": "Does salami have dairy?",
+      "title": "Does Salami Have Dairy? Labels to Check",
+      "description": "Traditional salami has no dairy, but some brands add milk powder or lactose. Which words to look for, and the cured meats that are the safer pick.",
+      "verdict": "Usually not, but check",
+      "answer": "Traditional salami is meat, salt and spice, with no dairy. Some brands add lactose or nonfat dry milk to feed the culture or bind the meat, so read the ingredient list.",
+      "body": [
+        "Salami is fermented by bacteria that eat sugar. Most makers use dextrose. A few use lactose or milk powder instead.",
+        "For a milk allergy this matters a lot. For lactose intolerance, a few slices are a very small amount."
+      ],
+      "check": [
+        "lactose, nonfat dry milk, milk powder, whey or casein in the ingredients",
+        "\"starter culture\" isn't dairy by itself, but strict guests may want to ask the maker",
+        "deli slices: the same slicer cuts cheese"
+      ],
+      "swap": {
+        "text": "Whole cuts are only meat and salt.",
+        "slugs": [
+          "prosciutto-di-parma",
+          "bresaola",
+          "coppa"
+        ]
+      },
+      "ingredients": [
+        "genoa-salami",
+        "hard-salami",
+        "soppressata",
+        "pepperoni",
+        "mortadella"
+      ],
+      "sources": [
+        "fda-label",
+        "niddk-lactose"
+      ],
+      "keys": [
+        "dairy-free",
+        "low-lactose"
+      ],
+      "guide": [
+        "best salami brands",
+        "/blog/best-salami-brands/"
+      ]
+    },
+    {
+      "slug": "is-brie-gluten-free",
+      "diet": "gluten-free",
+      "q": "Is brie gluten-free?",
+      "title": "Is Brie Gluten-Free? Yes, With One Thing to Watch",
+      "description": "Plain brie is gluten-free. The risk is what it's served with: crackers, puff pastry and shared knives. How to keep it safe for a celiac guest.",
+      "verdict": "Yes, plain brie",
+      "answer": "Yes. Plain brie is milk, cultures, rennet and salt, with no gluten. Flavored or pastry-wrapped brie may not be, and a shared cheese knife can carry crumbs.",
+      "body": [
+        "The white rind is an edible mold grown on the cheese. It isn't bread mold and it isn't made of flour.",
+        "On a board, crumbs are the real problem. A knife that has touched a cracker puts gluten on the cheese."
+      ],
+      "check": [
+        "wheat in flavored or stuffed brie",
+        "puff pastry on baked brie, which is made with wheat",
+        "a separate knife and a separate plate for your guest"
+      ],
+      "swap": {
+        "text": "Serve it with something gluten-free.",
+        "slugs": [
+          "apples",
+          "pears",
+          "almond-flour-crackers"
+        ]
+      },
+      "ingredients": [
+        "brie",
+        "camembert",
+        "triple-creme",
+        "cambozola",
+        "boursin"
+      ],
+      "sources": [
+        "fda-gf"
+      ],
+      "guide": [
+        "best brie brands",
+        "/blog/best-brie-brands/"
+      ]
+    },
+    {
+      "slug": "is-chorizo-gluten-free",
+      "diet": "gluten-free",
+      "q": "Is chorizo gluten-free?",
+      "title": "Is Chorizo Gluten-Free? Spanish vs. Mexican",
+      "description": "Spanish cured chorizo is usually gluten-free. Some brands and some fresh Mexican chorizo add wheat. What to look for on the label.",
+      "verdict": "Usually, but check",
+      "answer": "Usually. Spanish chorizo is pork, paprika, garlic and salt. Some brands add wheat or breadcrumbs as filler, so read the label before serving a guest with celiac disease.",
+      "body": [
+        "Cured Spanish chorizo is the kind for a board. It's firm and ready to slice.",
+        "Fresh Mexican chorizo is a raw sausage that has to be cooked. Its spice mixes vary more, so check those labels with extra care."
+      ],
+      "check": [
+        "wheat, breadcrumbs, cereal or \"rusk\" in the ingredients",
+        "a gluten-free claim on the package",
+        "deli slicing on a shared machine"
+      ],
+      "swap": {
+        "text": "If you can't confirm it, use a whole cut.",
+        "slugs": [
+          "jamon-serrano",
+          "lomo",
+          "prosciutto-di-parma"
+        ]
+      },
+      "ingredients": [
+        "chorizo",
+        "salchichon",
+        "sobrasada",
+        "nduja",
+        "pepperoni"
+      ],
+      "sources": [
+        "nca-meat",
+        "fda-gf"
+      ]
+    },
+    {
+      "slug": "is-manchego-vegetarian",
+      "diet": "vegetarian",
+      "q": "Is Manchego vegetarian?",
+      "title": "Is Manchego Vegetarian? Rennet, Explained",
+      "description": "Most Manchego is made with animal rennet, so it isn't vegetarian. How to spot the exceptions and three sheep's milk swaps.",
+      "verdict": "Usually not",
+      "answer": "Usually not. Most Manchego is set with animal rennet, an enzyme from a lamb's or calf's stomach. A few makers use vegetable or microbial rennet and say so.",
+      "body": [
+        "Rennet turns milk into curd. Strict vegetarians avoid the animal kind, even though only a trace is used.",
+        "US labels often say just \"rennet\" or \"enzymes\". Neither word tells you the source, so look for \"vegetarian\", \"microbial\" or \"vegetable rennet\"."
+      ],
+      "check": [
+        "\"vegetarian\", \"microbial rennet\" or \"vegetable rennet\" on the label",
+        "the word \"rennet\" alone usually means animal",
+        "the maker's website, if the label only says \"enzymes\""
+      ],
+      "swap": {
+        "text": "Look for these with a vegetarian mark.",
+        "slugs": [
+          "aged-cheddar",
+          "fresh-chevre",
+          "feta"
+        ]
+      },
+      "ingredients": [
+        "manchego",
+        "idiazabal",
+        "roncal",
+        "pecorino-romano",
+        "mahon"
+      ],
+      "sources": [
+        "vegsoc-cheese"
+      ]
+    },
+    {
+      "slug": "is-parmesan-kosher",
+      "diet": "kosher",
+      "q": "Is Parmesan kosher?",
+      "title": "Is Parmesan Kosher? What to Look For",
+      "description": "Most Parmesan isn't kosher, because cheese needs rabbinic supervision and kosher rennet. How to find a certified one and what to use instead.",
+      "verdict": "Only if certified",
+      "answer": "Only when it has a kosher symbol. Kosher cheese has to be made under rabbinic supervision with kosher rennet, and most Parmigiano-Reggiano isn't.",
+      "body": [
+        "The OU says all cheese needs its own certification, even when every ingredient looks fine.",
+        "There's a second point for hard cheese. Many people who keep kosher wait after eating cheese aged six months or more before they eat meat. So serve it well before a meat dinner, or not at all."
+      ],
+      "check": [
+        "a kosher symbol on the package, usually with a D",
+        "\"kosher-style\" isn't a certification",
+        "the board: a certified cheese still stays off a meat board"
+      ],
+      "swap": {
+        "text": "Certified cheddar and mozzarella are easier to find.",
+        "slugs": [
+          "aged-cheddar",
+          "fresh-mozzarella",
+          "feta"
+        ]
+      },
+      "ingredients": [
+        "parmigiano-reggiano",
+        "grana-padano",
+        "pecorino-romano",
+        "aged-cheddar",
+        "gouda"
+      ],
+      "sources": [
+        "ou-cheese",
+        "ou-primer",
+        "parm-calf"
+      ]
+    },
+    {
+      "slug": "can-kosher-boards-have-meat-and-cheese",
+      "diet": "kosher",
+      "q": "Can a kosher board have meat and cheese?",
+      "title": "Can a Kosher Board Have Meat and Cheese?",
+      "description": "No. Kosher rules keep meat and dairy apart, down to the plates and knives. How to serve both at one party without mixing them.",
+      "verdict": "No, not together",
+      "answer": "No. Kosher rules keep meat and dairy apart at the same meal and on the same plates. Build a dairy board or a meat board, and fill in with pareve foods.",
+      "body": [
+        "The OU explains that the rule covers cooking, eating and even the utensils. The usual wait after meat before dairy is six hours, though customs differ.",
+        "Vegan cheese is a clever way around it. A certified pareve cheese can sit beside beef salami. Label it clearly so nobody worries."
+      ],
+      "check": [
+        "D or \"Dairy\" beside the symbol: keep it off a meat board",
+        "crackers made with butter or whey count as dairy",
+        "fish: fine with dairy, but not eaten with meat"
+      ],
+      "swap": {
+        "text": "Pareve foods work on both boards.",
+        "slugs": [
+          "hummus",
+          "castelvetrano-olives",
+          "grapes"
+        ]
+      },
+      "ingredients": [
+        "aged-cheddar",
+        "pastrami",
+        "smoked-salmon",
+        "hummus",
+        "grapes"
+      ],
+      "sources": [
+        "ou-primer"
+      ]
+    },
+    {
+      "slug": "does-hummus-contain-sesame",
+      "diet": "allergies",
+      "q": "Does hummus contain sesame?",
+      "title": "Does Hummus Contain Sesame? Yes, and What to Use",
+      "description": "Hummus is made with tahini, which is ground sesame, a major allergen. Other board foods with hidden sesame, and dips to serve instead.",
+      "verdict": "Yes",
+      "answer": "Yes. Hummus is made with tahini, which is ground sesame seed. Sesame is one of the nine major allergens, so leave hummus off a sesame-free board.",
+      "body": [
+        "Sesame joined the US allergen list on January 1, 2023. Packaged food made since then has to name it.",
+        "Baba ganoush, halva, za'atar and everything seasoning nearly always contain it too. So do many breads and crackers."
+      ],
+      "check": [
+        "\"sesame\" or \"tahini\" in the ingredients or the Contains line",
+        "breads and crackers you've bought before: some recipes changed",
+        "shared scoops at an olive or dip bar"
+      ],
+      "swap": {
+        "text": "Try a dip with no tahini.",
+        "slugs": [
+          "tzatziki",
+          "guacamole",
+          "romesco"
+        ]
+      },
+      "ingredients": [
+        "hummus",
+        "baba-ganoush",
+        "muhammara",
+        "tzatziki",
+        "guacamole"
+      ],
+      "sources": [
+        "fda-faster"
+      ],
+      "keys": [
+        "sesame-free"
+      ],
+      "guide": [
+        "best hummus",
+        "/blog/best-hummus/"
+      ]
+    },
+    {
+      "slug": "does-cheese-contain-egg",
+      "diet": "allergies",
+      "q": "Does cheese contain egg?",
+      "title": "Does Cheese Contain Egg? Why Some Labels Say So",
+      "description": "Most cheese has no egg, but Grana Padano and some other hard cheeses use lysozyme, a protein from egg white. What to buy for an egg allergy.",
+      "verdict": "Most doesn't, some does",
+      "answer": "Most cheese doesn't. Grana Padano and some other aged cheeses are made with lysozyme, a protein from egg white, and the label has to name it as egg.",
+      "body": [
+        "Lysozyme stops a fault that can make big wheels crack as they age. In one study, some egg-allergic children reacted to Grana Padano made with it.",
+        "Parmigiano-Reggiano is made without lysozyme, so it's the usual swap. A guest with an egg allergy should still check the label."
+      ],
+      "check": [
+        "\"lysozyme (egg)\" or \"Contains: milk, egg\"",
+        "grated Italian blends, which often include Grana Padano",
+        "cheese straws, gougères and dips, where the egg is in the recipe"
+      ],
+      "swap": {
+        "text": "These are made without lysozyme.",
+        "slugs": [
+          "parmigiano-reggiano",
+          "comte",
+          "aged-cheddar"
+        ]
+      },
+      "ingredients": [
+        "grana-padano",
+        "parmigiano-reggiano",
+        "provolone",
+        "asiago",
+        "pecorino-romano"
+      ],
+      "sources": [
+        "lysozyme",
+        "fda-label"
+      ],
+      "keys": [
+        "egg-free"
+      ],
+      "guide": [
+        "best Parmesan brands",
+        "/blog/best-parmesan-brands/"
+      ]
+    },
+    {
+      "slug": "does-tapenade-contain-fish",
+      "diet": "allergies",
+      "q": "Does tapenade contain fish?",
+      "title": "Does Tapenade Contain Fish? Check for Anchovies",
+      "description": "Classic tapenade includes anchovies. Which jars leave them out, where else anchovies hide on a board and what to serve instead.",
+      "verdict": "Often",
+      "answer": "Often. Classic tapenade is olives, capers and anchovies. Many jars leave the anchovies out, so check the label if a guest has a fish allergy or doesn't eat fish.",
+      "body": [
+        "Anchovies add a deep savory taste, and you may not notice them as fish.",
+        "They're also in Worcestershire sauce. That puts a trace of fish in some cheese balls, beer cheese, jerky and dips."
+      ],
+      "check": [
+        "anchovy or \"fish\" in the ingredients",
+        "Worcestershire sauce in dips and jerky",
+        "an olive bar, where scoops move between tubs"
+      ],
+      "swap": {
+        "text": "Plain olives give you the same salty bite.",
+        "slugs": [
+          "castelvetrano-olives",
+          "kalamata-olives",
+          "sun-dried-tomatoes"
+        ]
+      },
+      "ingredients": [
+        "tapenade",
+        "beer-cheese",
+        "cheese-ball",
+        "kimchi",
+        "beef-jerky"
+      ],
+      "sources": [
+        "tapenade",
+        "fda-label"
+      ],
+      "keys": [
+        "fish-free"
+      ],
+      "guide": [
+        "best olive tapenade",
+        "/blog/best-olive-tapenade/"
+      ]
+    },
+    {
+      "slug": "are-oysters-labeled-as-an-allergen",
+      "diet": "allergies",
+      "q": "Do labels warn about oysters and mussels?",
+      "title": "Do Food Labels Warn About Oysters and Mussels?",
+      "description": "US allergen rules cover shrimp, crab and lobster, but not oysters, mussels or octopus. What that means for tinned seafood on a board.",
+      "verdict": "Not as an allergen",
+      "answer": "Not as a major allergen. US rules cover crustaceans such as shrimp, crab and lobster. Oysters, mussels, squid and octopus are mollusks, so they don't need an allergen warning.",
+      "body": [
+        "They still have to appear in the ingredient list. They just won't be in the \"Contains\" line.",
+        "Many people who react to one kind of shellfish react to others. For a shellfish allergy, leave all of it off the board, and keep tinned seafood on another table."
+      ],
+      "check": [
+        "the full ingredient list, not only the \"Contains\" line",
+        "oyster sauce, squid ink and clam juice",
+        "the oil in tinned fish, which may be shared"
+      ],
+      "swap": {
+        "text": "Go without seafood for this guest.",
+        "slugs": [
+          "genoa-salami",
+          "smoked-gouda",
+          "marinated-artichokes"
+        ]
+      },
+      "ingredients": [
+        "cocktail-shrimp",
+        "crab-dip",
+        "smoked-oysters",
+        "smoked-mussels",
+        "tinned-octopus"
+      ],
+      "sources": [
+        "fare-labels",
+        "vt-allergens",
+        "ncdhhs-shellfish"
+      ],
+      "keys": [
+        "shellfish-free"
+      ],
+      "guide": [
+        "best tinned fish",
+        "/blog/best-tinned-fish/"
+      ]
     }
   ],
   "classify": {
     "title": "How We Classify Ingredients for Each Diet",
-    "description": "How Charcuterie Lab decides whether an ingredient is safe, needs a label check, or should be skipped, for each of five dietary needs.",
+    "description": "How Charcuterie Lab decides whether an ingredient is safe, needs a label check, or should be skipped, for each diet and allergy we cover.",
     "intro": "Every ingredient in our library gets one of three verdicts for each diet. They're a starting point for shopping, not a substitute for reading the label in your hand."
   },
   "mixed": {
     "title": "Charcuterie for Mixed Diets: One Board or Two?",
     "description": "How to plan one charcuterie spread for guests who are gluten-free, nut-free, vegetarian and vegan at the same time, including the conflicts to watch for.",
     "answer": "Plan for the strictest needs first. Allergies and celiac disease get their own plate, built first. Vegetarian and vegan items get labels."
+  },
+  "allergies": {
+    "h1": "Food Allergies and Charcuterie Boards: All 9 Major Allergens",
+    "title": "Allergy-Safe Charcuterie Board: All 9 Allergens",
+    "description": "Where egg, soy, sesame, fish, shellfish, milk, wheat, nuts and peanuts hide on a charcuterie board, what to use instead and how to set up a safe plate.",
+    "answer": "Ask each guest about every allergy, not just nuts. Then build a separate plate first, from sealed packages with short ingredient lists, and keep it at its own end of the table.",
+    "intro": [
+      "A typical board can hold all nine major allergens at once. Nut-free on its own isn't enough: hummus has sesame, tapenade often has anchovies, and many crackers have soy.",
+      "US law makes packaged food name nine allergens: milk, eggs, fish, crustacean shellfish, tree nuts, peanuts, wheat, soybeans and sesame. \"May contain\" lines are voluntary, so no warning doesn't mean no risk."
+    ],
+    "nine": [
+      {
+        "name": "Milk",
+        "href": "/dietary/vegan/#list",
+        "plain": "Cheese, butter, creamy dips",
+        "hides": "Some salami, milk powder in crackers, dark chocolate"
+      },
+      {
+        "name": "Wheat",
+        "href": "/dietary/gluten-free/",
+        "plain": "Crackers, bread",
+        "hides": "Soy sauce in jerky, thickeners in dips, some [cooked sausage](/dietary/questions/is-salami-gluten-free/)"
+      },
+      {
+        "name": "Tree nuts",
+        "href": "/dietary/nut-free/",
+        "plain": "Almonds, pecans, walnuts",
+        "hides": "Mortadella, pesto, romesco, vegan cheese"
+      },
+      {
+        "name": "Peanuts",
+        "href": "/dietary/nut-free/",
+        "plain": "Peanuts, trail mix",
+        "hides": "Chocolate and mixed nuts made on shared lines"
+      },
+      {
+        "name": "Egg",
+        "href": "#egg-free",
+        "plain": "Macarons, lemon curd, ranch",
+        "hides": "Grana Padano and some other cheeses (lysozyme), brushed-on glaze"
+      },
+      {
+        "name": "Soy",
+        "href": "#soy-free",
+        "plain": "Soy sauce, wasabi peas",
+        "hides": "Crackers, chocolate (soy lecithin), jerky"
+      },
+      {
+        "name": "Sesame",
+        "href": "#sesame-free",
+        "plain": "Hummus, sesame crackers",
+        "hides": "Everything seasoning, za'atar, baba ganoush, some breads"
+      },
+      {
+        "name": "Fish",
+        "href": "#fish-free",
+        "plain": "Smoked salmon, sardines",
+        "hides": "Tapenade, Worcestershire sauce, kimchi, imitation crab"
+      },
+      {
+        "name": "Shellfish",
+        "href": "#shellfish-free",
+        "plain": "Shrimp, crab dip",
+        "hides": "Chili crisp, prawn crackers, kimchi"
+      }
+    ],
+    "allergens": {
+      "egg-free": {
+        "title": "Egg",
+        "text": "Egg turns up in sweets, mayonnaise-based dips and enriched bread. The surprise is cheese: Grana Padano is often made with lysozyme, a protein from egg white, and the label has to say so. Parmigiano-Reggiano is made without it.",
+        "swap": [
+          "parmigiano-reggiano",
+          "water-crackers",
+          "hummus"
+        ]
+      },
+      "soy-free": {
+        "title": "Soy",
+        "text": "Soy lecithin and soybean oil are in many crackers and most chocolate. Jerky is often marinated in soy sauce. FDA rules exempt highly refined soybean oil from allergen labels, so check the ingredient list and ask your guest how strict they are.",
+        "swap": [
+          "prosciutto-di-parma",
+          "baguette",
+          "aged-cheddar"
+        ]
+      },
+      "sesame-free": {
+        "title": "Sesame",
+        "text": "Sesame became the ninth major allergen on January 1, 2023, so labels must now name it. Some bakeries added it to old recipes, so re-read breads and crackers you've bought before.",
+        "swap": [
+          "tzatziki",
+          "guacamole",
+          "water-crackers"
+        ]
+      },
+      "fish-free": {
+        "title": "Fish",
+        "text": "Anchovies are the hidden one. They're in many tapenades and in Worcestershire sauce, which flavors some cheese balls, beer cheese and jerky.",
+        "swap": [
+          "prosciutto-di-parma",
+          "castelvetrano-olives",
+          "roasted-red-peppers"
+        ]
+      },
+      "shellfish-free": {
+        "title": "Shellfish",
+        "text": "Labels must name shrimp, crab and lobster. They don't have to flag mussels, oysters, squid or octopus as an allergen, so read the whole ingredient list. Imitation crab is made from fish and can contain crab extract.",
+        "swap": [
+          "genoa-salami",
+          "smoked-gouda",
+          "marinated-artichokes"
+        ]
+      }
+    },
+    "setup": [
+      {
+        "lead": "Ask early.",
+        "text": "A line on the invitation works: \"Any food allergies?\" Then ask how serious, and whether shared kitchens are a problem."
+      },
+      {
+        "lead": "Buy sealed packages.",
+        "text": "Skip the deli counter, olive bar and bulk bins. Slicers and scoops are shared."
+      },
+      {
+        "lead": "Build the safe plate first.",
+        "text": "Wash hands, board and knife with soap and water. Wiping isn't enough."
+      },
+      {
+        "lead": "Give it its own place.",
+        "text": "Put it at one end of the table, or in another room, with its own knife and spoons."
+      },
+      {
+        "lead": "Label it and cover it.",
+        "text": "Write the guest's name on a card, and cover the plate until they arrive."
+      },
+      {
+        "lead": "Keep the packages.",
+        "text": "Your guest may want to read them."
+      },
+      {
+        "lead": "Know the plan.",
+        "text": "If your guest carries epinephrine, ask where it is. If someone has trouble breathing, use it and call 911."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What are the nine major food allergens?",
+        "a": "Milk, eggs, fish, crustacean shellfish, tree nuts, peanuts, wheat, soybeans and sesame. US labels on packaged food must name them."
+      },
+      {
+        "q": "Can I pick the nuts off a board to make it safe?",
+        "a": "No. Traces stay on the cheese, knife and board. Make a separate plate with clean tools."
+      },
+      {
+        "q": "What can I serve someone with several allergies?",
+        "a": "Fresh fruit and vegetables, plain olives and whole cured ham from a sealed pack are the simplest start. Check each label, and ask your guest to look too."
+      },
+      {
+        "q": "Is a \"may contain\" warning required?",
+        "a": "No. It's voluntary, so its absence proves nothing. For a severe allergy, contact the maker."
+      }
+    ],
+    "sources": [
+      "fda-faster",
+      "fda-label",
+      "fare-labels",
+      "vt-allergens",
+      "lysozyme",
+      "ncdhhs-shellfish"
+    ]
   }
 }

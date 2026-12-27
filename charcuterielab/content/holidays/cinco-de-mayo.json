@@ -1,0 +1,274 @@
+{
+ "status": "published",
+ "date": "2026-12-26",
+ "updated": "2026-12-26",
+ "book": "main",
+ "blog": [],
+ "idea_grid": true,
+ "slug": "cinco-de-mayo",
+ "name": "Cinco de Mayo",
+ "order": 9.8,
+ "dates": [
+  "2027-05-05",
+  "2028-05-05"
+ ],
+ "season": "Spring",
+ "h1": "Cinco de Mayo Charcuterie Board Ideas",
+ "seo_title": "Cinco de Mayo Charcuterie Board: 8 Mexican-Style Ideas",
+ "description": "8 Cinco de Mayo board ideas: Mexican cheeses with chorizo and mango, a taco board, a chili-lime fruit board and a chocolate board, plus how much to buy.",
+ "image": "/images/50-boards-38-tex-mex-fiesta.webp",
+ "hero_next": "/images/holidays/cinco-de-mayo.jpg",
+ "hero_alt": "Board with Mexican cheeses, chorizo, mango, guacamole and chips",
+ "answer": "Set out Mexican cheeses like Oaxaca, cotija and queso fresco with cured chorizo, mango, jicama, guacamole, salsa and tortilla chips. Finish with lime and chili salt. Choose cheese marked pasteurized.",
+ "tradition": {
+  "paras": [
+   "Cinco de Mayo marks the Mexican army's win over France at the **Battle of Puebla on May 5, 1862**. It isn't Mexico's Independence Day, which is September 16. In Mexico it's a fairly small holiday, felt most in Puebla. In the United States it has grown into a celebration of Mexican culture.",
+   "The best way to honor it is with real Mexican food. Puebla is known for **mole poblano**, a sauce of chiles, spices, nuts and a little chocolate, so you'll find chocolate and chile on these boards. Skip the costume props. Buy from a Mexican grocery or bakery if you have one nearby."
+  ],
+  "sources": [
+   [
+    "History.com: Cinco de Mayo",
+    "https://www.history.com/topics/holidays/cinco-de-mayo"
+   ],
+   [
+    "National Geographic: why it's celebrated more in the U.S.",
+    "https://www.nationalgeographic.com/history/article/100505-cinco-de-mayo-history"
+   ]
+  ]
+ },
+ "ideas": [
+  {
+   "title": "The Mexican Cheese Board",
+   "for": "Classic · 10 guests",
+   "text": "Oaxaca pulled into strings, crumbly cotija and mild queso fresco with sliced cured chorizo, mango, jicama, pickled jalapeños, guava paste and tostadas.",
+   "items": [
+    "oaxaca",
+    "cotija",
+    "queso-fresco",
+    "chorizo",
+    "mango",
+    "jicama",
+    "pickled-jalapenos",
+    "guava-paste",
+    "tostada-rounds"
+   ],
+   "guests": 10,
+   "image": "/images/holidays/cinco-de-mayo-mexican-cheese.jpg"
+  },
+  {
+   "title": "The Tex-Mex Board",
+   "for": "Party food · 8–14 guests",
+   "text": "Pepper jack, queso fresco, chorizo and beef jerky with guacamole, salsa and chips.",
+   "board": "tex-mex-charcuterie-board"
+  },
+  {
+   "title": "The Chili-Lime Fruit Board",
+   "for": "Snack · 12 guests",
+   "text": "Mango, pineapple, melon, cucumber and jicama cut into spears, with lime wedges and a bowl of chili-lime salt. It's the street fruit cup, made to share.",
+   "items": [
+    "mango",
+    "pineapple",
+    "melon",
+    "cucumbers",
+    "jicama",
+    "strawberries",
+    "chili-flakes"
+   ],
+   "guests": 12,
+   "image": "/images/holidays/cinco-de-mayo-chili-lime-fruit.jpg"
+  },
+  {
+   "title": "The Taco Night Board",
+   "for": "Dinner · 8 guests",
+   "text": "Warm tortillas in a towel, hot carnitas or grilled chicken, crumbled cotija, pickled red onions, radishes, guacamole, salsa and lime. Keep the hot meat in a covered dish on the side.",
+   "items": [
+    "cotija",
+    "queso-fresco",
+    "pickled-red-onions",
+    "radishes",
+    "guacamole",
+    "salsa",
+    "pickled-jalapenos",
+    "tortilla-chips"
+   ],
+   "guests": 8
+  },
+  {
+   "title": "The Plant-Based Fiesta Board",
+   "for": "Vegan · 6–8 guests",
+   "text": "Guacamole, black bean dip, cashew queso, street corn bites and tortilla chips.",
+   "board": "plant-based-mexican-fiesta-board"
+  },
+  {
+   "title": "The Chocolate and Chile Dessert Board",
+   "for": "Dessert · 10 guests",
+   "text": "Dark chocolate, cajeta for dipping, candied pecans, strawberries, churros from the bakery and a pinch of chili flakes. A small nod to the chocolate in mole.",
+   "items": [
+    "dark-chocolate",
+    "cajeta",
+    "candied-pecans",
+    "strawberries",
+    "mango",
+    "chili-flakes",
+    "shortbread"
+   ],
+   "guests": 10,
+   "image": "/images/holidays/cinco-de-mayo-chocolate-chile.jpg"
+  },
+  {
+   "title": "The Budget Chips and Dips Board",
+   "for": "Budget · 10 guests",
+   "text": "Tortilla chips, salsa, guacamole, a warm bowl of queso, pepper jack cubes and pickled jalapeños.",
+   "items": [
+    "tortilla-chips",
+    "salsa",
+    "guacamole",
+    "queso",
+    "pepper-jack",
+    "pickled-jalapenos"
+   ],
+   "guests": 10
+  },
+  {
+   "title": "The Kids' Quesadilla Board",
+   "for": "Kids · 8 kids",
+   "text": "Small cheese quesadilla wedges, mild salsa, guacamole, corn chips, strawberries, and mango.",
+   "items": [
+    "monterey-jack",
+    "salsa",
+    "guacamole",
+    "tortilla-chips",
+    "strawberries",
+    "mango"
+   ],
+   "guests": 8
+  }
+ ],
+ "boards": [
+  "tex-mex-charcuterie-board",
+  "plant-based-mexican-fiesta-board"
+ ],
+ "shapes": [
+  {
+   "name": "Green, White and Red Board",
+   "shape": "tricolor",
+   "steps": [
+    "Divide a long board into three equal bands.",
+    "Green: guacamole, cucumbers, lime and pickled jalapeños. White: Oaxaca, cotija and jicama.",
+    "Red: chorizo, salsa, strawberries and radishes. Put chips in a bowl on the side."
+   ]
+  },
+  {
+   "name": "Sunburst Board",
+   "shape": "sun",
+   "steps": [
+    "Set a bowl of guacamole or queso in the center of a round board.",
+    "Stand tortilla chips around it like rays.",
+    "Fill between the rays with mango, chorizo, cheese and peppers."
+   ]
+  }
+ ],
+ "plan": [
+  {
+   "when": "1 week before",
+   "what": "Buy chips, tostadas, guava paste, cajeta, dried chiles and drinks."
+  },
+  {
+   "when": "2 days before",
+   "what": "Buy cheese, chorizo, avocados, mangoes and limes. Leave firm avocados on the counter."
+  },
+  {
+   "when": "The morning of",
+   "what": "Cut mango, jicama and melon. Slice the chorizo. Cover and chill."
+  },
+  {
+   "when": "1 hour before",
+   "what": "Make the guacamole and take the cheese out."
+  },
+  {
+   "when": "At party time",
+   "what": "Warm the queso and tortillas, and set the chips out last."
+  }
+ ],
+ "builder": {
+  "items": [
+   "oaxaca",
+   "cotija",
+   "queso-fresco",
+   "chorizo",
+   "mango",
+   "jicama",
+   "guacamole",
+   "salsa",
+   "pickled-jalapenos",
+   "tortilla-chips"
+  ],
+  "guests": 10
+ },
+ "faq": [
+  {
+   "q": "What goes on a Cinco de Mayo charcuterie board?",
+   "a": "Mexican cheeses such as Oaxaca, cotija and queso fresco, cured chorizo, mango, jicama, guacamole, salsa, pickled jalapeños, lime and tortilla chips."
+  },
+  {
+   "q": "What meat goes on a Mexican board?",
+   "a": "Cured, ready-to-eat chorizo, carne seca or beef jerky. Fresh Mexican chorizo is raw and has to be cooked first."
+  },
+  {
+   "q": "Is Cinco de Mayo Mexican Independence Day?",
+   "a": "No. It marks the Battle of Puebla on May 5, 1862. Mexico's Independence Day is September 16."
+  },
+  {
+   "q": "Is queso fresco safe?",
+   "a": "Buy one marked pasteurized and keep it cold. Soft fresh cheeses have been linked to listeria outbreaks, so guests who are pregnant, older or have a weak immune system should skip it cold."
+  },
+  {
+   "q": "How do I keep guacamole green?",
+   "a": "Press plastic wrap or a thin layer of water right onto the surface and chill it. Make it within an hour or two of serving."
+  },
+  {
+   "q": "How much should I buy for a Cinco de Mayo party?",
+   "a": "As an appetizer before a meal, plan about 2 oz of cheese and 2 oz of meat per guest, plus 6 to 8 crackers. If the board is the party food, plan 3 oz of each and 10 to 12 crackers; if it's dinner, 4 oz of each. From 20 guests, add 10%. Plan about 1/4 cup each of guacamole and salsa per guest, and 1 to 2 oz of chips."
+  },
+  {
+   "q": "What drinks go with it?",
+   "a": "A light Mexican lager, a margarita, or agua fresca for everyone."
+  }
+ ],
+ "mistakes": [
+  {
+   "lead": "Using raw Mexican chorizo.",
+   "text": "It looks like the cured kind but isn't ready to eat. Buy cured Spanish-style chorizo, or cook it."
+  },
+  {
+   "lead": "Leaving dips out all afternoon.",
+   "text": "Two hours, or one hour above 90°F. Put out small bowls and refill."
+  },
+  {
+   "lead": "Decorating with stereotypes.",
+   "text": "Good food, bright flowers and music do the job."
+  },
+  {
+   "lead": "Only soft food.",
+   "text": "Jicama, radishes and tostadas bring the crunch."
+  }
+ ],
+ "make_ahead": {
+  "ahead": [
+   "1 week: chips, tostadas, guava paste, cajeta and drinks",
+   "The morning of: cut fruit and jicama, slice chorizo"
+  ],
+  "last": [
+   "Guacamole within an hour or two of serving",
+   "Warm the queso and tortillas",
+   "Chips on last"
+  ]
+ },
+ "read": [
+  "best-salsa",
+  "best-guacamole",
+  "best-tortilla-chips",
+  "best-queso",
+  "salami-vs-chorizo"
+ ]
+}

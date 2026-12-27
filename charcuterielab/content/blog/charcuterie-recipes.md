@@ -1,10 +1,11 @@
 ---
 title: "Charcuterie Recipes: Homemade Jams, Dips, Pickles and Bites for Your Board"
-seo_title: "Charcuterie Board Recipes: 24 Homemade Additions"
+seo_title: "Charcuterie Board Recipes: 38 Homemade Additions"
 date: "2026-12-07"
+updated: "2026-12-26"
 image: "/images/homemade-crackers-for-charcuterie.jpg"
 excerpt: "Every Charcuterie Lab recipe in one place, sorted by the job it does on a board: sweet jams, creamy dips, sharp pickles and mustard, crunchy crackers and nuts, warm cheese, homemade rillettes and gravlax, shaped meats and a drink. With a make-ahead timeline and a homemade board plan for 8."
-description: "24 homemade charcuterie board recipes by job: jams, dips, pickles, mustard, crackers, rillettes, gravlax, warm cheese and drinks, plus a make-ahead plan."
+description: "38 homemade charcuterie board recipes by job: jams, dips, pickles, mustard, crackers, rillettes, gravlax, warm cheese and drinks, plus a make-ahead plan."
 slug: "charcuterie-recipes"
 tags: "["charcuterie recipes", "charcuterie board recipes", "homemade charcuterie board", "charcuterie board ideas", "make ahead appetizers", "what to put on a charcuterie board"]"
 faq: "[{"question": "What homemade things can you put on a charcuterie board?", "answer": "Something sweet (fig jam or bacon jam), something creamy (whipped feta, whipped ricotta or a cheese ball), something sharp (pickled red onions or marinated olives), something crunchy (crostini, homemade crackers or candied pecans) and something warm (baked brie or cranberry brie bites). Buy the cured meat and most of the cheese."}, {"question": "What can you make ahead for a charcuterie board?", "answer": "Fig jam (up to 3 weeks in the fridge), bacon jam and pickled red onions (up to 2 weeks), candied pecans (2 weeks airtight), homemade crackers (about a week), crostini and a cheese ball (3 days), and whipped feta or ricotta bases (2 days). Bake brie and build the board on the day."}, {"question": "What is the easiest homemade addition to a charcuterie board?", "answer": "Whipped ricotta (5 minutes) or whipped feta (10 minutes). Quick pickled red onions take 10 minutes of work and are ready in 30."}, {"question": "Should you make or buy the meat for a charcuterie board?", "answer": "Buy the salami and prosciutto: dry-cured meats take weeks to months and a controlled curing setup. If you want something homemade, pork rillettes (slow-cooked) and gravlax (cured in the fridge for 2 to 3 days) need no special gear."}, {"question": "How many homemade items should a charcuterie board have?", "answer": "Two or three is plenty for most boards: one spread, one dip or warm cheese, and one pickle or crunchy item. The rest can be good store-bought meat, cheese and crackers."}]"
@@ -27,6 +28,8 @@ Sweet against salty is the oldest trick on a board. A spoonful of jam next to bl
 | [Quince paste (membrillo)](/blog/quince-paste-recipe/) | 2 hours + setting | Manchego, jamón, blue cheese |
 | [Hot pepper jelly](/blog/pepper-jelly-recipe/) | 50 min | Cream cheese, sharp cheddar, salami |
 | [Hot honey and spiced honey](/blog/infused-honey-recipe/) | 20 min | Aged cheddar, goat cheese, soppressata |
+| [Onion jam](/blog/onion-jam-recipe/) | 1 hour | Gruyère, blue cheese, pâté |
+| [Orange cranberry sauce](/blog/cranberry-sauce-recipe/) | 15 min + chilling | Brie, goat cheese, smoked turkey |
 
 Buying instead? See [the best fig jam](/blog/best-fig-jam/), [the best bacon jam](/blog/best-bacon-jam/), [the best quince paste](/blog/best-quince-paste/), [the best pepper jelly](/blog/best-pepper-jelly/) and [the best honey for cheese](/blog/best-honey-for-cheese/).
 
@@ -40,6 +43,11 @@ A soft, mild dip calms salty and spicy meats and gives guests something to scoop
 | [Whipped ricotta with hot honey](/blog/whipped-ricotta-recipe/) | 5 min | Prosciutto, spicy salami, crostini |
 | [Classic cheese ball](/blog/cheese-ball-recipe/) | 20 min + chilling | Crackers, pretzels, summer sausage |
 | [Butter board](/blog/butter-board/) | 15 min | Crusty bread, radishes, cured ham |
+| [Smooth hummus](/blog/hummus-recipe/) | 10 min | Pita chips, vegetables, olives |
+| [Romesco](/blog/romesco-recipe/) | 10 min | Manchego, chorizo, shrimp |
+| [Pimento cheese](/blog/pimento-cheese-recipe/) | 10 min + chilling | Butter crackers, celery, country ham |
+| [Kentucky beer cheese](/blog/beer-cheese-recipe/) | 10 min + 2 hours | Pretzels, celery, summer sausage |
+| [Marinated feta](/blog/marinated-cheese-recipe/) | 10 min + 4 hours | Olives, tomatoes, crusty bread |
 
 More ideas: [charcuterie board dips](/blog/charcuterie-board-dips/).
 
@@ -53,6 +61,8 @@ Acid cuts through fat. Every rich board (pâté, rillettes, triple-crème, fatty
 | [Marinated olives](/blog/marinated-olives-recipe/) | 10 min + 1 hour | Manchego, feta, chorizo |
 | [Olive tapenade](/blog/olive-tapenade-recipe/) | 10 min | Goat cheese crostini, salami |
 | [Whole-grain beer mustard](/blog/beer-mustard-recipe/) | 10 min + 1 to 2 days | Summer sausage, ham, pretzels |
+| [Honey mustard](/blog/honey-mustard-recipe/) | 5 min | Ham, pretzels, cheddar |
+| [Quick dill pickles](/blog/quick-pickles-recipe/) | 15 min + 1 day | Salami, rillettes, brie |
 
 Buying instead? See [the best pickles for charcuterie](/blog/best-pickles-for-charcuterie/), [the best olives](/blog/best-olives-for-charcuterie/), [the best tapenade](/blog/best-olive-tapenade/) and [the best mustard](/blog/best-mustard-for-charcuterie/).
 
@@ -65,6 +75,10 @@ The base for every bite, and the easiest place to save money on a big board.
 | [Crostini](/blog/crostini-recipe/) | 25 min | Dips, soft cheese, bacon jam |
 | [Homemade crackers (3 kinds)](/blog/homemade-crackers-for-charcuterie/) | 30 min+ | Everything; fruit-and-nut crisps with blue cheese |
 | [Candied pecans](/blog/candied-pecans-recipe/) | 25 min | Blue cheese, brie, aged cheddar |
+| [Spiced almonds](/blog/spiced-almonds-recipe/) | 30 min | Manchego, chorizo, quince paste |
+| [Parmesan crisps](/blog/parmesan-crisps-recipe/) | 10 min | Prosciutto, whipped ricotta |
+| [Cheese straws](/blog/cheese-straws-recipe/) | 35 min + chilling | Pepper jelly, country ham |
+| [No-knead focaccia](/blog/focaccia-recipe/) | 3 1/2 hours, 10 min of work | Mortadella, burrata, tapenade |
 
 ## Warm cheese
 
@@ -74,6 +88,7 @@ One warm thing makes a board feel like a party, especially in winter.
 |---|---|---|
 | [Baked brie (plain or in puff pastry)](/blog/baked-brie-recipe/) | 25 min | Fig jam, crostini, apples |
 | [Cranberry brie bites](/blog/cranberry-brie-bites-recipe/) | 35 min | A holiday board, prosciutto |
+| [Stuffed dates (cold, or hot with bacon)](/blog/stuffed-dates-recipe/) | 15 min | Manchego, Marcona almonds |
 
 ## Make your own charcuterie
 
@@ -116,6 +131,11 @@ The best thing about these recipes is that most of the work happens before the p
 | Up to 3 weeks | [Fig jam](/blog/fig-jam-recipe/), [pepper jelly](/blog/pepper-jelly-recipe/) | Fridge (canned jelly: pantry) |
 | Up to 2 weeks | [Bacon jam](/blog/bacon-jam-recipe/), [pickled red onions](/blog/pickled-red-onions-recipe/) | Fridge |
 | Up to 2 weeks | [Candied pecans](/blog/candied-pecans-recipe/) | Airtight, room temperature |
+| Up to 2 weeks | [Spiced almonds](/blog/spiced-almonds-recipe/) | Airtight, room temperature |
+| Up to 2 weeks | [Quick dill pickles](/blog/quick-pickles-recipe/), [honey mustard](/blog/honey-mustard-recipe/) without mayo | Fridge |
+| About 1 week | [Cranberry sauce](/blog/cranberry-sauce-recipe/), [onion jam](/blog/onion-jam-recipe/) | Fridge |
+| About 1 week | [Cheese straws](/blog/cheese-straws-recipe/) | Airtight tin |
+| 3 days | [Pimento cheese](/blog/pimento-cheese-recipe/), [beer cheese](/blog/beer-cheese-recipe/), [hummus](/blog/hummus-recipe/), [romesco](/blog/romesco-recipe/), [marinated feta](/blog/marinated-cheese-recipe/) | Fridge |
 | About 1 week | [Homemade crackers](/blog/homemade-crackers-for-charcuterie/) | Airtight, room temperature |
 | 3 days (start it) | [Gravlax](/blog/gravlax-recipe/), which cures 2 to 3 days and then keeps 5 to 7 | Fridge |
 | 3 days | [Crostini](/blog/crostini-recipe/); [cheese ball](/blog/cheese-ball-recipe/) (shaped, coat it on the day) | Airtight bag; fridge |

@@ -83,6 +83,8 @@ ingredients — that's a salad dressing, not a board condiment.
 
 **Skip:** squeeze-bottle honey mustard dipping sauce.
 
+**Make your own:** our [honey mustard recipe](/blog/honey-mustard-recipe/) has the steps, versions and how long it keeps.
+
 ## Quick FAQ
 
 **How do I make honey mustard?**

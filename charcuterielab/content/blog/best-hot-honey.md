@@ -80,6 +80,7 @@ Hot honey on salami, pepperoni, aged cheddar or fresh mozzarella is one of the e
 **More:** [Hot honey: pairings and serving tips](/ingredients/hot-honey/) · [All buying guides](/blog/best-charcuterie-brands/)
 
 :::html
+<p><strong>Rather make it?</strong> Our <a href="/blog/infused-honey-recipe/">hot honey recipe</a> has the steps and how long it keeps.</p>
 <h2 id="faq">Hot honey questions</h2>
 :::
 

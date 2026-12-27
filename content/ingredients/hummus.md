@@ -87,6 +87,8 @@ starch.
 
 **Ranked picks:** our top-rated store-bought hummus is **Cedar's Classic Original Hummus** (4.6 out of 5), and Tribe won the biggest recent taste test. See [the full ranking of the best hummus](/blog/best-hummus/).
 
+**Make your own:** our [hummus recipe](/blog/hummus-recipe/) has the steps, versions and how long it keeps.
+
 ## Quick FAQ
 
 **How do I make hummus look good on a board?**

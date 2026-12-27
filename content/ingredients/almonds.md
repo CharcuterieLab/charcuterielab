@@ -86,6 +86,8 @@ Both are fine. Check the salt level — some brands are very heavy.
 **Skip:** raw almonds for board use, and anything flavored with sweet coatings
 unless it's going in the dessert corner.
 
+**Make your own:** our [spiced almonds recipe](/blog/spiced-almonds-recipe/) has the steps, versions and how long it keeps.
+
 ## Quick FAQ
 
 **Raw or roasted almonds for a charcuterie board?**

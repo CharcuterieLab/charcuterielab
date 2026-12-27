@@ -92,6 +92,8 @@ Cheese crisps work as crackers on a keto or gluten-free board.
 <p class="sk-note">Build the rest of it with our <a href="/blog/keto-charcuterie-board/">keto charcuterie board</a> and <a href="/blog/best-gluten-free-crackers/">best gluten-free crackers</a>.</p>
 :::
 
+**Rather make it?** Our [Parmesan crisps recipe](/blog/parmesan-crisps-recipe/) has the steps and how long it keeps.
+
 ## Cheese crisp questions
 
 **Are cheese crisps keto?**

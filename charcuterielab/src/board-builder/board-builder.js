@@ -25,7 +25,7 @@ const RECS_PAGE = 6;
 let B = null;
 let B_data = null;
 let state = fresh();
-const ui = { recsOpen: false, recs: [], recsShown: RECS_PAGE, recsStale: false, pickerCat: null, pickerOrder: [], haveOpen: false, haveQ: "", prep: null, prepLoading: false };
+const ui = { recsOpen: false, recs: [], recsShown: RECS_PAGE, recsStale: false, pickerCat: null, pickerOrder: [], haveOpen: false, haveQ: "", moreDiets: false, prep: null, prepLoading: false };
 
 function fresh() {
   return { v: 2, picks: [], have: [], diets: [], guests: 8, mode: "app", view: "build" };
@@ -504,10 +504,10 @@ function addSection() {
     }).join("")}</div>
     <div class="bb-diet">
       <span class="bb-label" id="bb-diet-label">Dietary needs</span>
-      <div class="bb-quick" role="group" aria-labelledby="bb-diet-label">${DIETS.map((d) => {
+      <div class="bb-quick" role="group" aria-labelledby="bb-diet-label">${DIETS.filter((d) => !d.more || ui.moreDiets || state.diets.indexOf(d.key) !== -1).map((d) => {
         const on = state.diets.indexOf(d.key) !== -1;
         return `<button type="button" class="bb-chip${on ? " is-on" : ""}" data-diet="${d.key}" aria-pressed="${on}">${h(d.label)}</button>`;
-      }).join("")}</div>
+      }).join("")}${ui.moreDiets ? "" : `<button type="button" class="bb-link" data-more-diets>More allergies</button>`}</div>
     </div>
   </section>`;
 }
@@ -1380,6 +1380,11 @@ function onClick(e) {
     t.classList.toggle("is-on", on);
     t.setAttribute("aria-pressed", String(on));
     filterRows();
+  } else if (d.moreDiets !== undefined) {
+    ui.moreDiets = true;
+    const y = window.pageYOffset;
+    render();
+    window.scrollTo(0, y);
   } else if (d.diet) {
     const at = state.diets.indexOf(d.diet);
     if (at === -1) state.diets.push(d.diet);
