@@ -6,8 +6,9 @@
 // because one good-looking shelf in the middle of the page does more than
 // several small ones at the edges.
 //
-// The book that fits the page comes first, outlined, with a tag. Each cover
-// links to that book's own page; on phones the row scrolls sideways.
+// Row 1 is the best seller on its own (28 Dec 2026). Row 2 is the other books:
+// the one that fits the page comes first, outlined, with a tag; on phones the
+// row scrolls sideways.
 // Book sales pages (shop, /ebook/, /books/*, /around-the-world/) and pages
 // with nothing to read are left alone. Gift guides keep their numbered book
 // picks, because those are items in the list.
@@ -78,28 +79,52 @@ export function matchBook(text) {
 
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 
-// opts: eyebrow, head, sub, tag (label on the first cover), extra (HTML under
-// the intro, such as the single-board plan line), gift (show paperback prices).
+// Row 1 (28 Dec 2026): one book on its own, the best seller. Row 2: the rest.
+// To feature another book, change the key and the badge.
+const FEATURED = { key: "impossible", badge: "Our number 1 selling book of 2026", sub: "25 showstopper boards and the one trick behind each, from a Thanksgiving turkey to a dragon's hoard." };
+
+const bookLink = (b) => ({
+  href: esc(b.amazon ? tagAmazonUrl(b.amazon, "&amp;") : b.href),
+  ext: b.amazon || b.external ? ' target="_blank" rel="noopener sponsored nofollow"' : ""
+});
+
+// opts: eyebrow, head, sub, tag (label on the page's matched book), extra (HTML
+// under the row 2 heading, such as the single-board plan line), gift.
+// The page's own intro (opts.head, opts.sub) goes with the book it is about:
+// in row 1 when that's the featured book, otherwise above row 2.
 export function shelfHtml(first, campaign, thumb = (x) => x, opts = {}) {
+  const star = BY[FEATURED.key];
   const lead = BY[first] || BY.main;
-  const order = [lead, ...SHELF.filter((b) => b !== lead)];
-  const tag = opts.tag === undefined ? (first !== "main" ? "Fits this page" : "") : opts.tag;
+  const own = lead === star;
+  const order = [...(own ? [] : [lead]), ...SHELF.filter((b) => b !== lead && b !== star)];
+  const tag = own ? "" : opts.tag === undefined ? (first !== "main" ? "Fits this page" : "") : opts.tag;
   const items = order.map((b, i) => {
-    const href = b.amazon ? tagAmazonUrl(b.amazon, "&amp;") : b.href;
-    const ext = b.amazon || b.external ? ' target="_blank" rel="noopener sponsored nofollow"' : "";
+    const { href, ext } = bookLink(b);
     const fit = i === 0 && tag ? `<span class="bs-fit">${esc(tag)}</span>` : "";
     const price = b.amazon ? "Paperback on Amazon" : "Ebook, paperback soon";
-    return `<li${i === 0 ? ' class="bs-first"' : ""}><a href="${esc(href)}"${ext} data-book="${b.key}">
+    return `<li${fit ? ' class="bs-first"' : ""}><a href="${href}"${ext} data-book="${b.key}">
         <span class="bs-cover">${fit}<img src="${esc(thumb(b.cover))}" alt="${esc(b.name)} cover" width="150" height="196" loading="lazy" decoding="async"></span>
         <span class="bs-name">${esc(b.name)}</span>
         <span class="bs-line">${esc(b.line)}</span>
         <span class="bs-price">${esc(price)}</span>
       </a></li>`;
   }).join("\n      ");
+  const s = bookLink(star);
+  const starSub = own && opts.head ? `${opts.head}. ${(opts.sub || "").replace(`${star.full} has`, "It has")}` : FEATURED.sub;
+  const head = !own && opts.head ? opts.head : "More Charcuterie Lab books";
+  const sub = !own && opts.head && opts.sub ? `\n    <p class="bs-sub">${esc(opts.sub)}</p>` : "";
   return `<aside class="book-shelf" aria-label="Charcuterie Lab books" data-campaign="${esc(campaign)}">
     <p class="bs-eyebrow">${esc(opts.eyebrow || "The Charcuterie Lab books")}</p>
-    <p class="bs-title">${esc(opts.head || lead.head)}</p>
-    <p class="bs-sub">${esc(opts.sub || lead.sub)}${opts.gift ? "" : " Full-color paperback on Amazon."}</p>
+    <a class="bs-star" href="${s.href}"${s.ext} data-book="${star.key}">
+      <span class="bs-star-cover"><img src="${esc(thumb(star.cover))}" alt="${esc(star.name)} cover" width="150" height="196" loading="lazy" decoding="async"></span>
+      <span class="bs-star-text">
+        <span class="bs-badge">${esc(FEATURED.badge)}</span>
+        <span class="bs-star-name">${esc(star.full)}</span>
+        <span class="bs-star-sub">${esc(starSub.trim())}</span>
+        <span class="bs-star-btn">Paperback on Amazon</span>
+      </span>
+    </a>
+    <p class="bs-title">${esc(head)}</p>${sub}
     ${opts.extra || ""}
     <ul class="bs-row">
       ${items}
