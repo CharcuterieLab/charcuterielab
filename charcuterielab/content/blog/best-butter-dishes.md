@@ -49,6 +49,7 @@ There are two kinds. A **dish** has a lid and works on the counter or in the fri
 <dl class="sk-facts"><div><dt>Material</dt><dd>Glazed stoneware</dd></div><div><dt>Style</dt><dd>Covered dish</dd></div><div><dt>Best for</dt><dd>Gifts and dinner tables</dd></div></dl>
 <p class="sk-why"><strong>Why it's here:</strong> Heavy stoneware in Le Creuset&#x27;s usual colors. It&#x27;s the one to leave out when guests come.</p>
 <p class="sk-mind"><strong>Watch out:</strong> You pay for the name. We&#x27;re including it for looks, not because it won a test.</p>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B0B6QCW35J" target="_blank" rel="noopener">Check price on Amazon</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p>Style and material from the maker. We found no test win for it.</p></details>
 </article>
 <article class="sk-card" id="pick-4">
@@ -56,6 +57,7 @@ There are two kinds. A **dish** has a lid and works on the counter or in the fri
 <dl class="sk-facts"><div><dt>Holds</dt><dd>1 standard stick</dd></div><div><dt>Handy</dt><dd>Stoppers hold the stick while you cut</dd></div><div><dt>Care</dt><dd>Dishwasher safe</dd></div></dl>
 <p class="sk-why"><strong>Why it's here:</strong> A plain covered dish for one stick, for the counter or the fridge. Side stoppers keep the butter from sliding when you slice it.</p>
 <p class="sk-mind"><strong>Watch out:</strong> It&#x27;s made for long American sticks. A wide European block won&#x27;t fit.</p>
+<div class="sk-actions"><a class="button primary sk-buy" href="https://www.amazon.com/dp/B00L9X6M6I" target="_blank" rel="noopener">Check price on Amazon</a></div>
 <details class="sk-more"><summary>Why we picked it (sources)</summary><p>Features from its product listing. TechGearLab included it in its <a href="https://www.techgearlab.com/topics/kitchen/best-butter-dish" target="_blank" rel="noopener">butter dish test</a>.</p></details>
 </article>
 </div>
