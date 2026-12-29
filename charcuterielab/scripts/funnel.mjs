@@ -10,6 +10,7 @@
 // Board facts come from content/boards/*.json (all 50 book-1 boards are there,
 // drafts included), so numbers, names and photos can never drift from the book.
 import { readdir, readFile } from "node:fs/promises";
+import { SELL_PLANS } from "./board-plan.mjs";
 import { join } from "node:path";
 
 export const SAMPLE_PDF = "/downloads/charcuterie-lab-free-board-01.pdf";
@@ -67,7 +68,8 @@ export async function loadBookBoards(root) {
   // Live $3 single-board plans on Gumroad (written by gumroad-automation/sync_site_products.py).
   let singles = {};
   try {
-    singles = JSON.parse(await readFile(join(root, "src", "data", "board-products.json"), "utf8"));
+    // Board plans are free on their pages during the test, so no $3 singles in the shop.
+    if (SELL_PLANS) singles = JSON.parse(await readFile(join(root, "src", "data", "board-products.json"), "utf8"));
   } catch {}
   const map = new Map();
   for (const b of all) {
@@ -504,7 +506,7 @@ ${h.breadcrumbSchema([["Home", "/"], ["Shop", "/shop/"], ["Printables", "/shop/p
         ? { k: "Hosting the holidays", items: [pItem("fall-thanksgiving-pack"), pItem("holiday-hosting-pack"), pItem("grazing-table-planner")] }
         : { k: "Hosting a party", items: [pItem("big-crowd-pack"), pItem("grazing-table-planner"), pItem("classic-entertaining-board-blueprint")] },
       { k: "A gift", items: [bItem(main, `Paperback ${main && main.paperbackPrice ? main.paperbackPrice : ""} · ebook ${main ? main.price : ""}`), bItem(eb.find((b) => /Impossible/.test(b.title)), "Shaped showpiece boards"), item("/gifts/", "/images/50-boards-06-holiday-entertaining.webp", "The Gift Guide", "Gifts under $25 and up")] },
-      { k: "One board tonight", items: [pItem("classic-entertaining-board-blueprint"), pItem("spend-smart-board-plan"), item("/boards/", "/images/50-boards-01-classic-american-starter.webp", "Pick any board in the library", "151 boards · $3 plans")] },
+      { k: "One board tonight", items: [pItem("classic-entertaining-board-blueprint"), pItem("spend-smart-board-plan"), item("/boards/", "/images/50-boards-01-classic-american-starter.webp", "Pick any board in the library", "Full plans, free")] },
       { k: "A cheese lover", items: [pItem("cheese-lovers-pack"), pItem("cheese-board-field-guide"), pItem("soft-cheese-field-guide")] }
     ];
     const cheapest = paid.map((p) => p.priceShort || p.price).sort((x, y) => parseFloat(x.replace(/[^0-9.]/g, "")) - parseFloat(y.replace(/[^0-9.]/g, "")))[0] || "$3";
@@ -512,7 +514,7 @@ ${h.breadcrumbSchema([["Home", "/"], ["Shop", "/shop/"], ["Printables", "/shop/p
       title: "Shop Charcuterie Printables, Shopping Lists & Ebooks",
       canonical: "/shop/",
       image: main ? main.cover : products[0].image,
-      description: `Charcuterie books and printable board plans: 50 Boards Built by Science in paperback and ebook, holiday packs, cheese and pairing guides, and $3 single board plans. Instant PDFs from ${cheapest}.`,
+      description: `Charcuterie books and printable board plans: 50 Boards Built by Science in paperback and ebook, holiday packs, and cheese and pairing guides. Instant PDFs from ${cheapest}.`,
       head: `  <script type="application/ld+json">${h.jsonForScript({ "@context": "https://schema.org", "@type": "ItemList", name: "Charcuterie Lab shop", itemListElement: [...eb.map((b) => ({ url: h.absoluteUrl(b.page), name: b.title })), ...bundles.concat(favs).map((p) => ({ url: h.absoluteUrl(`/printables/${p.slug}/`), name: p.title }))].map((x, i) => ({ "@type": "ListItem", position: i + 1, ...x })) })}</script>
   ${faqSchema}
 ${h.breadcrumbSchema([["Home", "/"], ["Shop", "/shop/"]])}`,
@@ -615,7 +617,7 @@ ${h.breadcrumbSchema([["Home", "/"], ["Shop", "/shop/"]])}`,
       title: "All Charcuterie Printables: Plans, Guides & Lists",
       canonical: "/shop/printables/",
       image: (paid.find((p) => p.bundle) || paid[0]).image,
-      description: `Every Charcuterie Lab printable: ${paid.filter((p) => !p.bundle).length} board plans and guides, ${paid.filter((p) => p.bundle).length} money-saving bundles and ${singles.length} single board plans. Instant PDF downloads with a 30-day refund.`,
+      description: `Every Charcuterie Lab printable: ${paid.filter((p) => !p.bundle).length} board plans and guides, ${paid.filter((p) => p.bundle).length} money-saving bundles${singles.length ? ` and ${singles.length} single board plans` : ""}. Instant PDF downloads with a 30-day refund.`,
       head: `  <script type="application/ld+json">${h.jsonForScript({ "@context": "https://schema.org", "@type": "ItemList", name: "Charcuterie Lab printables", itemListElement: paid.map((p, i) => ({ "@type": "ListItem", position: i + 1, url: h.absoluteUrl(`/printables/${p.slug}/`), name: p.title })) })}</script>
   <script type="application/ld+json">${h.jsonForScript({ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [["Shop", "/shop/"], ["Printables", "/shop/printables/"]].map(([name, url], i) => ({ "@type": "ListItem", position: i + 1, name, item: h.absoluteUrl(url) })) })}</script>
   ${faqSchema}`,

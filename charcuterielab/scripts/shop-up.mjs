@@ -37,7 +37,7 @@ export function upShop(html) {
     <h2 id="shop-key-h">How the shop works</h2>
     <div class="shop-key-grid">
       <a class="shop-key-box" href="#ebooks" data-shop-go><strong>Books</strong><span>Many complete boards in one ebook or paperback.</span><em>${nBooks} books · ebooks ${pBooks}</em></a>
-      <a class="shop-key-box" href="#singles" data-shop-go><strong>$3 board plans</strong><span>One board, fully planned: shopping list, build steps and swaps.</span><em>${nPlans ? `${nPlans} boards · ` : ""}$3 each</em></a>
+      ${!singles ? `<a class="shop-key-box shop-key-free" href="/boards/"><strong>Single boards</strong><span>Every board in the library: amounts, layout, build steps and swaps.</span><em>Free on the site</em></a>` : `<a class="shop-key-box" href="#singles" data-shop-go><strong>$3 board plans</strong><span>One board, fully planned: shopping list, build steps and swaps.</span><em>${nPlans ? `${nPlans} boards · ` : ""}$3 each</em></a>`}
       <a class="shop-key-box" href="#printables" data-shop-go><strong>Printables</strong><span>One tool: a pairing chart, a field guide or a party planner.</span><em>${nPrints ? `${nPrints} printables · ` : ""}${pPrints}</em></a>
       <a class="shop-key-box" href="#bundles" data-shop-go><strong>Bundles</strong><span>Several printables for one occasion, cheaper together.</span><em>${nBundles} bundles · ${pBundles}</em></a>
       <a class="shop-key-box shop-key-free" href="#free" data-shop-go><strong>Free</strong><span>The Cheat Sheet, Board 01 from the book and two printable tools.</span><em>Free</em></a>

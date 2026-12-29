@@ -109,7 +109,9 @@ function swapsHtml(b) {
     `;
 }
 
-const wantsSwaps = (b) => ["keto", "two"].includes(b.book) || ["keto-low-carb", "for-two"].includes(b.category);
+// 29 Dec 2026: swaps are part of every board page now (board-plan.mjs), which
+// adds the diet ones from swapsFor(). Nothing to inject here any more.
+const wantsSwaps = () => false;
 
 export async function injectBoardExtras(dist, root) {
   const boardsDir = join(root, "content", "boards");

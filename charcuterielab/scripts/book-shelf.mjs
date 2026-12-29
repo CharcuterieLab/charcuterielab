@@ -256,6 +256,10 @@ export function placeShelf(html, shelf, { from = 0.4, to = 0.6, aim = 0.48 } = {
   const b = html.indexOf("<main");
   const e = html.lastIndexOf("</main>");
   if (b < 0 || e < 0) return null;
+  // Board pages (29 Dec 2026): never between the shopping list, the steps, the
+  // swaps and the timeline. The shelf goes right after the plan ends.
+  const why = html.includes('id="bl-build"') ? html.indexOf('<section class="bl-section" aria-labelledby="bl-why">') : -1;
+  if (why > 0) return { html: html.slice(0, why) + shelf + html.slice(why), f: 0.7, inRange: true };
   const frac = textFractions(html, b, e);
   const before = (at) => html.slice(Math.max(b, at - 300), at);
   const stacked = (at) => /<\/aside>\s*$/.test(before(at)) || /class="fx-line[^"]*"[\s\S]*?<\/p>\s*$/.test(before(at));
@@ -326,7 +330,7 @@ async function planFor(path, html, found, root, boardBooks) {
   const camp = `shelf_${(path || "home").replace(/\//g, "_")}`;
   const boardIntro = (key, n, label) => {
     const B = BY[key];
-    return { first: key, opts: { tag: "This board's book", head: `${label || "This board"} is Board ${n} in ${B.name.replace("‑", "-")}`, sub: `${B.full} has its full shopping list with amounts, the build steps and the swaps${B.boards ? `, plus ${B.boards - 1} more boards` : ""}.` } };
+    return { first: key, opts: { tag: "This board's book", head: `${label || "This board"} is Board ${n} in ${B.name.replace("‑", "-")}`, sub: `${B.full} has this board${B.boards ? ` and ${B.boards - 1} more` : ""}, planned the same way, in one book.` } };
   };
   if (path === "") return { first: "main", camp };
   if (sec === "blog" && !slug) return { first: "main", camp };

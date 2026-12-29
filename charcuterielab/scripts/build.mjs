@@ -3285,7 +3285,7 @@ function postPage(post, relatedPosts = [], autolinkIndex = [], board = null, hol
   </article>
   ${holiday ? `<a class="bl-banner hol-post-link" href="/holidays/${holiday.slug}/"><span class="bl-banner-k">Planning ${escapeHtml(holiday.name)}?</span> <strong>See the ${escapeHtml(holiday.name)} hub</strong> <span>board ideas, shapes, a countdown plan and how much to buy &rarr;</span></a>` : ""}
   ${BEST_NEXT.get(post.slug) || ""}
-  ${board ? `<aside class="post-cta bl-post-link"><p>Want to build it? See the ${escapeHtml(board.h1)}: what goes on it, why it works, and the full printable plan with every amount.</p><a class="button primary post-cta-button" href="/boards/${board.slug}/">See the board</a></aside>` : ""}
+  ${board ? `<aside class="post-cta bl-post-link"><p>Want to build it? See the ${escapeHtml(board.h1)}: how much to buy for your group, where everything goes and the build steps, free.</p><a class="button primary post-cta-button" href="/boards/${board.slug}/">See the board</a></aside>` : ""}
   ${pairPlate}
   ${relatedReading(relatedPosts)}
   ${labNext(`footer_${post.slug}`)}
@@ -4067,7 +4067,7 @@ function cheatThanksPage() {
 function notFoundPage() {
   const links = [
     ["/blog/start-here/", "Start here", "New to boards? Five short lessons, from what to buy to your first board."],
-    ["/boards/", "Board Library", "Boards for every occasion: what goes on each, why it works, and the full printable plan."],
+    ["/boards/", "Board Library", "Boards for every occasion: how much to buy, a layout, the build steps and swaps, free."],
     ["/board-builder/", "Build a Board", "Pick your cheeses and meats; get a shopping list sized to your guest count."],
     ["/party-planner/", "Party Planner", "How much charcuterie for any number of guests, with a printable list."],
     ["/ingredients/", "Ingredients", "Every cheese, meat and extra: how it tastes, what to pair it with, what to buy."],

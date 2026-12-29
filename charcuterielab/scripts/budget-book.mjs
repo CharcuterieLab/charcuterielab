@@ -79,7 +79,7 @@ export async function injectBudgetBoxes(dist, data) {
     if (html.includes('class="bp-box"')) continue;
     const anchors = path.startsWith("/party-planner/")
       ? ['<section class="pp-section" aria-labelledby="pp-time">', '<section class="pp-section" aria-labelledby="pp-near">']
-      : ['<section class="bl-section" aria-labelledby="bl-when">', '<section class="bl-section" aria-labelledby="bl-faq">'];
+      : ['<section class="bl-section" aria-labelledby="bl-faq">', '<section class="bl-section" aria-labelledby="bl-when">'];
     const at = anchors.map((a) => html.indexOf(a)).find((i) => i > 0);
     if (!at) { missed.push(path); continue; }
     const camp = `budget_box_${path.split("/").filter(Boolean).pop()}`;

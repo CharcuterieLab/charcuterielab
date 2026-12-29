@@ -1,6 +1,6 @@
-// Board-idea posts get the $3 plan of the board they're about (21 Dec 2026).
-// Part of the 60-day board-card test (to Feb 21, 2027): one card per post, no
-// sticky bar, no top card. The top of the post stays the email ask, the
+// Board-idea posts point at the board they're about (29 Dec 2026). The card
+// sold the $3 plan until then; the full plan is free on the board page now.
+// One card per post, no sticky bar, no top card. The top of the post stays the email ask, the
 // Amazon boxes stay where they are. Runs after gumroad-off, so the card isn't
 // stripped. Only hand-matched posts: a card for a board the post isn't about
 // would read as an ad.
@@ -47,29 +47,21 @@ export const POST_BOARD = {
 
 const esc = (s) => String(s).replace(/&(?!(?:[a-z]+|#\d+);)/g, "&amp;").replace(/</g, "&lt;").replace(/"/g, "&quot;");
 
-// What the plan adds, read from the board page's own card.
+// The board's photo and name, read from its page.
 function fromBoard(html) {
-  const i = html.indexOf('<section class="bl-section bl-plan"');
-  if (i < 0) return null;
-  const box = html.slice(i, html.indexOf("</section>", i));
-  const url = (/href="([^"]*gumroad\.com[^"]*)"/.exec(box) || [])[1];
-  if (!url) return null;
-  const price = (/Get the full plan · ([^<]+)<\/a>/.exec(box) || [])[1] || "$3";
-  const look = (/class="bl-plan-look" src="([^"]+)"/.exec(box) || [])[1] || "";
-  const book = (/Or get <a href="([^"]+)">([^<]+)<\/a>/.exec(box) || []).slice(1);
   const h1 = ((/<h1[^>]*>([\s\S]*?)<\/h1>/.exec(html) || [])[1] || "").replace(/<[^>]+>/g, "").trim();
-  return { url: url.replace(/&amp;/g, "&"), price, look, book, h1 };
+  const img = (/class="bl-photo" src="([^"]+)"/.exec(html) || [])[1] || "";
+  return h1 && html.includes('id="bl-build"') ? { h1, img } : null;
 }
 
 function card(post, board, p) {
-  const href = p.url.replace(/utm_campaign=[^&]*/, `utm_campaign=board_card_post_${post}`);
   return `<aside class="bp-post" data-bp-post="1">
-  ${p.look ? `<img src="${esc(p.look)}" alt="" width="800" height="600" loading="lazy" decoding="async">` : ""}
+  ${p.img ? `<img src="${esc(p.img)}" alt="" width="800" height="600" loading="lazy" decoding="async">` : ""}
   <div>
-    <p class="bp-post-k">Printable plan · ${esc(p.price)}</p>
+    <p class="bp-post-k">The full plan, free</p>
     <p class="bp-post-h"><a href="/boards/${board}/">${esc(p.h1)}</a></p>
-    <p class="bp-post-t">The board from this post, ready to print: a price for every item, where each one goes, and swaps.</p>
-    <p class="bl-cta-row"><a class="button primary" href="${esc(href)}" target="_blank" rel="noopener">Get the plan · ${esc(p.price)}</a>${p.book.length ? `<span>Or get <a href="${esc(p.book[0])}">${esc(p.book[1])}</a></span>` : ""}</p>
+    <p class="bp-post-t">How much to buy for three group sizes, where everything goes, the build steps and swaps.</p>
+    <p class="bl-cta-row"><a class="button primary" href="/boards/${board}/">See the plan</a></p>
   </div>
 </aside>`;
 }

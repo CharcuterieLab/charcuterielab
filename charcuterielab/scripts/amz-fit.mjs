@@ -1,6 +1,6 @@
 // Amazon picks where they fit (6 Dec 2026, visitor review round 7, item 3).
 // Only products already in our Best Buys guides with a checked Amazon listing:
-//  - Board plans: a "Gear for this board" row (board, cheese knives, ramekins).
+//  - Board plans: "Worth ordering ahead", 1 to 3 picks matched to the board.
 //  - Ingredient pages: an Amazon button beside "The one to buy" in the
 //    at-a-glance box, and that row added where a guide's pick is the ingredient
 //    itself (Fishwife anchovies on /ingredients/anchovies/, and so on).
@@ -9,28 +9,77 @@
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import { AMAZON_TAG } from "./affiliate.mjs";
+import { planOf } from "./board-plan.mjs";
+import { pickFits } from "./boards.mjs";
 
 const amz = (asin) => `https://www.amazon.com/dp/${asin}?tag=${AMAZON_TAG}`;
 const btn = (asin, cls = "amz-fit-btn") => `<a class="${cls}" href="${amz(asin)}" target="_blank" rel="noopener sponsored nofollow">Check price on Amazon</a>`;
 
-// ---- board plans
-const GEAR = [
-  { k: "The board", name: "Royal Craft Wood Large Bamboo Cheese Board", note: "15.5 × 10 in with handles, about $22", asin: "B0723B35QQ", guide: "/blog/best-charcuterie-boards/", more: "All board picks" },
-  { k: "Cheese knives", name: "Boska Copenhagen Cheese Knife Set", note: "Soft, semi-hard and hard: every cheese on a board", asin: "B07B5Q337D", guide: "/blog/best-cheese-knife-sets/", more: "All knife picks" },
-  { k: "Small bowls", name: "DOWAN 4 oz Ceramic Ramekins, set of 6", note: "Keep olives, jam and honey off the crackers", asin: "B081N5DSF4", guide: "/blog/best-small-bowls-for-charcuterie/", more: "All bowl picks" }
-];
-function servesMax(html) {
-  const y = (html.match(/"recipeYield":"([^"]+)"/) || [])[1] || "";
-  const nums = (y.match(/\d+/g) || []).map(Number);
-  return nums.length ? Math.max(...nums) : 0;
+// ---- board plans (29 Dec 2026: 1 to 3 picks matched to the board, not the
+// same three everywhere): one tool this board needs, then up to two shelf-stable
+// foods that are on its list and that a buying guide already picked.
+const TOOL = {
+  fondue: { k: "For the fondue", name: "Cuisinart Electric Fondue Set", note: "Holds the cheese at a steady melt while you pour the lava and refill", asin: "B00018RR48", guide: "/blog/best-fondue-sets/" },
+  ice: { k: "To keep it cold", name: "Prodyne Appetizers on Ice, 16-inch", note: "A tray over ice, so the seafood stays chilled on the table", asin: "B06ZYS6GX8", guide: "/blog/best-chilled-serving-trays/" },
+  labels: { k: "To name each cheese", name: "Slate Cheese Labels with Soapstone Chalk", note: "Write the cheese, the wine or \u201cgluten-free\u201d and wipe it off after", asin: "B078H313JC", guide: "/blog/best-charcuterie-board-accessories/" },
+  bowls: { k: "For the dips and jars", name: "DOWAN 4 oz Ceramic Ramekins, set of 6", note: "Small enough for the jam, honey, dips and olives on this board", asin: "B081N5DSF4", guide: "/blog/best-small-bowls-for-charcuterie/" },
+  round: { k: "The board", name: "Lipper International Acacia Lazy Susan, 18-inch", note: "A round board that turns, so everyone reaches every side", asin: "B008DCH9A6", guide: "/blog/best-lazy-susans/" },
+  small: { k: "The board", name: "Royal Craft Wood Large Bamboo Cheese Board", note: "15.5 \u00d7 10 in with handles, a good fit for a small group", asin: "B0723B35QQ", guide: "/blog/best-charcuterie-boards/" },
+  knives: { k: "Cheese knives", name: "Boska Copenhagen Cheese Knife Set", note: "One knife each for soft, semi-hard and hard cheese", asin: "B07B5Q337D", guide: "/blog/best-cheese-knife-sets/" },
+  whiskey: { k: "To pour it in", name: "Glencairn Whisky Glass", note: "The tulip glass made for tasting whiskey", asin: "B00L9LX3K8", guide: "/blog/best-whiskey-glasses/" }
+};
+const LABELS = new Set(["wine-and-cheese-pairing-board", "all-cheese-board", "gluten-free-charcuterie-board", "office-party-charcuterie-board", "american-cheese-board", "50th-birthday-charcuterie-board"]);
+const BOWLY = /bowl|ramekin|small dish|\bjar\b/i;
+function toolsFor(slug, p) {
+  const text = JSON.stringify(p.steps), size = (planBoards.get(slug) || "").match(/\d+/g) || [];
+  const out = [];
+  if (slug === "fondue-volcano-board") out.push("fondue");
+  if (/oyster|seafood|caviar|koi-pond|lighthouse|octopus/.test(slug)) out.push("ice");
+  if (slug === "whiskey-and-smoke-board") out.push("whiskey");
+  if (LABELS.has(slug)) out.push("labels");
+  if ((text.match(new RegExp(BOWLY, "gi")) || []).length >= 3) out.push("bowls");
+  if (p.shape === "round" && Number(size[size.length - 1] || 0) >= 16 && Number(size[0] || 0) <= 20) out.push("round");
+  if (p.shape === "rect" && size.length && Number(size[size.length - 1]) <= 16) out.push("small");
+  const cheeses = p.groups.filter((g) => /chees/i.test(g.name) && !/vegan|nut chees/i.test(g.name)).reduce((a, g) => a + g.items.length, 0);
+  if (cheeses >= 3) out.push("knives");
+  if (!out.length) out.push(p.shape === "shaped" ? "bowls" : "knives");
+  return out;
 }
-function gearSection(html) {
-  const big = servesMax(html) >= 14;
+// Hardest to find in a regular store first.
+const FOODS = ["honeycomb", "membrillo", "truffle-honey", "castelvetrano-olives", "marrons-glaces", "turron", "smoked-oysters", "sardines", "anchovies", "blini", "marcona-almonds", "bacon-jam", "tapenade", "hot-honey", "chorizo", "fig-jam", "cornichons", "pepper-jelly", "whole-grain-mustard", "marinated-artichokes", "summer-sausage", "beef-jerky", "parmesan-crisps", "pistachios", "water-crackers", "medjool-dates", "dried-apricots", "dark-chocolate", "honey", "pretzel-crisps", "pita-chips", "kettle-chips", "shortbread", "cheese-straws", "toffee", "strawberry-jam", "cranberry-sauce", "balsamic-glaze", "pesto", "dill-pickles"];
+const planBoards = new Map();
+const ingCache = new Map();
+function ingPick(slug, dist, picks) {
+  if (ingCache.has(slug)) return ingCache.get(slug);
+  let r = null, h = "";
+  try { h = readFileSync(join(dist, "ingredients", slug, "index.html"), "utf8"); } catch {}
+  const row = h.match(/<dt>The one to buy<\/dt><dd><a href="\/blog\/(best-[^/]+)\/">([^<]*)<\/a>/);
+  const [guide, name] = row ? [row[1], unesc(row[2]).trim()] : ING_ADD[slug] || [];
+  if (guide) { const pm = picks(guide); let asin = pm.get(name); if (!asin) for (const [k, v] of pm) if (k.startsWith(name + " ")) { asin = v; break; } if (asin) r = { name, asin, guide: `/blog/${guide}/` }; }
+  ingCache.set(slug, r);
+  return r;
+}
+function gearSection(html, slug, dist, picks) {
+  const p = planOf(slug);
+  if (!p) return "";
+  const size = (html.match(/<dt>Board<\/dt><dd>([\s\S]*?)<\/dd>/) || [])[1] || "";
+  planBoards.set(slug, size.replace(/<[^>]+>/g, ""));
+  const tools = toolsFor(slug, p);
+  const items = new Map(p.groups.flatMap((g) => g.items).filter((i) => i.slug).map((i) => [i.slug, i]));
+  const foods = [];
+  for (const s of FOODS) {
+    if (foods.length === 2 || !items.has(s)) continue;
+    const it = items.get(s), k = ingPick(s, dist, picks);
+    if (!k || !pickFits(it.name, k.name) || foods.some((f) => f.asin === k.asin)) continue;
+    if (/keto|carnivore|high-protein-charc/.test(slug) && /honey|jam|dates|apricot|cracker|sauce/.test(s)) continue;
+    foods.push({ k: it.name, name: k.name, note: it.qty ? `This board needs ${it.qty}` : "On this board's list", asin: k.asin, guide: k.guide });
+  }
+  const list = [...tools.slice(0, foods.length ? 1 : 2).map((t) => TOOL[t]), ...foods].slice(0, 3);
   return `<section class="bl-section bl-gear" aria-labelledby="bl-gear-h">
-      <h2 id="bl-gear-h">Gear for this board</h2>
-      <p class="bl-gear-lede">The three things that make any board easier, each a pick from our buying guides.${big ? " For this many guests, use two boards side by side." : ""}</p>
-      <ul class="bl-gear-list">${GEAR.map((g) => `
-        <li><p class="bl-gear-k">${g.k}</p><p class="bl-gear-name">${g.name}</p><p class="bl-gear-note">${g.note}</p><p class="bl-gear-act">${btn(g.asin)} <a class="bl-gear-more" href="${g.guide}">${g.more}</a></p></li>`).join("")}
+      <h2 id="bl-gear-h">Worth ordering ahead</h2>
+      <p class="bl-gear-lede">${foods.length ? "Picks from our buying guides that suit this board." : "Picks from our buying guides that make this board easier."}</p>
+      <ul class="bl-gear-list is-${list.length}">${list.map((g) => `
+        <li><p class="bl-gear-k">${esc(g.k)}</p><p class="bl-gear-name">${esc(g.name)}</p><p class="bl-gear-note">${esc(g.note)}</p><p class="bl-gear-act">${btn(g.asin)} <a class="bl-gear-more" href="${g.guide}">All our picks</a></p></li>`).join("")}
       </ul>
     </section>
     `;
@@ -129,7 +178,8 @@ export function amzFit(html, path, dist) {
   if (!picksFor) picksFor = buyIndex((slug) => { try { return readFileSync(join(dist, "blog", slug, "index.html"), "utf8"); } catch { return ""; } });
   const picks = picksFor;
   if (/^\/boards\/[^/]+\/$/.test(path) && html.includes('"recipeYield"') && !html.includes("bl-gear")) {
-    const sec = gearSection(html);
+    const sec = gearSection(html, path.split("/")[2], dist, picks);
+    if (!sec) return { html, n: 0 };
     for (const t of ['<section class="bl-section" aria-labelledby="bl-when">', '<section class="bl-section" aria-labelledby="bl-faq">']) {
       if (html.includes(t)) return { html: html.replace(t, sec + t), n: 1, kind: "board" };
     }

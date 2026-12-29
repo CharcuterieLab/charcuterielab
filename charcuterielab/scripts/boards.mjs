@@ -4,7 +4,8 @@
 import { sectionOf } from "./board-ideas.mjs";
 import { access, readdir, readFile } from "node:fs/promises";
 import { join } from "node:path";
-import { plan as partyPlan, COUNTS as PARTY_COUNTS_B, urlFor as partyUrlB } from "./party.mjs";
+import { planOf, amountsHtml, buildHtml, swapsHtml } from "./board-plan.mjs";
+import { swapsFor } from "./board-extras.mjs";
 import { qsForm, QS_JS, CHEAT } from "./quick-subscribe.mjs";
 
 export const BOARD_CATEGORIES = [
@@ -294,7 +295,6 @@ ${boards.map((b) => card(b, h)).join("\n")}
 export function boardsHub(h, boards, { season = "", books = [], packs = [], sample = "", planLook = "" } = {}) {
   const withPlan = boards.filter((b) => singleOf(h, b));
   const priced = new Set(withPlan.map((b) => b.slug));
-  // Recommended order: boards with a $3 plan first, books mixed in turn.
   const ordered = [...mixBooks(boards.filter((b) => priced.has(b.slug))), ...mixBooks(boards.filter((b) => !priced.has(b.slug)))].map((b) => Object.assign(b, { __plan: priced.has(b.slug) }));
   const money = (s) => Number(String(s).replace(/[^0-9.]/g, ""));
   const per = (b) => { const c = Math.round((money(b.price) / b.n) * 100); return c < 100 ? `${c}¢` : `$${(c / 100).toFixed(2)}`; };
@@ -310,10 +310,10 @@ export function boardsHub(h, boards, { season = "", books = [], packs = [], samp
   }
   const lowest = Math.min(...withPlan.map((b) => money((singleOf(h, b) || {}).price || 3)));
   const faq = [
-    ["Is the board plan really free?", "Yes. Every board page has a printable plan behind an email: the shopping list for that board with how much to buy for its guest count, grouped so you can shop it, and the full timeline. You get the Charcuterie Cheat Sheet with it."],
-    ["What is in the printable?", "A checklist of everything on the board, an amount beside each item where we have one, the totals for the board's guest count, and the timeline from the day before through to serving. One page, printed or on a phone at the store."],
-    ["Do I have to subscribe to see the boards?", "No. All " + boards.length + " boards are free to read in full, including what goes on each one, how much to buy and the complete timeline. The email only gets you the printable version."],
-    ["What do the books add?", "A price for every item and a map of where each one goes on the board, which the free printable does not have. " + (byKey.get("main") ? byKey.get("main").title + " is " + byKey.get("main").price + " for 50 boards." : "")],
+    ["Is the board plan really free?", "Yes. The whole plan is on the board's own page, with nothing to sign up for: every item with its amount, a layout, the build steps, swaps and the timeline. If you want it on paper, the printable is free for your email."],
+    ["What is in the printable?", "The board's page on paper: a shopping checklist with amounts for three group sizes, the layout, the build steps, three swaps and the timeline."],
+    ["Do I have to subscribe to see the boards?", "No. All " + boards.length + " boards are free to read in full, including how much of everything to buy, the layout, the build steps and the timeline. The email only gets you the printable version."],
+    ["What do the books add?", "All the boards of one kind in one place, with the reason behind each step, a drink to pour and optional upgrades for every board. " + (byKey.get("main") ? byKey.get("main").title + " is " + byKey.get("main").price + " for 50 boards." : "")],
     ["Can I print it or use it on my phone?", "Both. It prints on any home printer (US Letter) and reads fine on a phone at the store."],
     ["How often do you email?", "Once a week, with one board idea. You can leave at any time from a link at the foot of every issue."]
   ];  const promise = `<div class="bl-promise">
@@ -321,8 +321,8 @@ export function boardsHub(h, boards, { season = "", books = [], packs = [], samp
       <div>
         <p class="eyebrow">How it works</p>
         <ol class="bl-steps">
-          <li><strong>Pick a board.</strong> ${boards.length} boards for 2 to 50 guests, each with a photo, what's on it and why it works.</li>
-          <li><strong>Get its printable plan free.</strong> A checklist with how much to buy for your guest count and the full timeline, in exchange for your email.</li>
+          <li><strong>Pick a board.</strong> ${boards.length} boards for 2 to 50 guests, each with amounts, a layout, build steps and swaps, free on its page.</li>
+          <li><strong>Set your group size.</strong> Every item shows how much to buy for three group sizes. Want it on paper? The printable is free for your email.</li>
           <li><strong>Shop and build.</strong> Print it, or open it on your phone at the store.</li>
         </ol>
         <p class="bl-promise-fine">Instant download · One board idea a week · Leave any time</p>
@@ -345,7 +345,7 @@ export function boardsHub(h, boards, { season = "", books = [], packs = [], samp
   </section>` : "";
   const bookHtml = books.length ? `<section class="bl-inner bl-section bl-books" aria-labelledby="bl-books-h">
     <h2 id="bl-books-h">Every plan in a book: the cheapest way per board</h2>
-    <p class="bl-note">Every board page has a free printable checklist. The books add a price for every item and where each one goes on the board.</p>
+    <p class="bl-note">Every board is free on its own page. The books put them all in one place, with the reason behind each step and optional upgrades.</p>
     <div class="bl-book-grid">
       ${books.map((b) => `<article class="bl-bk">
         <a href="${b.page}"><img src="${h.escapeHtml((h.thumb || ((x) => x))(b.cover, "s"))}" alt="${h.escapeHtml(b.title)} cover" width="240" height="310" loading="lazy" decoding="async"></a>
@@ -376,11 +376,11 @@ export function boardsHub(h, boards, { season = "", books = [], packs = [], samp
     title: `Board Library: ${boards.length} Charcuterie Boards with Printable Plans | Charcuterie Lab`,
     canonical: "/boards/",
     image: boards.find((b) => !b.placeholder)?.image,
-    description: `The Board Library: ${boards.length} charcuterie boards, each with what goes on it, how much to buy, a timeline and a free printable plan. Filter by type, guests and budget.`,
+    description: `The Board Library: ${boards.length} charcuterie boards, each with amounts, a layout, build steps, swaps and a free printable. Filter by type, guests and budget.`,
     head: `${itemListSchema(h, "Charcuterie Lab Board Library", "/boards/", boards)}\n${breadcrumbSchema(h, [["Boards", "/boards/"]])}
   <script type="application/ld+json">${h.jsonForScript({ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faq.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) })}</script>`,
     body: `<main class="bl-main">
-${finder(h, ordered, { heading: `The Board Library: ${boards.length} charcuterie boards`, intro: `${boards.length} boards with full plans. Looking for inspiration first? See <a href="/blog/charcuterie-board-ideas/">charcuterie board ideas</a>, sorted by occasion. Every board here has a printable plan on its page &mdash; the shopping list with how much to buy and the full timeline &mdash; free for your email.`, capped: true, books: bookFor, extra: `\n    ${hubSignup(h, boards.length)}\n    ${promise}${season ? `\n    ${season}` : ""}\n    <h2 class="bl-all-h">All ${boards.length} boards</h2>\n    <p class="bl-all-sub">Still choosing a theme? See <a href="/blog/charcuterie-board-ideas/">all charcuterie board ideas</a> or the <a href="/holidays/">holiday boards</a>, and size any board with the <a href="/party-planner/">Party Planner</a>.</p>` })}
+${finder(h, ordered, { heading: `The Board Library: ${boards.length} charcuterie boards`, intro: `${boards.length} boards with full plans. Looking for inspiration first? See <a href="/blog/charcuterie-board-ideas/">charcuterie board ideas</a>, sorted by occasion. Every board page has amounts for three group sizes, a layout, the build steps and swaps, all free.`, capped: true, books: bookFor, extra: `\n    ${hubSignup(h, boards.length)}\n    ${promise}${season ? `\n    ${season}` : ""}\n    <h2 class="bl-all-h">All ${boards.length} boards</h2>\n    <p class="bl-all-sub">Still choosing a theme? See <a href="/blog/charcuterie-board-ideas/">all charcuterie board ideas</a> or the <a href="/holidays/">holiday boards</a>, and size any board with the <a href="/party-planner/">Party Planner</a>.</p>` })}
 ${packHtml}
 ${bookHtml}
 ${sampleHtml}
@@ -427,7 +427,7 @@ export function boardCategoryPage(h, cat, boards) {
     title: `${cat.title || `${cat.name} Charcuterie Boards`} | Charcuterie Lab`,
     canonical: `/boards/${cat.slug}/`,
     image: boards.find((b) => !b.placeholder)?.image,
-    description: cat.seo_description || `${cat.intro} Each with what goes on it, why it works and a full printable plan.`.slice(0, 300),
+    description: cat.seo_description || `${cat.intro} Each with amounts, build steps, swaps and a free printable.`.slice(0, 300),
     head: `${itemListSchema(h, `${cat.name} charcuterie boards`, `/boards/${cat.slug}/`, boards)}\n${breadcrumbSchema(h, [["Boards", "/boards/"], [cat.name, `/boards/${cat.slug}/`]])}`,
     body: `<main class="bl-main">
 ${finder(h, boards, { heading: `${cat.name} boards`, intro: cat.intro, showFilters: false, crumb: `<p class="ing-crumb"><a href="/boards/">Boards</a> <span aria-hidden="true">/</span> ${h.escapeHtml(cat.name)}</p>` })}
@@ -554,7 +554,7 @@ const CUISINES = [
 ];
 const cuisineOf = (b) => b.cuisine || (CUISINES.find(([re]) => re.test(b.slug)) || [, "American"])[1];
 
-function recipeSchema(h, b) {
+function recipeSchema(h, b, p) {
   const pageUrl = h.absoluteUrl(`/boards/${b.slug}/`);
   const minutes = Number((b.prep_time || "").match(/(\d+)(?=\s*min)/)?.[1] || 0);
   return `  <script type="application/ld+json">${h.jsonForScript({
@@ -571,9 +571,9 @@ function recipeSchema(h, b) {
     recipeYield: `${b.serves} people`,
     ...(minutes ? { prepTime: `PT${minutes}M`, totalTime: `PT${minutes}M` } : {}),
     keywords: [b.h1.toLowerCase(), "charcuterie board", catOf(b).name.toLowerCase()].join(", "),
-    // Names only, matching the free "What's on the board" list (8 Nov 2026).
-    recipeIngredient: (b.groups || []).flatMap((g) => g.items.map((i) => i.name)),
-    recipeInstructions: b.timeline.map((t, k) => ({ "@type": "HowToStep", position: k + 1, name: t.when, text: t.what, url: `${pageUrl}#step-${k + 1}` }))
+    // The same amounts and build steps the page shows (29 Dec 2026).
+    recipeIngredient: p.groups.flatMap((g) => g.items.map((i) => `${i.qty ? `${i.qty} ` : ""}${i.name}`)),
+    recipeInstructions: p.steps.map((s, k) => ({ "@type": "HowToStep", position: k + 1, name: s.t, text: s.x ? s.x.replace(/\*+/g, "") : s.i.map(([n, t]) => `${n}: ${t}`).join(" "), url: `${pageUrl}#build-${k + 1}` }))
   })}</script>`;
 }
 
@@ -600,109 +600,10 @@ function firstPairing(board, notes, bySlug) {
   return null;
 }
 
-// Free amounts (12 Oct 2026): boards with a cheese group and a meat group show
-// how much to buy for the middle of their serving range, from the same
-// 2/3/4 oz rule as the Party Planner. The book and the $3 plan keep the
-// exact shopping list, prices and placement.
-function boardAmounts(h, b) {
-  // The per-person weight rule is about cheese and protein, not about the word
-  // "meat": a seafood, mezze or plant board needs the same arithmetic (15 Nov
-  // 2026). The wider match is a FALLBACK only, used where the original match
-  // found nothing, so no board that already showed amounts changes by a gram.
-  const cheeseStrict = b.groups.filter((g) => /^chees/i.test(g.name));
-  const meatStrict = b.groups.filter((g) => /meat/i.test(g.name));
-  const strict = cheeseStrict.length > 0 && meatStrict.length > 0;
-  const cheeseG = strict ? cheeseStrict : b.groups.filter((g) => /chees/i.test(g.name));
-  const meatG = strict ? meatStrict : b.groups.filter((g) => /meat|protein|seafood/i.test(g.name));
-  if (!cheeseG.length || !meatG.length) return "";
-  const nums = String(b.serves || "").match(/\d+/g);
-  if (!nums) return "";
-  const n = Math.max(2, Math.round(nums.map(Number).reduce((a, x) => a + x, 0) / nums.length));
-  const P = partyPlan(n, "main");
-  const nc = cheeseG.reduce((a, g) => a + g.items.length, 0);
-  const nm = meatG.reduce((a, g) => a + g.items.length, 0);
-  const each = (oz, k) => (k > 1 ? `, about ${Math.max(2, Math.round(oz / k))} oz of each of the ${k}` : "");
-  // Row labels stay "Cheese" and "Meat" except where that would be wrong:
-  // a seafood board says Seafood, and a board with no animal protein says
-  // Protein, so no plant board is ever told to buy meat.
-  const gnames = (gs) => gs.map((g) => g.name).join(" ");
-  const cheeseLabel = !strict && /plant|nut|vegan/i.test(gnames(cheeseG)) ? "Plant-based cheese" : "Cheese";
-  const meatLabel = strict ? "Meat"
-    : /meat/i.test(gnames(meatG)) ? "Meat"
-    : /seafood/i.test(gnames(meatG)) ? "Seafood"
-    : "Protein";
-  const near = PARTY_COUNTS_B.reduce((a, x) => (Math.abs(x - n) < Math.abs(a - n) ? x : a), PARTY_COUNTS_B[0]);
-  return `<div class="bl-amounts">
-        <h3>How much to buy for ${n} guests</h3>
-        <p class="bl-amounts-sub">When the board is the party food. Before a dinner, buy about a third less.</p>
-        <table><tbody>
-          <tr><th scope="row">${cheeseLabel}</th><td>${P.cheese} in total${each(P.cheeseOz, nc)}</td></tr>
-          <tr><th scope="row">${meatLabel}</th><td>${P.meat} in total${each(P.meatOz, nm)}</td></tr>
-          <tr><th scope="row">Crackers and bread</th><td>${P.crackers[0]}–${P.crackers[1]} pieces</td></tr>
-          <tr><th scope="row">Fruit</th><td>${P.fruit}</td></tr>
-          <tr><th scope="row">Olives and pickles</th><td>${P.briny}</td></tr>
-          <tr><th scope="row">Nuts</th><td>${P.nuts}</td></tr>
-        </tbody></table>
-        <p class="bl-amounts-more">Different guest count? <a href="${partyUrlB(near)}">Party Planner for ${near} people</a>. Exact amounts per item, prices and where everything goes are in the full plan.</p>
-      </div>`;
-}
-
-// Board pages are the free pitch for the $3 plan (18 Oct 2026). Since the
-// evening of 18 Oct they list every item by name (for search and AI answers),
-// but the amounts, prices, placement and full timeline stay in the plan.
-const TEASE_STEPS = 5;
-function singleOf(h, b) {
-  if (b.book === "main") return (bookBoardOf(h, b) || {}).single || null;
-  return (h.bookSingles && h.bookSingles[b.slug]) || null;
-}
-// What the $3 plan holds, by book (26 Oct 2026: Keto, Two and Impossible plans joined).
-function planPoints(b, steps) {
-  const guests = b.serves === "2" ? "two" : `${b.serves} guests`;
-  if (b.book === "impossible") return [
-    "The layout, and the one trick that makes the shape work",
-    "All eight build steps, plus the prep from the day before",
-    "Easy, budget, luxe, kid-friendly and gluten-free versions"
-  ];
-  // What the free shopping list doesn't have (the free list already carries
-  // amounts and the timeline, so neither is sold here).
-  return [
-    `A price for every item, so you know the total for ${guests} before you shop${b.book === "keto" ? ", plus net carbs" : ""}`,
-    ...(b.book === "keto" ? ["Net carbs, protein and calories per serving"] : []),
-    "Where every item goes on the board, step by step, and why",
-    b.book === "two" ? "The drink to pour, and a swap for anything your store is out of" : "A swap for anything your store is out of, plus optional upgrades"
-  ];
-}
-// Board cards back on (21 Dec 2026, 60-day test to Feb 21): the $3 plan after
-// the timeline, the book it comes from as a quiet text link. No sticky bar,
-// no top card: the top of the page stays the free list for an email.
-const BOOK_PAGE = {
-  main: ["/ebook/", "the book"],
-  two: ["/books/boards-for-two/", "Boards for Two"],
-  impossible: ["/books/impossible-boards/", "Impossible Boards"],
-  keto: ["/books/keto-charcuterie-boards/", "the keto book"],
-  plant: ["/books/plant-based-charcuterie-boards/", "the plant-based book"],
-  world: ["/around-the-world/", "Around the World in 16 Boards"]
-};
-function planBox(h, b, single) {
-  const steps = b.timeline.length;
-  const look = h.planLook ? h.planLook(b) : "";
-  return `<section class="bl-section bl-plan" aria-labelledby="bl-plan-title">
-      <div class="bl-plan-inner">
-        ${look ? `<img class="bl-plan-look" src="${h.escapeHtml(look)}" alt="A page from the ${h.escapeHtml(b.h1)} plan, partly blurred" width="800" height="600" loading="lazy" decoding="async">` : ""}
-        <div>
-          <p class="eyebrow">The full plan · ${h.escapeHtml(single.price)} · ${single.pages || 5}-page printable PDF</p>
-          <h2 id="bl-plan-title">Build this exact board</h2>
-          <p>Everything the free list leaves out:</p>
-          <ul class="bl-plan-list">
-            ${planPoints(b, steps).map((x) => `<li>${h.escapeHtml(x)}</li>`).join("\n            ")}
-          </ul>
-          <p class="bl-cta-row"><a class="button primary" href="${h.escapeHtml(h.withTracking ? h.withTracking(single.url, `board_card_${b.slug}`) : single.url)}" target="_blank" rel="noopener">Get the full plan · ${h.escapeHtml(single.price)}</a>
-          <span>Instant PDF · 30-day refund.${BOOK_PAGE[b.book] ? ` Or get <a href="${BOOK_PAGE[b.book][0]}">${BOOK_PAGE[b.book][1]}</a>, with this board and more.` : ""}</span></p>
-        </div>
-      </div>
-    </section>`;
-}
-
+// Board pages give the whole plan away (29 Dec 2026, one-month test): amounts,
+// map, steps, swaps and timeline are on the page (board-plan.mjs) and the same
+// thing as a printable is free for an email. No $3 plan on board pages.
+const singleOf = (h, b) => (planOf(b.slug) ? { free: true } : null);
 // "What's on the board" (8 Nov 2026): every item by group, free, linked to
 // its ingredient page and, where a buying guide covers it, our #1 brand. The
 // $3 plan (or the book) keeps the amount and price of each item, where it
@@ -730,28 +631,6 @@ export function pickFits(item, pick) {
   return N.length ? N.some((w) => P.has(w)) : S.every((w) => P.has(w));
 }
 
-function onBoard(h, b, known, single) {
-  const groups = (b.groups || []).filter((g) => g.items && g.items.length);
-  if (!groups.length) return "";
-  const n = groups.reduce((a, g) => a + g.items.length, 0);
-  const item = (i) => {
-    const name = known.has(i.slug) ? `<a href="/ingredients/${i.slug}/">${h.escapeHtml(i.name)}</a>` : h.escapeHtml(i.name);
-    // 9 Nov 2026: no "Our pick" shopping links here. A board page sells one thing, its plan.
-    const best = null;
-    return `<li>${name}${best ? ` <a class="bl-on-pick" href="/blog/${best.slug}/">Our pick: ${h.escapeHtml(best.pick)}</a>` : ""}</li>`;
-  };
-  const href = single ? (h.withTracking ? h.withTracking(single.url, `board_list_${b.slug}`) : single.url) : "";
-  return `<section class="bl-section bl-on" aria-labelledby="bl-on">
-      <h2 id="bl-on">What's on the board</h2>
-      <p class="bl-note">All ${n} items, by group. The full plan adds the amount and price of each one, where it goes on the board, and the build steps.</p>
-      <div class="bl-on-groups">
-        ${groups.map((g) => `<div class="bl-on-g"><h3>${h.escapeHtml(g.name)} <span>${g.items.length}</span></h3><ul>${g.items.map(item).join("")}</ul></div>`).join("\n        ")}
-      </div>
-      ${boardAmounts(h, b)}
-      <p class="bl-on-cta"><a class="button primary" href="#bl-signup-title">Get this board&rsquo;s printable plan, free</a></p>
-    </section>`;
-}
-
 // Board pages sell one thing (9 Nov 2026): the board's own $3 plan, or the
 // book where there is no plan yet. No Amazon buttons, no other products.
 const noAmazon = (html) => html.replace(/<a\b[^>]*href="https?:\/\/(?:www\.)?amazon\.[^"]*"[^>]*>[\s\S]*?<\/a>\s*/g, "");
@@ -762,16 +641,6 @@ const noAmazon = (html) => html.replace(/<a\b[^>]*href="https?:\/\/(?:www\.)?ama
 const amazonOnly = (html) => html
   .replace(/<a\b[^>]*href="[^"]*gumroad[^"]*"[^>]*>[\s\S]*?<\/a>\s*/g, "")
   .replace(/class="button book-buy-print"/g, 'class="button primary book-buy-print"');
-
-// Phones: a bar for the plan once the reader is past the hero (9 Nov 2026).
-function planSticky(h, b, single) {
-  const href = h.withTracking ? h.withTracking(single.url, `board_sticky_${b.slug}`) : single.url;
-  return `<div class="fx-sticky bl-sticky" data-bl-sticky hidden>
-    <a href="${h.escapeHtml(href)}" target="_blank" rel="noopener"><strong>Build this exact board</strong><span>Full plan · ${h.escapeHtml(single.price)}</span></a>
-    <button type="button" aria-label="Close" data-fx-close>&times;</button>
-  </div>
-  <script>(function(){var b=document.querySelector("[data-bl-sticky]");if(!b)return;var k="bl-sticky-closed";try{if(sessionStorage.getItem(k))return}catch(e){}var mq=window.matchMedia("(max-width: 760px)");var hero=document.querySelector(".bl-hero .bl-cta-row");function on(){var past=hero?hero.getBoundingClientRect().bottom<0:window.scrollY>600;var more=document.getElementById("bl-signup-title")||document.getElementById("bl-more");var end=more?more.getBoundingClientRect().top<window.innerHeight:false;b.hidden=!(mq.matches&&past&&!end)}window.addEventListener("scroll",on,{passive:true});b.querySelector("[data-fx-close]").addEventListener("click",function(){b.remove();window.removeEventListener("scroll",on);try{sessionStorage.setItem(k,"1")}catch(e){}})})();</script>`;
-}
 
 // For readers who aren't hosting yet (9 Nov 2026): the free Cheat Sheet for an
 // email, on the page, near the end. The plan stays the only thing for sale.
@@ -793,19 +662,16 @@ ${QS_JS}`;
 }
 
 function boardSignup(h, b) {
-  // The matched offer converts better than a generic one, so a board with its
-  // own shopping list offers that: the checklist to shop from and the timeline
-  // to cook to. Per-item amounts, prices and the placement map stay in the
-  // paid plan, so this is a lead magnet rather than the product itself.
+  // The whole page on paper, free for an email (29 Dec 2026).
   const name = String(b.title || "this board").replace(/^The /, "");
   const fb = b.hasList
-    ? { title: `Free shopping list: ${name}`, label: `Download the ${name} shopping list (PDF)`, pdf: `/downloads/boards/${b.slug}-shopping-list.pdf` }
+    ? { title: `Free printable: ${name}`, label: `Download the ${name} printable (PDF)`, pdf: `/downloads/boards/${b.slug}-shopping-list.pdf` }
     : CHEAT;
   const img = b.hasList ? "/images/leads/board-shopping-list.webp" : "/images/charcuterie-cheat-sheet.webp";
   const eyebrow = b.hasList ? "Free printable" : "Not hosting yet?";
-  const head = b.hasList ? `Get this board&rsquo;s shopping list, free` : "Get the free Charcuterie Cheat Sheet";
+  const head = b.hasList ? `Take this board to the store: free printable` : "Get the free Charcuterie Cheat Sheet";
   const copy = b.hasList
-    ? `A printable checklist of what to buy and how much for ${h.escapeHtml(b.serves || "your guest count")} guests, plus the timeline. Then one board idea a week in the Lab Report.`
+    ? `Everything on this page on two printed pages: the shopping list with all three group sizes, the layout, the build steps and the timeline. Then one board idea a week in the Lab Report.`
     : "How much to buy for 4 to 50 guests, the build order and four pairing rules, on two pages. Then one board idea a week in the Lab Report, so this board is in your inbox when the party gets close.";
   return `<section class="bl-section bl-signup" aria-labelledby="bl-signup-title">
       <img class="fx-hi-img" src="${h.escapeHtml((h.thumb || ((x) => x))(img, "s"))}" alt="" width="64" height="83" loading="lazy" decoding="async">
@@ -835,18 +701,17 @@ export function boardPage(h, b, { all, bySlug, notes, blogTitles }) {
   const fill = related.length < 3 ? all.filter((x) => x.slug !== b.slug && !related.includes(x)).slice(0, 3 - related.length) : [];
   const blogs = (b.blog || []).filter((s) => blogTitles.has(s));
   const glance = [["Serves", b.serves], ["Board", plain(b.board_size)], ["Prep", b.prep_time], ["Cost", b.cost], ["Level", b.difficulty]];
-  const single = singleOf(h, b);
-  const steps = b.timeline.slice(0, TEASE_STEPS);
-  const visible = { ...b, timeline: steps };
+  const steps = b.timeline;
+  const p = planOf(b.slug);
   const hub = h.categoryPages && h.categoryPages[cat.slug];
   // Scannable format (Oct 20 2026): jump links, compact ingredient rows, bold lead-ins.
   const bookPitch = amazonOnly(bookOffer(h, b));
-  const planId = "bl-signup-title";
-  // Sales layout (26 Oct 2026): the $3 plan (or, with no $3 plan yet, the book)
-  // sits right under the hero; the item list, the printable card and the
-  // newsletter are gone; the book the board is in closes the page.
-  const onList = onBoard(h, b, known, single);
-  const jump = [...(planId ? [["Free list", planId]] : []), ...(onList ? [["What's on it", "bl-on"]] : []), ["Why it works", "bl-why"], ["Timeline", "bl-when"], ["Questions", "bl-faq"]];
+  // Order (29 Dec 2026): buy, build, swap, time it. The email box offers the
+  // same thing on paper; nothing on the page is held back for it.
+  const slugs = [...new Set(p.groups.flatMap((g) => g.items.map((i) => i.slug)).filter((s) => s && known.has(s)))];
+  const builder = slugs.length >= 5 && p.shape !== "shaped" ? `/board-builder/?b=${slugs.join(",")}${b.guests ? `&g=${b.guests}` : ""}` : "";
+  const diet = p.shape === "shaped" || b.book === "plant" || /plant|vegan/.test(b.slug) ? [] : swapsFor(b);
+  const jump = [["What to buy", "bl-on"], ["Build steps", "bl-build"], ["Swaps", "bl-swaps"], ["Timeline", "bl-when"], ["Free printable", "bl-signup-title"], ["Questions", "bl-faq"]];
   const lead = (t) => { const m = String(t).match(/^(.*?[.!?])(\s+[\s\S]*)?$/); return m ? `<strong>${h.escapeHtml(m[1])}</strong>${h.escapeHtml(m[2] || "")}` : h.escapeHtml(t); };
 
   return h.layout({
@@ -855,7 +720,7 @@ export function boardPage(h, b, { all, bySlug, notes, blogTitles }) {
     image: b.placeholder ? undefined : b.image,
     type: "article",
     description: b.description,
-    head: `${recipeSchema(h, visible)}\n${breadcrumbSchema(h, [["Boards", "/boards/"], [cat.name, `/boards/${cat.slug}/`], [b.h1, `/boards/${b.slug}/`]])}\n${faqSchemaFor(h, b)}`,
+    head: `${recipeSchema(h, b, p)}\n${breadcrumbSchema(h, [["Boards", "/boards/"], [cat.name, `/boards/${cat.slug}/`], [b.h1, `/boards/${b.slug}/`]])}\n${faqSchemaFor(h, b)}`,
     body: `<main class="bl-main bl-board">
   <div class="bl-inner">
     <p class="ing-crumb"><a href="/boards/">Boards</a> <span aria-hidden="true">/</span> <a href="/boards/${cat.slug}/">${h.escapeHtml(cat.name)}</a> <span aria-hidden="true">/</span> ${h.escapeHtml(b.h1)}</p>
@@ -870,31 +735,32 @@ export function boardPage(h, b, { all, bySlug, notes, blogTitles }) {
         ${glance.filter(([, v]) => v).map(([k, v]) => `<div><dt>${k}</dt><dd>${h.escapeHtml(v)}</dd></div>`).join("\n        ")}
       </dl>
       <p class="bl-cta-row">
-        <a class="button primary" href="#bl-signup-title">Get the shopping list, free</a>
-        <span>What to buy and how much, plus the timeline, for your email.</span>
+        <a class="button primary" href="#bl-on">See what to buy</a>
+        <span>The full plan is on this page. Want it on paper? <a href="#bl-signup-title">Get the free printable</a>.</span>
       </p>
       <nav class="bl-jump" aria-label="On this page">${jump.map(([t, id]) => `<a href="#${id}">${t}</a>`).join("")}</nav>
     </header>
 <!--no-offers-->
+    ${amountsHtml(b, p, known)}
+
     ${boardSignup(h, b)}
 
-    ${onList}
+    ${buildHtml(b, p, { builder })}
+
+    ${swapsHtml(b, p, diet)}
+
+    <section class="bl-section" aria-labelledby="bl-when">
+      <h2 id="bl-when">Timeline</h2>
+      <ol class="bl-timeline">
+        ${steps.map((t, k) => `<li id="step-${k + 1}"><b>${h.escapeHtml(t.when)}</b><span>${h.escapeHtml(t.what)}</span></li>`).join("\n        ")}
+      </ol>
+    </section>
 
     <section class="bl-section" aria-labelledby="bl-why">
       <h2 id="bl-why">Why it works</h2>
       ${b.why.map((p) => `<p>${lead(p)}</p>`).join("\n      ")}
       ${pair ? `<aside class="bl-pair"><p class="eyebrow">The bite to try first</p><p><strong><a href="/ingredients/${pair.a.slug}/">${h.escapeHtml(pair.a.title)}</a> + <a href="/ingredients/${pair.b.slug}/">${h.escapeHtml(pair.b.title)}</a></strong> ${h.escapeHtml(pair.text)}</p></aside>` : ""}
     </section>
-
-    <section class="bl-section" aria-labelledby="bl-when">
-      <h2 id="bl-when">Timeline</h2>
-      <ol class="bl-timeline">
-        ${steps.map((t, k) => `<li id="step-${k + 1}"><b>${h.escapeHtml(t.when)}</b><span>${h.escapeHtml(t.what)}</span></li>`).join("\n        ")}
-        ${b.timeline.length > steps.length ? `<li class="bl-more-steps"><b>+ ${b.timeline.length - steps.length} more steps</b><span>The rest of the timeline and the step-by-step placement are in the full plan.</span></li>` : ""}
-      </ol>
-    </section>
-
-    ${single ? planBox(h, b, single) : ""}
 
     <section class="bl-section" aria-labelledby="bl-faq">
       <h2 id="bl-faq">Questions</h2>

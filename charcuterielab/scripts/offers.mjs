@@ -295,12 +295,10 @@ export function makeOffers(h, products, books) {
   function freebieFor(path, ctx = {}) {
     const bm = path.match(/^\/boards\/([^/]+)\/$/);
     // Every board offers its own shopping list as the matched magnet (15 Nov 2026).
-    // The 18 Oct gate withheld it to protect $3 plan sales; the newsletter outranks
-    // those (Chris, 12 Oct), and per-item amounts, prices and the placement map stay
-    // in the paid plan, so the free list is a lead magnet and not the product.
+    // Since 29 Dec 2026 it is the whole board on paper: amounts, layout, steps, swaps.
     if (bm && DIST && existsSync(join(DIST, "downloads", "boards", `${bm[1]}-shopping-list.pdf`))) {
       const name = String(ctx.title || "this board").replace(/&amp;/g, "&").replace(/&#39;|&#x27;/g, "'").replace(/&quot;/g, '"').replace(/^The /, "");
-      return { short: "Free: this board's shopping list", title: `Free shopping list: ${name}`, line: "Everything on this board as a printable checklist, how much to buy for the guest count, and the timeline. Plus the weekly Lab Report.", img: "/images/leads/board-shopping-list.webp", label: `Download the ${name} shopping list (PDF)`, pdf: `/downloads/boards/${bm[1]}-shopping-list.pdf` };
+      return { short: "Free: this board as a printable", title: `Free printable: ${name}`, line: "The shopping list for three group sizes, the layout, the build steps and the timeline on two pages. Plus the weekly Lab Report.", img: "/images/leads/board-shopping-list.webp", label: `Download the ${name} printable (PDF)`, pdf: `/downloads/boards/${bm[1]}-shopping-list.pdf` };
     }
     if (path === "/blog/charcuterie-gift-basket/") return FREEBIES.giftbasket;
     if (/^\/ingredients\/$/.test(path) || (/^\/ingredients\//.test(path) && ctx.category === "Cheese") || /^\/ingredients\/cheese\//.test(path)) return FREEBIES.cheese;
