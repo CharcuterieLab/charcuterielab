@@ -254,7 +254,7 @@ function cardHtml(x, h) {
 </li>`;
 }
 
-const SHOW = 8;
+const SHOW = 4; // 28 Dec 2026: was 8; the page ran 30 phone screens
 
 export function boardIdeasParts(h, { boards, posts, holidays, today = new Date().toISOString().slice(0, 10) }) {
   const ideas = toIdeas(boards, posts);

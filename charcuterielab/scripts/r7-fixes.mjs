@@ -12,12 +12,12 @@ const long = (d) => new Intl.DateTimeFormat("en", { month: "long", day: "numeric
 const attr = (s) => s.replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 
 // steps: [[lastDay, html], ...] in date order; after the last day the element hides
-function when(tag, cls, steps) {
+export function when(tag, cls, steps) {
   const cur = steps.find(([d]) => d >= TODAY);
   const html = cur ? cur[1] : "";
   return `<${tag} class="${cls}" data-cl-when="${attr(JSON.stringify(steps))}"${html ? "" : " hidden"}>${html}</${tag}>`;
 }
-const WHEN_JS = `<script data-cl-when-js>(function(){try{var t=new Date(),d=t.getFullYear()+"-"+("0"+(t.getMonth()+1)).slice(-2)+"-"+("0"+t.getDate()).slice(-2);document.querySelectorAll("[data-cl-when]").forEach(function(e){var S=JSON.parse(e.getAttribute("data-cl-when")),h="";for(var i=0;i<S.length;i++){if(S[i][0]>=d){h=S[i][1];break}}if(h){e.innerHTML=h;e.hidden=false}else{e.hidden=true}})}catch(x){}})();</script>`;
+export const WHEN_JS = `<script data-cl-when-js>(function(){try{var t=new Date(),d=t.getFullYear()+"-"+("0"+(t.getMonth()+1)).slice(-2)+"-"+("0"+t.getDate()).slice(-2);document.querySelectorAll("[data-cl-when]").forEach(function(e){var S=JSON.parse(e.getAttribute("data-cl-when")),h="";for(var i=0;i<S.length;i++){if(S[i][0]>=d){h=S[i][1];break}}if(h){e.innerHTML=h;e.hidden=false}else{e.hidden=true}})}catch(x){}})();</script>`;
 
 const HANUKKAH = [
   ["2026-11-30", "<strong>Order by:</strong> Hanukkah 2026 starts the evening of Friday, Dec 4. Order by about Nov 30 so gifts arrive before the first night."],

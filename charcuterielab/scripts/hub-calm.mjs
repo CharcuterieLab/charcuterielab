@@ -34,6 +34,10 @@ import { foodPairUp } from "./food-pair-up.mjs";
 import { r7Fixes } from "./r7-fixes.mjs";
 import { amzFit } from "./amz-fit.mjs";
 import { christmasUp } from "./christmas-up.mjs";
+import { seasonHandoff } from "./season-handoff.mjs";
+import { wallBreaks, WALL_PAGES } from "./wall-breaks.mjs";
+import { perPerson, ozBars, boardLayout } from "./charts.mjs";
+import { bestFold, hubFold } from "./long-folds.mjs";
 import { join } from "node:path";
 
 const esc = (s = "") => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
@@ -175,6 +179,12 @@ export async function calmHubs(dist) {
       { const r = r7Fixes(html, path); if (r.n || r.html !== html) { html = r.html; n.r7 = (n.r7 || 0) + 1; } }
       { const r = amzFit(html, path, dist); if (r.n) { html = r.html; n["amazon " + r.kind] = (n["amazon " + r.kind] || 0) + 1; } }
       { const r = christmasUp(html, path); if (r.n) { html = r.html; n.christmas = (n.christmas || 0) + 1; } }
+      { const r = seasonHandoff(html, path); if (r.n) { html = r.html; n.season = (n.season || 0) + 1; } }
+      { const r = wallBreaks(html, path); if (r.n) { html = r.html; n.walls = (n.walls || 0) + r.n; } }
+      { const r = perPerson(html, path); if (r.n) { html = r.html; n.perPerson = (n.perPerson || 0) + 1; } }
+      { const r = boardLayout(html, path, dist); if (r.n) { html = r.html; n.layouts = (n.layouts || 0) + 1; } }
+      { const r = bestFold(html, path); if (r.n) { html = r.html; n.bestFold = (n.bestFold || 0) + 1; } }
+      { const r = hubFold(html, path); if (r.n) { html = r.html; n.hubFold = (n.hubFold || 0) + 1; } }
       { const r = phoneMenu(html); if (r.n) { html = r.html; n.menu = (n.menu || 0) + 1; } }
       if (path === "/newsletter/") { const r = realIssue(html); html = r.html; n.issue = r.n; }
       if (path === "/ingredients/") { const r = ingHubTiles(html, path); html = r.html; n.ingTiles = r.n; }

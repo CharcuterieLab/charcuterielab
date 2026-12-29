@@ -304,6 +304,22 @@ export function makeOffers(h, products, books) {
     }
     if (path === "/blog/charcuterie-gift-basket/") return FREEBIES.giftbasket;
     if (/^\/ingredients\/$/.test(path) || (/^\/ingredients\//.test(path) && ctx.category === "Cheese") || /^\/ingredients\/cheese\//.test(path)) return FREEBIES.cheese;
+    // Visitor review round 9 (28 Dec 2026): 759 pages offered the generic Cheat
+    // Sheet. Matched PDFs that already exist now go where they fit.
+    if (/^\/ingredients\/[^/]+\/$/.test(path) && ctx.category === "Cured Meat & Seafood") return FREEBIES.meatchart;
+    if (/^\/ingredients\/[^/]+\/$/.test(path) && ctx.category) return FREEBIES.mcchart;
+    if (/^\/gifts\//.test(path)) return FREEBIES.giftbasket;
+    if (/^\/dietary\//.test(path)) return { short: "Free: diet label cards for your board", eyebrow: "Free 2-page printable", title: "Diet label cards for your board", line: "Fold-over tent cards for gluten-free, nut-free, vegetarian, vegan, dairy-free and more, plus blanks. Print, cut, fold. Plus the weekly Lab Report.", img: "/images/leads/board-shopping-list.webp", label: "Download the diet label cards (PDF)", pdf: "/downloads/dietary/diet-label-cards.pdf" };
+    {
+      const pm = path.match(/^\/party-planner\/charcuterie-board-for-(\d+)-people\/$/);
+      if (pm && DIST && existsSync(join(DIST, "downloads", "party-planner", `charcuterie-shopping-list-${pm[1]}-people.pdf`))) return { short: `Free: the shopping list for ${pm[1]} people`, eyebrow: "Free printable", title: `Shopping list for ${pm[1]} people`, line: `How much meat, cheese, crackers and extras to buy for ${pm[1]} guests, as a printable checklist with a timeline. Plus the weekly Lab Report.`, img: "/images/leads/board-shopping-list.webp", label: `Download the ${pm[1]}-person shopping list (PDF)`, pdf: `/downloads/party-planner/charcuterie-shopping-list-${pm[1]}-people.pdf` };
+    }
+    {
+      const HOL_BOARD = { "super-bowl": ["game-day-charcuterie-board", "Game Day Charcuterie Board"], "valentines-day": ["valentines-day-charcuterie-board", "Valentine's Day Charcuterie Board"], easter: ["easter-charcuterie-board", "Easter Charcuterie Board"], "st-patricks-day": ["st-patricks-day-charcuterie-board", "St. Patrick's Day Charcuterie Board"], "mothers-day": ["brunch-charcuterie-board", "Brunch Charcuterie Board"], "fourth-of-july": ["summer-backyard-board", "Summer Backyard Board"], "memorial-day": ["summer-backyard-board", "Summer Backyard Board"] };
+      const hm = path.match(/^\/holidays\/([^/]+)\/$/);
+      const hb = hm && HOL_BOARD[hm[1]];
+      if (hb && DIST && existsSync(join(DIST, "downloads", "boards", `${hb[0]}-shopping-list.pdf`))) return { short: `Free: the ${hb[1]} shopping list`, title: `Free shopping list: ${hb[1]}`, line: "Everything on the board as a printable checklist, how much to buy for the guest count, and the timeline. Plus the weekly Lab Report.", img: "/images/leads/board-shopping-list.webp", label: `Download the ${hb[1]} shopping list (PDF)`, pdf: `/downloads/boards/${hb[0]}-shopping-list.pdf` };
+    }
     if (path === "/blog/types-of-cheese/") return FREEBIES.cheesechart;
     if (path === "/blog/types-of-cured-meat/" || path === "/blog/italian-cured-meats/") return FREEBIES.meatchart;
     const sm = path.match(/^\/blog\/([^/]+)\/$/);
@@ -361,7 +377,44 @@ ${QS_JS}`;
   //   holidays, dietary (after its intro), other pairing pages: before the 1st H2
   // A section that opens with the H2 is kept whole. Hubs and the Party Planner
   // (its email form is already in its first section) keep the old layout.
+  // Visitor review round 9 (28 Dec 2026): the box under the quick answer sat
+  // within 1.5 phone screens of the bar under the H1 on 258 pages, so it read
+  // as the same ask twice. It now waits until at least SPACE_WORDS words of
+  // the page have gone by, moving down to the next section start if needed.
+  const SPACE_WORDS = 260;
+  const wordsBetween = (html, a, b) => html.slice(a, b).replace(/<(script|style|svg)[\s\S]*?<\/\1>/g, " ").replace(/<[^>]+>/g, " ").replace(/&[a-z#0-9]+;/g, " ").split(/\s+/).filter((w) => /[a-z0-9]/i.test(w)).length;
   function anchorFor(path, html, mainAt) {
+    const at = anchorFor0(path, html, mainAt);
+    if (at < 0) return at;
+    const h1e = html.indexOf("</h1>", mainAt);
+    // Buying guides lead with pick cards and a table (few words, many screens):
+    // their box already sits after the picks, so they keep it.
+    if (/^\/blog\/best-/.test(path)) return at;
+    // Card-grid pages get their cards from a later pass, so word counts here undercount them.
+    if (/^\/(blog\/charcuterie-board-ideas|pairings\/classics)\/$/.test(path)) return at;
+    if (h1e < 0 || h1e > at || wordsBetween(html, h1e, at) >= SPACE_WORDS) return at;
+    const endMain = html.indexOf("</main>", at);
+    let steps = 0;
+    let best = at;
+    for (let i = html.indexOf("<h2", at + 1); i > 0 && (endMain < 0 || i < endMain) && steps < 2; i = html.indexOf("<h2", i + 3)) {
+      // never inside a FAQ, a box or the closing blocks
+      const pre = html.slice(Math.max(0, i - 400), i);
+      if (/class="(faq|lab-news|related|book-shelf|bs-)/.test(pre)) break;
+      // skip headings inside a box, fold, form or table (a book card's h2 is
+      // removed later, and the email box would go with it)
+      if (["aside", "details", "nav", "form", "table", "figure"].some((t) => html.lastIndexOf(`<${t}`, i) > html.lastIndexOf(`</${t}>`, i))) continue;
+      let j = i;
+      const sec = Math.max(html.lastIndexOf("<section", i), html.lastIndexOf('<div class="ing-section', i));
+      if (sec > at) { const open = html.indexOf(">", sec); if (open < i && html.slice(open + 1, i).trim() === "") j = sec; }
+      // a very long section in between would push the box out of reach: keep the closer spot
+      if (wordsBetween(html, at, j) > 650 || j - at > 30000) return best;
+      steps++;
+      best = j;
+      if (wordsBetween(html, h1e, j) >= SPACE_WORDS || steps === 2) return j;
+    }
+    return best;
+  }
+  function anchorFor0(path, html, mainAt) {
     const parts = path.split("/").filter(Boolean);
     if (parts.length < 2 || parts[0] === "party-planner") return -1;
     const h2s = [];
@@ -416,6 +469,10 @@ ${QS_JS}`;
   // desktop), never while another email form is on screen, never for 7 days
   // after it's closed, and never again after a signup (the thank-you page
   // sets cl-sub). Small card bottom-right on desktop, bottom sheet on phones.
+  // Slide-in, made rarer on 28 Dec 2026 (visitor review round 9): only from the
+  // second page of a visit, after 30 s and 60% of the page, at most once every
+  // 30 days (90 after a close), never for subscribers or beside another email
+  // form, and no exit-intent trigger.
   function slideIn(campaign, fb) {
     const title = fb ? fb.title : "The Charcuterie Cheat Sheet";
     const line = fb ? fb.short.replace(/^Free:? /i, "") : "how much to buy for any party, on two printable pages";
@@ -427,7 +484,7 @@ ${QS_JS}`;
     </div>
     ${bhForm("lead-slide", campaign, fb ? { label: fb.label, pdf: fb.pdf } : null)}
   </aside>
-  <script>(function(){var s=document.querySelector("[data-fx-slide]");if(!s)return;try{if(localStorage.getItem("cl-sub"))return;var c=+localStorage.getItem("cl-slide-closed")||0;if(Date.now()-c<6048e5)return;var w=+localStorage.getItem("cl-slide-seen")||0;if(Date.now()-w<6048e5)return}catch(e){}var shown=false,t0=Date.now(),vis=new Set();if(window.IntersectionObserver){var io=new IntersectionObserver(function(es){es.forEach(function(e){e.isIntersecting?vis.add(e.target):vis.delete(e.target)})});document.querySelectorAll(".fx-bh-form").forEach(function(f){if(!s.contains(f))io.observe(f)})}function show(){if(shown||vis.size)return;shown=true;s.hidden=false;requestAnimationFrame(function(){s.classList.add("is-in")});document.body.classList.add("fx-slide-on");try{localStorage.setItem("cl-slide-seen",String(Date.now()))}catch(e){}off()}function close(){s.classList.remove("is-in");document.body.classList.remove("fx-slide-on");setTimeout(function(){s.hidden=true},250);try{localStorage.setItem("cl-slide-closed",String(Date.now()))}catch(e){}}function sc(){var p=scrollY/((document.documentElement.scrollHeight-innerHeight)||1);if(p>0.5&&Date.now()-t0>8000)show()}function ex(e){if(!e.relatedTarget&&e.clientY<=0&&Date.now()-t0>8000)show()}function off(){removeEventListener("scroll",sc);document.removeEventListener("mouseout",ex)}addEventListener("scroll",sc,{passive:true});if(matchMedia("(pointer: fine)").matches)document.addEventListener("mouseout",ex);s.querySelector("[data-fx-slide-close]").addEventListener("click",close);document.addEventListener("keydown",function(e){if(e.key==="Escape"&&shown&&!s.hidden)close()})})();</script>`;
+  <script>(function(){var s=document.querySelector("[data-fx-slide]");if(!s)return;try{var pv=(+sessionStorage.getItem("cl-pv")||0)+1;sessionStorage.setItem("cl-pv",String(pv));if(pv<2)return;if(localStorage.getItem("cl-sub"))return;var c=+localStorage.getItem("cl-slide-closed")||0;if(Date.now()-c<7776e6)return;var w=+localStorage.getItem("cl-slide-seen")||0;if(Date.now()-w<2592e6)return}catch(e){return}var shown=false,t0=Date.now(),vis=new Set();if(window.IntersectionObserver){var io=new IntersectionObserver(function(es){es.forEach(function(e){e.isIntersecting?vis.add(e.target):vis.delete(e.target)})});document.querySelectorAll(".fx-bh-form").forEach(function(f){if(!s.contains(f))io.observe(f)})}function show(){if(shown||vis.size)return;shown=true;s.hidden=false;requestAnimationFrame(function(){s.classList.add("is-in")});document.body.classList.add("fx-slide-on");try{localStorage.setItem("cl-slide-seen",String(Date.now()))}catch(e){}off()}function close(){s.classList.remove("is-in");document.body.classList.remove("fx-slide-on");setTimeout(function(){s.hidden=true},250);try{localStorage.setItem("cl-slide-closed",String(Date.now()))}catch(e){}}function sc(){var p=scrollY/((document.documentElement.scrollHeight-innerHeight)||1);if(p>0.6&&Date.now()-t0>30000)show()}function off(){removeEventListener("scroll",sc)}addEventListener("scroll",sc,{passive:true});s.querySelector("[data-fx-slide-close]").addEventListener("click",close);document.addEventListener("keydown",function(e){if(e.key==="Escape"&&shown&&!s.hidden)close()})})();</script>`;
   }
 
   // Put the matched offer into every built page. A page can choose its spot

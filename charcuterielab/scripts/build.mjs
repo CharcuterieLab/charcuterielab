@@ -1,3 +1,4 @@
+import { injectOzBars } from "./charts.mjs";
 import { existsSync, readFileSync, readdirSync as require_readdir } from "node:fs";
 import { injectAffiliate, DISCLOSURE, AMAZON_TAG } from "./affiliate.mjs";
 import { fetchAmazonImages } from "./amazon-images.mjs";
@@ -4199,6 +4200,7 @@ await injectDietaryBooks(dist);
 { const g = await injectGiftLinks(dist); console.log(`Gift links: ${g.lines} pages point at their matching gift guides, ${g.boxes} gift posts carry a guide box${g.missing.length ? `; missing: ${g.missing.join(", ")}` : ""}`); }
 { const t = await injectTableLinks(dist); console.log(`Table links: ${t.names} product names in comparison tables now link to their pick on ${t.pages} pages; ${t.prices} Check price cells link to the product`); }
 { const t = await injectBestTables(dist, root); console.log(`Best Buys tables: ${t.table} of ${t.pages} guides get a comparison table, ${t.choose} get How to choose, ${t.oz} of ${t.food} food guides show a price per ounce${t.noOz.length ? `; none for: ${t.noOz.join(", ")}` : ""}${t.missed.length ? `; no spot for tips: ${t.missed.join(", ")}` : ""}`); }
+{ const o = await injectOzBars(dist); console.log(`Price per ounce bars: ${o.pages} Best Buys tables`); }
 { const x = await injectCloseups(dist, root); console.log(`Comparison close-ups: ${x.done.length} posts${x.missed.length ? `; missed: ${x.missed.join(", ")}` : ""}`); }
 { const g = await injectGlossaryLinks(dist); console.log(`Glossary links: ${g.links} words on ${g.pages} pages link to their meaning`); }
 { const p = await pushLinks(dist); console.log(`Page-two pushes: ${p.links} body links on ${p.pages} pages (${p.report.filter(([, n]) => n < 3).map(([t, n]) => `${t} ${n}`).join(", ") || "every target 3+"})`); }

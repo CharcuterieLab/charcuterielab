@@ -26,6 +26,11 @@ const HUBS = {
     at: (h) => afterClose(h, '<header class="pr-hero dt-hero"', "</header>") },
   "/newsletter/": { src: "/images/50-boards-42-all-cheese-connoisseur.webp", alt: "All-cheese board", cls: "hub-photo-phone",
     at: (h) => afterClose(h, '<section class="nl-hero"', "</section>") },
+  // 28 Dec 2026 (visitor review round 9): two top-10 tool pages that opened with no photo
+  "/pairings/meat-and-cheese-chart/": { src: "/images/chorizo-manchego-pairing.webp", alt: "Sliced chorizo beside wedges of manchego on a wooden board, a classic meat and cheese pairing", cls: "hub-photo-slim",
+    at: (h) => afterClose(h, '<header class="pr-hero"', "</header>") },
+  "/board-builder/": { src: "/images/build-sequence.webp", alt: "Hands setting cheeses, folded prosciutto, fruit and crackers on a long wooden board",
+    at: (h) => h.indexOf('<ul class="bb-perks"') },
 };
 
 function afterClose(h, open, close) {

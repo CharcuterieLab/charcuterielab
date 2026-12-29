@@ -31,6 +31,7 @@ const NOTE = "Quick subscribe to our free newsletter without leaving this page."
 // signups fell from ~5-6/day to ~0. The guard now only blocks a second BAR.
 export const CHEAT = { title: "The Charcuterie Cheat Sheet", label: "Download the Cheat Sheet (PDF)", pdf: "/downloads/charcuterie-cheat-sheet.pdf" };
 const SAMPLE = "/downloads/charcuterie-lab-free-board-01.pdf";
+const GIFT_FB = { title: "DIY Gift Basket Shopping Lists", label: "Download the gift basket shopping lists (PDF)", pdf: "/downloads/diy-gift-basket-shopping-lists.pdf" };
 const escA = (x) => String(x).replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 const nameOf = (fb) => String(fb.title || "").replace(/^Free /, "");
 
@@ -55,16 +56,19 @@ export function freeName(fb = CHEAT) {
 }
 // Pairing downloads promise a pairing, not a board idea (15 Nov 2026)
 const PAIRING_PDFS = { "/downloads/meat-and-cheese-pairing-chart.pdf": "a star ingredient + pairings every Wednesday", "/downloads/pairing-cheat-sheet.pdf": "a star ingredient + pairings every Wednesday" };
+export const WEEKLY_LINE = "Free weekly newsletter: one board idea every Wednesday.";
 export function barNote(fb = CHEAT) {
   const name = freeName(fb);
   const weekly = fb.weekly || PAIRING_PDFS[fb.pdf];
   // 2 Dec 2026: pairing pages keep their own weekly promise, but on the second
   // line, under the same "Quick subscribe" first line as every other page.
-  if (weekly) return `Quick subscribe: free weekly newsletter w/out leaving page\nYou also get ${name} free, plus ${weekly}.`;
+  // 28 Dec 2026 (visitor review round 9): the first line says what the newsletter
+  // is, not how the form works; it still says plainly that it's a newsletter.
+  if (weekly) return `Free weekly newsletter: ${weekly}.\nYou also get ${name} free.`;
   // 25 Nov 2026: say plainly that this is the weekly newsletter; "Free: X +
   // a weekly board idea" read like a download with no newsletter attached.
   // Two lines (CSS pre-line): what it is and that they stay on the page, then the freebie.
-  return `Quick subscribe: free weekly newsletter w/out leaving page\nYou also get ${name} free.`;
+  return `${WEEKLY_LINE}\nYou also get ${name} free.`;
 }
 
 // alt (15 Nov 2026): where the "didn't go through" message and the no-JS
@@ -111,6 +115,9 @@ export async function injectQuickSubscribe(dist) {
         let fb = CHEAT;
         const m = html.match(/<!--qs-fb:([^>]*?)-->/);
         if (m) { try { fb = JSON.parse(decodeURIComponent(m[1])); } catch {} }
+        // Gift guides (28 Dec 2026, visitor review round 9): the offers pass skips
+        // /gifts/, so set their matched freebie here: the DIY gift basket lists.
+        else if (path.startsWith("/gifts/")) fb = GIFT_FB;
         else {
           // Content pages: the bar offers the same PDF as the page-matched box.
           const d = html.match(/<a class="button primary qs-done-dl" href="([^"]+)" download>([^<]+)<\/a>/);

@@ -103,7 +103,9 @@ The **board** does a lot of work: one charcuterie board covers meat, cheese, fru
 
 ## The 100 finger foods
 
-**Key:** <span class="k5-tag k5-hot">Hot</span> serve warm · <span class="k5-tag k5-cold">Cold</span> serve cold or at room temperature · <span class="k5-tag k5-t2">2 days ahead</span> <span class="k5-tag k5-t1">1 day ahead</span> <span class="k5-tag k5-tm">Morning of</span> <span class="k5-tag k5-tl">Last minute</span> when it's ready to make.
+:::html
+<p><strong>Key:</strong> <span class="k5-tag k5-hot">Hot</span> serve warm · <span class="k5-tag k5-cold">Cold</span> serve cold or at room temperature · <span class="k5-tag k5-t2">2 days ahead</span> <span class="k5-tag k5-t1">1 day ahead</span> <span class="k5-tag k5-tm">Morning of</span> <span class="k5-tag k5-tl">Last minute</span> when it's ready to make.</p>
+:::
 
 ## On crackers and crostini (12)
 

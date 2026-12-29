@@ -5,3 +5,6 @@
 @media (max-width:600px){.hub-photo img{aspect-ratio:3/2}}
 @media (min-width:821px){.hub-photo-phone{display:none}}
 .shop2-hero > .hub-photo{width:100%;max-width:900px;margin:16px 0 18px}
+/* 28 Dec 2026: slim photo strip for tool pages (meat and cheese chart, Board Builder), so the tool stays near the top */
+.hub-photo.hub-photo-slim img,.bb-intro .hub-photo img{aspect-ratio:21/9;max-height:260px}
+.bb-intro .hub-photo{width:100%;max-width:760px;margin:14px 0 16px}

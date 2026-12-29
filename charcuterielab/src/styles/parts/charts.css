@@ -1,0 +1,27 @@
+/* Charts (scripts/charts.mjs), 28 Dec 2026 */
+.pc-chart{margin:18px 0 22px;padding:16px 16px 12px;border:1px solid rgba(169,87,43,.18);border-radius:12px;background:#fffdf8}
+.pc-chart figcaption{font-weight:700;font-size:16px;margin:0 0 10px}
+.pc-rows{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.pc-rows li{display:grid;grid-template-columns:minmax(0,150px) minmax(0,1fr);gap:4px 12px;align-items:center}
+.pc-k{font-weight:600;font-size:15px;line-height:1.25}
+.pc-k small{display:block;font-weight:400;color:var(--muted);font-size:13px}
+.pc-bar{display:flex;height:16px;border-radius:4px;overflow:hidden;background:rgba(169,87,43,.08)}
+.pc-bar i{display:block;height:100%}
+.pc-meat{background:var(--green)}
+.pc-cheese{background:var(--gold)}
+.pc-v{grid-column:2;font-size:14px;color:var(--muted);font-variant-numeric:tabular-nums}
+.pc-key{display:flex;flex-wrap:wrap;gap:6px 16px;margin:12px 0 0;font-size:13px;color:var(--muted)}
+.pc-key i{display:inline-block;width:12px;height:12px;border-radius:2px;margin-right:6px;vertical-align:-1px}
+@media (max-width:480px){.pc-rows li{grid-template-columns:minmax(0,1fr)}.pc-v{grid-column:1}}
+.bt-ozbar{display:block;height:6px;margin-top:5px;min-width:56px;border-radius:3px;background:rgba(169,87,43,.12);overflow:hidden}
+.bt-ozbar i{display:block;height:100%;background:var(--green);opacity:.75}
+.bt-ozbar.is-lo i{background:#5b7f3a;opacity:1}
+.bl-layout{margin:18px 0 8px}
+.bl-layout-svg{display:block;width:100%;max-width:560px;height:auto}
+.bl-layout figcaption{font-size:14px;color:var(--muted);margin-top:8px;max-width:560px}
+/* Folds (scripts/long-folds.mjs) */
+.cl-fold-more{margin:14px 0 22px;text-align:center}
+.pc-chart .pc-rows,.pc-chart .pc-rows li{border:0;background:none;box-shadow:none;margin:0;padding:0}
+.pc-chart .pc-rows li::before,.pc-chart .pc-rows li::marker{content:none}
+.pc-chart .pc-rows{padding:0;margin:0}
+[data-cl-fold][hidden]{margin:0!important;padding:0!important;border:0!important;box-shadow:none!important;min-height:0!important}

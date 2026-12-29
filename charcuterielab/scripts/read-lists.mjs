@@ -82,6 +82,14 @@ const FOLD_POSTS = {
   "/blog/new-years-eve-appetizers/": { ids: ["cold", "warm", "dips", "boards", "midnight", "lucky", "bubbly"] },
   "/blog/types-of-cheese/": { ids: ["fresh", "bloomy", "semisoft", "firm", "hard", "blue", "washed", "flavored", "plant", "label"] },
   "/blog/types-of-cured-meat/": { ids: ["cooked", "semidry", "whole", "salami", "dried", "fat", "spread", "fish", "label"] },
+  // 28 Dec 2026 (visitor review round 9, fix 8): the posts that ran past 25 phone screens
+  "/blog/finger-foods/": { ids: ["on-crackers-and-crostini-12", "skewers-and-picks-12", "wrapped-rolled-and-stuffed-14", "puff-pastry-and-baked-bites-14", "dips-and-spreads-14", "meatballs-wings-and-hot-bites-12", "veggie-and-vegetarian-12", "sweet-bites-10", "make-ahead-timeline"] },
+  "/blog/italian-cured-meats/": { ids: ["northeast", "lombardy", "emilia", "tuscany", "center", "lazio", "south", "deli-names", "dop"] },
+  "/blog/charcuterie-gift-basket/": { ids: ["travels", "shopping-tips", "pack", "shipping", "versions"] },
+  "/blog/wine-and-charcuterie-board/": { ids: ["styles", "by-board", "serving", "mistakes"] },
+  "/blog/unique-charcuterie-ingredients/": { ids: ["cheeses", "cured-meat-and-seafood", "fruit", "nuts", "spreads-and-condiments", "pickles-and-briny", "finishing-touches-and-bases"] },
+  "/blog/meat-and-cheese-tray/": { ids: ["deli", "ideas", "store", "upgrade", "ahead"] },
+  "/blog/charcuterie-board-ideas/": { ids: ["what-a-charcuterie-board-costs-by-type", "the-holiday-board-calendar"] },
 };
 const strip = (x) => x.replace(/<span class="(?:ny-num|tc-famn|tc-famc)">[\s\S]*?<\/span>/g, "").replace(/<[^>]+>/g, "").replace(/&amp;/g, "&").replace(/\s+/g, " ").trim();
 
