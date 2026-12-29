@@ -1313,7 +1313,7 @@ const GUIDES = [
     slug: "galentines-day",
     card: "Galentine's Day gifts",
     cardLine: "17 small gifts and party picks for your friends",
-    image: "/images/50-boards-33-cocktail-party.webp",
+    image: "/images/gifts/galentines-day.jpg",
     seoTitle: "Galentine's Day Gift Ideas 2027: 17 Charcuterie Picks",
     h1: "Galentine's Day gifts: 17 charcuterie picks for your best friends",
     kicker: "Gift guide · Galentine's Day",
