@@ -85,6 +85,7 @@ Choosing between two? See [Fig Jam vs. Quince Paste](/blog/fig-jam-vs-quince-pas
 **Hosting Christmas?** Get ideas on our [Christmas charcuterie board](/holidays/christmas/) page, build it with [how to make a charcuterie board](/blog/how-to-make-charcuterie-board/) step by step, or go meatless on Christmas Eve with a [Feast of the Seven Fishes board](/blog/feast-of-the-seven-fishes-board/).
 
 :::html
+<p>More flavors: <a href="/blog/best-jams-for-charcuterie/">the best jams for a charcuterie board</a>.</p>
 <h2 id="faq">Fig jam questions</h2>
 :::
 

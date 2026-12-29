@@ -91,6 +91,8 @@ Cheese fondue breaks when the pot runs too hot, so the best set is the one that 
 <p class="sk-note">Pick the cheese next: <a href="/blog/best-fondue-cheese/">the best fondue cheese</a> and <a href="/blog/best-gruyere-brands/">the best Gruyère</a>. For dessert fondue, see <a href="/blog/best-dark-chocolate/">the best dark chocolate</a>.</p>
 :::
 
+Shopping for February 14? See [the best Valentine's Day treats](/blog/best-valentines-day-treats/).
+
 ## Fondue set questions
 
 **What is the best fondue set?**

@@ -91,6 +91,8 @@ Chocolate-covered strawberries are fresh fruit, so the seller matters as much as
 <p class="sk-note">Building a Valentine's spread? See <a href="/gifts/valentines-day/">Valentine's gift ideas</a>, <a href="/blog/best-chocolate-truffles/">the best chocolate truffles</a> and <a href="/blog/best-rose-under-20/">the best rosé under $20</a>.</p>
 :::
 
+Shopping for February 14? See [the best Valentine's Day treats](/blog/best-valentines-day-treats/).
+
 ## Chocolate-covered strawberry questions
 
 **Where is the best place to order chocolate-covered strawberries?**

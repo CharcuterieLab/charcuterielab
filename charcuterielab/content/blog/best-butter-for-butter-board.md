@@ -101,6 +101,7 @@ On a butter board you taste every difference in cream and salt. One brand came o
 **More:** [Butter: pairings and serving tips](/blog/butter-board/) · [All buying guides](/blog/best-charcuterie-brands/)
 
 :::html
+<p>Keep it soft: <a href="/blog/best-butter-dishes/">the best butter dishes and butter bells</a>.</p>
 <h2 id="faq">Butter questions</h2>
 :::
 

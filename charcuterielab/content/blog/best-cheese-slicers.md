@@ -120,6 +120,8 @@ A knife can slice cheese, but a plane or wire makes thin, even slices fast and k
 
 For crackers, aim for slices about the thickness of a coin; ATK's winning plane cut 0.08 inch, which is right in that range. Paper-thin slices look elegant but tear and dry out quickly on a board, so slice close to serving time. Wedges and cubes hold up better for long parties; save the plane for the last 30 minutes before guests arrive, or let people slice their own.
 
+Serving Tête de Moine? See [the best girolles](/blog/best-girolle-cheese-curlers/).
+
 ## Cheese slicer questions
 
 **What is the best cheese plane?**

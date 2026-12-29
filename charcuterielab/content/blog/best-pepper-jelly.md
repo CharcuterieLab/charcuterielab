@@ -83,6 +83,7 @@ Pepper jelly over cream cheese is a Southern classic, and it's just as good next
 **More:** [Pepper jelly: pairings and serving tips](/ingredients/pepper-jelly/) · [All buying guides](/blog/best-charcuterie-brands/)
 
 :::html
+<p>More jars: <a href="/blog/best-jams-for-charcuterie/">the best jams for a charcuterie board</a>.</p>
 <h2 id="faq">Pepper jelly questions</h2>
 :::
 

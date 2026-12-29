@@ -1298,7 +1298,7 @@ const GUIDES = [
     ],
     extra: {
       title: "A Valentine's board for two in 15 minutes",
-      body: "<p>For two people, think small and generous: 3 to 4 oz of cheese in two styles (one soft, like brie, and one aged), 2 to 3 oz of one cured meat, a handful of crackers, strawberries or raspberries, a few squares of dark chocolate and a spoon of honey. Build it on a small board or a dinner plate so it looks full. For the full plan, see our <a href=\"/boards/valentines-day-board-for-two/\">Valentine's board for two</a>, the bigger <a href=\"/boards/valentines-day-charcuterie-board/\">Valentine's Day charcuterie board</a> and our <a href=\"/holidays/valentines-day/\">Valentine's Day hub</a>.</p>"
+      body: "<p>Shopping for chocolate, bubbly or a fondue set? See <a href=\"/blog/best-valentines-day-treats/\">the best Valentine's Day treats</a>.</p><p>For two people, think small and generous: 3 to 4 oz of cheese in two styles (one soft, like brie, and one aged), 2 to 3 oz of one cured meat, a handful of crackers, strawberries or raspberries, a few squares of dark chocolate and a spoon of honey. Build it on a small board or a dinner plate so it looks full. For the full plan, see our <a href=\"/boards/valentines-day-board-for-two/\">Valentine's board for two</a>, the bigger <a href=\"/boards/valentines-day-charcuterie-board/\">Valentine's Day charcuterie board</a> and our <a href=\"/holidays/valentines-day/\">Valentine's Day hub</a>.</p>"
     },
     set: "her",
     faq: [

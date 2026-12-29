@@ -91,6 +91,7 @@ Goes with brie, goat cheese and every cracker, and kids reach for it first.
 **More:** [Strawberry jam: pairings and serving tips](/blog/dessert-board/) · [All buying guides](/blog/best-charcuterie-brands/)
 
 :::html
+<p>More flavors: <a href="/blog/best-jams-for-charcuterie/">the best jams for a charcuterie board</a>.</p>
 <h2 id="faq">Strawberry jam questions</h2>
 :::
 

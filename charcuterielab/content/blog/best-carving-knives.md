@@ -83,6 +83,8 @@ A long, thin slicing knife turns a spiral ham, a roast or a whole soppressata in
 <p class="sk-note">Slicing a lot of salami? A machine is faster: see <a href="/blog/best-meat-slicer/">the best meat slicers</a>. Keep the edge sharp with <a href="/blog/best-knife-sharpeners/">the best knife sharpeners</a>.</p>
 :::
 
+Carving a whole jamón? See [the best ham stands](/blog/best-ham-stands/).
+
 ## Carving knife questions
 
 **What is the best carving knife?**

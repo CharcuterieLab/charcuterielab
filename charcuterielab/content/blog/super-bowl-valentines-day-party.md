@@ -70,6 +70,8 @@ A Super Bowl party usually runs about four hours, but USDA says perishable foods
 - **Halftime:** swap in the second game board.
 - **After the game:** date board out.
 
+For the sweet half of the night: [the best Valentine's Day treats](/blog/best-valentines-day-treats/).
+
 ## Related Reading
 
 - [Super Bowl charcuterie board ideas](/holidays/super-bowl/)

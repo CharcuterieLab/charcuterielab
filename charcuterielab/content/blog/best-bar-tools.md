@@ -105,6 +105,8 @@ A cocktail board and a cheese board are the same idea: a few good things, arrang
 
 No, and that is the useful part — ATK's own jigger review is written for measuring "cocktails and mocktails" alike. A zero-proof drink actually needs the shaker *more*, not less: alcohol carries aroma and adds body, so without it you are relying on chilling, dilution and acid to make the drink taste like something. Shake a non-alcoholic sour the same length of time you would the real thing, and measure it just as carefully, because there is no spirit to hide a heavy pour of syrup. The one adjustment worth making is to go slightly shorter on dilution, since there is no alcohol burn to soften.
 
+Brunch drinks: [the best Bloody Mary mixes](/blog/best-bloody-mary-mixes/).
+
 ## Bar tool questions
 
 **What bar tools do you actually need?**

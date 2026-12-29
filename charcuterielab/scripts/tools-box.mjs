@@ -32,7 +32,25 @@ const T = {
   keeper: ["ProKeeper Deli and Cheese Storage Container", "An airtight box that keeps a cut wedge from drying out or scenting the fridge.", "B016MZSSCI"],
   cheesePaper: ["Formaticum Cheese Storage Bags, 15 pack", "Lets a hard cheese breathe without drying out, so leftovers stay good for weeks.", "B00BEDW76W", ["/blog/best-cheese-paper/", "Cheese paper compared"]],
   softKnives: ["Boska Copenhagen Cheese Knife Set", "The holed blade cuts soft and creamy cheese without sticking.", "B07B5Q337D", ["/blog/best-cheese-knife-sets/", "All knife picks"]],
-  grater: ["Microplane Hard Cheese Grater", "Fine, fluffy shreds over the board, figs or a salad.", "B001AEHDHI"]
+  grater: ["Microplane Hard Cheese Grater", "Fine, fluffy shreds over the board, figs or a salad.", "B001AEHDHI"],
+  // Busy pages with nothing that paid (28 Dec 2026). New ASINs were read off
+  // Amazon's own listing titles in search results, not opened: B0BC2KQZYZ,
+  // B0BQ6934KD, B0045VWL98, B00FFAGFWW, B000KJLQCC, B00GTRK6N4.
+  girolle: ["Boska Cheese Curler Amigo", "The girolle: turn the handle and it shaves the wheel into rosettes.", "B000KJLQCC", ["/blog/best-girolle-cheese-curlers/", "All girolle picks"]],
+  girolleDome: ["Boska Cheese Curler Amigo With Dome", "The same curler with a cover, for keeping a whole wheel on the spike.", "B00GTRK6N4", ["/blog/best-girolle-cheese-curlers/", "How they compare"]],
+  thinPlane: ["OXO Good Grips Cheese Plane", "No girolle? A plane shaves thin curls and works on other cheese too.", "B079DD92CQ", ["/blog/best-cheese-slicers/", "All slicers and planes"]],
+  hamKnife: ["Victorinox Fibrox 12-Inch Slicing Knife", "America's Test Kitchen's longtime winner. Long enough for clean slices off the bone.", "B0000CFDB9", ["/blog/best-carving-knives/", "All carving knives"]],
+  electricKnife: ["Black + Decker ComfortGrip Electric Knife", "The quick way through a big ham when there's a crowd waiting.", "B01K1JJAI2", ["/blog/best-carving-knives/", "How it compares"]],
+  thermometer: ["ThermoPro TP19H Thermometer", "Takes the guesswork out of reheating, so the ham is hot but not dry.", "B07XXSYLL8", ["/blog/best-instant-read-thermometers/", "All thermometers"]],
+  cannoli: ["Cannoli Tube Kit, 15 Steel Forms", "Fifteen forms and a dough cutter, for turning a tub of ricotta into cannoli.", "B0BQ6934KD"],
+  ladyfingers: ["Balocco Savoiardi Ladyfingers, 17.6 oz", "The crisp Italian cookies tiramisu needs. They soak up coffee without falling apart.", "B0045VWL98"],
+  shaver: ["Microplane Hard Cheese Grater", "Shaves dark chocolate over tiramisu or a bowl of mascarpone and berries.", "B001AEHDHI"],
+  dessertBowls: ["DOWAN 4 oz Ramekins, set of 6", "Single servings of whipped ricotta or mascarpone with honey and fruit.", "B081N5DSF4", ["/blog/best-small-bowls-for-charcuterie/", "More small bowls"]],
+  smallBrieBaker: ["Ceramic Brie Baker With Lid, 5-inch", "Fits the small wheel most stores sell. Bake it, then serve from the dish.", "B0BC2KQZYZ"],
+  slicer: ["Elite Gourmet EMT-625B Meat Slicer", "The best-value home slicer in our guide, for buying whole and slicing it thin yourself.", "B07D7TFTVN", ["/blog/best-meat-slicer/", "All slicer picks"]],
+  curingKit: ["UMAi Dry Salami Kit", "Breathable casings that let salami dry in a normal fridge.", "B00P71Z39A", ["/blog/best-home-curing-kits/", "Curing kits and safety rules"]],
+  casings: ["LEM Natural Hog Casings, 32 to 35 mm", "Edible casings that stuff about 30 lb of sausage or thin salami.", "B00FFAGFWW"],
+  cureScale: ["Smart Weigh Pocket Scale (0.1 g)", "Curing salt has to be weighed, never guessed. This reads to a tenth of a gram.", "B00GS8GJGW", ["/blog/best-kitchen-scales/", "All scales"]]
 };
 
 // Blog posts: slug → { before: text of the h2 the box goes in front of, items, title }
@@ -50,11 +68,25 @@ const POSTS = {
   "charcuterie-board-for-large-group": { before: "Timing and Replenishment", items: ["trays", "picks", "markers"] },
   "grazing-table": { before: "The Charcuterie Lab Takeaway", items: ["trays", "markers", "picks"] },
   "charcuterie-skewers": { before: "How to build them", items: ["picks"] },
+  "best-spiral-ham": { before: "Spiral ham on a charcuterie board", items: ["hamKnife", "electricKnife", "thermometer"], title: "To heat and carve it" },
+  "best-ricotta-brands": { before: "How to pick ricotta", items: ["cannoli", "dessertBowls"], title: "Turn it into dessert" },
+  "best-mascarpone": { before: "How to serve mascarpone on a board", items: ["ladyfingers", "shaver", "dessertBowls"], title: "For tiramisu and berries" },
+  "baked-brie-recipe": { before: "12 toppings that work", items: ["smallBrieBaker", "brieBaker"], title: "The dish to bake it in" },
+  "can-you-eat-brie-rind": { before: "How to serve brie with the rind on a board", items: ["softKnives", "smallBrieBaker"], title: "To cut and serve it" },
+  "should-you-peel-salami-casing": { before: "Is it harmful if you eat it?", items: ["curingKit", "casings", "cureScale"], title: "Making your own salami?" },
+  "best-prosciutto-brands": { before: "What to look for", items: ["slicer", "hamKnife"], title: "To slice it at home" },
+  "best-salami-brands": { before: "What to look for", items: ["slicer", "hamKnife"], title: "To slice it at home" },
+  "best-soppressata-brands": { before: "What to look for", items: ["slicer", "hamKnife"], title: "To slice it at home" },
+  "best-capicola-coppa": { before: "What to look for", items: ["slicer", "hamKnife"], title: "To slice it at home" },
+  "best-bresaola": { before: "How to serve bresaola", items: ["slicer", "hamKnife"], title: "To slice it at home" },
+  "best-mortadella-brands": { before: "What to look for", items: ["slicer", "hamKnife"], title: "To slice it at home" },
+  "best-speck": { before: "How to buy and serve speck", items: ["slicer", "hamKnife"], title: "To slice it at home" },
+  "best-pepperoni-brands": { before: "What to look for", items: ["slicer", "hamKnife"], title: "To slice it at home" },
   "cheese-advent-calendars-2026": { before: "Finish with a board", items: ["adventBox"], title: "To build your own" }
 };
 
 // Fresh-cheese buying guides: a "Serve it right" strip before the questions.
-const SOFT = ["brieBaker", "softKnives", "keeper"], SLICE = ["plane", "cheesePaper", "knives"], HARD = ["knives", "grater", "cheesePaper"], BLUE = ["softKnives", "cheesePaper", "keeper"];
+const SOFT = ["smallBrieBaker", "brieBaker", "softKnives", "keeper"], SLICE = ["plane", "cheesePaper", "knives"], HARD = ["knives", "grater", "cheesePaper"], BLUE = ["softKnives", "cheesePaper", "keeper"];
 const CHEESE = {
   "best-brie-brands": SOFT, "best-camembert-brands": SOFT,
   "best-cheddar-brands": SLICE, "best-gouda-brands": SLICE, "best-gruyere-brands": SLICE, "best-swiss-cheese": SLICE,
@@ -62,6 +94,12 @@ const CHEESE = {
   "best-parmesan-brands": HARD, "best-manchego-brands": ["knives", "cheesePaper"],
   "best-blue-cheese-brands": BLUE, "best-stilton": BLUE, "best-gorgonzola": BLUE,
   "best-goat-cheese-brands": ["softKnives", "keeper"], "best-feta-brands": ["keeper"]
+};
+
+// Pages outside /blog/: path -> the section or heading the box goes in front of.
+const PAGES = {
+  "pairings/food/tete-de-moine": { at: /<section class="bl-section"[^>]*aria-labelledby="bite-h"/, items: ["girolle", "girolleDome", "thinPlane"], title: "To shave the rosettes" },
+  "ingredients/tete-de-moine": { at: /<h2[^>]*>What to buy/, items: ["girolle", "girolleDome", "thinPlane"], title: "To shave the rosettes" }
 };
 
 // Party Planner: gear sized to the guest count, in front of the Timeline.
@@ -100,6 +138,16 @@ export async function injectTools(dist) {
     boxes++;
   };
   for (const [slug, p] of Object.entries(POSTS)) await put(join("blog", slug), p.before, p.items, p.title);
+  for (const [rel, p] of Object.entries(PAGES)) {
+    const f = join(dist, rel, "index.html");
+    if (!existsSync(f)) { missed.push(`${rel} (no page)`); continue; }
+    const html = await readFile(f, "utf8");
+    if (html.includes('class="tools-box"')) continue;
+    const i = html.search(p.at);
+    if (i < 0) { missed.push(`${rel} (no spot)`); continue; }
+    await writeFile(f, html.slice(0, i) + toolsBox(p.items, p.title) + html.slice(i));
+    boxes++;
+  }
   for (const [slug, items] of Object.entries(CHEESE)) await put(join("blog", slug), null, items, "Serve it right");
   for (const n of PARTY) await put(join("party-planner", `charcuterie-board-for-${n}-people`), "Timeline", partyItems(n));
   // Board pages: the "Board" spec tile links to the board buying guide.

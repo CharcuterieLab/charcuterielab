@@ -69,6 +69,8 @@ Almost everything on this board can be bought. Our ranked guides, with sources:
 
 Take the cheese out of the fridge 30 to 45 minutes before serving. Leave the chocolate-covered strawberries in the fridge until the last minute so the chocolate stays firm.
 
+Rather buy it all ready-made? See [the best Valentine's Day treats](/blog/best-valentines-day-treats/).
+
 ## Related Reading
 
 - [Valentine's Day charcuterie board ideas](/holidays/valentines-day/)

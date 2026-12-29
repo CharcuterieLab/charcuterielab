@@ -90,6 +90,8 @@ tags: "["best jamon serrano", "best serrano ham", "best iberico ham", "jamon ibe
 <p class="sk-note">Compare it with Italian ham in <a href="/blog/prosciutto-vs-serrano/">prosciutto vs. serrano</a>, and build a Spanish board with <a href="/blog/best-manchego-brands/">Manchego</a> and <a href="/blog/best-spanish-chorizo/">chorizo</a>.</p>
 :::
 
+Buying a whole leg? See [the best ham stands and knives](/blog/best-ham-stands/).
+
 ## Spanish ham questions
 
 **What's the difference between serrano and Ibérico?**

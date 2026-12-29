@@ -91,6 +91,8 @@ A truffle is the simplest test of a chocolatier: ganache, a thin shell, cocoa. B
 <p class="sk-note">Prices marked "at test" are from Bloomberg's 2017 tasting; check each shop for current prices. More: <a href="/blog/best-chocolate-gift-boxes/">the best chocolate gift boxes</a>, <a href="/blog/best-dark-chocolate/">the best dark chocolate for a board</a> and <a href="/blog/best-chocolate-covered-strawberries/">chocolate-covered strawberries</a>.</p>
 :::
 
+Shopping for February 14? See [the best Valentine's Day treats](/blog/best-valentines-day-treats/).
+
 ## Chocolate truffle questions
 
 **What are the best chocolate truffles?**

@@ -84,6 +84,8 @@ Jamón ibérico is the most expensive thing most people will ever put on a board
 <p class="sk-note">Learn more in our <a href="/blog/jamon-iberico/">jamón ibérico deep dive</a>; on a budget, see <a href="/blog/best-jamon-serrano/">the best jamón serrano</a>.</p>
 :::
 
+Buying a whole leg? See [the best ham stands and knives](/blog/best-ham-stands/).
+
 ## Jamón ibérico questions
 
 **Where can I buy jamón ibérico in the US?**
