@@ -224,7 +224,7 @@ ${tail}`;
 
 // ---------- Guides ----------
 
-const strip = (s = "") => s.replace(/<[^>]+>/g, "").replace(/&#x27;/g, "'").replace(/&amp;/g, "&").replace(/\s+/g, " ").trim();
+const strip = (s = "") => s.replace(/<[^>]+>/g, "").replace(/&#x27;/g, "'").replace(/&quot;/g, '"').replace(/&amp;/g, "&").replace(/\s+/g, " ").trim();
 
 export function needBox(html, h) {
   const cardsAt = html.indexOf('<div class="sk-cards">');
@@ -259,7 +259,7 @@ export function needBox(html, h) {
 // FAQPage and BlogPosting, so nothing told Google the page was a ranking.
 // Built from the cards already on the page, so it can never drift from them.
 export function itemListSchema(html, slug, h) {
-  const strip = (x) => h.escapeHtml(String(x).replace(/<[^>]+>/g, "").replace(/&#x27;/g, "'").replace(/&amp;/g, "&").replace(/\s+/g, " ").trim());
+  const strip = (x) => String(x).replace(/<[^>]+>/g, "").replace(/&#x27;/g, "'").replace(/&quot;/g, '"').replace(/&amp;/g, "&").replace(/\s+/g, " ").trim();
   const items = [];
   const re = /<article class="sk-card" id="(pick-(\d+))">([\s\S]*?)<\/article>/g;
   let m;

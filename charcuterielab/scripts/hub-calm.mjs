@@ -129,7 +129,7 @@ export async function calmHubs(dist) {
     html = html.replace(/<section class="ebook-section fx-all" id="all-boards">\s*<div class="ebook-section-inner">\s*<p class="section-kicker">[^<]*<\/p>\s*<h2>([^<]*)<\/h2>([\s\S]*?)<\/div>\s*<\/section>/, (all, title, body) => `<section class="ebook-section fx-all" id="all-boards">
     <div class="ebook-section-inner">
       <details class="pg-fold pg-fold-plain" id="all-boards-list">
-        <summary><h2>${title}</h2><span>All 50 boards by section, with the ones you can buy on their own for $3.</span></summary>${body}</details>
+        <summary><h2>${title}</h2><span>All 50 boards by section.</span></summary>${body}</details>
     </div>
   </section>`);
     if (html.includes("all-boards-list")) { done.push("ebook"); html = addOpenJs(html); }

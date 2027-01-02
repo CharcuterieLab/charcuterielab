@@ -101,7 +101,9 @@ export function foldLongPost(html, path, given) {
   if (a < 0 || z < 0) return { html, n: 0 };
   let art = html.slice(a, z);
   const heads = [...art.matchAll(/<h2\b[^>]*\bid="([^"]+)"[^>]*>[\s\S]*?<\/h2>/g)].map((m) => ({ id: m[1], at: m.index, end: m.index + m[0].length, tag: m[0] }));
-  const anyH2 = [...art.matchAll(/<h2\b/g)].map((m) => m.index);
+  // A heading inside a promo card isn't a section: ending a fold there cut the
+  // card in half, and removing the card later left the fold open (29 Dec 2026).
+  const anyH2 = [...art.matchAll(/<h2\b/g)].map((m) => m.index).filter((p) => art.lastIndexOf("<aside", p) <= art.lastIndexOf("</aside>", p));
   let n = 0;
   // Work from the last section back so earlier offsets stay valid.
   for (const id of [...cfg.ids].reverse()) {

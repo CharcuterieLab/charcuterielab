@@ -256,8 +256,8 @@ export function placeShelf(html, shelf, { from = 0.4, to = 0.6, aim = 0.48 } = {
   const b = html.indexOf("<main");
   const e = html.lastIndexOf("</main>");
   if (b < 0 || e < 0) return null;
-  // Board pages (29 Dec 2026): never between the shopping list, the steps, the
-  // swaps and the timeline. The shelf goes right after the plan ends.
+  // Board pages (29 Dec 2026): never inside the plan. A first spot only:
+  // centerShelves() sets the final one, between two sections near the middle.
   const why = html.includes('id="bl-build"') ? html.indexOf('<section class="bl-section" aria-labelledby="bl-why">') : -1;
   if (why > 0) return { html: html.slice(0, why) + shelf + html.slice(why), f: 0.7, inRange: true };
   const frac = textFractions(html, b, e);
@@ -385,4 +385,114 @@ export async function injectBookShelf(dist, root, thumb = (x) => x) {
     bySec[s] = (bySec[s] || 0) + 1;
   }
   return { pages, removed, counts, bySec, off, none };
+}
+
+// ------------------------------------------------------------- centering ---
+// Halfway down every page (29 Dec 2026, Chris). The shelf is placed early in
+// the build, then later passes add boxes, tables and FAQs, so it drifted to
+// 60-85% on gifts, food pairings and board pages. This runs last: it lifts the
+// shelf out and sets it at the best break nearest the middle, by an estimate of
+// the finished page's height (text, pictures, rows and boxes on a phone).
+const HGT = { p: 16, li: 12, h1: 60, h2: 62, h3: 34, h4: 24, tr: 18, section: 40, aside: 46, figure: 24, article: 40, blockquote: 40, form: 90, summary: 44, button: 20, dt: 6, dd: 10, table: 16, iframe: 300, video: 260 };
+const ROWS = /\b(bp-row|season-row|dt-board-row)\b/;
+const LISTS = /\b(gf-picks|sk-cards|pr-items|ing-grid|bl-grid|bi-finder)\b/;
+
+function centerSpots(html, b, e, board) {
+  const spots = [], stack = [], marks = [];
+  // Two running heights: a phone (h) and a computer (w), where text runs wider
+  // and card grids sit about three across.
+  let h = 0, w = 0, last = b, skip = null, stop = false, capped = null;
+  const re = /<!--[\s\S]*?-->|<(script|style|noscript|template)\b[\s\S]*?<\/\1>|<(\/?)([a-zA-Z][a-zA-Z0-9]*)\b([^>]*)>/g;
+  re.lastIndex = b;
+  let m;
+  const add = (v, k = 1) => { h += v; w += (v * k) / (stack.some((t) => t.grid) ? 3 : 1); };
+  const text = (to) => { if (skip === null) add(html.slice(last, to).replace(/\s+/g, " ").trim().length * 0.6, 0.55); };
+  while ((m = re.exec(html)) && m.index < e) {
+    text(m.index);
+    last = m.index + m[0].length;
+    if (!m[3]) continue;
+    const tag = m[3].toLowerCase();
+    if (m[2] === "/") {
+      for (let i = stack.length - 1; i >= 0; i--) if (stack[i].tag === tag) { stack.length = i; break; }
+      if (skip !== null && stack.length <= skip) skip = null;
+      if (capped !== null && stack.length <= capped) capped = null;
+      continue;
+    }
+    const attrs = m[4] || "";
+    const cls = (/class="([^"]*)"/.exec(attrs) || [])[1] || "";
+    const id = (/id="([^"]*)"/.exec(attrs) || [])[1] || "";
+    const top = stack[stack.length - 1];
+    if (!stop && skip === null && top) {
+      const list = LISTS.test(top.cls) && !/dt-board-row|bl-grid-3/.test(top.cls) && (!/bl-grid/.test(top.cls) || /bl-all/.test(top.id));
+      const sound = stack.every((t, i) => (LAYOUT(t) || (i === stack.length - 1 && list)) && !t.closed);
+      if (list && sound && (/^(article|li|h3)$/.test(tag) || /\bbi-sec\b/.test(cls))) {
+        top.n = (top.n || 0) + 1;
+        // A group heading keeps its first card, so no spot right after one.
+        if (top.n > 1 && !top.head) spots.push({ at: m.index, h, w, wrap: tag === "li", cost: tag === "h3" ? 0 : 0.015 });
+        top.head = tag === "h3";
+      } else if (sound && stack.length <= 4 && !/\bhidden\b/.test(attrs) && /^(h2|section|aside|div|figure|p|table)$/.test(tag)) {
+        if (HARD_STOP.test(cls) || HARD_STOP.test(id)) stop = true;
+        else if (SOFT_STOP.test(cls) || SOFT_STOP.test(id)) { if (stack.length > 1) top.closed = true; }
+        else if (!board && (tag === "h2" || tag === "section" || tag === "figure" || tag === "table" || (tag === "aside" && !/fx-/.test(cls)) || (tag === "div" && /section|bl-|table-wrap|ing-az-head|gf-skim/.test(cls)) || tag === "p"))
+          spots.push({ at: m.index, h, w, cost: tag === "h2" || tag === "section" ? 0 : tag === "p" ? 0.04 : 0.02 });
+        // Board pages: only between the big sections, and never between the
+        // shopping list and its email box.
+        else if (board && tag === "section" && /bl-(section|on)/.test(cls) && !/bl-signup/.test(cls)) spots.push({ at: m.index, h, w, cost: 0 });
+      }
+    }
+    if (skip === null) {
+      if (tag === "img") { const px = Number((/width="(\d+)"/.exec(attrs) || [])[1] || 0); add(px >= 700 ? 230 : px >= 300 ? 150 : px >= 120 ? 60 : 14, px >= 700 ? 1.6 : 1); }
+      else if (tag === "svg") add(/class="(bm|bb-board)/.test(attrs) ? 230 : 0);
+      else add(HGT[tag] || 0);
+      if (tag === "a" && /\bbutton\b/.test(cls)) add(30);
+    }
+    if (VOID.has(tag) || attrs.trim().endsWith("/")) continue;
+    // Closed folds, hidden parts and cards past the first 24 take no room.
+    if (skip === null && ((tag === "details" && !/\bopen\b/.test(attrs)) || /\bhidden\b/.test(attrs.replace(/"[^"]*"/g, "")))) { skip = stack.length; add(tag === "details" ? 50 : 0); }
+    // Rows that scroll sideways are one card tall however many they hold.
+    if (skip === null && ROWS.test(cls)) { skip = stack.length; add(330); }
+    if (skip === null && tag === "li" && top && /ing-grid|bl-capped/.test(top.cls) && (top.k = (top.k || 0) + 1) > 24) skip = stack.length;
+    stack.push({ tag, cls, id, grid: /^(ul|ol|div)$/.test(tag) && /grid|-cards\b|tiles/.test(cls) && !/sk-cards/.test(cls) });
+  }
+  if (last < e) text(e);
+  return { spots: spots.map((c) => ({ ...c, f: (c.h / h + c.w / w) / 2 })) };
+}
+
+export function centerShelf(html, path = "") {
+  const s = html.indexOf('<aside class="book-shelf"');
+  if (s < 0) return { html, moved: false };
+  let end = -1, d = 0, m;
+  const re = /<(\/?)aside\b[^>]*>/g;
+  re.lastIndex = s;
+  while ((m = re.exec(html))) if ((d += m[1] ? -1 : 1) === 0) { end = m.index + m[0].length; break; }
+  if (end < 0) return { html, moved: false };
+  const shelf = html.slice(s, end);
+  const page = html.slice(0, s).replace(/<li class="bs-li">$/, "") + html.slice(end).replace(/^<\/li>\n?/, "");
+  const b = page.indexOf("<main"), e = page.lastIndexOf("</main>");
+  if (b < 0 || e < 0) return { html, moved: false };
+  const { spots } = centerSpots(page, b, e, page.includes('id="bl-build"'));
+  const prev = (at) => page.slice(Math.max(b, at - 300), at);
+  const ok = spots.filter((c) => !/<\/h[1-4]>\s*$/.test(prev(c.at)) && !/:\s*(<\/(strong|b|em)>)?\s*<\/p>\s*$/.test(prev(c.at)) && !(/^<(table|div[^>]*table-wrap)/.test(page.slice(c.at, c.at + 200)) && /<\/p>\s*$/.test(prev(c.at))));
+  if (!ok.length) return { html, moved: false };
+  const score = (c) => Math.abs(c.f - 0.52) + c.cost + (/<\/aside>\s*$/.test(prev(c.at)) || /^<aside/.test(page.slice(c.at, c.at + 8)) ? 0.03 : 0);
+  const best = ok.reduce((a, c) => (score(c) < score(a) ? c : a));
+  const block = best.wrap ? `<li class="bs-li">${shelf}</li>\n` : `${shelf}\n`;
+  return { html: page.slice(0, best.at) + block + page.slice(best.at), moved: true, f: best.f };
+}
+
+export async function centerShelves(dist) {
+  let pages = 0;
+  const off = [], stuck = [];
+  for (const f of await htmlFiles(dist)) {
+    const t = await readFile(f, "utf8");
+    if (!t.includes('<aside class="book-shelf"')) continue;
+    const path = relative(dist, f).split(sep).slice(0, -1).join("/");
+    if (path === "board-builder") continue; // the tool fills its page by script; the early spot is already the middle
+    const r = centerShelf(t, path);
+    if (!r.moved) { stuck.push(path || "/"); continue; }
+    pages++;
+    if (r.f < 0.4 || r.f > 0.6) off.push(`${path || "/"} ${r.f.toFixed(2)}`);
+    if (r.html !== t) await writeFile(f, r.html);
+  }
+  return { pages, off, stuck };
 }

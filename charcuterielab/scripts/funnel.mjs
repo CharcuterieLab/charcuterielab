@@ -518,7 +518,7 @@ ${h.breadcrumbSchema([["Home", "/"], ["Shop", "/shop/"], ["Printables", "/shop/p
       head: `  <script type="application/ld+json">${h.jsonForScript({ "@context": "https://schema.org", "@type": "ItemList", name: "Charcuterie Lab shop", itemListElement: [...eb.map((b) => ({ url: h.absoluteUrl(b.page), name: b.title })), ...bundles.concat(favs).map((p) => ({ url: h.absoluteUrl(`/printables/${p.slug}/`), name: p.title }))].map((x, i) => ({ "@type": "ListItem", position: i + 1, ...x })) })}</script>
   ${faqSchema}
 ${h.breadcrumbSchema([["Home", "/"], ["Shop", "/shop/"]])}`,
-      body: `<main class="fx-printables shop-v2">
+      body: `<main class="fx-printables shop-v2" id="shop-all">
   <header class="fx-p-hero shop2-hero">
     <p class="section-kicker">Shop</p>
     <h1>Charcuterie books and printable board plans</h1>

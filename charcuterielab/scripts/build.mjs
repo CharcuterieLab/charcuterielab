@@ -9,7 +9,8 @@ import { injectPartyBuys } from "./party-buys.mjs";
 import { injectIngredientBuys } from "./ing-buys.mjs";
 import { injectDietBuys } from "./diet-buys.mjs";
 import { injectPairingBuys } from "./pairing-buys.mjs";
-import { injectBookShelf } from "./book-shelf.mjs";
+import { injectBookShelf, centerShelves } from "./book-shelf.mjs";
+import { fixSchemas } from "./schema-fix.mjs";
 import { injectTools } from "./tools-box.mjs";
 import { injectGuideLinks } from "./guide-links.mjs";
 import { pushLinks } from "./push-links.mjs";
@@ -1121,7 +1122,7 @@ ${items.map(ingredientCard).join("\n")}
 (function () {
   var grid = document.getElementById("ing-grid");
   if (!grid) return;
-  var cards = Array.prototype.slice.call(grid.children);
+  var cards = Array.prototype.slice.call(grid.querySelectorAll(".ing-card"));
   var search = document.getElementById("ing-search");
   var countEl = document.getElementById("ing-count");
   var emptyEl = document.getElementById("ing-empty");
@@ -4121,7 +4122,7 @@ function searchPage(count) {
     : [["/blog/charcuterie-board-ideas/", "Charcuterie board ideas"], ["/boards/", "Board Library"]];
   const popular = [...seasonal, ["/blog/how-much-charcuterie-per-person/", "How much per person"], ["/pairings/food/brie/", "What goes with brie"], ["/gifts/under-25/", "Gifts under $25"], ["/boards/for-two/", "Boards for two"], ["/boards/keto-low-carb/", "Keto boards"], ["/blog/best-costco-charcuterie-items/", "Costco picks"]];
   const sections = [
-    ["/boards/", "Board Library", "151 boards with shopping lists", "/images/50-boards-01-classic-american-starter.webp"],
+    ["/boards/", "Board Library", "155 boards with amounts, build steps and swaps", "/images/50-boards-01-classic-american-starter.webp"],
     ["/ingredients/", "Ingredients", `${INGREDIENT_COUNT} cheeses, meats and extras`, "/images/ingredients/brie.jpg"],
     ["/pairings/", "Pairings", "What goes with what, and why", "/images/wine-and-charcuterie-board.png"],
     ["/party-planner/", "Party Planner", "How much to buy for any crowd", "/images/how-much-charcuterie-per-person.webp"],
@@ -4249,4 +4250,7 @@ if (missingThumbs.size) console.log(`Images with no thumbnail yet (${missingThum
 }
 // Board-idea posts: the $3 plan of the board they're about (21 Dec 2026 test).
 { const x = await injectBoardPostPlans(dist); console.log(`Board plan cards on posts: ${x.done.length}${x.missed.length ? `; missed: ${x.missed.join(", ")}` : ""}`); }
+// The book banner at the halfway point of every page (29 Dec 2026). Last, because every pass above changes page length.
+{ const x = await centerShelves(dist); console.log(`Book banner centered: ${x.pages} pages; outside 40-60%: ${x.off.length}${x.off.length ? ` (${x.off.slice(0, 40).join(", ")})` : ""}${x.stuck.length ? `; not moved: ${x.stuck.join(", ")}` : ""}`); }
+{ const s = await fixSchemas(dist); console.log(`Structured data: picture added to ${s.images} articles, ${s.dropped} questions not on their page dropped`); }
 console.log("Built Charcuterie Lab into dist/");

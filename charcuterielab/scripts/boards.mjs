@@ -225,6 +225,13 @@ const FILTER_JS = `<script>
     if (!grid) return;
     const k = KEY[sort] || KEY.rec;
     cards.slice().sort((a, b) => k(a) - k(b) || +a.dataset.i - +b.dataset.i).forEach((c) => grid.appendChild(c));
+    shelf();
+  };
+  // The book banner sits in the grid: keep it after the 12th card that shows.
+  const shelf = () => {
+    const li = grid && grid.querySelector('.bs-li');
+    const on = li ? [...grid.querySelectorAll('.bl-card')].filter((c) => !c.hidden) : [];
+    if (on.length) on[Math.min(11, on.length - 1)].after(li);
   };
   const apply = () => {
     let n = 0;
@@ -233,6 +240,7 @@ const FILTER_JS = `<script>
       c.hidden = !show; if (show) n++;
     }
     count.textContent = n + (n === 1 ? ' board' : ' boards');
+    shelf();
     showBook();
   };
   root.addEventListener('click', (e) => {
@@ -706,12 +714,13 @@ export function boardPage(h, b, { all, bySlug, notes, blogTitles }) {
   const hub = h.categoryPages && h.categoryPages[cat.slug];
   // Scannable format (Oct 20 2026): jump links, compact ingredient rows, bold lead-ins.
   const bookPitch = amazonOnly(bookOffer(h, b));
-  // Order (29 Dec 2026): buy, build, swap, time it. The email box offers the
+  // Order (29 Dec 2026): buy, order ahead, timeline, book banner (halfway),
+  // build, swap. The email box offers the
   // same thing on paper; nothing on the page is held back for it.
   const slugs = [...new Set(p.groups.flatMap((g) => g.items.map((i) => i.slug)).filter((s) => s && known.has(s)))];
   const builder = slugs.length >= 5 && p.shape !== "shaped" ? `/board-builder/?b=${slugs.join(",")}${b.guests ? `&g=${b.guests}` : ""}` : "";
   const diet = p.shape === "shaped" || b.book === "plant" || /plant|vegan/.test(b.slug) ? [] : swapsFor(b);
-  const jump = [["What to buy", "bl-on"], ["Build steps", "bl-build"], ["Swaps", "bl-swaps"], ["Timeline", "bl-when"], ["Free printable", "bl-signup-title"], ["Questions", "bl-faq"]];
+  const jump = [["What to buy", "bl-on"], ["Free printable", "bl-signup-title"], ["Timeline", "bl-when"], ["Build steps", "bl-build"], ["Swaps", "bl-swaps"], ["Questions", "bl-faq"]];
   const lead = (t) => { const m = String(t).match(/^(.*?[.!?])(\s+[\s\S]*)?$/); return m ? `<strong>${h.escapeHtml(m[1])}</strong>${h.escapeHtml(m[2] || "")}` : h.escapeHtml(t); };
 
   return h.layout({
@@ -745,16 +754,16 @@ export function boardPage(h, b, { all, bySlug, notes, blogTitles }) {
 
     ${boardSignup(h, b)}
 
-    ${buildHtml(b, p, { builder })}
-
-    ${swapsHtml(b, p, diet)}
-
     <section class="bl-section" aria-labelledby="bl-when">
       <h2 id="bl-when">Timeline</h2>
       <ol class="bl-timeline">
         ${steps.map((t, k) => `<li id="step-${k + 1}"><b>${h.escapeHtml(t.when)}</b><span>${h.escapeHtml(t.what)}</span></li>`).join("\n        ")}
       </ol>
     </section>
+
+    ${buildHtml(b, p, { builder })}
+
+    ${swapsHtml(b, p, diet)}
 
     <section class="bl-section" aria-labelledby="bl-why">
       <h2 id="bl-why">Why it works</h2>

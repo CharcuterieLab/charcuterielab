@@ -68,3 +68,9 @@
   .book-shelf .bs-star-sub { font-size: 14px; }
   .book-shelf .bs-star-btn { padding: 9px 13px; font-size: 14px; }
 }
+/* The shelf inside a list of cards (29 Dec 2026): a full-width row. */
+.bs-li, .pr-items li.bs-li { grid-column: 1 / -1; list-style: none; padding: 0; border: 0; background: none; border-radius: 0; box-shadow: none; min-width: 0; }
+.bs-li::before { content: none !important; }
+:is(.ing-grid, .bl-grid):has(> .bs-li) { grid-auto-flow: row dense; }
+:is(.gf-picks, .sk-cards) > .book-shelf { min-width: 0; margin: 14px 0; }
+.pr-items .bs-li .bs-row li { padding: 0; border: 0; background: none; border-radius: 0; }
